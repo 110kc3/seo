@@ -15,6 +15,14 @@
     <description>Public DNS, HTTPS and security-header checks for agents. Nineteen endpoints return JSON and use x402 USDC on Base. Pricing ranges from 0.003 to 0.079 USDC per call. OpenAPI defines inputs and responses; a 402 supplies live payment requirements.</description>
   </item>
   <item>
+    <title>AI Photo Generator Studio</title>
+    <link>https://index.percall.dev/l/ai-photo-generator-studio.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/ai-photo-generator-studio.html</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Create realistic images from text or edit existing photos in a browser, with dedicated tools for portraits and headshots.</description>
+  </item>
+  <item>
     <title>Book2Pub</title>
     <link>https://index.percall.dev/l/book2pub.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/book2pub.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>ClipTrend turns photos or text prompts into short videos in the browser. It offers ready-made templates for popular video effects.</description>
-  </item>
-  <item>
-    <title>Excellent for Mac</title>
-    <link>https://index.percall.dev/l/excellent-for-mac.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/excellent-for-mac.html</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Excellent for Mac helps developers review activity and findings from Claude Code, Codex and other supported coding agents. Free manual scans read existing logs on the Mac without an account. Optional Pro adds background scans, alerts and checks for selected actions in supported agents.</description>
   </item>
 </channel>
 </rss>

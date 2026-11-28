@@ -1,0 +1,17 @@
+{
+  "slug": "ai-photo-generator-studio",
+  "name": "AI Photo Generator Studio",
+  "url": "https://aiphotogenerator.studio/",
+  "description": "Create realistic images from text or edit existing photos in a browser, with dedicated tools for portraits and headshots.",
+  "category": "app",
+  "pricing": "freemium",
+  "tags": [
+    "image-generation",
+    "photo-editing",
+    "headshots"
+  ],
+  "created": "2026-11-28",
+  "github_user": "seantins9",
+  "tier": "free",
+  "origin": "self-registered"
+}

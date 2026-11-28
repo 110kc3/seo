@@ -22,6 +22,20 @@
       "external_url": "https://m2m-wallet-proof-codina.pages.dev/services"
     },
     {
+      "id": "https://index.percall.dev/l/ai-photo-generator-studio.html",
+      "url": "https://index.percall.dev/l/ai-photo-generator-studio.html",
+      "title": "AI Photo Generator Studio",
+      "content_text": "Create realistic images from text or edit existing photos in a browser, with dedicated tools for portraits and headshots.",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "app",
+        "image-generation",
+        "photo-editing",
+        "headshots"
+      ],
+      "external_url": "https://aiphotogenerator.studio/"
+    },
+    {
       "id": "https://index.percall.dev/l/book2pub.html",
       "url": "https://index.percall.dev/l/book2pub.html",
       "title": "Book2Pub",
@@ -704,21 +718,6 @@
         "text-to-video"
       ],
       "external_url": "https://cliptrend.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/excellent-for-mac.html",
-      "url": "https://index.percall.dev/l/excellent-for-mac.html",
-      "title": "Excellent for Mac",
-      "content_text": "Excellent for Mac helps developers review activity and findings from Claude Code, Codex and other supported coding agents. Free manual scans read existing logs on the Mac without an account. Optional Pro adds background scans, alerts and checks for selected actions in supported agents.",
-      "date_published": "2026-11-24T00:00:00Z",
-      "tags": [
-        "app",
-        "macos",
-        "developer-tools",
-        "ai-agents",
-        "monitoring"
-      ],
-      "external_url": "https://www.excellent.so/"
     }
   ]
 }

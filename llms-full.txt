@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 311 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 312 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (311)
+## All listings (312)
 
 ### Aesir Domain Diagnostics (aesir-domain-diagnostics)
 - url: https://m2m-wallet-proof-codina.pages.dev/services
@@ -312,6 +312,13 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://m2m-wallet-proof-codina.pages.dev/openapi.json
 - listing JSON: https://index.percall.dev/listings/aesir-domain-diagnostics.json
 - listing page: https://index.percall.dev/l/aesir-domain-diagnostics.html
+
+### AI Photo Generator Studio (ai-photo-generator-studio)
+- url: https://aiphotogenerator.studio/
+- category: app · pricing: freemium · tags: image-generation, photo-editing, headshots
+- Create realistic images from text or edit existing photos in a browser, with dedicated tools for portraits and headshots.
+- listing JSON: https://index.percall.dev/listings/ai-photo-generator-studio.json
+- listing page: https://index.percall.dev/l/ai-photo-generator-studio.html
 
 ### Book2Pub (book2pub)
 - url: https://book2pub.com/
