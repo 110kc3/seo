@@ -39,6 +39,7 @@ jobs:
       # which would silently drop a racing registration. On push failure we
       # rebuild from fresh HEAD; process-issue re-runs its dedup checks there.
       - name: Build, commit, push
+        id: commit_push
         env:
           SLUG: ${{ steps.process.outputs.slug }}
           VERB: ${{ steps.process.outputs.verb }}
@@ -49,7 +50,7 @@ jobs:
         run: |
           git config user.name "registry-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for attempt in 1 2 3; do
+          for attempt in $(seq 1 10); do
             node scripts/build.mjs
             git add -A
             git commit -m "${VERB} listing: ${SLUG} (#${ISSUE_NUMBER})"
@@ -59,9 +60,9 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             node scripts/process-issue.mjs
-            sleep $(( (RANDOM % 5) + 2 ))
+            sleep $(( (RANDOM % (attempt * 4)) + attempt + 2 ))
           done
-          echo "failed to push after 3 attempts" >&2
+          echo "failed to push after 10 attempts" >&2
           exit 1
 
       # GitHub does not trigger `on: push` workflows for pushes made with the
@@ -132,6 +133,25 @@ jobs:
           } > /tmp/deploy-pending.md
           gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file /tmp/deploy-pending.md
           gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --add-label listing || true
+
+      - name: Reply (commit not pushed)
+        if: failure() && steps.commit_push.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          SLUG: ${{ steps.process.outputs.slug }}
+        run: |
+          {
+            echo "## Listing validated — not yet published"
+            echo
+            echo "Your listing \`${SLUG}\` passed validation, but it could not be committed because of concurrent submissions. The registration will be retried."
+            echo
+            echo "This issue remains open until the listing is published."
+          } > /tmp/commit-pending.md
+          for attempt in 1 2 3 4 5; do
+            gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file /tmp/commit-pending.md && break
+            sleep $(( attempt * 5 ))
+          done
 
       - name: Reply (rejected or failed)
         if: failure() && steps.process.outcome == 'failure'
