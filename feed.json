@@ -198,6 +198,21 @@
       "external_url": "https://punchline.fm"
     },
     {
+      "id": "https://index.percall.dev/l/qonvert-marketing-ai.html",
+      "url": "https://index.percall.dev/l/qonvert-marketing-ai.html",
+      "title": "Qonvert Marketing AI",
+      "content_text": "Optimize existing Google Ads with spend, recorded conversions and search terms. In a synthetic example, a job-seeker query spent $84 with zero recorded bookings. Qonvert proposes an exact-match negative for that ad group for human approval. Qonvert Connect exposes project and source permissions to compatible assistants through OAuth. Start a 3-day product trial without a card. Submitted by the Qonvert team.",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "agent",
+        "google-ads",
+        "marketing",
+        "mcp",
+        "campaign-optimization"
+      ],
+      "external_url": "https://qonvert.ai/services/google-ads?utm_source=ai_product_index&utm_medium=directory&utm_campaign=google_ads_mcp"
+    },
+    {
       "id": "https://index.percall.dev/l/raploom.html",
       "url": "https://index.percall.dev/l/raploom.html",
       "title": "Raploom",
@@ -704,20 +719,6 @@
         "developer-tools"
       ],
       "external_url": "https://sandboxer.com/?utm_source=index.percall.dev&utm_medium=directory&utm_campaign=backlinks"
-    },
-    {
-      "id": "https://index.percall.dev/l/ai-cloth-swap.html",
-      "url": "https://index.percall.dev/l/ai-cloth-swap.html",
-      "title": "AIClothSwap",
-      "content_text": "Preview different outfits and clothing colors on your own photo using a browser-based clothes swap and virtual try-on tool.",
-      "date_published": "2026-11-24T00:00:00Z",
-      "tags": [
-        "app",
-        "virtual-try-on",
-        "fashion",
-        "photo-editing"
-      ],
-      "external_url": "https://aiclothswap.com/"
     }
   ]
 }

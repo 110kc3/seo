@@ -119,6 +119,14 @@
     <description>Independent browser rap studio for writing and recording: free rhyme and syllable help, a 16-step drum machine, in-browser vocal recording and 9:16 lyric clip export. AI songs, beats, cover art and photo-to-rap videos use credits. Publishes /llms.txt.</description>
   </item>
   <item>
+    <title>Qonvert Marketing AI</title>
+    <link>https://index.percall.dev/l/qonvert-marketing-ai.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/qonvert-marketing-ai.html</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>agent</category>
+    <description>Optimize existing Google Ads with spend, recorded conversions and search terms. In a synthetic example, a job-seeker query spent $84 with zero recorded bookings. Qonvert proposes an exact-match negative for that ad group for human approval. Qonvert Connect exposes project and source permissions to compatible assistants through OAuth. Start a 3-day product trial without a card. Submitted by the Qonvert team.</description>
+  </item>
+  <item>
     <title>Raploom</title>
     <link>https://index.percall.dev/l/raploom.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/raploom.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Sandboxer gives AI agents and developers cloud sandboxes that are full Ubuntu 24.04 virtual machines, not containers: root, systemd, Docker, nested KVM, SSH and an HTTPS URL for any port. Stopping a sandbox saves its memory as well as its disk, so an agent&#39;s processes are still running after resume. Claude Code, Codex, OpenCode and other coding agents are preinstalled. Drive it from the sbx CLI, a REST API, TypeScript and Python SDKs, or an MCP server.</description>
-  </item>
-  <item>
-    <title>AIClothSwap</title>
-    <link>https://index.percall.dev/l/ai-cloth-swap.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ai-cloth-swap.html</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Preview different outfits and clothing colors on your own photo using a browser-based clothes swap and virtual try-on tool.</description>
   </item>
 </channel>
 </rss>
