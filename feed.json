@@ -248,6 +248,21 @@
       "external_url": "https://www.usechrono.com/"
     },
     {
+      "id": "https://index.percall.dev/l/vicehints.html",
+      "url": "https://index.percall.dev/l/vicehints.html",
+      "title": "ViceHints",
+      "content_text": "Free unofficial GTA 6 companion: cheat codes verified in-game by two sources or not listed, interactive Leonida map, beginner tips and launch news for Nov 19 2026.",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "app",
+        "gaming",
+        "gta-6",
+        "cheats",
+        "map"
+      ],
+      "external_url": "https://vicehints.xyz/"
+    },
+    {
       "id": "https://index.percall.dev/l/wall-paint-calculator.html",
       "url": "https://index.percall.dev/l/wall-paint-calculator.html",
       "title": "Wall Paint Calculator",
@@ -704,20 +719,6 @@
         "monitoring"
       ],
       "external_url": "https://www.excellent.so/"
-    },
-    {
-      "id": "https://index.percall.dev/l/flux-3-image-editor.html",
-      "url": "https://index.percall.dev/l/flux-3-image-editor.html",
-      "title": "FLUX 3 Image Editor",
-      "content_text": "Edit a photo in the browser with a text instruction. Change colors, objects, or backgrounds using the FLUX 3 Image model.",
-      "date_published": "2026-11-24T00:00:00Z",
-      "tags": [
-        "app",
-        "image-editing",
-        "photo-editing",
-        "flux"
-      ],
-      "external_url": "https://flux-3image.com/flux-3-image-editor"
     }
   ]
 }
