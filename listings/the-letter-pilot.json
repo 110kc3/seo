@@ -1,0 +1,21 @@
+{
+  "slug": "the-letter-pilot",
+  "name": "The Letter Pilot",
+  "url": "https://theletterpilot.com/mcp",
+  "description": "Hosted MCP for domestic U.S. print-and-mail. Estimate USPS First-Class or Certified Mail for one letter and prepare a finished letter for private review. Customers review the mailing details and price before paying. Linked account features require separate authorization.",
+  "category": "mcp",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "mcp": "https://theletterpilot.com/api/mcp"
+  },
+  "tags": [
+    "mail",
+    "usps",
+    "print-and-mail",
+    "certified-mail"
+  ],
+  "created": "2026-11-28",
+  "github_user": "christophercurzon",
+  "tier": "free",
+  "origin": "self-registered"
+}

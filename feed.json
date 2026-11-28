@@ -270,6 +270,21 @@
       "external_url": "https://tatseek.com/for-ai-agents/"
     },
     {
+      "id": "https://index.percall.dev/l/the-letter-pilot.html",
+      "url": "https://index.percall.dev/l/the-letter-pilot.html",
+      "title": "The Letter Pilot",
+      "content_text": "Hosted MCP for domestic U.S. print-and-mail. Estimate USPS First-Class or Certified Mail for one letter and prepare a finished letter for private review. Customers review the mailing details and price before paying. Linked account features require separate authorization.",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mail",
+        "usps",
+        "print-and-mail",
+        "certified-mail"
+      ],
+      "external_url": "https://theletterpilot.com/mcp"
+    },
+    {
       "id": "https://index.percall.dev/l/toolso-ai.html",
       "url": "https://index.percall.dev/l/toolso-ai.html",
       "title": "Toolso.AI",
@@ -703,22 +718,6 @@
         "spanish"
       ],
       "external_url": "https://pdf.fan/es/insertar-paginas-pdf/"
-    },
-    {
-      "id": "https://index.percall.dev/l/qianliu-api.html",
-      "url": "https://index.percall.dev/l/qianliu-api.html",
-      "title": "Qianliu API (千流 API)",
-      "content_text": "Qianliu API is a metered model gateway. Developers can browse group prices before funding an account. The OpenAPI quickstart lists models available to a group key and shows how to send a paid Chat Completions request. Video teams can look up separate Seedance 2.5 and MiniMax H3 rates in the model catalog.",
-      "date_published": "2026-11-25T00:00:00Z",
-      "tags": [
-        "api",
-        "llm-api",
-        "chat-completions",
-        "video-generation",
-        "seedance",
-        "minimax-h3"
-      ],
-      "external_url": "https://www.plusapi.cn/"
     }
   ]
 }
