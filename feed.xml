@@ -23,6 +23,14 @@
     <description>Book2Pub is an AI book generator for Amazon KDP. Authors can turn an idea into a picture book, a novel or a puzzle book, or format an existing Word or Markdown manuscript. It exports a print-ready interior and a full-wrap cover PDF. Free trial includes 800 credits and one watermarked picture book; exporting costs zero credits. Paid checkout is not open yet. Not affiliated with Amazon; no ranking guarantees.</description>
   </item>
   <item>
+    <title>Creambook</title>
+    <link>https://index.percall.dev/l/creambook.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/creambook.html</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Hand-tested Ninja CREAMi recipes with macros per pint, respin notes and one-tap Deluxe scaling.</description>
+  </item>
+  <item>
     <title>DateX</title>
     <link>https://index.percall.dev/l/datex.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/datex.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Connect an AI client to an authorized Message.com workspace to work with customer chats and tickets. The integration guide explains how to connect and how workspace access applies.</description>
-  </item>
-  <item>
-    <title>NOTABIS Discovery</title>
-    <link>https://index.percall.dev/l/notabis-discovery.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/notabis-discovery.html</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>A public directory for discovering useful websites, products, services, and places. Listings are screened for required terms acceptance and public URL safety; human submissions and permitted low volume autonomous submissions are supported.</description>
   </item>
 </channel>
 </rss>

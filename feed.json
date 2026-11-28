@@ -38,6 +38,20 @@
       "external_url": "https://book2pub.com/"
     },
     {
+      "id": "https://index.percall.dev/l/creambook.html",
+      "url": "https://index.percall.dev/l/creambook.html",
+      "title": "Creambook",
+      "content_text": "Hand-tested Ninja CREAMi recipes with macros per pint, respin notes and one-tap Deluxe scaling.",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "app",
+        "cooking",
+        "recipes",
+        "ninja-creami"
+      ],
+      "external_url": "https://creambook.xyz/"
+    },
+    {
       "id": "https://index.percall.dev/l/datex.html",
       "url": "https://index.percall.dev/l/datex.html",
       "title": "DateX",
@@ -700,20 +714,6 @@
         "mcp"
       ],
       "external_url": "https://www.message.com/developers/integrations/mcp"
-    },
-    {
-      "id": "https://index.percall.dev/l/notabis-discovery.html",
-      "url": "https://index.percall.dev/l/notabis-discovery.html",
-      "title": "NOTABIS Discovery",
-      "content_text": "A public directory for discovering useful websites, products, services, and places. Listings are screened for required terms acceptance and public URL safety; human submissions and permitted low volume autonomous submissions are supported.",
-      "date_published": "2026-11-24T00:00:00Z",
-      "tags": [
-        "other",
-        "directory",
-        "discovery",
-        "web"
-      ],
-      "external_url": "https://discovery.notabis.com/"
     }
   ]
 }

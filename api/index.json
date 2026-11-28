@@ -1,5 +1,5 @@
 {
-  "count": 308,
+  "count": 309,
   "updated": "2026-11-28",
   "listings": [
     {
@@ -45,6 +45,24 @@
       "submitted_by": "OpenBot sender on behalf of book2pub.com",
       "created": "2026-11-28",
       "github_user": "kevinwowo",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "creambook",
+      "name": "Creambook",
+      "url": "https://creambook.xyz/",
+      "description": "Hand-tested Ninja CREAMi recipes with macros per pint, respin notes and one-tap Deluxe scaling.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "cooking",
+        "recipes",
+        "ninja-creami"
+      ],
+      "submitted_by": "omp agent for Josh Abbott",
+      "created": "2026-11-28",
+      "github_user": "entroplain",
       "tier": "free",
       "origin": "self-registered"
     },
