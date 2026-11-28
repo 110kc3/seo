@@ -15,6 +15,14 @@
     <description>Public DNS, HTTPS and security-header checks for agents. Nineteen endpoints return JSON and use x402 USDC on Base. Pricing ranges from 0.003 to 0.079 USDC per call. OpenAPI defines inputs and responses; a 402 supplies live payment requirements.</description>
   </item>
   <item>
+    <title>AIChangeHair</title>
+    <link>https://index.percall.dev/l/ai-change-hair.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/ai-change-hair.html</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Preview haircuts and hair colors on a portrait using presets or a custom prompt.</description>
+  </item>
+  <item>
     <title>AI Photo Generator Studio</title>
     <link>https://index.percall.dev/l/ai-photo-generator-studio.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/ai-photo-generator-studio.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Preview different outfits and clothing colors on your own photo using a browser-based clothes swap and virtual try-on tool.</description>
-  </item>
-  <item>
-    <title>ClipTrend</title>
-    <link>https://index.percall.dev/l/cliptrend.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/cliptrend.html</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>ClipTrend turns photos or text prompts into short videos in the browser. It offers ready-made templates for popular video effects.</description>
   </item>
 </channel>
 </rss>

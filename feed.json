@@ -22,6 +22,20 @@
       "external_url": "https://m2m-wallet-proof-codina.pages.dev/services"
     },
     {
+      "id": "https://index.percall.dev/l/ai-change-hair.html",
+      "url": "https://index.percall.dev/l/ai-change-hair.html",
+      "title": "AIChangeHair",
+      "content_text": "Preview haircuts and hair colors on a portrait using presets or a custom prompt.",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "app",
+        "hair-styling",
+        "photo-editing",
+        "virtual-try-on"
+      ],
+      "external_url": "https://aichangehair.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/ai-photo-generator-studio.html",
       "url": "https://index.percall.dev/l/ai-photo-generator-studio.html",
       "title": "AI Photo Generator Studio",
@@ -704,20 +718,6 @@
         "photo-editing"
       ],
       "external_url": "https://aiclothswap.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/cliptrend.html",
-      "url": "https://index.percall.dev/l/cliptrend.html",
-      "title": "ClipTrend",
-      "content_text": "ClipTrend turns photos or text prompts into short videos in the browser. It offers ready-made templates for popular video effects.",
-      "date_published": "2026-11-24T00:00:00Z",
-      "tags": [
-        "app",
-        "video",
-        "image-to-video",
-        "text-to-video"
-      ],
-      "external_url": "https://cliptrend.ai/"
     }
   ]
 }
