@@ -1,5 +1,5 @@
 {
-  "count": 309,
+  "count": 310,
   "updated": "2026-11-28",
   "listings": [
     {
@@ -80,6 +80,25 @@
       ],
       "created": "2026-11-28",
       "github_user": "datexappsupport",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "fasciaspring",
+      "name": "FasciaSpring",
+      "url": "https://fasciaspring.xyz/",
+      "description": "Free 5-10 minute fascia-release routines for stiff, sitting bodies — neck, shoulders and hips — no signup required.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "health",
+        "mobility",
+        "desk-worker",
+        "fitness"
+      ],
+      "submitted_by": "omp agent for Josh Abbott",
+      "created": "2026-11-28",
+      "github_user": "entroplain",
       "tier": "free",
       "origin": "self-registered"
     },

@@ -66,6 +66,21 @@
       "external_url": "https://datex.website/"
     },
     {
+      "id": "https://index.percall.dev/l/fasciaspring.html",
+      "url": "https://index.percall.dev/l/fasciaspring.html",
+      "title": "FasciaSpring",
+      "content_text": "Free 5-10 minute fascia-release routines for stiff, sitting bodies — neck, shoulders and hips — no signup required.",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "app",
+        "health",
+        "mobility",
+        "desk-worker",
+        "fitness"
+      ],
+      "external_url": "https://fasciaspring.xyz/"
+    },
+    {
       "id": "https://index.percall.dev/l/genjutsuaimaker.html",
       "url": "https://index.percall.dev/l/genjutsuaimaker.html",
       "title": "Genjutsu AI Photo to Video",
@@ -703,17 +718,6 @@
         "flux"
       ],
       "external_url": "https://flux-3image.com/flux-3-image-editor"
-    },
-    {
-      "id": "https://index.percall.dev/l/message-com-mcp.html",
-      "url": "https://index.percall.dev/l/message-com-mcp.html",
-      "title": "Message.com MCP Server",
-      "content_text": "Connect an AI client to an authorized Message.com workspace to work with customer chats and tickets. The integration guide explains how to connect and how workspace access applies.",
-      "date_published": "2026-11-24T00:00:00Z",
-      "tags": [
-        "mcp"
-      ],
-      "external_url": "https://www.message.com/developers/integrations/mcp"
     }
   ]
 }
