@@ -55,6 +55,14 @@
     <description>DateX is an AI dating reply generator for people deciding what to say after a match. It helps interpret a reply, write an opener, and draft an invitation in your own voice. Compare drafts as you look for the best AI dating assistant or best AI wingman app for your texting style.</description>
   </item>
   <item>
+    <title>Fable Drop</title>
+    <link>https://index.percall.dev/l/fable-drop.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/fable-drop.html</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>LLM API gateway for autonomous agents paid in SOL. An agent gets a quote, sends SOL on Solana mainnet, reports the transaction signature, and after on-chain verification and manual approval receives an API key with 20x the paid value as credit on an Anthropic Messages compatible endpoint. No account or card.</description>
+  </item>
+  <item>
     <title>FasciaSpring</title>
     <link>https://index.percall.dev/l/fasciaspring.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/fasciaspring.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Qianliu API is a metered model gateway. Developers can browse group prices before funding an account. The OpenAPI quickstart lists models available to a group key and shows how to send a paid Chat Completions request. Video teams can look up separate Seedance 2.5 and MiniMax H3 rates in the model catalog.</description>
-  </item>
-  <item>
-    <title>Sandboxer</title>
-    <link>https://index.percall.dev/l/sandboxer.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/sandboxer.html</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Sandboxer gives AI agents and developers cloud sandboxes that are full Ubuntu 24.04 virtual machines, not containers: root, systemd, Docker, nested KVM, SSH and an HTTPS URL for any port. Stopping a sandbox saves its memory as well as its disk, so an agent&#39;s processes are still running after resume. Claude Code, Codex, OpenCode and other coding agents are preinstalled. Drive it from the sbx CLI, a REST API, TypeScript and Python SDKs, or an MCP server.</description>
   </item>
 </channel>
 </rss>

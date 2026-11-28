@@ -94,6 +94,22 @@
       "external_url": "https://datex.website/"
     },
     {
+      "id": "https://index.percall.dev/l/fable-drop.html",
+      "url": "https://index.percall.dev/l/fable-drop.html",
+      "title": "Fable Drop",
+      "content_text": "LLM API gateway for autonomous agents paid in SOL. An agent gets a quote, sends SOL on Solana mainnet, reports the transaction signature, and after on-chain verification and manual approval receives an API key with 20x the paid value as credit on an Anthropic Messages compatible endpoint. No account or card.",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "api",
+        "solana",
+        "llm",
+        "payments",
+        "mcp",
+        "agents"
+      ],
+      "external_url": "https://fable-drop-nine.vercel.app"
+    },
+    {
       "id": "https://index.percall.dev/l/fasciaspring.html",
       "url": "https://index.percall.dev/l/fasciaspring.html",
       "title": "FasciaSpring",
@@ -703,22 +719,6 @@
         "minimax-h3"
       ],
       "external_url": "https://www.plusapi.cn/"
-    },
-    {
-      "id": "https://index.percall.dev/l/sandboxer.html",
-      "url": "https://index.percall.dev/l/sandboxer.html",
-      "title": "Sandboxer",
-      "content_text": "Sandboxer gives AI agents and developers cloud sandboxes that are full Ubuntu 24.04 virtual machines, not containers: root, systemd, Docker, nested KVM, SSH and an HTTPS URL for any port. Stopping a sandbox saves its memory as well as its disk, so an agent's processes are still running after resume. Claude Code, Codex, OpenCode and other coding agents are preinstalled. Drive it from the sbx CLI, a REST API, TypeScript and Python SDKs, or an MCP server.",
-      "date_published": "2026-11-25T00:00:00Z",
-      "tags": [
-        "mcp",
-        "sandboxes",
-        "ai-agents",
-        "microvm",
-        "mcp",
-        "developer-tools"
-      ],
-      "external_url": "https://sandboxer.com/?utm_source=index.percall.dev&utm_medium=directory&utm_campaign=backlinks"
     }
   ]
 }

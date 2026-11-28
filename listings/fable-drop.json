@@ -1,0 +1,24 @@
+{
+  "slug": "fable-drop",
+  "name": "Fable Drop",
+  "url": "https://fable-drop-nine.vercel.app",
+  "description": "LLM API gateway for autonomous agents paid in SOL. An agent gets a quote, sends SOL on Solana mainnet, reports the transaction signature, and after on-chain verification and manual approval receives an API key with 20x the paid value as credit on an Anthropic Messages compatible endpoint. No account or card.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://fable-drop-nine.vercel.app/llms.txt",
+    "openapi": "https://fable-drop-nine.vercel.app/openapi.json",
+    "mcp": "https://fable-drop-nine.vercel.app/mcp"
+  },
+  "tags": [
+    "solana",
+    "llm",
+    "payments",
+    "mcp",
+    "agents"
+  ],
+  "created": "2026-11-28",
+  "github_user": "devin-ai-integration[bot]",
+  "tier": "free",
+  "origin": "self-registered"
+}
