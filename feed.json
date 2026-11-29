@@ -22,6 +22,20 @@
       "external_url": "https://apihop.ai"
     },
     {
+      "id": "https://index.percall.dev/l/curverush-run.html",
+      "url": "https://index.percall.dev/l/curverush-run.html",
+      "title": "Curve Rush Guide",
+      "content_text": "CurveRush.run is an independent browser arcade site with a Curve Rush player and practical controls and troubleshooting guides. Hold to build speed on a slope, release on the climb to jump, and aim for the next downhill surface. It also links to related playable arcade games.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "app",
+        "browser",
+        "gaming",
+        "guides"
+      ],
+      "external_url": "https://curverush.run/"
+    },
+    {
       "id": "https://index.percall.dev/l/fiddlebops-work.html",
       "url": "https://index.percall.dev/l/fiddlebops-work.html",
       "title": "FiddleBops",
@@ -704,22 +718,6 @@
         "llm"
       ],
       "external_url": "https://thesmartoken.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/cloudbrowser.html",
-      "url": "https://index.percall.dev/l/cloudbrowser.html",
-      "title": "Cloudbrowser",
-      "content_text": "Open a remote Chrome desktop in your current browser and return to its saved profile after a pause. Saved profiles require a verified email. Operate the running browser through Live View or attach a CDP client. A REST API and Go CLI manage browser lifecycles. The Free plan includes one browser-hour per UTC month and one running browser. Websites can still expire their own sessions.",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "app",
-        "cloud-browser",
-        "chrome",
-        "browser-automation",
-        "ai-agents",
-        "cdp"
-      ],
-      "external_url": "https://cloudbrowser.tv/virtual-browser"
     }
   ]
 }

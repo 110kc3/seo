@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 319 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 320 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (319)
+## All listings (320)
 
 ### API Hop (api-hop)
 - url: https://apihop.ai
@@ -312,6 +312,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://apihop.ai/llms.txt
 - listing JSON: https://index.percall.dev/listings/api-hop.json
 - listing page: https://index.percall.dev/l/api-hop.html
+
+### Curve Rush Guide (curverush-run)
+- url: https://curverush.run/
+- category: app · pricing: free · tags: browser, gaming, guides
+- CurveRush.run is an independent browser arcade site with a Curve Rush player and practical controls and troubleshooting guides. Hold to build speed on a slope, release on the climb to jump, and aim for the next downhill surface. It also links to related playable arcade games.
+- llms_txt: https://curverush.run/llms.txt
+- listing JSON: https://index.percall.dev/listings/curverush-run.json
+- listing page: https://index.percall.dev/l/curverush-run.html
 
 ### FiddleBops (fiddlebops-work)
 - url: https://fiddlebops.work/
