@@ -22,6 +22,22 @@
       "external_url": "https://apihop.ai"
     },
     {
+      "id": "https://index.percall.dev/l/govisit-agent-skills.html",
+      "url": "https://index.percall.dev/l/govisit-agent-skills.html",
+      "title": "GoVisit Agent Skills",
+      "content_text": "22 MIT-licensed Agent Skills for building travel experiences with GoVisit. Search destinations and places, and read published place, destination, category, collection, and developer content. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and other agents; the skills use GoVisit's public hosted MCP endpoint. GoVisit Toolkit v0.2.3 refreshes every tool description and adds nine tools.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "travel",
+        "mcp",
+        "developer-tools",
+        "govisit"
+      ],
+      "external_url": "https://govisit.ai/en/docs/developers/agent-skills/overview"
+    },
+    {
       "id": "https://index.percall.dev/l/govisit-mcp.html",
       "url": "https://index.percall.dev/l/govisit-mcp.html",
       "title": "GoVisit Tools",
@@ -495,22 +511,6 @@
         "data-quality"
       ],
       "external_url": "https://fairvalid.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/govisit-agent-skills.html",
-      "url": "https://index.percall.dev/l/govisit-agent-skills.html",
-      "title": "GoVisit Agent Skills",
-      "content_text": "22 MIT-licensed Agent Skills for building travel experiences with GoVisit. Search destinations and places, and read published place, destination, category, collection, and developer content. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and other agents; skills use GoVisit's public hosted MCP endpoint.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "agent",
-        "agent-skills",
-        "travel",
-        "mcp",
-        "developer-tools",
-        "govisit"
-      ],
-      "external_url": "https://govisit.ai/en/docs/developers/agent-skills/overview"
     },
     {
       "id": "https://index.percall.dev/l/left-unsaid.html",
