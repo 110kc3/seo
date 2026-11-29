@@ -1,0 +1,23 @@
+{
+  "slug": "api-hop",
+  "name": "API Hop",
+  "url": "https://apihop.ai",
+  "description": "API Hop is a unified AI and data API platform for developers and teams. One account, one API key and one shared balance cover GPT, Claude, Gemini, DeepSeek and other leading models, plus 32 professional data APIs. Usage-based pricing with clear documentation and professional support.",
+  "category": "api",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://apihop.ai/llms.txt"
+  },
+  "tags": [
+    "ai-api",
+    "llm-api",
+    "unified-api",
+    "developer-tools",
+    "api-gateway"
+  ],
+  "submitted_by": "API Hop",
+  "created": "2026-11-29",
+  "github_user": "dake2482",
+  "tier": "free",
+  "origin": "self-registered"
+}

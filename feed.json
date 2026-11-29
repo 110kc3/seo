@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/api-hop.html",
+      "url": "https://index.percall.dev/l/api-hop.html",
+      "title": "API Hop",
+      "content_text": "API Hop is a unified AI and data API platform for developers and teams. One account, one API key and one shared balance cover GPT, Claude, Gemini, DeepSeek and other leading models, plus 32 professional data APIs. Usage-based pricing with clear documentation and professional support.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "api",
+        "ai-api",
+        "llm-api",
+        "unified-api",
+        "developer-tools",
+        "api-gateway"
+      ],
+      "external_url": "https://apihop.ai"
+    },
+    {
       "id": "https://index.percall.dev/l/aesir-domain-diagnostics.html",
       "url": "https://index.percall.dev/l/aesir-domain-diagnostics.html",
       "title": "Aesir Domain Diagnostics",
@@ -703,21 +719,6 @@
         "app"
       ],
       "external_url": "https://math.hjinlabs.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/pdf-fan.html",
-      "url": "https://index.percall.dev/l/pdf-fan.html",
-      "title": "PDF Fan",
-      "content_text": "PDF Fan is a browser-based PDF toolkit with machine-readable tool guides and limits at /llms.txt. The Spanish insert-pages tool adds blank sheets or pages from a second PDF at a chosen position. It is free and requires no PDF Fan account. Original PDFs are processed in the browser. The generated PDF may be uploaded as a temporary copy for the download link.",
-      "date_published": "2026-11-25T00:00:00Z",
-      "tags": [
-        "app",
-        "pdf",
-        "browser",
-        "documents",
-        "spanish"
-      ],
-      "external_url": "https://pdf.fan/es/insertar-paginas-pdf/"
     }
   ]
 }
