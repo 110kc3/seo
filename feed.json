@@ -22,6 +22,22 @@
       "external_url": "https://apihop.ai"
     },
     {
+      "id": "https://index.percall.dev/l/govisit-mcp.html",
+      "url": "https://index.percall.dev/l/govisit-mcp.html",
+      "title": "GoVisit Tools",
+      "content_text": "Free hosted MCP server for travel discovery. It exposes 25 read-only GoVisit tools for searching destinations and places and reading published destination, place, collection, category, blog, documentation, and visit-fact content. Connect over Streamable HTTP without an API key. The GoVisit Toolkit v0.2.3 refreshes all tool descriptions and adds nine tools.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "travel",
+        "maps",
+        "search",
+        "govisit"
+      ],
+      "external_url": "https://govisit.ai/en/docs/developers/mcp/overview"
+    },
+    {
       "id": "https://index.percall.dev/l/aesir-domain-diagnostics.html",
       "url": "https://index.percall.dev/l/aesir-domain-diagnostics.html",
       "title": "Aesir Domain Diagnostics",
@@ -495,22 +511,6 @@
         "govisit"
       ],
       "external_url": "https://govisit.ai/en/docs/developers/agent-skills/overview"
-    },
-    {
-      "id": "https://index.percall.dev/l/govisit-mcp.html",
-      "url": "https://index.percall.dev/l/govisit-mcp.html",
-      "title": "GoVisit Tools",
-      "content_text": "A free hosted MCP server for travel discovery. Search destinations and places, and read published place, destination, collection, category, and developer documentation through 22 read-only tools. Connect over Streamable HTTP without a GoVisit API key.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "travel",
-        "maps",
-        "search",
-        "govisit"
-      ],
-      "external_url": "https://govisit.ai/en/docs/developers/mcp/overview"
     },
     {
       "id": "https://index.percall.dev/l/left-unsaid.html",

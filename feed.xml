@@ -15,6 +15,14 @@
     <description>API Hop is a unified AI and data API platform for developers and teams. One account, one API key and one shared balance cover GPT, Claude, Gemini, DeepSeek and other leading models, plus 32 professional data APIs. Usage-based pricing with clear documentation and professional support.</description>
   </item>
   <item>
+    <title>GoVisit Tools</title>
+    <link>https://index.percall.dev/l/govisit-mcp.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/govisit-mcp.html</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Free hosted MCP server for travel discovery. It exposes 25 read-only GoVisit tools for searching destinations and places and reading published destination, place, collection, category, blog, documentation, and visit-fact content. Connect over Streamable HTTP without an API key. The GoVisit Toolkit v0.2.3 refreshes all tool descriptions and adds nine tools.</description>
+  </item>
+  <item>
     <title>Aesir Domain Diagnostics</title>
     <link>https://index.percall.dev/l/aesir-domain-diagnostics.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aesir-domain-diagnostics.html</guid>
@@ -285,14 +293,6 @@
     <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     <category>agent</category>
     <description>22 MIT-licensed Agent Skills for building travel experiences with GoVisit. Search destinations and places, and read published place, destination, category, collection, and developer content. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and other agents; skills use GoVisit&#39;s public hosted MCP endpoint.</description>
-  </item>
-  <item>
-    <title>GoVisit Tools</title>
-    <link>https://index.percall.dev/l/govisit-mcp.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/govisit-mcp.html</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>A free hosted MCP server for travel discovery. Search destinations and places, and read published place, destination, collection, category, and developer documentation through 22 read-only tools. Connect over Streamable HTTP without a GoVisit API key.</description>
   </item>
   <item>
     <title>Left Unsaid</title>
