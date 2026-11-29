@@ -1,0 +1,20 @@
+{
+  "slug": "misidegame-net",
+  "name": "MiSide Game Fan Guide",
+  "url": "https://misidegame.net/",
+  "description": "MiSideGame.net is an independent MiSide fan guide. It explains AIHASTO's Windows game, links to its official Steam release, discusses platform availability and provides spoiler-conscious getting-started and endings guides. It also curates separate browser horror and room-escape games.",
+  "category": "other",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://misidegame.net/llms.txt"
+  },
+  "tags": [
+    "browser",
+    "gaming",
+    "guides"
+  ],
+  "created": "2026-11-29",
+  "github_user": "DougLee",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -23,6 +23,14 @@
     <description>FiddleBops.work is an independent website for FiddleBops and related browser music games. Its player lets visitors drag sound icons onto animated performers and layer beats, melodies and effects. The site also provides a wiki, a beginner guide and character references. The browser player needs no download or account.</description>
   </item>
   <item>
+    <title>MiSide Game Fan Guide</title>
+    <link>https://index.percall.dev/l/misidegame-net.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/misidegame-net.html</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>MiSideGame.net is an independent MiSide fan guide. It explains AIHASTO&#39;s Windows game, links to its official Steam release, discusses platform availability and provides spoiler-conscious getting-started and endings guides. It also curates separate browser horror and room-escape games.</description>
+  </item>
+  <item>
     <title>GoVisit Agent Skills</title>
     <link>https://index.percall.dev/l/govisit-agent-skills.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/govisit-agent-skills.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Open a remote Chrome desktop in your current browser and return to its saved profile after a pause. Saved profiles require a verified email. Operate the running browser through Live View or attach a CDP client. A REST API and Go CLI manage browser lifecycles. The Free plan includes one browser-hour per UTC month and one running browser. Websites can still expire their own sessions.</description>
-  </item>
-  <item>
-    <title>FastScribe</title>
-    <link>https://index.percall.dev/l/fastscribe.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/fastscribe.html</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Upload an audio or video recording or paste a supported public video link to get an editable, timestamped transcript with speaker labels. Export a Word document or SRT captions. Its remote MCP server lets AI clients transcribe public videos and retrieve transcripts with a FastScribe access token.</description>
   </item>
 </channel>
 </rss>

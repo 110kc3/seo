@@ -36,6 +36,20 @@
       "external_url": "https://fiddlebops.work/"
     },
     {
+      "id": "https://index.percall.dev/l/misidegame-net.html",
+      "url": "https://index.percall.dev/l/misidegame-net.html",
+      "title": "MiSide Game Fan Guide",
+      "content_text": "MiSideGame.net is an independent MiSide fan guide. It explains AIHASTO's Windows game, links to its official Steam release, discusses platform availability and provides spoiler-conscious getting-started and endings guides. It also curates separate browser horror and room-escape games.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "other",
+        "browser",
+        "gaming",
+        "guides"
+      ],
+      "external_url": "https://misidegame.net/"
+    },
+    {
       "id": "https://index.percall.dev/l/govisit-agent-skills.html",
       "url": "https://index.percall.dev/l/govisit-agent-skills.html",
       "title": "GoVisit Agent Skills",
@@ -706,22 +720,6 @@
         "cdp"
       ],
       "external_url": "https://cloudbrowser.tv/virtual-browser"
-    },
-    {
-      "id": "https://index.percall.dev/l/fastscribe.html",
-      "url": "https://index.percall.dev/l/fastscribe.html",
-      "title": "FastScribe",
-      "content_text": "Upload an audio or video recording or paste a supported public video link to get an editable, timestamped transcript with speaker labels. Export a Word document or SRT captions. Its remote MCP server lets AI clients transcribe public videos and retrieve transcripts with a FastScribe access token.",
-      "date_published": "2026-11-25T00:00:00Z",
-      "tags": [
-        "app",
-        "transcription",
-        "speech-to-text",
-        "captions",
-        "audio",
-        "mcp"
-      ],
-      "external_url": "https://fastscribe.org/"
     }
   ]
 }
