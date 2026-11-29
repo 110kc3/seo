@@ -22,6 +22,20 @@
       "external_url": "https://apihop.ai"
     },
     {
+      "id": "https://index.percall.dev/l/fiddlebops-work.html",
+      "url": "https://index.percall.dev/l/fiddlebops-work.html",
+      "title": "FiddleBops",
+      "content_text": "FiddleBops.work is an independent website for FiddleBops and related browser music games. Its player lets visitors drag sound icons onto animated performers and layer beats, melodies and effects. The site also provides a wiki, a beginner guide and character references. The browser player needs no download or account.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "app",
+        "browser",
+        "gaming",
+        "guides"
+      ],
+      "external_url": "https://fiddlebops.work/"
+    },
+    {
       "id": "https://index.percall.dev/l/govisit-agent-skills.html",
       "url": "https://index.percall.dev/l/govisit-agent-skills.html",
       "title": "GoVisit Agent Skills",
@@ -708,17 +722,6 @@
         "mcp"
       ],
       "external_url": "https://fastscribe.org/"
-    },
-    {
-      "id": "https://index.percall.dev/l/modumath.html",
-      "url": "https://index.percall.dev/l/modumath.html",
-      "title": "ModuMath",
-      "content_text": "ModuMath helps middle and high school students work through a math problem they type or photograph. Students open the explanation at the step where they got stuck, then try a similar problem with new numbers before revealing its answer. The pilot provides a limited number of free credits at signup. The interface supports Korean, English and Simplified Chinese.",
-      "date_published": "2026-11-25T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://math.hjinlabs.com/"
     }
   ]
 }

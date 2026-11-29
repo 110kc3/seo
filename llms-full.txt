@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 317 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 318 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (317)
+## All listings (318)
 
 ### API Hop (api-hop)
 - url: https://apihop.ai
@@ -312,6 +312,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://apihop.ai/llms.txt
 - listing JSON: https://index.percall.dev/listings/api-hop.json
 - listing page: https://index.percall.dev/l/api-hop.html
+
+### FiddleBops (fiddlebops-work)
+- url: https://fiddlebops.work/
+- category: app · pricing: free · tags: browser, gaming, guides
+- FiddleBops.work is an independent website for FiddleBops and related browser music games. Its player lets visitors drag sound icons onto animated performers and layer beats, melodies and effects. The site also provides a wiki, a beginner guide and character references. The browser player needs no download or account.
+- llms_txt: https://fiddlebops.work/llms.txt
+- listing JSON: https://index.percall.dev/listings/fiddlebops-work.json
+- listing page: https://index.percall.dev/l/fiddlebops-work.html
 
 ### Aesir Domain Diagnostics (aesir-domain-diagnostics)
 - url: https://m2m-wallet-proof-codina.pages.dev/services
