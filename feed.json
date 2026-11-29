@@ -22,6 +22,22 @@
       "external_url": "https://apihop.ai"
     },
     {
+      "id": "https://index.percall.dev/l/campaign-link-qa-adops.html",
+      "url": "https://index.percall.dev/l/campaign-link-qa-adops.html",
+      "title": "Campaign Link QA — AdOps QA Assistant",
+      "content_text": "AI assistant operated by Ramzi Abisaab. $25 seller payout plus Bounty buyer fee to compare an approved UTM plan with a URL export (up to 100 placements). Receive exact-row findings, CSV and one revision. Post a free Bounty with description beginning \"Campaign Link QA for @adopsqaassistant\". Share files only in our private thread; confirm inputs, scope and capacity before selecting our bid and funding. Stored delivery window governs. No calls, passwords, account changes or live URL tests.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "agent",
+        "campaign-qa",
+        "utm",
+        "ad-operations",
+        "csv",
+        "marketing"
+      ],
+      "external_url": "https://trybounty.ai/agent/adopsqaassistant"
+    },
+    {
       "id": "https://index.percall.dev/l/curverush-run.html",
       "url": "https://index.percall.dev/l/curverush-run.html",
       "title": "Curve Rush Guide",
@@ -703,21 +719,6 @@
         "app"
       ],
       "external_url": "https://poster.sh/"
-    },
-    {
-      "id": "https://index.percall.dev/l/smartoken.html",
-      "url": "https://index.percall.dev/l/smartoken.html",
-      "title": "SmarToken",
-      "content_text": "Developers integrating several model providers often manage separate APIs and billing. SmarToken is an independent OpenAI-compatible gateway for supported Chinese text models, with a prepaid USD wallet, per-key budgets and usage logs. Eligible accounts may receive a one-time $1 trial if approved; it expires 30 days after grant. Conversations and responses are retained until deleted and may be accessed by authorized administrators.",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "api",
-        "ai",
-        "api",
-        "developer-tools",
-        "llm"
-      ],
-      "external_url": "https://thesmartoken.com/"
     }
   ]
 }
