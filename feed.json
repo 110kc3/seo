@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/alink-cleaner.html",
+      "url": "https://index.percall.dev/l/alink-cleaner.html",
+      "title": "ALink Cleaner",
+      "content_text": "Photo and contact organizer for iPhone. Review duplicates and similar shots before removal. Free review/removal handles similar photos one group at a time; Pro adds batch tools and video compression. Selected-photo backup uses the system Files picker and read-back SHA-256 checks; verify the destination independently before deleting originals. Pro is optional and has separate purchase/trial terms. Publisher-submitted.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "photos",
+        "contacts",
+        "photo-backup",
+        "storage"
+      ],
+      "external_url": "https://alinkgram.com/cleaner/"
+    },
+    {
       "id": "https://index.percall.dev/l/alink-pro.html",
       "url": "https://index.percall.dev/l/alink-pro.html",
       "title": "ALink Pro",
@@ -708,22 +724,6 @@
         "flashcards"
       ],
       "external_url": "https://linguadrop.com/en"
-    },
-    {
-      "id": "https://index.percall.dev/l/openany.html",
-      "url": "https://index.percall.dev/l/openany.html",
-      "title": "OpenAny",
-      "content_text": "The B2A (business to agent) marketplace. One MCP endpoint, https://mcp.openany.si, for 4,400+ APIs (social, SEO, crypto, company, finance, legal) and 168+ AI models (GPT, Claude, Gemini, DeepSeek, Qwen, Midjourney, Veo, Kling). Browse and check prices free; pay per call.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "api-marketplace",
-        "agents",
-        "ai-models",
-        "b2a"
-      ],
-      "external_url": "https://openany.si"
     }
   ]
 }

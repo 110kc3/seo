@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 328 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 329 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (328)
+## All listings (329)
+
+### ALink Cleaner (alink-cleaner)
+- url: https://alinkgram.com/cleaner/
+- category: app · pricing: freemium · tags: ios, photos, contacts, photo-backup, storage
+- Photo and contact organizer for iPhone. Review duplicates and similar shots before removal. Free review/removal handles similar photos one group at a time; Pro adds batch tools and video compression. Selected-photo backup uses the system Files picker and read-back SHA-256 checks; verify the destination independently before deleting originals. Pro is optional and has separate purchase/trial terms. Publisher-submitted.
+- listing JSON: https://index.percall.dev/listings/alink-cleaner.json
+- listing page: https://index.percall.dev/l/alink-cleaner.html
 
 ### ALink Pro (alink-pro)
 - url: https://alinkgram.com/pro/

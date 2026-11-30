@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>ALink Cleaner</title>
+    <link>https://index.percall.dev/l/alink-cleaner.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/alink-cleaner.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Photo and contact organizer for iPhone. Review duplicates and similar shots before removal. Free review/removal handles similar photos one group at a time; Pro adds batch tools and video compression. Selected-photo backup uses the system Files picker and read-back SHA-256 checks; verify the destination independently before deleting originals. Pro is optional and has separate purchase/trial terms. Publisher-submitted.</description>
+  </item>
+  <item>
     <title>ALink Pro</title>
     <link>https://index.percall.dev/l/alink-pro.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/alink-pro.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>LinguaDrop adapts real news stories to your language level and shows the translation alongside each story. Save words as you read, then practice them with spaced-repetition flashcards and quizzes. Try a five-minute reading challenge to see how a lesson works. The public news library is free, and the subscription app has a 30-day trial.</description>
-  </item>
-  <item>
-    <title>OpenAny</title>
-    <link>https://index.percall.dev/l/openany.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/openany.html</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>The B2A (business to agent) marketplace. One MCP endpoint, https://mcp.openany.si, for 4,400+ APIs (social, SEO, crypto, company, finance, legal) and 168+ AI models (GPT, Claude, Gemini, DeepSeek, Qwen, Midjourney, Veo, Kling). Browse and check prices free; pay per call.</description>
   </item>
 </channel>
 </rss>
