@@ -87,6 +87,14 @@
     <description>Verify finalized native USDC transfers for one address in a public Base transaction. Reports incoming, outgoing, net amount and an optional exact-amount match. Includes a free fixed example and OpenAPI schema. Custom checks cost 0.01 USDC per report via x402.</description>
   </item>
   <item>
+    <title>TheoremOS</title>
+    <link>https://index.percall.dev/l/theoremos.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/theoremos.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Lean 4 workbench with an AGPL-3.0-only runtime and Linux CLI. Replay saved proof runs locally without a model key. The browser practice page shows what Lean rejected and how the proof was repaired. Live model use requires your own credentials and may incur provider charges. The hosted live workspace requires approved access.</description>
+  </item>
+  <item>
     <title>API Hop</title>
     <link>https://index.percall.dev/l/api-hop.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/api-hop.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Calculadora em português para equipas de gestão e manutenção de edifícios. Estima as horas mensais de resposta a pedidos de rotina e a parte dessa carga a analisar num projeto-piloto. Funciona no navegador, sem registo. A página liga a uma demonstração do assistente de IA com interface em coreano e legendas em português.</description>
-  </item>
-  <item>
-    <title>ChurnWin</title>
-    <link>https://index.percall.dev/l/churnwin.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/churnwin.html</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>ChurnWin helps subscription teams find which Stripe failed payments and cancellation patterns put the most recurring revenue at risk. It groups customer feedback and ranks what to investigate next by monthly recurring revenue. Try the free recovery audit with your own figures before connecting Stripe. The subscription app has a 14-day trial.</description>
   </item>
 </channel>
 </rss>

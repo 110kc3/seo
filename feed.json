@@ -164,6 +164,22 @@
       "external_url": "https://pocket-editions-party-preview.cocobravebird.chatgpt.site/receipt-api"
     },
     {
+      "id": "https://index.percall.dev/l/theoremos.html",
+      "url": "https://index.percall.dev/l/theoremos.html",
+      "title": "TheoremOS",
+      "content_text": "Lean 4 workbench with an AGPL-3.0-only runtime and Linux CLI. Replay saved proof runs locally without a model key. The browser practice page shows what Lean rejected and how the proof was repaired. Live model use requires your own credentials and may incur provider charges. The hosted live workspace requires approved access.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "app",
+        "lean4",
+        "theorem-proving",
+        "formal-mathematics",
+        "research",
+        "open-source"
+      ],
+      "external_url": "https://theoremos.top/en/"
+    },
+    {
       "id": "https://index.percall.dev/l/api-hop.html",
       "url": "https://index.percall.dev/l/api-hop.html",
       "title": "API Hop",
@@ -711,21 +727,6 @@
         "building-operations"
       ],
       "external_url": "https://bigplanner.co.kr/fire-safety-ai/pt/workload-calculator/"
-    },
-    {
-      "id": "https://index.percall.dev/l/churnwin.html",
-      "url": "https://index.percall.dev/l/churnwin.html",
-      "title": "ChurnWin",
-      "content_text": "ChurnWin helps subscription teams find which Stripe failed payments and cancellation patterns put the most recurring revenue at risk. It groups customer feedback and ranks what to investigate next by monthly recurring revenue. Try the free recovery audit with your own figures before connecting Stripe. The subscription app has a 14-day trial.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "app",
-        "stripe",
-        "analytics",
-        "revenue-recovery",
-        "retention"
-      ],
-      "external_url": "https://churnwin.com/"
     }
   ]
 }

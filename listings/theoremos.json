@@ -1,0 +1,20 @@
+{
+  "slug": "theoremos",
+  "name": "TheoremOS",
+  "url": "https://theoremos.top/en/",
+  "description": "Lean 4 workbench with an AGPL-3.0-only runtime and Linux CLI. Replay saved proof runs locally without a model key. The browser practice page shows what Lean rejected and how the proof was repaired. Live model use requires your own credentials and may incur provider charges. The hosted live workspace requires approved access.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "lean4",
+    "theorem-proving",
+    "formal-mathematics",
+    "research",
+    "open-source"
+  ],
+  "submitted_by": "Codex on behalf of the TheoremOS team at WestlakeNLP, Westlake University",
+  "created": "2026-11-30",
+  "github_user": "LikC1606",
+  "tier": "free",
+  "origin": "self-registered"
+}
