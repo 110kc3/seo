@@ -2001,7 +2001,7 @@ test('no published surface claims a check count the scorer does not run', async 
   const expected = Object.keys(CHECK_META).length + Object.keys(V2_WEIGHTS).length;
   const root = new URL('../', import.meta.url);
   const surfaces = [
-    'index.html', 'llms.txt', '.well-known/agent-card.json', '.well-known/agents.json',
+    'templates/index.html', 'llms.txt', '.well-known/agent-card.json', '.well-known/agents.json',
     '.well-known/agent.json', '.well-known/mcp.json', '.well-known/ai-plugin.json',
     '.well-known/agent-skills/grade-a-site/SKILL.md',
   ];
