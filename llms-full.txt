@@ -684,7 +684,7 @@ A response does not verify authentication, payment or tool behavior.
 ### GoVisit Tools (govisit-mcp)
 - url: https://govisit.ai/en/docs/developers/mcp/overview
 - category: mcp · pricing: free · tags: mcp, travel, maps, search, govisit
-- Free hosted MCP server for travel discovery. It exposes 25 read-only GoVisit tools for searching destinations and places and reading published destination, place, collection, category, blog, documentation, and visit-fact content. Connect over Streamable HTTP without an API key. The GoVisit Toolkit v0.2.3 refreshes all tool descriptions and adds nine tools.
+- A free hosted MCP server for travel discovery. Search destinations and places, and read published travel and developer content through 26 read-only tools. Connect over Streamable HTTP without a GoVisit API key. GoVisit Toolkit v0.2.4 adds policy reading and refreshes the portable skill descriptions.
 - mcp: https://govisit.ai/mcp
 - listing JSON: https://index.percall.dev/listings/govisit-mcp.json
 - listing page: https://index.percall.dev/l/govisit-mcp.html
