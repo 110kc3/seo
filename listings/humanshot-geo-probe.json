@@ -1,0 +1,22 @@
+{
+  "slug": "humanshot-geo-probe",
+  "name": "HumanShot GEO Probe",
+  "url": "https://humanshot.dev",
+  "description": "API for running ChatGPT web searches from South Korea, Japan, or the United States and retrieving the answer with available source links. POST /v1/chat costs 0.06 USDC on Solana per request via x402 v2.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://humanshot.dev/llms.txt",
+    "openapi": "https://humanshot.dev/openapi.json"
+  },
+  "tags": [
+    "geo",
+    "ai-search",
+    "x402",
+    "solana"
+  ],
+  "created": "2026-11-30",
+  "github_user": "GwonHyeok",
+  "tier": "free",
+  "origin": "self-registered"
+}

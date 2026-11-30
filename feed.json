@@ -149,6 +149,21 @@
       "external_url": "https://dylan-harbour-desk.impactlayer.workers.dev/distribution/otra.html"
     },
     {
+      "id": "https://index.percall.dev/l/humanshot-geo-probe.html",
+      "url": "https://index.percall.dev/l/humanshot-geo-probe.html",
+      "title": "HumanShot GEO Probe",
+      "content_text": "API for running ChatGPT web searches from South Korea, Japan, or the United States and retrieving the answer with available source links. POST /v1/chat costs 0.06 USDC on Solana per request via x402 v2.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "api",
+        "geo",
+        "ai-search",
+        "x402",
+        "solana"
+      ],
+      "external_url": "https://humanshot.dev"
+    },
+    {
       "id": "https://index.percall.dev/l/pocket-editions-receipt-check.html",
       "url": "https://index.percall.dev/l/pocket-editions-receipt-check.html",
       "title": "Pocket Editions Receipt Check",
@@ -712,21 +727,6 @@
         "marketplace"
       ],
       "external_url": "https://3dprintedcarpart.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/bigplanner-facilities-workload-pt.html",
-      "url": "https://index.percall.dev/l/bigplanner-facilities-workload-pt.html",
-      "title": "BigPlanner Partners – Calculadora para gestão de edifícios",
-      "content_text": "Calculadora em português para equipas de gestão e manutenção de edifícios. Estima as horas mensais de resposta a pedidos de rotina e a parte dessa carga a analisar num projeto-piloto. Funciona no navegador, sem registo. A página liga a uma demonstração do assistente de IA com interface em coreano e legendas em português.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "app",
-        "facilities-management",
-        "calculator",
-        "portugues",
-        "building-operations"
-      ],
-      "external_url": "https://bigplanner.co.kr/fire-safety-ai/pt/workload-calculator/"
     }
   ]
 }
