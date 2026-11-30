@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/alink-rdp.html",
+      "url": "https://index.percall.dev/l/alink-rdp.html",
+      "title": "ALink RDP",
+      "content_text": "Free proprietary portable RDP client for Windows 10/11 x64. Manage Windows remote desktops in tabs and import .rdp files. Targets need a supported Windows RDP host with Remote Desktop enabled. The master password for saved connections cannot be recovered. Publisher-submitted information; no new host test.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "app",
+        "windows",
+        "rdp",
+        "remote-desktop",
+        "portable",
+        "productivity"
+      ],
+      "external_url": "https://alinkgram.com/rdp/"
+    },
+    {
       "id": "https://index.percall.dev/l/cicadas-ai.html",
       "url": "https://index.percall.dev/l/cicadas-ai.html",
       "title": "Cicadas.ai",
@@ -706,22 +722,6 @@
         "mcp"
       ],
       "external_url": "https://heightpair.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/imgai.html",
-      "url": "https://index.percall.dev/l/imgai.html",
-      "title": "ImgAI",
-      "content_text": "Browser-based AI image and video generator. Paste a photo or a prompt and get short vertical clips, product shots, try-on and infographic visuals without an editing pass. Free to try without an account; paid plans lift limits and remove watermarks.",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-video",
-        "image-generation",
-        "photo-editing",
-        "social-video",
-        "try-on"
-      ],
-      "external_url": "https://imgai.ai"
     }
   ]
 }

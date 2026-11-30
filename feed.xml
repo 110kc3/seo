@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>ALink RDP</title>
+    <link>https://index.percall.dev/l/alink-rdp.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/alink-rdp.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Free proprietary portable RDP client for Windows 10/11 x64. Manage Windows remote desktops in tabs and import .rdp files. Targets need a supported Windows RDP host with Remote Desktop enabled. The master password for saved connections cannot be recovered. Publisher-submitted information; no new host test.</description>
+  </item>
+  <item>
     <title>Cicadas.ai</title>
     <link>https://index.percall.dev/l/cicadas-ai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/cicadas-ai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Free visual height comparison with a scale chart, PNG export and a read-only remote MCP server for height conversions, comparisons, sourced reference dimensions and percentiles.</description>
-  </item>
-  <item>
-    <title>ImgAI</title>
-    <link>https://index.percall.dev/l/imgai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/imgai.html</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Browser-based AI image and video generator. Paste a photo or a prompt and get short vertical clips, product shots, try-on and infographic visuals without an editing pass. Free to try without an account; paid plans lift limits and remove watermarks.</description>
   </item>
 </channel>
 </rss>

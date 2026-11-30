@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 323 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 324 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (323)
+## All listings (324)
+
+### ALink RDP (alink-rdp)
+- url: https://alinkgram.com/rdp/
+- category: app · pricing: free · tags: windows, rdp, remote-desktop, portable, productivity
+- Free proprietary portable RDP client for Windows 10/11 x64. Manage Windows remote desktops in tabs and import .rdp files. Targets need a supported Windows RDP host with Remote Desktop enabled. The master password for saved connections cannot be recovered. Publisher-submitted information; no new host test.
+- listing JSON: https://index.percall.dev/listings/alink-rdp.json
+- listing page: https://index.percall.dev/l/alink-rdp.html
 
 ### Cicadas.ai (cicadas-ai)
 - url: https://cicadas.ai/
