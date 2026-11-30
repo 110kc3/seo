@@ -1,7 +1,7 @@
 {
   "$comment": "Endpoints that failed a liveness probe. Evidence, not proof: the probe is a rotating weekly sample taken from one network path, so an entry may be firewalling us specifically or may have been down for an hour. Nothing is removed from the catalog on the strength of it — search still returns these, flagged. Operators: to be corrected or removed, open an issue on the repo; no justification needed.",
   "source": "Coinbase CDP x402 Bazaar",
-  "probed_at": "2026-11-23",
+  "probed_at": "2026-11-30",
   "catalog_size": 39949,
   "confidence": {
     "confirmed": "failed at least two consecutive probes",
@@ -12,8 +12,8 @@
   "free": true,
   "counts": {
     "confirmed": 2,
-    "suspected": 27,
-    "tracked": 29
+    "suspected": 35,
+    "tracked": 37
   },
   "endpoints": [
     {
@@ -220,6 +220,62 @@
       "misses": 1,
       "since": "2026-11-23",
       "last_checked": "2026-11-23"
+    },
+    {
+      "url": "https://api.ai-open-models.com/v1/auto/chat/completions",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://api.brazilayer.com/v1/cnpj/empresa/:cnpj",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://api.newsgurus.ai/x402/prediction/markets",
+      "reason": "HTTP 530",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://api.shrinkwise.io/v1/split/pdf",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://mintintel.35-171-220-195.sslip.io/v1/base/token/:token",
+      "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://toolsmith-api.dassad10.workers.dev/t/crypto/gas",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://workspace-x402-paywall.onrender.com/utils/hash",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://x402-agent-api.onrender.com/api/v1/sec-filing-sections",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
     }
   ]
 }

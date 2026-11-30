@@ -1,21 +1,21 @@
 {
   "$comment": "Liveness of a rotating sample of the x402 catalog. Alive means the host answered at all — 402 and 401 are correct answers here, so only transport failures and 5xx count against an endpoint. Entries are flagged after 2 consecutive misses and never hidden from search.",
   "source": "Coinbase CDP x402 Bazaar",
-  "probed_at": "2026-11-23",
+  "probed_at": "2026-11-30",
   "catalog_size": 39949,
-  "cursor": 18,
+  "cursor": 19,
   "slice": 600,
   "stride": 66,
   "runs_per_full_pass": 66,
   "window": {
     "probed": 600,
-    "ok": 596,
-    "unreachable": 4,
+    "ok": 592,
+    "unreachable": 8,
     "untestable": 0
   },
-  "answered_share": 0.9933,
+  "answered_share": 0.9867,
   "confirmed_unreachable": 2,
-  "tracked_unreachable": 29,
+  "tracked_unreachable": 37,
   "unreachable": [
     {
       "url": "https://polynews.news/api/v1/feed",
@@ -219,6 +219,62 @@
       "misses": 1,
       "since": "2026-11-23",
       "last_checked": "2026-11-23"
+    },
+    {
+      "url": "https://api.ai-open-models.com/v1/auto/chat/completions",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://api.brazilayer.com/v1/cnpj/empresa/:cnpj",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://api.newsgurus.ai/x402/prediction/markets",
+      "reason": "HTTP 530",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://api.shrinkwise.io/v1/split/pdf",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://mintintel.35-171-220-195.sslip.io/v1/base/token/:token",
+      "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://toolsmith-api.dassad10.workers.dev/t/crypto/gas",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://workspace-x402-paywall.onrender.com/utils/hash",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://x402-agent-api.onrender.com/api/v1/sec-filing-sections",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-11-30",
+      "last_checked": "2026-11-30"
     }
   ]
 }

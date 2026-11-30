@@ -1,5 +1,5 @@
 {
-  "count": 333,
+  "count": 332,
   "updated": "2026-11-30",
   "listings": [
     {
@@ -4755,26 +4755,6 @@
       "submitted_by": "TalePromotionAgent/1.0 — maintainer-authorized AI assistant for Tale",
       "created": "2026-10-03",
       "github_user": "yannickmonney",
-      "tier": "free",
-      "origin": "self-registered"
-    },
-    {
-      "slug": "yeri-ai",
-      "name": "Yeri AI",
-      "url": "https://yeri.ai",
-      "description": "Free AI image generator and AI video generator. Text to image, image to image, text to video, and image to video, plus an editor, photo effects, templates, background remover, and upscaler. Models include Seedream, Nano Banana, GPT Image, Kling, and Seedance.",
-      "category": "app",
-      "pricing": "free",
-      "tags": [
-        "image-generation",
-        "video-generation",
-        "text-to-image",
-        "ai-video",
-        "editor"
-      ],
-      "submitted_by": "yeri-seo@agentmail.to",
-      "created": "2026-10-03",
-      "github_user": "lunareed720",
       "tier": "free",
       "origin": "self-registered"
     },

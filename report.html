@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The state of the agent web — AI Product Index</title>
-<meta name="description" content="Measured: 3.40% of traffic is AI agents and rising, 39,949 machine-payable endpoints of which 99% answer, and zero organic payments.">
+<meta name="description" content="Measured: 2.91% of traffic is AI agents and rising, 39,949 machine-payable endpoints of which 99% answer, and zero organic payments.">
 
 <link rel="canonical" href="https://index.percall.dev/report.html">
 <link rel="alternate" type="text/markdown" href="./llms.txt" title="llms.txt (agent-readable index)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The state of the agent web — AI Product Index">
-<meta property="og:description" content="Measured: 3.40% of traffic is AI agents and rising, 39,949 machine-payable endpoints of which 99% answer, and zero organic payments.">
+<meta property="og:description" content="Measured: 2.91% of traffic is AI agents and rising, 39,949 machine-payable endpoints of which 99% answer, and zero organic payments.">
 <meta property="og:url" content="https://index.percall.dev/report.html">
 <meta property="og:image" content="https://index.percall.dev/assets/og.png">
 <script type="application/ld+json">
@@ -19,7 +19,7 @@
   "@type": "Report",
   "name": "The state of the agent web",
   "url": "https://index.percall.dev/report.html",
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-11-30",
   "publisher": {
     "@type": "Organization",
     "name": "AI Product Index",
@@ -68,7 +68,7 @@ readings are snapshots of <a href="https://index.percall.dev/api/stats.json">/ap
 catalog readings are the weekly probe.</p>
 
 <h2>1. Agents are arriving, and the share is rising</h2>
-<div class="cards"><div class="card"><div class="n">3.40%</div><div class="k">agent share (2026-11-23)</div></div><div class="card"><div class="n">132,414</div><div class="k">requests, 30d</div></div><div class="card"><div class="n">4,488</div><div class="k">declared AI crawlers</div></div><div class="card"><div class="n">53,744</div><div class="k">browser requests</div></div></div>
+<div class="cards"><div class="card"><div class="n">2.91%</div><div class="k">agent share (2026-11-30)</div></div><div class="card"><div class="n">174,603</div><div class="k">requests, 30d</div></div><div class="card"><div class="n">5,058</div><div class="k">declared AI crawlers</div></div><div class="card"><div class="n">71,238</div><div class="k">browser requests</div></div></div>
 <table>
 <thead><tr><th>reading</th><th class="num">requests/30d</th><th class="num">agent share</th><th class="num">AI crawlers</th><th class="num">free scores</th><th class="num">paid-endpoint hits</th></tr></thead>
 <tbody>
@@ -208,14 +208,22 @@ catalog readings are the weekly probe.</p>
     <td class="num">1,295</td>
     <td class="num">21</td>
   </tr>
+<tr>
+    <td>2026-11-30</td>
+    <td class="num">174,603</td>
+    <td class="num">2.91%</td>
+    <td class="num">5,058</td>
+    <td class="num">1,343</td>
+    <td class="num">31</td>
+  </tr>
 </tbody></table>
 <p>Agent share went from <strong>3.20%</strong> on 2026-07-29 to
-<strong>3.40%</strong> on 2026-11-23. The site had no inbound
+<strong>2.91%</strong> on 2026-11-30. The site had no inbound
 links for most of that period, so this is agents finding a domain nobody pointed
 them at.</p>
 
 <h2>2. Nobody pays</h2>
-<p class="lede">21 requests have hit the paid endpoint and met its
+<p class="lede">31 requests have hit the paid endpoint and met its
 HTTP 402 challenge. <strong>Zero of them came back with a payment.</strong> Every
 settlement this rail has ever taken was our own test.</p>
 <p>This is the finding worth more than the rest of the page, because it is the one
@@ -250,34 +258,34 @@ should look like, and it means a five-cent audit sits above the median rather th
 Full figures: <a href="https://index.percall.dev/api/x402/stats.json">stats.json</a> · browse: <a href="https://index.percall.dev/x402.html">the catalog</a>.</p>
 
 <h2>4. Most of it answers, which was not obvious</h2>
-<div class="cards"><div class="card"><div class="n">99.3%</div><div class="k">x402 endpoints answering</div></div><div class="card"><div class="n">86.8%</div><div class="k">MCP servers answering</div></div><div class="card"><div class="n">16,526</div><div class="k">remotely-callable MCP servers</div></div><div class="card"><div class="n">11,899</div><div class="k">distinct MCP hosts</div></div></div>
+<div class="cards"><div class="card"><div class="n">98.7%</div><div class="k">x402 endpoints answering</div></div><div class="card"><div class="n">88.8%</div><div class="k">MCP servers answering</div></div><div class="card"><div class="n">16,526</div><div class="k">remotely-callable MCP servers</div></div><div class="card"><div class="n">11,899</div><div class="k">distinct MCP hosts</div></div></div>
 <p>Neither upstream registry checks whether its own entries still answer. The
 Bazaar keeps a resource for 30 days after its last settlement; the MCP registry
 lists whatever a publisher declared. So "how much of this is alive" was a
 question nobody could answer, and the expectation going in was that a lot of it
 would be dead.</p>
-<p>It mostly is not: <strong>99.3%</strong> of a rotating sample of
-the x402 catalog answers, and <strong>86.8%</strong> of the MCP
+<p>It mostly is not: <strong>98.7%</strong> of a rotating sample of
+the x402 catalog answers, and <strong>88.8%</strong> of the MCP
 catalog. A 402 or a 401 counts as answering here, deliberately — a 402 is the
 <em>correct</em> reply from a paid endpoint, and scoring it as a failure would mark
 the entire point of an x402 catalog as dead.</p>
-<p class="meta">Probed 2026-11-23, a rotating slice per run so a full pass
+<p class="meta">Probed 2026-11-30, a rotating slice per run so a full pass
 covers every entry. Raw: <a href="https://index.percall.dev/api/x402/health.json">x402 health</a> ·
 <a href="https://index.percall.dev/api/mcp/health.json">MCP health</a>.</p>
 
 <h2>5. Coverage of the technical checklist</h2>
 <p>This score measures coverage of a published technical checklist. It does not measure AI visibility, referrals, content understanding or successful agent tasks. Optional service interfaces may not apply to your site; missing them still affects this fixed checklist.</p>
-<p>256 sites in this registry are re-graded weekly against the
+<p>327 sites in this registry are re-graded weekly against the
 20-check agent-readability set. The distribution:</p>
 <table>
 <thead><tr><th>grade</th><th class="num">sites</th><th class="wrap">reading</th></tr></thead>
 <tbody>
-<tr><td class="grade">A</td><td class="num">17</td><td class="wrap">90–100% checklist coverage</td></tr>
-<tr><td class="grade">B</td><td class="num">31</td><td class="wrap">80–89% checklist coverage</td></tr>
-<tr><td class="grade">C</td><td class="num">54</td><td class="wrap">70–79% checklist coverage</td></tr>
-<tr><td class="grade">D</td><td class="num">68</td><td class="wrap">60–69% checklist coverage</td></tr>
-<tr><td class="grade">E</td><td class="num">60</td><td class="wrap">45–59% checklist coverage</td></tr>
-<tr><td class="grade">F</td><td class="num">26</td><td class="wrap">below 45% checklist coverage</td></tr>
+<tr><td class="grade">A</td><td class="num">18</td><td class="wrap">90–100% checklist coverage</td></tr>
+<tr><td class="grade">B</td><td class="num">32</td><td class="wrap">80–89% checklist coverage</td></tr>
+<tr><td class="grade">C</td><td class="num">80</td><td class="wrap">70–79% checklist coverage</td></tr>
+<tr><td class="grade">D</td><td class="num">92</td><td class="wrap">60–69% checklist coverage</td></tr>
+<tr><td class="grade">E</td><td class="num">78</td><td class="wrap">45–59% checklist coverage</td></tr>
+<tr><td class="grade">F</td><td class="num">27</td><td class="wrap">below 45% checklist coverage</td></tr>
 </tbody></table>
 <p>Full ranking, with what each site is missing: <a href="https://index.percall.dev/leaderboard.html">the leaderboard</a>.
 What each check means and how to pass it: <a href="https://index.percall.dev/checks/">the checklist</a>.</p>
