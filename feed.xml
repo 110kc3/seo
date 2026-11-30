@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>ALink Pro</title>
+    <link>https://index.percall.dev/l/alink-pro.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/alink-pro.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Remote-control target for a TrollStore-compatible iPhone, with private browser invitations for authorized people or external AI. Requires online activation; not every iOS release is supported. Current free activation claims close Dec 24, 2026 at 03:46:25 UTC. This is a claim deadline, not the device-license expiry. Off-network access uses your own authorized Tailscale network. Publisher-submitted; Pro is a control bridge, not an AI model.</description>
+  </item>
+  <item>
     <title>ALink RDP</title>
     <link>https://index.percall.dev/l/alink-rdp.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/alink-rdp.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>PartyRoomGames is a set of browser games for friends, classes and teams. Pick a game, share the room code and play together from phones or laptops. Try Guess the Lie for bluffing, Sketch Relay for drawing, or Trivia Duel for a quick quiz.</description>
-  </item>
-  <item>
-    <title>Skill Tree Training</title>
-    <link>https://index.percall.dev/l/skill-tree-training.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/skill-tree-training.html</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Skill Tree Training is a free, ad-free workout tracker built around a progression tree. Log reps, holds and weight for calisthenics, kettlebell and Pilates training, or track distance and time for runs. Guided workouts take you through one set at a time, and the skill tree shows what to work toward next.</description>
   </item>
 </channel>
 </rss>

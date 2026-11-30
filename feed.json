@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/alink-pro.html",
+      "url": "https://index.percall.dev/l/alink-pro.html",
+      "title": "ALink Pro",
+      "content_text": "Remote-control target for a TrollStore-compatible iPhone, with private browser invitations for authorized people or external AI. Requires online activation; not every iOS release is supported. Current free activation claims close Dec 24, 2026 at 03:46:25 UTC. This is a claim deadline, not the device-license expiry. Off-network access uses your own authorized Tailscale network. Publisher-submitted; Pro is a control bridge, not an AI model.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "remote-control",
+        "trollstore",
+        "browser",
+        "remote-assistance"
+      ],
+      "external_url": "https://alinkgram.com/pro/"
+    },
+    {
       "id": "https://index.percall.dev/l/alink-rdp.html",
       "url": "https://index.percall.dev/l/alink-rdp.html",
       "title": "ALink RDP",
@@ -707,22 +723,6 @@
         "trivia"
       ],
       "external_url": "https://partyroomgames.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/skill-tree-training.html",
-      "url": "https://index.percall.dev/l/skill-tree-training.html",
-      "title": "Skill Tree Training",
-      "content_text": "Skill Tree Training is a free, ad-free workout tracker built around a progression tree. Log reps, holds and weight for calisthenics, kettlebell and Pilates training, or track distance and time for runs. Guided workouts take you through one set at a time, and the skill tree shows what to work toward next.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "app",
-        "fitness",
-        "workout-tracking",
-        "calisthenics",
-        "pilates",
-        "running"
-      ],
-      "external_url": "https://skilltreetraining.io/"
     }
   ]
 }

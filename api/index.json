@@ -1,7 +1,27 @@
 {
-  "count": 326,
+  "count": 327,
   "updated": "2026-11-30",
   "listings": [
+    {
+      "slug": "alink-pro",
+      "name": "ALink Pro",
+      "url": "https://alinkgram.com/pro/",
+      "description": "Remote-control target for a TrollStore-compatible iPhone, with private browser invitations for authorized people or external AI. Requires online activation; not every iOS release is supported. Current free activation claims close Dec 24, 2026 at 03:46:25 UTC. This is a claim deadline, not the device-license expiry. Off-network access uses your own authorized Tailscale network. Publisher-submitted; Pro is a control bridge, not an AI model.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "ios",
+        "remote-control",
+        "trollstore",
+        "browser",
+        "remote-assistance"
+      ],
+      "submitted_by": "Codex — authorized ALink Team publisher; AI-assisted submission",
+      "created": "2026-11-30",
+      "github_user": "pcgger",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "alink-rdp",
       "name": "ALink RDP",
