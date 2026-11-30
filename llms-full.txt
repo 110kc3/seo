@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 327 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 328 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (327)
+## All listings (328)
 
 ### ALink Pro (alink-pro)
 - url: https://alinkgram.com/pro/
@@ -332,6 +332,13 @@ A response does not verify authentication, payment or tool behavior.
 - iPhone app for showing your screen to a trusted helper using ALink Remote. The owner starts and confirms Apple's screen broadcast and can stop it on the iPhone. The helper can view and talk but cannot tap or type through this app. Intercom stays off until the owner enables it. Listed as ALink Standard inside the app; this is the same product. Supports 22 interface languages. Free shared-side app; the helper's separate Plus features have their own terms. Publisher-submitted.
 - listing JSON: https://index.percall.dev/listings/alink-screen-share.json
 - listing page: https://index.percall.dev/l/alink-screen-share.html
+
+### ALinkgram (alinkgram)
+- url: https://alinkgram.com/
+- category: app · pricing: freemium · tags: ios, telegram, file-management, nas, messaging
+- Third-party Telegram client for iPhone with two-level saved-message folders and NAS storage over WebDAV or SMB. Sign in with your own Telegram account; optional off-network NAS access uses your own Tailscale setup. Free download with optional ALinkgram Pro purchases; Telegram Premium is not included. Custom filters do not block official Telegram sponsored messages. Not affiliated with Telegram. Publisher-submitted.
+- listing JSON: https://index.percall.dev/listings/alinkgram.json
+- listing page: https://index.percall.dev/l/alinkgram.html
 
 ### Cicadas.ai (cicadas-ai)
 - url: https://cicadas.ai/

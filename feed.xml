@@ -39,6 +39,14 @@
     <description>iPhone app for showing your screen to a trusted helper using ALink Remote. The owner starts and confirms Apple&#39;s screen broadcast and can stop it on the iPhone. The helper can view and talk but cannot tap or type through this app. Intercom stays off until the owner enables it. Listed as ALink Standard inside the app; this is the same product. Supports 22 interface languages. Free shared-side app; the helper&#39;s separate Plus features have their own terms. Publisher-submitted.</description>
   </item>
   <item>
+    <title>ALinkgram</title>
+    <link>https://index.percall.dev/l/alinkgram.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/alinkgram.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Third-party Telegram client for iPhone with two-level saved-message folders and NAS storage over WebDAV or SMB. Sign in with your own Telegram account; optional off-network NAS access uses your own Tailscale setup. Free download with optional ALinkgram Pro purchases; Telegram Premium is not included. Custom filters do not block official Telegram sponsored messages. Not affiliated with Telegram. Publisher-submitted.</description>
+  </item>
+  <item>
     <title>Cicadas.ai</title>
     <link>https://index.percall.dev/l/cicadas-ai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/cicadas-ai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>The B2A (business to agent) marketplace. One MCP endpoint, https://mcp.openany.si, for 4,400+ APIs (social, SEO, crypto, company, finance, legal) and 168+ AI models (GPT, Claude, Gemini, DeepSeek, Qwen, Midjourney, Veo, Kling). Browse and check prices free; pay per call.</description>
-  </item>
-  <item>
-    <title>PartyRoomGames</title>
-    <link>https://index.percall.dev/l/partyroomgames.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/partyroomgames.html</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>PartyRoomGames is a set of browser games for friends, classes and teams. Pick a game, share the room code and play together from phones or laptops. Try Guess the Lie for bluffing, Sketch Relay for drawing, or Trivia Duel for a quick quiz.</description>
   </item>
 </channel>
 </rss>
