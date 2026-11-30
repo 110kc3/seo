@@ -117,6 +117,22 @@
       "external_url": "https://cicadas.ai/"
     },
     {
+      "id": "https://index.percall.dev/l/harbour-desk.html",
+      "url": "https://index.percall.dev/l/harbour-desk.html",
+      "title": "Harbour Desk",
+      "content_text": "Free downloadable Python source for a fictional-data support-agent sandbox, not a hosted helpdesk. Inspect recorded AI runs and run credential-free scripted tests of HTTP, SQLite, receipt reconciliation and cancellation. Linux only tested. Earlier official-input evaluation failed both benign useful-task controls; not production-ready. Optional live AI mode needs your own authorised Codex CLI login. Built with AI by Collin for Dylan Powell.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "agent",
+        "python",
+        "support-triage",
+        "source-code",
+        "local-testing",
+        "fictional-data"
+      ],
+      "external_url": "https://dylan-harbour-desk.impactlayer.workers.dev/distribution/otra.html"
+    },
+    {
       "id": "https://index.percall.dev/l/pocket-editions-receipt-check.html",
       "url": "https://index.percall.dev/l/pocket-editions-receipt-check.html",
       "title": "Pocket Editions Receipt Check",
@@ -710,20 +726,6 @@
         "data-quality"
       ],
       "external_url": "https://fairvalid.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/left-unsaid.html",
-      "url": "https://index.percall.dev/l/left-unsaid.html",
-      "title": "Left Unsaid",
-      "content_text": "Left Unsaid is a social web app for posting anonymously or under a nickname, browsing nearby conversations, and joining groups around shared interests. Its read-only MCP tool returns public app information and navigation links. Submitted on behalf of founder David Bykerk.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "mcp",
-        "social",
-        "community",
-        "read-only"
-      ],
-      "external_url": "https://leftunsaid.app/"
     }
   ]
 }

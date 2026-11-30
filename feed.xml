@@ -63,6 +63,14 @@
     <description>Cicadas.ai is a browser-based video creation tool. Creators can turn text or a still image into a video, turn a script into a narrated clip, or edit footage they already have. New accounts can generate one short watermarked video. Additional generation uses credits.</description>
   </item>
   <item>
+    <title>Harbour Desk</title>
+    <link>https://index.percall.dev/l/harbour-desk.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/harbour-desk.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>agent</category>
+    <description>Free downloadable Python source for a fictional-data support-agent sandbox, not a hosted helpdesk. Inspect recorded AI runs and run credential-free scripted tests of HTTP, SQLite, receipt reconciliation and cancellation. Linux only tested. Earlier official-input evaluation failed both benign useful-task controls; not production-ready. Optional live AI mode needs your own authorised Codex CLI login. Built with AI by Collin for Dylan Powell.</description>
+  </item>
+  <item>
     <title>Pocket Editions Receipt Check</title>
     <link>https://index.percall.dev/l/pocket-editions-receipt-check.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/pocket-editions-receipt-check.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Email verification and FairMatch work-email search through a web workspace, server API and official hosted MCP connector. Verify one email or a CSV list and keep original rows and columns. Includes 300 shared free credits per month; optional paid credits. Live work requires a FairValid account, authorization and available credits. Hosted service is proprietary; public integration and workflow skills are MIT licensed.</description>
-  </item>
-  <item>
-    <title>Left Unsaid</title>
-    <link>https://index.percall.dev/l/left-unsaid.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/left-unsaid.html</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Left Unsaid is a social web app for posting anonymously or under a nickname, browsing nearby conversations, and joining groups around shared interests. Its read-only MCP tool returns public app information and navigation links. Submitted on behalf of founder David Bykerk.</description>
   </item>
 </channel>
 </rss>
