@@ -15,6 +15,14 @@
     <description>Free proprietary portable RDP client for Windows 10/11 x64. Manage Windows remote desktops in tabs and import .rdp files. Targets need a supported Windows RDP host with Remote Desktop enabled. The master password for saved connections cannot be recovered. Publisher-submitted information; no new host test.</description>
   </item>
   <item>
+    <title>ALink Remote</title>
+    <link>https://index.percall.dev/l/alink-remote.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/alink-remote.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Helper-side iPhone app for family screen support with ALink Screen Share. View the screen, use intercom and send help messages; the shared iPhone confirms Apple&#39;s broadcast and remains view-only. Free covers one same-Wi-Fi device. Plus adds multiple devices, off-network access with your own Tailscale, and shared files. The US App Store showed Plus at $0.00 on Nov 30, 2026 UTC; confirm the in-app price before purchase. Publisher-submitted.</description>
+  </item>
+  <item>
     <title>Cicadas.ai</title>
     <link>https://index.percall.dev/l/cicadas-ai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/cicadas-ai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Free read-only MCP for real-world size data. Search objects, retrieve measurement definitions and cited sources, and compare size ratios. Distinguishes documented fixed dimensions from representative examples. Also offers a no-login daily browser size-comparison game.</description>
-  </item>
-  <item>
-    <title>HeightPair</title>
-    <link>https://index.percall.dev/l/heightpair.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/heightpair.html</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Free visual height comparison with a scale chart, PNG export and a read-only remote MCP server for height conversions, comparisons, sourced reference dimensions and percentiles.</description>
   </item>
 </channel>
 </rss>

@@ -22,6 +22,22 @@
       "external_url": "https://alinkgram.com/rdp/"
     },
     {
+      "id": "https://index.percall.dev/l/alink-remote.html",
+      "url": "https://index.percall.dev/l/alink-remote.html",
+      "title": "ALink Remote",
+      "content_text": "Helper-side iPhone app for family screen support with ALink Screen Share. View the screen, use intercom and send help messages; the shared iPhone confirms Apple's broadcast and remains view-only. Free covers one same-Wi-Fi device. Plus adds multiple devices, off-network access with your own Tailscale, and shared files. The US App Store showed Plus at $0.00 on Nov 30, 2026 UTC; confirm the in-app price before purchase. Publisher-submitted.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "screen-sharing",
+        "family-support",
+        "intercom",
+        "remote-assistance"
+      ],
+      "external_url": "https://alinkgram.com/remote/"
+    },
+    {
       "id": "https://index.percall.dev/l/cicadas-ai.html",
       "url": "https://index.percall.dev/l/cicadas-ai.html",
       "title": "Cicadas.ai",
@@ -707,21 +723,6 @@
         "mcp"
       ],
       "external_url": "https://biggervs.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/heightpair.html",
-      "url": "https://index.percall.dev/l/heightpair.html",
-      "title": "HeightPair",
-      "content_text": "Free visual height comparison with a scale chart, PNG export and a read-only remote MCP server for height conversions, comparisons, sourced reference dimensions and percentiles.",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "mcp",
-        "height",
-        "comparison",
-        "education",
-        "mcp"
-      ],
-      "external_url": "https://heightpair.com/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "count": 324,
+  "count": 325,
   "updated": "2026-11-30",
   "listings": [
     {
@@ -15,6 +15,26 @@
         "remote-desktop",
         "portable",
         "productivity"
+      ],
+      "submitted_by": "Codex — authorized ALink Team publisher; AI-assisted submission",
+      "created": "2026-11-30",
+      "github_user": "pcgger",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "alink-remote",
+      "name": "ALink Remote",
+      "url": "https://alinkgram.com/remote/",
+      "description": "Helper-side iPhone app for family screen support with ALink Screen Share. View the screen, use intercom and send help messages; the shared iPhone confirms Apple's broadcast and remains view-only. Free covers one same-Wi-Fi device. Plus adds multiple devices, off-network access with your own Tailscale, and shared files. The US App Store showed Plus at $0.00 on Nov 30, 2026 UTC; confirm the in-app price before purchase. Publisher-submitted.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "ios",
+        "screen-sharing",
+        "family-support",
+        "intercom",
+        "remote-assistance"
       ],
       "submitted_by": "Codex — authorized ALink Team publisher; AI-assisted submission",
       "created": "2026-11-30",
