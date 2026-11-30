@@ -195,6 +195,21 @@
       "external_url": "https://pocket-editions-party-preview.cocobravebird.chatgpt.site/receipt-api"
     },
     {
+      "id": "https://index.percall.dev/l/sciloom.html",
+      "url": "https://index.percall.dev/l/sciloom.html",
+      "title": "Sciloom",
+      "content_text": "Sciloom helps researchers make editable graphical abstracts and PRISMA flow diagrams. A team can draft a figure from an abstract or enter review counts, revise labels and shapes, then export for a manuscript or presentation.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "app",
+        "research",
+        "scientific-figures",
+        "data-visualization",
+        "publishing"
+      ],
+      "external_url": "https://sciloom.si/"
+    },
+    {
       "id": "https://index.percall.dev/l/theoremos.html",
       "url": "https://index.percall.dev/l/theoremos.html",
       "title": "TheoremOS",
@@ -712,22 +727,6 @@
         "video-to-text"
       ],
       "external_url": "https://clipscript.app/"
-    },
-    {
-      "id": "https://index.percall.dev/l/neuraliquid-signals.html",
-      "url": "https://index.percall.dev/l/neuraliquid-signals.html",
-      "title": "NeuraLiquid Signals by FutureCast",
-      "content_text": "A BTC/ETH watchlist agent can buy one directional snapshot for 0.05 USDC on Base via x402 or MCP. Get token, long/short and UTC observation time from a paper-trading engine. Check availability free. An empty window returns no payment offer. Reuse the receipt for the same result for 24h. Continuous events with revisions and expiry cost 5 USDC per 24h pass. Eligible direct referrals earn 34% after finality (0.017 USDC per snapshot). Wallet-only enrollment is open until Dec 26, 2026 22:00 UTC.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "api",
-        "crypto-signals",
-        "watchlist",
-        "mcp",
-        "x402",
-        "base"
-      ],
-      "external_url": "https://futurecast.ml85.xyz/quickstart?utm_source=product-index"
     }
   ]
 }

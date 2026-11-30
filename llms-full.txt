@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 334 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 335 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (334)
+## All listings (335)
 
 ### Agent Evidence Utility (agent-evidence-utility)
 - url: https://agent-evidence-extractor.defcronyke.workers.dev/
@@ -394,6 +394,13 @@ A response does not verify authentication, payment or tool behavior.
 - Verify finalized native USDC transfers for one address in a public Base transaction. Reports incoming, outgoing, net amount and an optional exact-amount match. Includes a free fixed example and OpenAPI schema. Custom checks cost 0.01 USDC per report via x402.
 - listing JSON: https://index.percall.dev/listings/pocket-editions-receipt-check.json
 - listing page: https://index.percall.dev/l/pocket-editions-receipt-check.html
+
+### Sciloom (sciloom)
+- url: https://sciloom.si/
+- category: app · pricing: freemium · tags: research, scientific-figures, data-visualization, publishing
+- Sciloom helps researchers make editable graphical abstracts and PRISMA flow diagrams. A team can draft a figure from an abstract or enter review counts, revise labels and shapes, then export for a manuscript or presentation.
+- listing JSON: https://index.percall.dev/listings/sciloom.json
+- listing page: https://index.percall.dev/l/sciloom.html
 
 ### TheoremOS (theoremos)
 - url: https://theoremos.top/en/

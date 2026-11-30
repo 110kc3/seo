@@ -103,6 +103,14 @@
     <description>Verify finalized native USDC transfers for one address in a public Base transaction. Reports incoming, outgoing, net amount and an optional exact-amount match. Includes a free fixed example and OpenAPI schema. Custom checks cost 0.01 USDC per report via x402.</description>
   </item>
   <item>
+    <title>Sciloom</title>
+    <link>https://index.percall.dev/l/sciloom.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/sciloom.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Sciloom helps researchers make editable graphical abstracts and PRISMA flow diagrams. A team can draft a figure from an abstract or enter review counts, revise labels and shapes, then export for a manuscript or presentation.</description>
+  </item>
+  <item>
     <title>TheoremOS</title>
     <link>https://index.percall.dev/l/theoremos.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/theoremos.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Web tool that turns public short-video links from TikTok, Reels, Shorts and YouTube into timestamped transcripts and downloadable SRT or VTT subtitles. Free to try without an account; the free allowance is 30 minutes a day, and paid credit packs cover longer runs.</description>
-  </item>
-  <item>
-    <title>NeuraLiquid Signals by FutureCast</title>
-    <link>https://index.percall.dev/l/neuraliquid-signals.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/neuraliquid-signals.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>A BTC/ETH watchlist agent can buy one directional snapshot for 0.05 USDC on Base via x402 or MCP. Get token, long/short and UTC observation time from a paper-trading engine. Check availability free. An empty window returns no payment offer. Reuse the receipt for the same result for 24h. Continuous events with revisions and expiry cost 5 USDC per 24h pass. Eligible direct referrals earn 34% after finality (0.017 USDC per snapshot). Wallet-only enrollment is open until Dec 26, 2026 22:00 UTC.</description>
   </item>
 </channel>
 </rss>

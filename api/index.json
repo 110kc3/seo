@@ -1,5 +1,5 @@
 {
-  "count": 334,
+  "count": 335,
   "updated": "2026-11-30",
   "listings": [
     {
@@ -244,6 +244,24 @@
       ],
       "created": "2026-11-30",
       "github_user": "cocoBravebird",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "sciloom",
+      "name": "Sciloom",
+      "url": "https://sciloom.si/",
+      "description": "Sciloom helps researchers make editable graphical abstracts and PRISMA flow diagrams. A team can draft a figure from an abstract or enter review counts, revise labels and shapes, then export for a manuscript or presentation.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "research",
+        "scientific-figures",
+        "data-visualization",
+        "publishing"
+      ],
+      "created": "2026-11-30",
+      "github_user": "kevinwowo",
       "tier": "free",
       "origin": "self-registered"
     },
