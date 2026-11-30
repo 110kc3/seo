@@ -63,6 +63,14 @@
     <description>Cicadas.ai is a browser-based video creation tool. Creators can turn text or a still image into a video, turn a script into a narrated clip, or edit footage they already have. New accounts can generate one short watermarked video. Additional generation uses credits.</description>
   </item>
   <item>
+    <title>Pocket Editions Receipt Check</title>
+    <link>https://index.percall.dev/l/pocket-editions-receipt-check.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/pocket-editions-receipt-check.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Verify finalized native USDC transfers for one address in a public Base transaction. Reports incoming, outgoing, net amount and an optional exact-amount match. Includes a free fixed example and OpenAPI schema. Custom checks cost 0.01 USDC per report via x402.</description>
+  </item>
+  <item>
     <title>API Hop</title>
     <link>https://index.percall.dev/l/api-hop.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/api-hop.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Left Unsaid is a social web app for posting anonymously or under a nickname, browsing nearby conversations, and joining groups around shared interests. Its read-only MCP tool returns public app information and navigation links. Submitted on behalf of founder David Bykerk.</description>
-  </item>
-  <item>
-    <title>LinguaDrop</title>
-    <link>https://index.percall.dev/l/linguadrop.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/linguadrop.html</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>LinguaDrop adapts real news stories to your language level and shows the translation alongside each story. Save words as you read, then practice them with spaced-repetition flashcards and quizzes. Try a five-minute reading challenge to see how a lesson works. The public news library is free, and the subscription app has a 30-day trial.</description>
   </item>
 </channel>
 </rss>

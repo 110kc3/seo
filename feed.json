@@ -117,6 +117,21 @@
       "external_url": "https://cicadas.ai/"
     },
     {
+      "id": "https://index.percall.dev/l/pocket-editions-receipt-check.html",
+      "url": "https://index.percall.dev/l/pocket-editions-receipt-check.html",
+      "title": "Pocket Editions Receipt Check",
+      "content_text": "Verify finalized native USDC transfers for one address in a public Base transaction. Reports incoming, outgoing, net amount and an optional exact-amount match. Includes a free fixed example and OpenAPI schema. Custom checks cost 0.01 USDC per report via x402.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "api",
+        "x402",
+        "base",
+        "usdc",
+        "receipts"
+      ],
+      "external_url": "https://pocket-editions-party-preview.cocobravebird.chatgpt.site/receipt-api"
+    },
+    {
       "id": "https://index.percall.dev/l/api-hop.html",
       "url": "https://index.percall.dev/l/api-hop.html",
       "title": "API Hop",
@@ -709,21 +724,6 @@
         "read-only"
       ],
       "external_url": "https://leftunsaid.app/"
-    },
-    {
-      "id": "https://index.percall.dev/l/linguadrop.html",
-      "url": "https://index.percall.dev/l/linguadrop.html",
-      "title": "LinguaDrop",
-      "content_text": "LinguaDrop adapts real news stories to your language level and shows the translation alongside each story. Save words as you read, then practice them with spaced-repetition flashcards and quizzes. Try a five-minute reading challenge to see how a lesson works. The public news library is free, and the subscription app has a 30-day trial.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "app",
-        "language-learning",
-        "news",
-        "education",
-        "flashcards"
-      ],
-      "external_url": "https://linguadrop.com/en"
     }
   ]
 }

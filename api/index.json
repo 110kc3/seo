@@ -1,5 +1,5 @@
 {
-  "count": 329,
+  "count": 330,
   "updated": "2026-11-30",
   "listings": [
     {
@@ -137,6 +137,24 @@
       ],
       "created": "2026-11-30",
       "github_user": "kevinwowo",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "pocket-editions-receipt-check",
+      "name": "Pocket Editions Receipt Check",
+      "url": "https://pocket-editions-party-preview.cocobravebird.chatgpt.site/receipt-api",
+      "description": "Verify finalized native USDC transfers for one address in a public Base transaction. Reports incoming, outgoing, net amount and an optional exact-amount match. Includes a free fixed example and OpenAPI schema. Custom checks cost 0.01 USDC per report via x402.",
+      "category": "api",
+      "pricing": "paid",
+      "tags": [
+        "x402",
+        "base",
+        "usdc",
+        "receipts"
+      ],
+      "created": "2026-11-30",
+      "github_user": "cocoBravebird",
       "tier": "free",
       "origin": "self-registered"
     },
