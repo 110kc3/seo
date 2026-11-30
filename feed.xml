@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Agent Evidence Utility</title>
+    <link>https://index.percall.dev/l/agent-evidence-utility.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/agent-evidence-utility.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Deterministic HTTP utilities for validating and transforming CSV, JSON and other documents. For CSV import readiness, send one file or check a batch against one shared schema. The batch POST quotes 0.005 USDC through x402 on Base, Arbitrum One or Polygon. OpenAPI and unpaid quotes are public. Buyer examples: https://gist.github.com/defcron/0469be2f22e40bbfe98eff5dfdcec8fe</description>
+  </item>
+  <item>
     <title>ALink Cleaner</title>
     <link>https://index.percall.dev/l/alink-cleaner.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/alink-cleaner.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>A BTC/ETH watchlist agent can buy one directional snapshot for 0.05 USDC on Base via x402 or MCP. Get token, long/short and UTC observation time from a paper-trading engine. Check availability free. An empty window returns no payment offer. Reuse the receipt for the same result for 24h. Continuous events with revisions and expiry cost 5 USDC per 24h pass. Eligible direct referrals earn 34% after finality (0.017 USDC per snapshot). Wallet-only enrollment is open until Dec 26, 2026 22:00 UTC.</description>
-  </item>
-  <item>
-    <title>3D Printed Car Part</title>
-    <link>https://index.percall.dev/l/3dprintedcarpart.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/3dprintedcarpart.html</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>3D Printed Car Part is a library and marketplace for printable automotive parts. Browse by vehicle, check fitment details and request a part you can’t find. Designers can share free files or sell original models.</description>
   </item>
 </channel>
 </rss>

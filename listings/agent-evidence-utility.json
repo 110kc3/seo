@@ -1,0 +1,23 @@
+{
+  "slug": "agent-evidence-utility",
+  "name": "Agent Evidence Utility",
+  "url": "https://agent-evidence-extractor.defcronyke.workers.dev/",
+  "description": "Deterministic HTTP utilities for validating and transforming CSV, JSON and other documents. For CSV import readiness, send one file or check a batch against one shared schema. The batch POST quotes 0.005 USDC through x402 on Base, Arbitrum One or Polygon. OpenAPI and unpaid quotes are public. Buyer examples: https://gist.github.com/defcron/0469be2f22e40bbfe98eff5dfdcec8fe",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://agent-evidence-extractor.defcronyke.workers.dev/llms.txt",
+    "openapi": "https://agent-evidence-extractor.defcronyke.workers.dev/openapi.json"
+  },
+  "tags": [
+    "x402",
+    "csv",
+    "validation",
+    "import",
+    "data"
+  ],
+  "created": "2026-11-30",
+  "github_user": "defcron",
+  "tier": "free",
+  "origin": "self-registered"
+}

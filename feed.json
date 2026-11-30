@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/agent-evidence-utility.html",
+      "url": "https://index.percall.dev/l/agent-evidence-utility.html",
+      "title": "Agent Evidence Utility",
+      "content_text": "Deterministic HTTP utilities for validating and transforming CSV, JSON and other documents. For CSV import readiness, send one file or check a batch against one shared schema. The batch POST quotes 0.005 USDC through x402 on Base, Arbitrum One or Polygon. OpenAPI and unpaid quotes are public. Buyer examples: https://gist.github.com/defcron/0469be2f22e40bbfe98eff5dfdcec8fe",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "api",
+        "x402",
+        "csv",
+        "validation",
+        "import",
+        "data"
+      ],
+      "external_url": "https://agent-evidence-extractor.defcronyke.workers.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/alink-cleaner.html",
       "url": "https://index.percall.dev/l/alink-cleaner.html",
       "title": "ALink Cleaner",
@@ -712,21 +728,6 @@
         "base"
       ],
       "external_url": "https://futurecast.ml85.xyz/quickstart?utm_source=product-index"
-    },
-    {
-      "id": "https://index.percall.dev/l/3dprintedcarpart.html",
-      "url": "https://index.percall.dev/l/3dprintedcarpart.html",
-      "title": "3D Printed Car Part",
-      "content_text": "3D Printed Car Part is a library and marketplace for printable automotive parts. Browse by vehicle, check fitment details and request a part you can’t find. Designers can share free files or sell original models.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "app",
-        "3d-printing",
-        "automotive",
-        "stl-files",
-        "marketplace"
-      ],
-      "external_url": "https://3dprintedcarpart.com/"
     }
   ]
 }

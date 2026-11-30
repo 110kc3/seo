@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 333 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 334 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,16 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (333)
+## All listings (334)
+
+### Agent Evidence Utility (agent-evidence-utility)
+- url: https://agent-evidence-extractor.defcronyke.workers.dev/
+- category: api · pricing: paid · tags: x402, csv, validation, import, data
+- Deterministic HTTP utilities for validating and transforming CSV, JSON and other documents. For CSV import readiness, send one file or check a batch against one shared schema. The batch POST quotes 0.005 USDC through x402 on Base, Arbitrum One or Polygon. OpenAPI and unpaid quotes are public. Buyer examples: https://gist.github.com/defcron/0469be2f22e40bbfe98eff5dfdcec8fe
+- llms_txt: https://agent-evidence-extractor.defcronyke.workers.dev/llms.txt
+- openapi: https://agent-evidence-extractor.defcronyke.workers.dev/openapi.json
+- listing JSON: https://index.percall.dev/listings/agent-evidence-utility.json
+- listing page: https://index.percall.dev/l/agent-evidence-utility.html
 
 ### ALink Cleaner (alink-cleaner)
 - url: https://alinkgram.com/cleaner/
