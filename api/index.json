@@ -1,7 +1,25 @@
 {
-  "count": 322,
-  "updated": "2026-11-29",
+  "count": 323,
+  "updated": "2026-11-30",
   "listings": [
+    {
+      "slug": "cicadas-ai",
+      "name": "Cicadas.ai",
+      "url": "https://cicadas.ai/",
+      "description": "Cicadas.ai is a browser-based video creation tool. Creators can turn text or a still image into a video, turn a script into a narrated clip, or edit footage they already have. New accounts can generate one short watermarked video. Additional generation uses credits.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "video",
+        "text-to-video",
+        "image-to-video",
+        "video-editing"
+      ],
+      "created": "2026-11-30",
+      "github_user": "kevinwowo",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "api-hop",
       "name": "API Hop",

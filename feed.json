@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/cicadas-ai.html",
+      "url": "https://index.percall.dev/l/cicadas-ai.html",
+      "title": "Cicadas.ai",
+      "content_text": "Cicadas.ai is a browser-based video creation tool. Creators can turn text or a still image into a video, turn a script into a narrated clip, or edit footage they already have. New accounts can generate one short watermarked video. Additional generation uses credits.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "app",
+        "video",
+        "text-to-video",
+        "image-to-video",
+        "video-editing"
+      ],
+      "external_url": "https://cicadas.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/api-hop.html",
       "url": "https://index.percall.dev/l/api-hop.html",
       "title": "API Hop",
@@ -707,22 +722,6 @@
         "try-on"
       ],
       "external_url": "https://imgai.ai"
-    },
-    {
-      "id": "https://index.percall.dev/l/pangolinfo-amazon-scraper-api.html",
-      "url": "https://index.percall.dev/l/pangolinfo-amazon-scraper-api.html",
-      "title": "Pangolinfo Amazon Scraper API",
-      "content_text": "An Amazon data extraction API returning structured JSON for product details, keyword search, categories, seller storefronts, Best Sellers, and New Releases across 13 marketplaces. The free tier includes 60 credits per month with no card; higher usage uses paid plans. Requests require a bearer API key.",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "api",
-        "amazon",
-        "ecommerce",
-        "product-data",
-        "marketplace",
-        "api"
-      ],
-      "external_url": "https://www.pangolinfo.com/amazon-scraper-api/"
     }
   ]
 }

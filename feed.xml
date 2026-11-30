@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Cicadas.ai</title>
+    <link>https://index.percall.dev/l/cicadas-ai.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/cicadas-ai.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Cicadas.ai is a browser-based video creation tool. Creators can turn text or a still image into a video, turn a script into a narrated clip, or edit footage they already have. New accounts can generate one short watermarked video. Additional generation uses credits.</description>
+  </item>
+  <item>
     <title>API Hop</title>
     <link>https://index.percall.dev/l/api-hop.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/api-hop.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Browser-based AI image and video generator. Paste a photo or a prompt and get short vertical clips, product shots, try-on and infographic visuals without an editing pass. Free to try without an account; paid plans lift limits and remove watermarks.</description>
-  </item>
-  <item>
-    <title>Pangolinfo Amazon Scraper API</title>
-    <link>https://index.percall.dev/l/pangolinfo-amazon-scraper-api.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/pangolinfo-amazon-scraper-api.html</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>An Amazon data extraction API returning structured JSON for product details, keyword search, categories, seller storefronts, Best Sellers, and New Releases across 13 marketplaces. The free tier includes 60 credits per month with no card; higher usage uses paid plans. Requests require a bearer API key.</description>
   </item>
 </channel>
 </rss>
