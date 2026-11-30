@@ -23,6 +23,14 @@
     <description>Helper-side iPhone app for family screen support with ALink Screen Share. View the screen, use intercom and send help messages; the shared iPhone confirms Apple&#39;s broadcast and remains view-only. Free covers one same-Wi-Fi device. Plus adds multiple devices, off-network access with your own Tailscale, and shared files. The US App Store showed Plus at $0.00 on Nov 30, 2026 UTC; confirm the in-app price before purchase. Publisher-submitted.</description>
   </item>
   <item>
+    <title>ALink Screen Share</title>
+    <link>https://index.percall.dev/l/alink-screen-share.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/alink-screen-share.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>iPhone app for showing your screen to a trusted helper using ALink Remote. The owner starts and confirms Apple&#39;s screen broadcast and can stop it on the iPhone. The helper can view and talk but cannot tap or type through this app. Intercom stays off until the owner enables it. Listed as ALink Standard inside the app; this is the same product. Supports 22 interface languages. Free shared-side app; the helper&#39;s separate Plus features have their own terms. Publisher-submitted.</description>
+  </item>
+  <item>
     <title>Cicadas.ai</title>
     <link>https://index.percall.dev/l/cicadas-ai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/cicadas-ai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Skill Tree Training is a free, ad-free workout tracker built around a progression tree. Log reps, holds and weight for calisthenics, kettlebell and Pilates training, or track distance and time for runs. Guided workouts take you through one set at a time, and the skill tree shows what to work toward next.</description>
-  </item>
-  <item>
-    <title>Bigger vs Measurements (MCP)</title>
-    <link>https://index.percall.dev/l/biggervs-measurements.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/biggervs-measurements.html</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Free read-only MCP for real-world size data. Search objects, retrieve measurement definitions and cited sources, and compare size ratios. Distinguishes documented fixed dimensions from representative examples. Also offers a no-login daily browser size-comparison game.</description>
   </item>
 </channel>
 </rss>

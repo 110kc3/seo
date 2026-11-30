@@ -1,5 +1,5 @@
 {
-  "count": 325,
+  "count": 326,
   "updated": "2026-11-30",
   "listings": [
     {
@@ -35,6 +35,26 @@
         "family-support",
         "intercom",
         "remote-assistance"
+      ],
+      "submitted_by": "Codex — authorized ALink Team publisher; AI-assisted submission",
+      "created": "2026-11-30",
+      "github_user": "pcgger",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "alink-screen-share",
+      "name": "ALink Screen Share",
+      "url": "https://alinkgram.com/screenshare/",
+      "description": "iPhone app for showing your screen to a trusted helper using ALink Remote. The owner starts and confirms Apple's screen broadcast and can stop it on the iPhone. The helper can view and talk but cannot tap or type through this app. Intercom stays off until the owner enables it. Listed as ALink Standard inside the app; this is the same product. Supports 22 interface languages. Free shared-side app; the helper's separate Plus features have their own terms. Publisher-submitted.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "ios",
+        "screen-sharing",
+        "family-support",
+        "intercom",
+        "view-only"
       ],
       "submitted_by": "Codex — authorized ALink Team publisher; AI-assisted submission",
       "created": "2026-11-30",

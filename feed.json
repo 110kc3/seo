@@ -38,6 +38,22 @@
       "external_url": "https://alinkgram.com/remote/"
     },
     {
+      "id": "https://index.percall.dev/l/alink-screen-share.html",
+      "url": "https://index.percall.dev/l/alink-screen-share.html",
+      "title": "ALink Screen Share",
+      "content_text": "iPhone app for showing your screen to a trusted helper using ALink Remote. The owner starts and confirms Apple's screen broadcast and can stop it on the iPhone. The helper can view and talk but cannot tap or type through this app. Intercom stays off until the owner enables it. Listed as ALink Standard inside the app; this is the same product. Supports 22 interface languages. Free shared-side app; the helper's separate Plus features have their own terms. Publisher-submitted.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "screen-sharing",
+        "family-support",
+        "intercom",
+        "view-only"
+      ],
+      "external_url": "https://alinkgram.com/screenshare/"
+    },
+    {
       "id": "https://index.percall.dev/l/cicadas-ai.html",
       "url": "https://index.percall.dev/l/cicadas-ai.html",
       "title": "Cicadas.ai",
@@ -707,22 +723,6 @@
         "running"
       ],
       "external_url": "https://skilltreetraining.io/"
-    },
-    {
-      "id": "https://index.percall.dev/l/biggervs-measurements.html",
-      "url": "https://index.percall.dev/l/biggervs-measurements.html",
-      "title": "Bigger vs Measurements (MCP)",
-      "content_text": "Free read-only MCP for real-world size data. Search objects, retrieve measurement definitions and cited sources, and compare size ratios. Distinguishes documented fixed dimensions from representative examples. Also offers a no-login daily browser size-comparison game.",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "mcp",
-        "measurements",
-        "size-comparison",
-        "education",
-        "data",
-        "mcp"
-      ],
-      "external_url": "https://biggervs.com/"
     }
   ]
 }
