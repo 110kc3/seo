@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 331 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 332 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (331)
+## All listings (332)
 
 ### ALink Cleaner (alink-cleaner)
 - url: https://alinkgram.com/cleaner/
@@ -346,6 +346,15 @@ A response does not verify authentication, payment or tool behavior.
 - Third-party Telegram client for iPhone with two-level saved-message folders and NAS storage over WebDAV or SMB. Sign in with your own Telegram account; optional off-network NAS access uses your own Tailscale setup. Free download with optional ALinkgram Pro purchases; Telegram Premium is not included. Custom filters do not block official Telegram sponsored messages. Not affiliated with Telegram. Publisher-submitted.
 - listing JSON: https://index.percall.dev/listings/alinkgram.json
 - listing page: https://index.percall.dev/l/alinkgram.html
+
+### APIKO (apiko)
+- url: https://apiko.app/docs/introduction
+- category: api · pricing: paid · tags: ai-api, api-gateway, openai-compatible, developer-tools, mcp
+- APIKO is an OpenAI-compatible AI API gateway for text, image and video models. Developers use one API key and one endpoint with usage-based billing. The API docs cover authentication, chat requests and asynchronous image and video tasks. The APIKO MCP server runs locally over stdio and uses your APIKO API key.
+- llms_txt: https://apiko.app/llms.txt
+- mcp: https://apiko.app/mcp
+- listing JSON: https://index.percall.dev/listings/apiko.json
+- listing page: https://index.percall.dev/l/apiko.html
 
 ### Cicadas.ai (cicadas-ai)
 - url: https://cicadas.ai/

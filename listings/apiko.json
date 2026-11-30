@@ -1,0 +1,24 @@
+{
+  "slug": "apiko",
+  "name": "APIKO",
+  "url": "https://apiko.app/docs/introduction",
+  "description": "APIKO is an OpenAI-compatible AI API gateway for text, image and video models. Developers use one API key and one endpoint with usage-based billing. The API docs cover authentication, chat requests and asynchronous image and video tasks. The APIKO MCP server runs locally over stdio and uses your APIKO API key.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://apiko.app/llms.txt",
+    "mcp": "https://apiko.app/mcp"
+  },
+  "tags": [
+    "ai-api",
+    "api-gateway",
+    "openai-compatible",
+    "developer-tools",
+    "mcp"
+  ],
+  "submitted_by": "APIKO",
+  "created": "2026-11-30",
+  "github_user": "tong0619453646-dev",
+  "tier": "free",
+  "origin": "self-registered"
+}
