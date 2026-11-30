@@ -676,7 +676,7 @@ A response does not verify authentication, payment or tool behavior.
 ### GoVisit Agent Skills (govisit-agent-skills)
 - url: https://govisit.ai/en/docs/developers/agent-skills/overview
 - category: agent · pricing: free · tags: agent-skills, travel, mcp, developer-tools, govisit
-- 22 MIT-licensed Agent Skills for building travel experiences with GoVisit. Search destinations and places, and read published place, destination, category, collection, and developer content. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and other agents; the skills use GoVisit's public hosted MCP endpoint. GoVisit Toolkit v0.2.3 refreshes every tool description and adds nine tools.
+- 26 MIT-licensed portable Agent Skills in GoVisit Toolkit v0.2.4 for travel discovery, content retrieval, catalog statistics, supported availability searches, and published policy lookup. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and other agents through GoVisit’s public hosted MCP endpoint.
 - mcp: https://govisit.ai/mcp
 - listing JSON: https://index.percall.dev/listings/govisit-agent-skills.json
 - listing page: https://index.percall.dev/l/govisit-agent-skills.html

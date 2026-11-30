@@ -180,6 +180,22 @@
       "external_url": "https://theoremos.top/en/"
     },
     {
+      "id": "https://index.percall.dev/l/govisit-agent-skills.html",
+      "url": "https://index.percall.dev/l/govisit-agent-skills.html",
+      "title": "GoVisit Agent Skills",
+      "content_text": "26 MIT-licensed portable Agent Skills in GoVisit Toolkit v0.2.4 for travel discovery, content retrieval, catalog statistics, supported availability searches, and published policy lookup. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and other agents through GoVisit’s public hosted MCP endpoint.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "travel",
+        "mcp",
+        "developer-tools",
+        "govisit"
+      ],
+      "external_url": "https://govisit.ai/en/docs/developers/agent-skills/overview"
+    },
+    {
       "id": "https://index.percall.dev/l/govisit-mcp.html",
       "url": "https://index.percall.dev/l/govisit-mcp.html",
       "title": "GoVisit Tools",
@@ -283,22 +299,6 @@
         "guides"
       ],
       "external_url": "https://misidegame.net/"
-    },
-    {
-      "id": "https://index.percall.dev/l/govisit-agent-skills.html",
-      "url": "https://index.percall.dev/l/govisit-agent-skills.html",
-      "title": "GoVisit Agent Skills",
-      "content_text": "22 MIT-licensed Agent Skills for building travel experiences with GoVisit. Search destinations and places, and read published place, destination, category, collection, and developer content. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and other agents; the skills use GoVisit's public hosted MCP endpoint. GoVisit Toolkit v0.2.3 refreshes every tool description and adds nine tools.",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "agent",
-        "agent-skills",
-        "travel",
-        "mcp",
-        "developer-tools",
-        "govisit"
-      ],
-      "external_url": "https://govisit.ai/en/docs/developers/agent-skills/overview"
     },
     {
       "id": "https://index.percall.dev/l/aesir-domain-diagnostics.html",
