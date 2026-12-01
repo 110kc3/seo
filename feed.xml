@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Blogo</title>
+    <link>https://index.percall.dev/l/blogo.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/blogo.html</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Blogo helps B2B editors plan articles from site content and search signals. Editors can confirm a writing plan and review draft claims before Markdown export or handoff to WordPress. REST and remote MCP documentation is public.</description>
+  </item>
+  <item>
     <title>Chart My Stitch</title>
     <link>https://index.percall.dev/l/chart-my-stitch.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/chart-my-stitch.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Free unofficial GTA 6 companion: cheat codes verified in-game by two sources or not listed, interactive Leonida map, beginner tips and launch news for Nov 19 2026.</description>
-  </item>
-  <item>
-    <title>Wall Paint Calculator</title>
-    <link>https://index.percall.dev/l/wall-paint-calculator.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/wall-paint-calculator.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Wall Paint Calculator helps users estimate paint quantity and project costs. Enter room measurements, openings, coverage and coat assumptions, then compare paint needs and container options. Multi-room planning supports a broader home painting project. Results are estimates that depend on the measurements and product coverage supplied. Free calculator</description>
   </item>
 </channel>
 </rss>

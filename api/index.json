@@ -1,7 +1,25 @@
 {
-  "count": 338,
+  "count": 339,
   "updated": "2026-12-01",
   "listings": [
+    {
+      "slug": "blogo",
+      "name": "Blogo",
+      "url": "https://www.blogo.ai/",
+      "description": "Blogo helps B2B editors plan articles from site content and search signals. Editors can confirm a writing plan and review draft claims before Markdown export or handoff to WordPress. REST and remote MCP documentation is public.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "content-marketing",
+        "editorial-workflow",
+        "writing",
+        "mcp"
+      ],
+      "created": "2026-12-01",
+      "github_user": "kevinwowo",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "chart-my-stitch",
       "name": "Chart My Stitch",

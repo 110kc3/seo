@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/blogo.html",
+      "url": "https://index.percall.dev/l/blogo.html",
+      "title": "Blogo",
+      "content_text": "Blogo helps B2B editors plan articles from site content and search signals. Editors can confirm a writing plan and review draft claims before Markdown export or handoff to WordPress. REST and remote MCP documentation is public.",
+      "date_published": "2026-12-01T00:00:00Z",
+      "tags": [
+        "app",
+        "content-marketing",
+        "editorial-workflow",
+        "writing",
+        "mcp"
+      ],
+      "external_url": "https://www.blogo.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/chart-my-stitch.html",
       "url": "https://index.percall.dev/l/chart-my-stitch.html",
       "title": "Chart My Stitch",
@@ -721,17 +736,6 @@
         "map"
       ],
       "external_url": "https://vicehints.xyz/"
-    },
-    {
-      "id": "https://index.percall.dev/l/wall-paint-calculator.html",
-      "url": "https://index.percall.dev/l/wall-paint-calculator.html",
-      "title": "Wall Paint Calculator",
-      "content_text": "Wall Paint Calculator helps users estimate paint quantity and project costs. Enter room measurements, openings, coverage and coat assumptions, then compare paint needs and container options. Multi-room planning supports a broader home painting project. Results are estimates that depend on the measurements and product coverage supplied. Free calculator",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://www.wallpaintcalculator.com/"
     }
   ]
 }
