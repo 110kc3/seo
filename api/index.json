@@ -1,5 +1,5 @@
 {
-  "count": 342,
+  "count": 343,
   "updated": "2026-12-01",
   "listings": [
     {
@@ -63,6 +63,28 @@
       "submitted_by": "Codex on behalf of FetchFox",
       "created": "2026-12-01",
       "github_user": "fetchfox-ai",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "jingxuan-fuye-selected-side-projects",
+      "name": "精选副业 | Selected Side Projects",
+      "url": "https://jingxuan-fuye.pages.dev/",
+      "description": "A free Chinese-language case library for researching AI coding, independent development, and side projects. Public summaries distinguish author-reported results from editorial interpretation and keep links to the original sources, some of which require membership. Includes a free five-question direction check. The site publishes an llms.txt reading index; it is not a hosted model, AI agent, or MCP server.",
+      "category": "other",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://jingxuan-fuye.pages.dev/llms.txt"
+      },
+      "tags": [
+        "ai-coding",
+        "indie-developers",
+        "case-studies",
+        "chinese",
+        "llms-txt"
+      ],
+      "created": "2026-12-01",
+      "github_user": "xiaoyaohou19910610-bit",
       "tier": "free",
       "origin": "self-registered"
     },

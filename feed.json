@@ -52,6 +52,22 @@
       "external_url": "https://fetchfox.ai/?utm_source=percall_index&utm_medium=agent_directory&utm_campaign=agent_discovery_20261201"
     },
     {
+      "id": "https://index.percall.dev/l/jingxuan-fuye-selected-side-projects.html",
+      "url": "https://index.percall.dev/l/jingxuan-fuye-selected-side-projects.html",
+      "title": "精选副业 | Selected Side Projects",
+      "content_text": "A free Chinese-language case library for researching AI coding, independent development, and side projects. Public summaries distinguish author-reported results from editorial interpretation and keep links to the original sources, some of which require membership. Includes a free five-question direction check. The site publishes an llms.txt reading index; it is not a hosted model, AI agent, or MCP server.",
+      "date_published": "2026-12-01T00:00:00Z",
+      "tags": [
+        "other",
+        "ai-coding",
+        "indie-developers",
+        "case-studies",
+        "chinese",
+        "llms-txt"
+      ],
+      "external_url": "https://jingxuan-fuye.pages.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/kaomojibox.html",
       "url": "https://index.percall.dev/l/kaomojibox.html",
       "title": "KaomojiBox",
@@ -729,17 +745,6 @@
         "certified-mail"
       ],
       "external_url": "https://theletterpilot.com/mcp"
-    },
-    {
-      "id": "https://index.percall.dev/l/toolso-ai.html",
-      "url": "https://index.percall.dev/l/toolso-ai.html",
-      "title": "Toolso.AI",
-      "content_text": "Toolso.AI is a curated directory for discovering AI tools. Browse by task or category, compare options, and open official product websites. Tool profiles describe features, use cases, and pricing where available.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "other"
-      ],
-      "external_url": "https://toolso.ai/"
     }
   ]
 }

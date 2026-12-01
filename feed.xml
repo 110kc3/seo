@@ -31,6 +31,14 @@
     <description>FetchFox is a usage-based web scraping API. Agents can read pages as Markdown, crawl matching URLs, and extract structured records from one or more pages. The same operations are available over a hosted MCP server. See https://fetchfox.ai/auth.md for owner-approved agent signup.</description>
   </item>
   <item>
+    <title>精选副业 | Selected Side Projects</title>
+    <link>https://index.percall.dev/l/jingxuan-fuye-selected-side-projects.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/jingxuan-fuye-selected-side-projects.html</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>A free Chinese-language case library for researching AI coding, independent development, and side projects. Public summaries distinguish author-reported results from editorial interpretation and keep links to the original sources, some of which require membership. Includes a free five-question direction check. The site publishes an llms.txt reading index; it is not a hosted model, AI agent, or MCP server.</description>
+  </item>
+  <item>
     <title>KaomojiBox</title>
     <link>https://index.percall.dev/l/kaomojibox.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/kaomojibox.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Hosted MCP for domestic U.S. print-and-mail. Estimate USPS First-Class or Certified Mail for one letter and prepare a finished letter for private review. Customers review the mailing details and price before paying. Linked account features require separate authorization.</description>
-  </item>
-  <item>
-    <title>Toolso.AI</title>
-    <link>https://index.percall.dev/l/toolso-ai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/toolso-ai.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>Toolso.AI is a curated directory for discovering AI tools. Browse by task or category, compare options, and open official product websites. Tool profiles describe features, use cases, and pricing where available.</description>
   </item>
 </channel>
 </rss>

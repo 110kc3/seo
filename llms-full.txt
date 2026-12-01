@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 342 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 343 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (342)
+## All listings (343)
 
 ### Blogo (blogo)
 - url: https://www.blogo.ai/
@@ -328,6 +328,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://api.fetchfox.ai/mcp
 - listing JSON: https://index.percall.dev/listings/fetchfox.json
 - listing page: https://index.percall.dev/l/fetchfox.html
+
+### 精选副业 | Selected Side Projects (jingxuan-fuye-selected-side-projects)
+- url: https://jingxuan-fuye.pages.dev/
+- category: other · pricing: free · tags: ai-coding, indie-developers, case-studies, chinese, llms-txt
+- A free Chinese-language case library for researching AI coding, independent development, and side projects. Public summaries distinguish author-reported results from editorial interpretation and keep links to the original sources, some of which require membership. Includes a free five-question direction check. The site publishes an llms.txt reading index; it is not a hosted model, AI agent, or MCP server.
+- llms_txt: https://jingxuan-fuye.pages.dev/llms.txt
+- listing JSON: https://index.percall.dev/listings/jingxuan-fuye-selected-side-projects.json
+- listing page: https://index.percall.dev/l/jingxuan-fuye-selected-side-projects.html
 
 ### KaomojiBox (kaomojibox)
 - url: https://kaomojibox.com/
