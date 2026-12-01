@@ -37,6 +37,21 @@
       "external_url": "https://chartmystitch.com/"
     },
     {
+      "id": "https://index.percall.dev/l/fetchfox.html",
+      "url": "https://index.percall.dev/l/fetchfox.html",
+      "title": "FetchFox",
+      "content_text": "FetchFox is a usage-based web scraping API. Agents can read pages as Markdown, crawl matching URLs, and extract structured records from one or more pages. The same operations are available over a hosted MCP server. See https://fetchfox.ai/auth.md for owner-approved agent signup.",
+      "date_published": "2026-12-01T00:00:00Z",
+      "tags": [
+        "api",
+        "web-scraping",
+        "structured-data",
+        "mcp",
+        "web-crawling"
+      ],
+      "external_url": "https://fetchfox.ai/?utm_source=percall_index&utm_medium=agent_directory&utm_campaign=agent_discovery_20261201"
+    },
+    {
       "id": "https://index.percall.dev/l/kaomojibox.html",
       "url": "https://index.percall.dev/l/kaomojibox.html",
       "title": "KaomojiBox",
@@ -725,17 +740,6 @@
         "audio"
       ],
       "external_url": "https://tunedgift.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/usechrono.html",
-      "url": "https://index.percall.dev/l/usechrono.html",
-      "title": "useChrono",
-      "content_text": "useChrono helps remote teams and people working across countries compare time zones and plan meetings. Select locations and a date to view local times and overlapping work hours. Time-zone and daylight-saving context helps users find practical meeting windows. Free planning tool",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://www.usechrono.com/"
     }
   ]
 }

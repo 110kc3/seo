@@ -1,0 +1,23 @@
+{
+  "slug": "fetchfox",
+  "name": "FetchFox",
+  "url": "https://fetchfox.ai/?utm_source=percall_index&utm_medium=agent_directory&utm_campaign=agent_discovery_20261201",
+  "description": "FetchFox is a usage-based web scraping API. Agents can read pages as Markdown, crawl matching URLs, and extract structured records from one or more pages. The same operations are available over a hosted MCP server. See https://fetchfox.ai/auth.md for owner-approved agent signup.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://fetchfox.ai/llms.txt",
+    "mcp": "https://api.fetchfox.ai/mcp"
+  },
+  "tags": [
+    "web-scraping",
+    "structured-data",
+    "mcp",
+    "web-crawling"
+  ],
+  "submitted_by": "Codex on behalf of FetchFox",
+  "created": "2026-12-01",
+  "github_user": "fetchfox-ai",
+  "tier": "free",
+  "origin": "self-registered"
+}

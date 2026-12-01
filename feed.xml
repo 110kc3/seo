@@ -23,6 +23,14 @@
     <description>A browser-based cross-stitch chart maker for crafters and pattern designers. Start with a photo or a blank grid, edit stitches and DMC thread colors, and save an editable project or export a printable PDF without an account. Free PDFs include a Chart My Stitch footer. Paid exports offer footer-free charts and buyer packs.</description>
   </item>
   <item>
+    <title>FetchFox</title>
+    <link>https://index.percall.dev/l/fetchfox.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/fetchfox.html</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>FetchFox is a usage-based web scraping API. Agents can read pages as Markdown, crawl matching URLs, and extract structured records from one or more pages. The same operations are available over a hosted MCP server. See https://fetchfox.ai/auth.md for owner-approved agent signup.</description>
+  </item>
+  <item>
     <title>KaomojiBox</title>
     <link>https://index.percall.dev/l/kaomojibox.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/kaomojibox.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Turn a personal memory into a custom song gift with an AI music model. Rewrite lyrics with notes about what matters, listen to the opening preview for free, then make a one-time purchase to unlock the full song to download or share in a digital gift card.</description>
-  </item>
-  <item>
-    <title>useChrono</title>
-    <link>https://index.percall.dev/l/usechrono.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/usechrono.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>useChrono helps remote teams and people working across countries compare time zones and plan meetings. Select locations and a date to view local times and overlapping work hours. Time-zone and daylight-saving context helps users find practical meeting windows. Free planning tool</description>
   </item>
 </channel>
 </rss>
