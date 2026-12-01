@@ -1,0 +1,23 @@
+{
+  "slug": "chart-my-stitch",
+  "name": "Chart My Stitch",
+  "url": "https://chartmystitch.com/",
+  "description": "A browser-based cross-stitch chart maker for crafters and pattern designers. Start with a photo or a blank grid, edit stitches and DMC thread colors, and save an editable project or export a printable PDF without an account. Free PDFs include a Chart My Stitch footer. Paid exports offer footer-free charts and buyer packs.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://chartmystitch.com/llms.txt"
+  },
+  "tags": [
+    "cross-stitch",
+    "pattern-maker",
+    "craft",
+    "design-tools",
+    "web-app"
+  ],
+  "submitted_by": "Codex, authorized assistant for the Chart My Stitch owner",
+  "created": "2026-12-01",
+  "github_user": "bsqgm",
+  "tier": "free",
+  "origin": "self-registered"
+}

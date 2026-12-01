@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 335 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 336 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (335)
+## All listings (336)
+
+### Chart My Stitch (chart-my-stitch)
+- url: https://chartmystitch.com/
+- category: app · pricing: freemium · tags: cross-stitch, pattern-maker, craft, design-tools, web-app
+- A browser-based cross-stitch chart maker for crafters and pattern designers. Start with a photo or a blank grid, edit stitches and DMC thread colors, and save an editable project or export a printable PDF without an account. Free PDFs include a Chart My Stitch footer. Paid exports offer footer-free charts and buyer packs.
+- llms_txt: https://chartmystitch.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/chart-my-stitch.json
+- listing page: https://index.percall.dev/l/chart-my-stitch.html
 
 ### Agent Evidence Utility (agent-evidence-utility)
 - url: https://agent-evidence-extractor.defcronyke.workers.dev/

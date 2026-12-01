@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Chart My Stitch</title>
+    <link>https://index.percall.dev/l/chart-my-stitch.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/chart-my-stitch.html</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A browser-based cross-stitch chart maker for crafters and pattern designers. Start with a photo or a blank grid, edit stitches and DMC thread colors, and save an editable project or export a printable PDF without an account. Free PDFs include a Chart My Stitch footer. Paid exports offer footer-free charts and buyer packs.</description>
+  </item>
+  <item>
     <title>Agent Evidence Utility</title>
     <link>https://index.percall.dev/l/agent-evidence-utility.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/agent-evidence-utility.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>Online reference and product catalog for power inverters used in cars, RVs and off-grid battery systems. Browse inverter models, compare specifications and use the planning guide to check battery voltage, outlet type and appliance loads. The catalog and guides are free to access; equipment is sold separately.</description>
-  </item>
-  <item>
-    <title>ClipScript</title>
-    <link>https://index.percall.dev/l/clipscript.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/clipscript.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Web tool that turns public short-video links from TikTok, Reels, Shorts and YouTube into timestamped transcripts and downloadable SRT or VTT subtitles. Free to try without an account; the free allowance is 30 minutes a day, and paid credit packs cover longer runs.</description>
   </item>
 </channel>
 </rss>
