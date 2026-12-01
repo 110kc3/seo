@@ -37,6 +37,20 @@
       "external_url": "https://marquorum.com/"
     },
     {
+      "id": "https://index.percall.dev/l/wamo-aiwmh.html",
+      "url": "https://index.percall.dev/l/wamo-aiwmh.html",
+      "title": "WAMO (万模汇)",
+      "content_text": "OpenAI-compatible API gateway for developers. Configure https://aiwmh.com/v1 as the base URL and use a WAMO key to list account-available models. API docs: https://aiwmh.com/docs. Model pricing: https://aiwmh.com/pricing. Chinese/English quickstart: https://github.com/AIWAMO/wamo-api-quickstart.",
+      "date_published": "2026-12-01T00:00:00Z",
+      "tags": [
+        "api",
+        "openai-compatible",
+        "ai-gateway",
+        "developer-tools"
+      ],
+      "external_url": "https://aiwmh.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/agent-evidence-utility.html",
       "url": "https://index.percall.dev/l/agent-evidence-utility.html",
       "title": "Agent Evidence Utility",
@@ -718,17 +732,6 @@
         "app"
       ],
       "external_url": "https://www.wallpaintcalculator.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/wordsearchclub.html",
-      "url": "https://index.percall.dev/l/wordsearchclub.html",
-      "title": "WordSearchClub",
-      "content_text": "WordSearchClub offers word search puzzles for playing online and printing. Browse themed collections, hard challenges, large-print puzzles and a daily puzzle. Printable puzzle and answer resources support classroom activities, family time and quiet breaks. Free puzzles",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://wordsearchclub.com/"
     }
   ]
 }

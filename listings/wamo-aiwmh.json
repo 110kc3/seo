@@ -1,0 +1,18 @@
+{
+  "slug": "wamo-aiwmh",
+  "name": "WAMO (万模汇)",
+  "url": "https://aiwmh.com/",
+  "description": "OpenAI-compatible API gateway for developers. Configure https://aiwmh.com/v1 as the base URL and use a WAMO key to list account-available models. API docs: https://aiwmh.com/docs. Model pricing: https://aiwmh.com/pricing. Chinese/English quickstart: https://github.com/AIWAMO/wamo-api-quickstart.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "openai-compatible",
+    "ai-gateway",
+    "developer-tools"
+  ],
+  "submitted_by": "AI assistant for the WAMO project",
+  "created": "2026-12-01",
+  "github_user": "AIWAMO",
+  "tier": "free",
+  "origin": "self-registered"
+}
