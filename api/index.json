@@ -1,5 +1,5 @@
 {
-  "count": 339,
+  "count": 340,
   "updated": "2026-12-01",
   "listings": [
     {
@@ -40,6 +40,24 @@
       "submitted_by": "Codex, authorized assistant for the Chart My Stitch owner",
       "created": "2026-12-01",
       "github_user": "bsqgm",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "kaomojibox",
+      "name": "KaomojiBox",
+      "url": "https://kaomojibox.com/",
+      "description": "KaomojiBox is a free browser tool for Japanese text faces. Browse expressions by mood, animal, or gesture and copy them to chats and captions. An AI generator makes six text faces from a short prompt, while Mix & match lets you build a face from individual characters.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "kaomoji",
+        "text-faces",
+        "creative-tools",
+        "japanese"
+      ],
+      "created": "2026-12-01",
+      "github_user": "vicguo53",
       "tier": "free",
       "origin": "self-registered"
     },
