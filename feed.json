@@ -67,6 +67,21 @@
       "external_url": "https://kaomojibox.com/"
     },
     {
+      "id": "https://index.percall.dev/l/magi-videos.html",
+      "url": "https://index.percall.dev/l/magi-videos.html",
+      "title": "MAGI Videos",
+      "content_text": "Independent browser app for generating 5- or 10-second MAGI-2 videos from a text prompt or starting image, with optional sound. Video generation uses one-time credit packs. The standalone browser prompt builder is free without an account.",
+      "date_published": "2026-12-01T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-video",
+        "text-to-video",
+        "image-to-video",
+        "magi-2"
+      ],
+      "external_url": "https://magivideos.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/marquorum.html",
       "url": "https://index.percall.dev/l/marquorum.html",
       "title": "Marquorum",
@@ -725,21 +740,6 @@
         "other"
       ],
       "external_url": "https://toolso.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/tunedgift.html",
-      "url": "https://index.percall.dev/l/tunedgift.html",
-      "title": "TunedGift",
-      "content_text": "Turn a personal memory into a custom song gift with an AI music model. Rewrite lyrics with notes about what matters, listen to the opening preview for free, then make a one-time purchase to unlock the full song to download or share in a digital gift card.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-music",
-        "custom-song",
-        "song-gift",
-        "audio"
-      ],
-      "external_url": "https://tunedgift.com/"
     }
   ]
 }

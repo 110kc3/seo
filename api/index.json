@@ -1,5 +1,5 @@
 {
-  "count": 341,
+  "count": 342,
   "updated": "2026-12-01",
   "listings": [
     {
@@ -81,6 +81,24 @@
       ],
       "created": "2026-12-01",
       "github_user": "vicguo53",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "magi-videos",
+      "name": "MAGI Videos",
+      "url": "https://magivideos.com/",
+      "description": "Independent browser app for generating 5- or 10-second MAGI-2 videos from a text prompt or starting image, with optional sound. Video generation uses one-time credit packs. The standalone browser prompt builder is free without an account.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "ai-video",
+        "text-to-video",
+        "image-to-video",
+        "magi-2"
+      ],
+      "created": "2026-12-01",
+      "github_user": "nongyi531415",
       "tier": "free",
       "origin": "self-registered"
     },
