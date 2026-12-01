@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 336 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 337 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (336)
+## All listings (337)
 
 ### Chart My Stitch (chart-my-stitch)
 - url: https://chartmystitch.com/
@@ -312,6 +312,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://chartmystitch.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/chart-my-stitch.json
 - listing page: https://index.percall.dev/l/chart-my-stitch.html
+
+### Marquorum (marquorum)
+- url: https://marquorum.com/
+- category: app · pricing: free · tags: affiliate-marketing, creator-economy, referral-tracking, agentic-services
+- Marquorum is a free affiliate network and partner dashboard for creators promoting Agentic Services, starting with Revenue Scout for sales prospecting. Approved partners can create referral links, access promotional materials, and track attribution, commissions and payouts. Eligible referred customer subscriptions earn recurring commission at 25%, 30% or 35% depending on tier. Payouts are monthly in USD via PayPal from a $50 eligible balance.
+- llms_txt: https://marquorum.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/marquorum.json
+- listing page: https://index.percall.dev/l/marquorum.html
 
 ### Agent Evidence Utility (agent-evidence-utility)
 - url: https://agent-evidence-extractor.defcronyke.workers.dev/

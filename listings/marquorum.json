@@ -1,0 +1,22 @@
+{
+  "slug": "marquorum",
+  "name": "Marquorum",
+  "url": "https://marquorum.com/",
+  "description": "Marquorum is a free affiliate network and partner dashboard for creators promoting Agentic Services, starting with Revenue Scout for sales prospecting. Approved partners can create referral links, access promotional materials, and track attribution, commissions and payouts. Eligible referred customer subscriptions earn recurring commission at 25%, 30% or 35% depending on tier. Payouts are monthly in USD via PayPal from a $50 eligible balance.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://marquorum.com/llms.txt"
+  },
+  "tags": [
+    "affiliate-marketing",
+    "creator-economy",
+    "referral-tracking",
+    "agentic-services"
+  ],
+  "submitted_by": "Akii Technologies, on behalf of Marquorum",
+  "created": "2026-12-01",
+  "github_user": "akii-technologies",
+  "tier": "free",
+  "origin": "self-registered"
+}
