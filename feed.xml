@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Modelflare</title>
+    <link>https://index.percall.dev/l/modelflare.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/modelflare.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>AI API gateway: one OpenAI-compatible API key and base URL for GPT, Claude, Gemini, Grok and image/video models. Pay-as-you-go credits, no subscription. Docs: https://docs.modelflare.dev/</description>
+  </item>
+  <item>
     <title>Blogo</title>
     <link>https://index.percall.dev/l/blogo.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/blogo.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>TatSeek offers free, read-only access to credited tattoo work, artists, studios and cultural guides. Search by motif, style or location and cite the original record. Access via a no-key JSON API, a remote MCP server, or agent-readable HTML. Cloudflare Is Your Site Agent-Ready? scored tatseek.com 100/100 (Level 5): https://isitagentready.com/tatseek.com</description>
-  </item>
-  <item>
-    <title>The Letter Pilot</title>
-    <link>https://index.percall.dev/l/the-letter-pilot.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/the-letter-pilot.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Hosted MCP for domestic U.S. print-and-mail. Estimate USPS First-Class or Certified Mail for one letter and prepare a finished letter for private review. Customers review the mailing details and price before paying. Linked account features require separate authorization.</description>
   </item>
 </channel>
 </rss>

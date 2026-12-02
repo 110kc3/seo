@@ -6,6 +6,17 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/modelflare.html",
+      "url": "https://index.percall.dev/l/modelflare.html",
+      "title": "Modelflare",
+      "content_text": "AI API gateway: one OpenAI-compatible API key and base URL for GPT, Claude, Gemini, Grok and image/video models. Pay-as-you-go credits, no subscription. Docs: https://docs.modelflare.dev/",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "api"
+      ],
+      "external_url": "https://modelflare.dev"
+    },
+    {
       "id": "https://index.percall.dev/l/blogo.html",
       "url": "https://index.percall.dev/l/blogo.html",
       "title": "Blogo",
@@ -730,21 +741,6 @@
         "catalogue"
       ],
       "external_url": "https://tatseek.com/for-ai-agents/"
-    },
-    {
-      "id": "https://index.percall.dev/l/the-letter-pilot.html",
-      "url": "https://index.percall.dev/l/the-letter-pilot.html",
-      "title": "The Letter Pilot",
-      "content_text": "Hosted MCP for domestic U.S. print-and-mail. Estimate USPS First-Class or Certified Mail for one letter and prepare a finished letter for private review. Customers review the mailing details and price before paying. Linked account features require separate authorization.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mail",
-        "usps",
-        "print-and-mail",
-        "certified-mail"
-      ],
-      "external_url": "https://theletterpilot.com/mcp"
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "slug": "modelflare",
+  "name": "Modelflare",
+  "url": "https://modelflare.dev",
+  "description": "AI API gateway: one OpenAI-compatible API key and base URL for GPT, Claude, Gemini, Grok and image/video models. Pay-as-you-go credits, no subscription. Docs: https://docs.modelflare.dev/",
+  "category": "api",
+  "pricing": "paid",
+  "created": "2026-12-02",
+  "github_user": "magnus-minor",
+  "tier": "free",
+  "origin": "self-registered"
+}
