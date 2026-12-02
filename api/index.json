@@ -1,5 +1,5 @@
 {
-  "count": 350,
+  "count": 351,
   "updated": "2026-12-02",
   "listings": [
     {
@@ -79,6 +79,21 @@
       "submitted_by": "Codex — authorized ALink Team publisher; AI-assisted submission",
       "created": "2026-12-02",
       "github_user": "pcgger",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "fonsora",
+      "name": "Fonsora data catalog",
+      "url": "https://fonsora.net/",
+      "description": "Find and cite public dataset editions through a keyless HTTP API. Inspect original sources and edition-specific reuse terms, and verify available CSV or Parquet downloads. Agent quickstart: https://fonsora.net/agents/",
+      "category": "api",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://fonsora.net/llms.txt"
+      },
+      "created": "2026-12-02",
+      "github_user": "aertas77",
       "tier": "free",
       "origin": "self-registered"
     },

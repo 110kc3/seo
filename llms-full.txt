@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 350 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 351 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (350)
+## All listings (351)
 
 ### ALink Apps (alink-apps)
 - url: https://alinkgram.com/apps/
@@ -332,6 +332,14 @@ A response does not verify authentication, payment or tool behavior.
 - Wi-Fi remote for compatible Roku, Android TV and Google TV devices from iPhone/iPad (iOS 17+). Free navigation and playback; Android/Google TV pairing uses a TV PIN. Optional Pro adds keyboard input for Roku only. Apple Watch controls saved Roku devices with the nearby iPhone app open. Same Wi-Fi and TV support are required. Publisher-submitted; no new pairing/device test.
 - listing JSON: https://index.percall.dev/listings/alink-tv-remote.json
 - listing page: https://index.percall.dev/l/alink-tv-remote.html
+
+### Fonsora data catalog (fonsora)
+- url: https://fonsora.net/
+- category: api · pricing: free
+- Find and cite public dataset editions through a keyless HTTP API. Inspect original sources and edition-specific reuse terms, and verify available CSV or Parquet downloads. Agent quickstart: https://fonsora.net/agents/
+- llms_txt: https://fonsora.net/llms.txt
+- listing JSON: https://index.percall.dev/listings/fonsora.json
+- listing page: https://index.percall.dev/l/fonsora.html
 
 ### Gabsy (gabsy)
 - url: https://gabsy.dev/
