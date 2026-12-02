@@ -1,5 +1,5 @@
 {
-  "count": 351,
+  "count": 352,
   "updated": "2026-12-02",
   "listings": [
     {
@@ -147,6 +147,27 @@
       "pricing": "paid",
       "created": "2026-12-02",
       "github_user": "magnus-minor",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "scanmysaas",
+      "name": "ScanMySaaS",
+      "url": "https://www.scanmysaas.com/",
+      "description": "Website and GitHub repository security checks for SaaS teams. The first website scan and public GitHub repository scans are free. Paid plans support private repository scanning and optional AI-assisted review of selected server files.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://www.scanmysaas.com/llms.txt"
+      },
+      "tags": [
+        "application-security",
+        "saas",
+        "github"
+      ],
+      "submitted_by": "Codex, on behalf of ScanMySaaS",
+      "created": "2026-12-02",
+      "github_user": "Kalinicmiljana",
       "tier": "free",
       "origin": "self-registered"
     },

@@ -71,6 +71,14 @@
     <description>AI API gateway: one OpenAI-compatible API key and base URL for GPT, Claude, Gemini, Grok and image/video models. Pay-as-you-go credits, no subscription. Docs: https://docs.modelflare.dev/</description>
   </item>
   <item>
+    <title>ScanMySaaS</title>
+    <link>https://index.percall.dev/l/scanmysaas.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/scanmysaas.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Website and GitHub repository security checks for SaaS teams. The first website scan and public GitHub repository scans are free. Paid plans support private repository scanning and optional AI-assisted review of selected server files.</description>
+  </item>
+  <item>
     <title>Blogo</title>
     <link>https://index.percall.dev/l/blogo.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/blogo.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>JotOak provides printable word searches, crosswords and mazes for classrooms, families and quiet breaks. Users can browse ready-made activities or make a word search from their own English vocabulary. The generator offers puzzle and answer previews and exports a matching PDF in US Letter or A4. Custom word lists are processed locally in the browser. Free printable resources</description>
-  </item>
-  <item>
-    <title>Minecraft Krillion</title>
-    <link>https://index.percall.dev/l/minecraft-krillion-net.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/minecraft-krillion-net.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free daily Minecraft trivia game. Type answers to seven timed prompts about mobs, blocks, biomes and other Minecraft topics. Less common valid answers dig deeper toward bedrock. The web game includes an Unlimited mode. Independent and fan-made.</description>
   </item>
 </channel>
 </rss>

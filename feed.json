@@ -123,6 +123,20 @@
       "external_url": "https://modelflare.dev"
     },
     {
+      "id": "https://index.percall.dev/l/scanmysaas.html",
+      "url": "https://index.percall.dev/l/scanmysaas.html",
+      "title": "ScanMySaaS",
+      "content_text": "Website and GitHub repository security checks for SaaS teams. The first website scan and public GitHub repository scans are free. Paid plans support private repository scanning and optional AI-assisted review of selected server files.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "app",
+        "application-security",
+        "saas",
+        "github"
+      ],
+      "external_url": "https://www.scanmysaas.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/blogo.html",
       "url": "https://index.percall.dev/l/blogo.html",
       "title": "Blogo",
@@ -738,21 +752,6 @@
         "app"
       ],
       "external_url": "https://jotoak.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/minecraft-krillion-net.html",
-      "url": "https://index.percall.dev/l/minecraft-krillion-net.html",
-      "title": "Minecraft Krillion",
-      "content_text": "A free daily Minecraft trivia game. Type answers to seven timed prompts about mobs, blocks, biomes and other Minecraft topics. Less common valid answers dig deeper toward bedrock. The web game includes an Unlimited mode. Independent and fan-made.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app",
-        "game",
-        "trivia",
-        "minecraft",
-        "daily-puzzle"
-      ],
-      "external_url": "https://minecraftkrillion.net/"
     }
   ]
 }

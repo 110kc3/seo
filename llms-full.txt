@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 351 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 352 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (351)
+## All listings (352)
 
 ### ALink Apps (alink-apps)
 - url: https://alinkgram.com/apps/
@@ -362,6 +362,14 @@ A response does not verify authentication, payment or tool behavior.
 - AI API gateway: one OpenAI-compatible API key and base URL for GPT, Claude, Gemini, Grok and image/video models. Pay-as-you-go credits, no subscription. Docs: https://docs.modelflare.dev/
 - listing JSON: https://index.percall.dev/listings/modelflare.json
 - listing page: https://index.percall.dev/l/modelflare.html
+
+### ScanMySaaS (scanmysaas)
+- url: https://www.scanmysaas.com/
+- category: app · pricing: freemium · tags: application-security, saas, github
+- Website and GitHub repository security checks for SaaS teams. The first website scan and public GitHub repository scans are free. Paid plans support private repository scanning and optional AI-assisted review of selected server files.
+- llms_txt: https://www.scanmysaas.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/scanmysaas.json
+- listing page: https://index.percall.dev/l/scanmysaas.html
 
 ### Blogo (blogo)
 - url: https://www.blogo.ai/
