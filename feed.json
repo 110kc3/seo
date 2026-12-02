@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/alink-tv-remote.html",
+      "url": "https://index.percall.dev/l/alink-tv-remote.html",
+      "title": "ALink TV Remote",
+      "content_text": "Wi-Fi remote for compatible Roku, Android TV and Google TV devices from iPhone/iPad (iOS 17+). Free navigation and playback; Android/Google TV pairing uses a TV PIN. Optional Pro adds keyboard input for Roku only. Apple Watch controls saved Roku devices with the nearby iPhone app open. Same Wi-Fi and TV support are required. Publisher-submitted; no new pairing/device test.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "roku",
+        "android-tv",
+        "tv-remote",
+        "apple-watch"
+      ],
+      "external_url": "https://alinkgram.com/tvremote/"
+    },
+    {
       "id": "https://index.percall.dev/l/launchry.html",
       "url": "https://index.percall.dev/l/launchry.html",
       "title": "Launchry",
@@ -727,20 +743,6 @@
         "app"
       ],
       "external_url": "https://raploom.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/rapvideolab.html",
-      "url": "https://index.percall.dev/l/rapvideolab.html",
-      "title": "RapVideoLab",
-      "content_text": "Turn a topic, lyrics, or optional character photo into a 5–15-second AI rap video with vocals and a beat. Paid credit packs and subscriptions; See the public pricing page.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-video",
-        "video-generation",
-        "creator-tools"
-      ],
-      "external_url": "https://rapvideolab.com/"
     }
   ]
 }

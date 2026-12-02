@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 345 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 346 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (345)
+## All listings (346)
+
+### ALink TV Remote (alink-tv-remote)
+- url: https://alinkgram.com/tvremote/
+- category: app · pricing: freemium · tags: ios, roku, android-tv, tv-remote, apple-watch
+- Wi-Fi remote for compatible Roku, Android TV and Google TV devices from iPhone/iPad (iOS 17+). Free navigation and playback; Android/Google TV pairing uses a TV PIN. Optional Pro adds keyboard input for Roku only. Apple Watch controls saved Roku devices with the nearby iPhone app open. Same Wi-Fi and TV support are required. Publisher-submitted; no new pairing/device test.
+- listing JSON: https://index.percall.dev/listings/alink-tv-remote.json
+- listing page: https://index.percall.dev/l/alink-tv-remote.html
 
 ### Launchry (launchry)
 - url: https://launchry.dev/
