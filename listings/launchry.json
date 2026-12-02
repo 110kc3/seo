@@ -1,0 +1,22 @@
+{
+  "slug": "launchry",
+  "name": "Launchry",
+  "url": "https://launchry.dev/",
+  "description": "Launchry provides video Skills for coding agents. Choose a launch or feature-demo sample, add a product brief and your own screenshots or recordings, then review an editable project and the rendered video. Selected Skills are free. The public installation guide covers a local MCP package and device authorization for supported clients. Model, API and rendering costs are separate. Submitted on behalf of Launchry with AI assistance.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "mcp": "https://launchry.dev/install/agent.md"
+  },
+  "tags": [
+    "product-launch",
+    "video",
+    "product-demo",
+    "agent-skills",
+    "marketing"
+  ],
+  "created": "2026-12-02",
+  "github_user": "xDylanLong",
+  "tier": "free",
+  "origin": "self-registered"
+}

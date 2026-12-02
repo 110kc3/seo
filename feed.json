@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/launchry.html",
+      "url": "https://index.percall.dev/l/launchry.html",
+      "title": "Launchry",
+      "content_text": "Launchry provides video Skills for coding agents. Choose a launch or feature-demo sample, add a product brief and your own screenshots or recordings, then review an editable project and the rendered video. Selected Skills are free. The public installation guide covers a local MCP package and device authorization for supported clients. Model, API and rendering costs are separate. Submitted on behalf of Launchry with AI assistance.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "app",
+        "product-launch",
+        "video",
+        "product-demo",
+        "agent-skills",
+        "marketing"
+      ],
+      "external_url": "https://launchry.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/modelflare.html",
       "url": "https://index.percall.dev/l/modelflare.html",
       "title": "Modelflare",
@@ -725,22 +741,6 @@
         "creator-tools"
       ],
       "external_url": "https://rapvideolab.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/tatseek.html",
-      "url": "https://index.percall.dev/l/tatseek.html",
-      "title": "TatSeek",
-      "content_text": "TatSeek offers free, read-only access to credited tattoo work, artists, studios and cultural guides. Search by motif, style or location and cite the original record. Access via a no-key JSON API, a remote MCP server, or agent-readable HTML. Cloudflare Is Your Site Agent-Ready? scored tatseek.com 100/100 (Level 5): https://isitagentready.com/tatseek.com",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "api",
-        "tattoo-art",
-        "visual-culture",
-        "mcp",
-        "openapi",
-        "catalogue"
-      ],
-      "external_url": "https://tatseek.com/for-ai-agents/"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 344 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 345 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (344)
+## All listings (345)
+
+### Launchry (launchry)
+- url: https://launchry.dev/
+- category: app · pricing: freemium · tags: product-launch, video, product-demo, agent-skills, marketing
+- Launchry provides video Skills for coding agents. Choose a launch or feature-demo sample, add a product brief and your own screenshots or recordings, then review an editable project and the rendered video. Selected Skills are free. The public installation guide covers a local MCP package and device authorization for supported clients. Model, API and rendering costs are separate. Submitted on behalf of Launchry with AI assistance.
+- mcp: https://launchry.dev/install/agent.md
+- listing JSON: https://index.percall.dev/listings/launchry.json
+- listing page: https://index.percall.dev/l/launchry.html
 
 ### Modelflare (modelflare)
 - url: https://modelflare.dev
