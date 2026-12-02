@@ -38,6 +38,22 @@
       "external_url": "https://apps.apple.com/us/app/id6840498223"
     },
     {
+      "id": "https://index.percall.dev/l/alink-rdp-ios.html",
+      "url": "https://index.percall.dev/l/alink-rdp-ios.html",
+      "title": "ALink RDP",
+      "content_text": "iPhone and iPad client (iOS 17+) for authorized Windows RDP and Mac Screen Sharing/VNC connections. Keep sessions in tabs and use touch, trackpad, keyboard or mouse. This mobile edition is separate from the Windows client. The destination needs a supported enabled service and reachable network; Windows Home cannot host RDP. Optional Firebase statistics choices apply. Free US download; publisher-submitted, no new connection test.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "rdp",
+        "vnc",
+        "remote-desktop",
+        "ipados"
+      ],
+      "external_url": "https://alinkgram.com/rdp/iphone/"
+    },
+    {
       "id": "https://index.percall.dev/l/alink-tv-remote.html",
       "url": "https://index.percall.dev/l/alink-tv-remote.html",
       "title": "ALink TV Remote",
@@ -733,22 +749,6 @@
         "app"
       ],
       "external_url": "https://poolcarecalculators.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/punchline.html",
-      "url": "https://index.percall.dev/l/punchline.html",
-      "title": "Punchline",
-      "content_text": "Independent browser rap studio for writing and recording: free rhyme and syllable help, a 16-step drum machine, in-browser vocal recording and 9:16 lyric clip export. AI songs, beats, cover art and photo-to-rap videos use credits. Publishes /llms.txt.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app",
-        "music",
-        "rap",
-        "lyrics",
-        "recording",
-        "audio"
-      ],
-      "external_url": "https://punchline.fm"
     }
   ]
 }

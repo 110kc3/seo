@@ -23,6 +23,14 @@
     <description>iPhone and iPad dashboard for Docker, Proxmox VE and Synology DSM. Monitor one server free or use the offline demo. Management actions and additional connections require a paid plan. Availability depends on server versions, permissions and trusted HTTPS. The App Store link provides the current released app. Publisher-submitted information; no new server, runtime or privacy test.</description>
   </item>
   <item>
+    <title>ALink RDP</title>
+    <link>https://index.percall.dev/l/alink-rdp-ios.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/alink-rdp-ios.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>iPhone and iPad client (iOS 17+) for authorized Windows RDP and Mac Screen Sharing/VNC connections. Keep sessions in tabs and use touch, trackpad, keyboard or mouse. This mobile edition is separate from the Windows client. The destination needs a supported enabled service and reachable network; Windows Home cannot host RDP. Optional Firebase statistics choices apply. Free US download; publisher-submitted, no new connection test.</description>
+  </item>
+  <item>
     <title>ALink TV Remote</title>
     <link>https://index.percall.dev/l/alink-tv-remote.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/alink-tv-remote.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Pool Care Calculators provides browser-based calculators for pool owners and maintenance planning. Estimate water volume, salt and chlorine additions, pH adjustments, pump flow and heating costs. Formula notes and estimation assumptions help users understand the results. Free calculators</description>
-  </item>
-  <item>
-    <title>Punchline</title>
-    <link>https://index.percall.dev/l/punchline.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/punchline.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Independent browser rap studio for writing and recording: free rhyme and syllable help, a 16-step drum machine, in-browser vocal recording and 9:16 lyric clip export. AI songs, beats, cover art and photo-to-rap videos use credits. Publishes /llms.txt.</description>
   </item>
 </channel>
 </rss>

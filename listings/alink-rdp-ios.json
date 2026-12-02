@@ -1,0 +1,20 @@
+{
+  "slug": "alink-rdp-ios",
+  "name": "ALink RDP",
+  "url": "https://alinkgram.com/rdp/iphone/",
+  "description": "iPhone and iPad client (iOS 17+) for authorized Windows RDP and Mac Screen Sharing/VNC connections. Keep sessions in tabs and use touch, trackpad, keyboard or mouse. This mobile edition is separate from the Windows client. The destination needs a supported enabled service and reachable network; Windows Home cannot host RDP. Optional Firebase statistics choices apply. Free US download; publisher-submitted, no new connection test.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "ios",
+    "rdp",
+    "vnc",
+    "remote-desktop",
+    "ipados"
+  ],
+  "submitted_by": "Codex — authorized ALink Team publisher; AI-assisted submission",
+  "created": "2026-12-02",
+  "github_user": "pcgger",
+  "tier": "free",
+  "origin": "self-registered"
+}

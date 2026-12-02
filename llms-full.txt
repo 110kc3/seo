@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 348 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 349 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (348)
+## All listings (349)
 
 ### ALink Apps (alink-apps)
 - url: https://alinkgram.com/apps/
@@ -318,6 +318,13 @@ A response does not verify authentication, payment or tool behavior.
 - iPhone and iPad dashboard for Docker, Proxmox VE and Synology DSM. Monitor one server free or use the offline demo. Management actions and additional connections require a paid plan. Availability depends on server versions, permissions and trusted HTTPS. The App Store link provides the current released app. Publisher-submitted information; no new server, runtime or privacy test.
 - listing JSON: https://index.percall.dev/listings/alink-homelab.json
 - listing page: https://index.percall.dev/l/alink-homelab.html
+
+### ALink RDP (alink-rdp-ios)
+- url: https://alinkgram.com/rdp/iphone/
+- category: app · pricing: free · tags: ios, rdp, vnc, remote-desktop, ipados
+- iPhone and iPad client (iOS 17+) for authorized Windows RDP and Mac Screen Sharing/VNC connections. Keep sessions in tabs and use touch, trackpad, keyboard or mouse. This mobile edition is separate from the Windows client. The destination needs a supported enabled service and reachable network; Windows Home cannot host RDP. Optional Firebase statistics choices apply. Free US download; publisher-submitted, no new connection test.
+- listing JSON: https://index.percall.dev/listings/alink-rdp-ios.json
+- listing page: https://index.percall.dev/l/alink-rdp-ios.html
 
 ### ALink TV Remote (alink-tv-remote)
 - url: https://alinkgram.com/tvremote/
