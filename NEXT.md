@@ -7,6 +7,9 @@ Last completed slice: deploy outages now reach the owner. Deploys failed unnotic
 incident issue was open both times. The incident is now assigned to the repository
 owner, and a failing deploy comments with an owner mention when the last alert is at
 least 24 hours old. See `ARCHITECTURE.md`, "Issue lifecycle".
+Verified 2 December: drill incident #448 (failing test on a throwaway branch, deploy
+step skipped) was assigned to the owner and arrived as email via GitHub's
+"Participating, @mentions" email setting.
 
 Earlier on 2 December: a listing description ("SHA-256 checks") tripped the published
 check-count test and blocked every deploy, leaving 17 accepted registrations
