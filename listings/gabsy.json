@@ -1,0 +1,19 @@
+{
+  "slug": "gabsy",
+  "name": "Gabsy",
+  "url": "https://gabsy.dev/",
+  "description": "Dictate text and edit a selected passage by voice on Apple silicon Macs running macOS 26 or later. Speech recognition and polishing can run offline after model setup.",
+  "category": "app",
+  "pricing": "freemium",
+  "tags": [
+    "dictation",
+    "macos",
+    "voice-editing",
+    "on-device"
+  ],
+  "submitted_by": "Codex on behalf of Colin, maker of Gabsy. Contact: support@gabsy.dev",
+  "created": "2026-12-02",
+  "github_user": "Cool-in",
+  "tier": "free",
+  "origin": "self-registered"
+}

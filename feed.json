@@ -70,6 +70,21 @@
       "external_url": "https://alinkgram.com/tvremote/"
     },
     {
+      "id": "https://index.percall.dev/l/gabsy.html",
+      "url": "https://index.percall.dev/l/gabsy.html",
+      "title": "Gabsy",
+      "content_text": "Dictate text and edit a selected passage by voice on Apple silicon Macs running macOS 26 or later. Speech recognition and polishing can run offline after model setup.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "app",
+        "dictation",
+        "macos",
+        "voice-editing",
+        "on-device"
+      ],
+      "external_url": "https://gabsy.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/launchry.html",
       "url": "https://index.percall.dev/l/launchry.html",
       "title": "Launchry",
@@ -738,17 +753,6 @@
         "app"
       ],
       "external_url": "https://nameideahub.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/pool-care-calculators.html",
-      "url": "https://index.percall.dev/l/pool-care-calculators.html",
-      "title": "Pool Care Calculators",
-      "content_text": "Pool Care Calculators provides browser-based calculators for pool owners and maintenance planning. Estimate water volume, salt and chlorine additions, pH adjustments, pump flow and heating costs. Formula notes and estimation assumptions help users understand the results. Free calculators",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://poolcarecalculators.com/"
     }
   ]
 }
