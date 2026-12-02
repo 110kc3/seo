@@ -192,9 +192,17 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue create --repo "$GITHUB_REPOSITORY" \
+          url=$(gh issue create --repo "$GITHUB_REPOSITORY" \
             --title "Liveness report $(date -u +%Y-%m-%d)" \
-            --body-file health-report.md
+            --body-file health-report.md)
+          gh issue close "$url" --repo "$GITHUB_REPOSITORY" --reason completed \
+            --comment "Automated record. Strikes and delisting are applied by this workflow; no action is required."
+          gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 100 \
+            --json number,title --jq '.[] | select(.title | startswith("Liveness report ")) | .number' |
+          while read -r issue; do
+            [ -n "$issue" ] && gh issue close "$issue" --repo "$GITHUB_REPOSITORY" --reason completed \
+              --comment "Superseded by $url."
+          done
 
       # Failures that survive one retry fail the run unless the listing is also
       # failing liveness; the job summary always lists every remaining failure.

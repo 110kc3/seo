@@ -1,6 +1,15 @@
 # NEXT — the one pending list
 
-## Current — 2026-11-18
+## Current — 2026-12-02
+
+Last completed slice: deploys had failed since 25 November because a listing
+description ("SHA-256 checks") tripped the published check-count test, leaving 17
+accepted registrations unpublished with open issues. The test now reads the homepage
+template. Successful deploys close pending registration issues once their page returns
+200, and liveness reports are posted closed and supersede older ones. See
+`ARCHITECTURE.md`, "Issue lifecycle". Contributor PR #428 proposed the same test fix.
+
+## Previous — 2026-11-18
 
 Last completed slice: the weekly health run now fails only for scoring misses that
 mean something. It had been red every week since October because any one scoring

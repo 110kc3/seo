@@ -279,6 +279,22 @@ Every optional capability degrades to an explicit, machine-readable refusal rath
 | analytics credentials | `stats_not_enabled` (503) |
 | listing URL dead 3 weeks running | delisted, page 404s |
 
+### Issue lifecycle — 2026-12-02
+
+Every automated issue closes without a human step. A registration issue whose
+production page does not return HTTP 200 within the intake run stays open with a
+"deployment pending" comment; each successful deploy then re-checks every open
+`[register]`, `[update]` and `[upgrade]` issue whose bot comment names a committed
+listing, and closes it with the live URL once the page returns 200. A failed deploy
+keeps one "Deployment failure" incident open until the next successful deploy.
+Weekly liveness reports are posted as closed records because strikes and delisting
+are applied by the workflow itself; posting one also closes any older open report.
+
+Published-surface claim tests read the homepage template rather than the generated
+homepage, because the generated page includes publisher-written listing text. A
+listing describing "SHA-256 checks" blocked every deploy from 25 November to
+2 December.
+
 ## Dashboard privacy
 
 The revenue dashboard is the one surface that is not public, and the **page** is gated rather than only the data behind it. An unauthorized request gets the ordinary 404 — not a 401 — so the dashboard's existence is not disclosed to anyone probing the site. `robots.txt` and the `noindex` meta are also present, but those are advisory; the 404 is the control.

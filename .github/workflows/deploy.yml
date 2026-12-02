@@ -120,3 +120,30 @@ jobs:
             [ -n "$issue" ] && gh issue close "$issue" --repo "$GITHUB_REPOSITORY" \
               --comment "Deployment recovered in workflow run $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID."
           done
+
+      - name: Close published registration issues
+        if: success() && steps.creds.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 200 \
+            --json number,title --jq '.[] | select(.title | test("^\\[(register|update|upgrade)\\]")) | .number' |
+          while read -r issue; do
+            slug=$(gh issue view "$issue" --repo "$GITHUB_REPOSITORY" --json comments \
+              --jq '[.comments[] | select(.author.login == "github-actions") | .body | capture("Your listing `(?<s>[a-z0-9-]+)`") | .s] | last // empty')
+            [ -n "$slug" ] && [ -f "listings/$slug.json" ] || continue
+            target="https://index.percall.dev/l/${slug}.html"
+            for attempt in 1 2 3 4 5 6; do
+              status=$(curl -s -o /dev/null -w "%{http_code}" "$target" || true)
+              [ "$status" = "200" ] && break
+              sleep 10
+            done
+            if [ "$status" = "200" ]; then
+              gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" \
+                --body "## Listing published"$'\n\n'"Your listing \`$slug\` is live at $target (deployed in $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
+              gh issue close "$issue" --repo "$GITHUB_REPOSITORY" --reason completed
+              gh issue edit "$issue" --repo "$GITHUB_REPOSITORY" --add-label listing || true
+            else
+              echo "::warning::#$issue ($slug) still returns HTTP $status after deploy"
+            fi
+          done
