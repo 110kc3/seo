@@ -2,12 +2,35 @@
 
 ## Current — 2026-12-02
 
-Last completed slice: deploys had failed since 25 November because a listing
-description ("SHA-256 checks") tripped the published check-count test, leaving 17
-accepted registrations unpublished with open issues. The test now reads the homepage
-template. Successful deploys close pending registration issues once their page returns
-200, and liveness reports are posted closed and supersede older ones. See
-`ARCHITECTURE.md`, "Issue lifecycle". Contributor PR #428 proposed the same test fix.
+Last completed slice: deploy outages now reach the owner. Deploys failed unnoticed for
+19 days (October–November) and again for 7 days (25 November–2 December), although an
+incident issue was open both times. The incident is now assigned to the repository
+owner, and a failing deploy comments with an owner mention when the last alert is at
+least 24 hours old. See `ARCHITECTURE.md`, "Issue lifecycle".
+
+Earlier on 2 December: a listing description ("SHA-256 checks") tripped the published
+check-count test and blocked every deploy, leaving 17 accepted registrations
+unpublished. The test now reads the homepage template; successful deploys close pending
+registration issues once their page returns 200; liveness reports are posted closed and
+supersede older ones. Contributor PR #428 proposed the same test fix.
+
+### Accepted next work
+
+- [ ] Read the 7 December scheduled health run once: it should be green, or each
+  failure should be explained by liveness.
+
+### Health runs — recorded 2026-12-02
+
+- [23 November](https://github.com/110kc3/seo/actions/runs/45197278670): green.
+  253 of 256 refreshed (2 on retry), 3 grades retained, 0 without a grade; all three
+  remaining failures (`cookie-hive`, `obol-blockchain-data`, `yeri-ai`) were explained
+  by liveness. Liveness: 2 delisted, 3 failing (#322).
+- [30 November](https://github.com/110kc3/seo/actions/runs/46451471030): red.
+  325 of 332 refreshed (0 on retry), 2 grades retained (explained by liveness), 5 without
+  a grade. The five unexplained failures (`alink-cleaner`, `apiko`, `harbour-desk`,
+  `pocket-editions-receipt-check`, `theoremos`) returned `not_registered`: they were
+  committed during the deploy outage but not yet live. All five pages returned 200 on
+  2 December. Liveness: `yeri-ai` delisted, 3 failing (#432).
 
 ## Previous — 2026-11-18
 
@@ -25,11 +48,6 @@ The November 14–15 reliability work remains in place: 25 MiB asset size protec
 deploy-failure incident issues with closure on recovery, HTTP 200 publication
 verification before a registration issue closes, and a test that keeps Node
 built-ins out of the Worker bundle.
-
-### Accepted next work
-
-- [ ] Read the November 23 scheduled health run once: record refreshed, retried,
-  explained and unexplained counts, and whether the run was green.
 
 ### Owner actions / blocked
 

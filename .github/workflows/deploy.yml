@@ -95,18 +95,29 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           title='Deployment failure'
-          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
-            --json number,title --jq "map(select(.title == \"$title\")) | length")
-          if [ "$open" -eq 0 ]; then
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          incident=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
+            --json number,title --jq "map(select(.title == \"$title\")) | first | .number // empty")
+          if [ -z "$incident" ]; then
             {
               echo "Cloudflare deployment failed for commit \`$GITHUB_SHA\` on branch \`$GITHUB_REF_NAME\`."
               echo
-              echo "Workflow run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+              echo "Workflow run: $run_url"
               echo
               echo "Check the run logs for test, build, or wrangler deployment errors."
+              echo "Accepted registrations stay unpublished until a deploy succeeds."
             } > /tmp/deploy-incident.md
-            gh issue create --repo "$GITHUB_REPOSITORY" \
+            gh issue create --repo "$GITHUB_REPOSITORY" --assignee "$GITHUB_REPOSITORY_OWNER" \
               --title "$title" --body-file /tmp/deploy-incident.md
+            exit 0
+          fi
+          gh issue edit "$incident" --repo "$GITHUB_REPOSITORY" --add-assignee "$GITHUB_REPOSITORY_OWNER" || true
+          last_alert=$(gh issue view "$incident" --repo "$GITHUB_REPOSITORY" --json createdAt,comments \
+            --jq '[.createdAt] + [.comments[] | select(.author.login == "github-actions") | .createdAt] | max')
+          opened=$(gh issue view "$incident" --repo "$GITHUB_REPOSITORY" --json createdAt --jq .createdAt)
+          if [ $(( $(date -u +%s) - $(date -u -d "$last_alert" +%s) )) -ge 86400 ]; then
+            gh issue comment "$incident" --repo "$GITHUB_REPOSITORY" \
+              --body "@$GITHUB_REPOSITORY_OWNER Deployments are still failing (incident opened $opened). Latest failed run: $run_url"
           fi
 
       - name: Close recovered deployment incident

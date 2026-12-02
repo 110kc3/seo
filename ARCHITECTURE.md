@@ -286,7 +286,11 @@ production page does not return HTTP 200 within the intake run stays open with a
 "deployment pending" comment; each successful deploy then re-checks every open
 `[register]`, `[update]` and `[upgrade]` issue whose bot comment names a committed
 listing, and closes it with the live URL once the page returns 200. A failed deploy
-keeps one "Deployment failure" incident open until the next successful deploy.
+keeps one "Deployment failure" incident open until the next successful deploy. The
+incident is assigned to the repository owner so GitHub notifies them; while it stays
+open, a failing deploy comments with an owner mention once the last bot alert is at
+least 24 hours old. Two outages (19 and 7 days) went unnoticed with an unassigned
+incident open.
 Weekly liveness reports are posted as closed records because strikes and delisting
 are applied by the workflow itself; posting one also closes any older open report.
 
