@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/alink-apps.html",
+      "url": "https://index.percall.dev/l/alink-apps.html",
+      "title": "ALink Apps",
+      "content_text": "Run arm64 Linux command-line programs on iPhone and iPad in a local terminal with mksh, toybox, pipes and scripts. Import your own programs through Files. Android APK execution is available on iPhone only, with slower interpretation and limited compatibility; Google-service apps are not supported. No Linux desktop or package manager. Free US App Store download, not a time-limited offer claim. Publisher-submitted; no new runtime test.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "linux",
+        "terminal",
+        "command-line",
+        "android-apk"
+      ],
+      "external_url": "https://alinkgram.com/apps/"
+    },
+    {
       "id": "https://index.percall.dev/l/alink-tv-remote.html",
       "url": "https://index.percall.dev/l/alink-tv-remote.html",
       "title": "ALink TV Remote",
@@ -732,17 +748,6 @@
         "campaign-optimization"
       ],
       "external_url": "https://qonvert.ai/services/google-ads?utm_source=ai_product_index&utm_medium=directory&utm_campaign=google_ads_mcp"
-    },
-    {
-      "id": "https://index.percall.dev/l/raploom.html",
-      "url": "https://index.percall.dev/l/raploom.html",
-      "title": "Raploom",
-      "content_text": "Create a 12-second rap video starring you, a friend, a pet or an original character. Generate and edit lyrics before choosing a paid video. Freemium: free lyrics and a 4-second preview; full 12-second videos USD6.99 one-time. USD15.99 photo pass covers three videos using the same people and photos; no subscription.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://raploom.com/"
     }
   ]
 }

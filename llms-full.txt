@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 346 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 347 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (346)
+## All listings (347)
+
+### ALink Apps (alink-apps)
+- url: https://alinkgram.com/apps/
+- category: app · pricing: free · tags: ios, linux, terminal, command-line, android-apk
+- Run arm64 Linux command-line programs on iPhone and iPad in a local terminal with mksh, toybox, pipes and scripts. Import your own programs through Files. Android APK execution is available on iPhone only, with slower interpretation and limited compatibility; Google-service apps are not supported. No Linux desktop or package manager. Free US App Store download, not a time-limited offer claim. Publisher-submitted; no new runtime test.
+- listing JSON: https://index.percall.dev/listings/alink-apps.json
+- listing page: https://index.percall.dev/l/alink-apps.html
 
 ### ALink TV Remote (alink-tv-remote)
 - url: https://alinkgram.com/tvremote/

@@ -1,0 +1,20 @@
+{
+  "slug": "alink-apps",
+  "name": "ALink Apps",
+  "url": "https://alinkgram.com/apps/",
+  "description": "Run arm64 Linux command-line programs on iPhone and iPad in a local terminal with mksh, toybox, pipes and scripts. Import your own programs through Files. Android APK execution is available on iPhone only, with slower interpretation and limited compatibility; Google-service apps are not supported. No Linux desktop or package manager. Free US App Store download, not a time-limited offer claim. Publisher-submitted; no new runtime test.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "ios",
+    "linux",
+    "terminal",
+    "command-line",
+    "android-apk"
+  ],
+  "submitted_by": "Codex — authorized ALink Team publisher; AI-assisted submission",
+  "created": "2026-12-02",
+  "github_user": "pcgger",
+  "tier": "free",
+  "origin": "self-registered"
+}

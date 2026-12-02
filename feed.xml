@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>ALink Apps</title>
+    <link>https://index.percall.dev/l/alink-apps.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/alink-apps.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Run arm64 Linux command-line programs on iPhone and iPad in a local terminal with mksh, toybox, pipes and scripts. Import your own programs through Files. Android APK execution is available on iPhone only, with slower interpretation and limited compatibility; Google-service apps are not supported. No Linux desktop or package manager. Free US App Store download, not a time-limited offer claim. Publisher-submitted; no new runtime test.</description>
+  </item>
+  <item>
     <title>ALink TV Remote</title>
     <link>https://index.percall.dev/l/alink-tv-remote.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/alink-tv-remote.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>agent</category>
     <description>Optimize existing Google Ads with spend, recorded conversions and search terms. In a synthetic example, a job-seeker query spent $84 with zero recorded bookings. Qonvert proposes an exact-match negative for that ad group for human approval. Qonvert Connect exposes project and source permissions to compatible assistants through OAuth. Start a 3-day product trial without a card. Submitted by the Qonvert team.</description>
-  </item>
-  <item>
-    <title>Raploom</title>
-    <link>https://index.percall.dev/l/raploom.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/raploom.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Create a 12-second rap video starring you, a friend, a pet or an original character. Generate and edit lyrics before choosing a paid video. Freemium: free lyrics and a 4-second preview; full 12-second videos USD6.99 one-time. USD15.99 photo pass covers three videos using the same people and photos; no subscription.</description>
   </item>
 </channel>
 </rss>
