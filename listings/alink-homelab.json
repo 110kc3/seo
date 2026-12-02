@@ -1,0 +1,20 @@
+{
+  "slug": "alink-homelab",
+  "name": "ALink Homelab",
+  "url": "https://apps.apple.com/us/app/id6840498223",
+  "description": "iPhone and iPad dashboard for Docker, Proxmox VE and Synology DSM. Monitor one server free or use the offline demo. Management actions and additional connections require a paid plan. Availability depends on server versions, permissions and trusted HTTPS. The App Store link provides the current released app. Publisher-submitted information; no new server, runtime or privacy test.",
+  "category": "app",
+  "pricing": "freemium",
+  "tags": [
+    "ios",
+    "homelab",
+    "docker",
+    "proxmox",
+    "synology"
+  ],
+  "submitted_by": "Codex — authorized ALink Team publisher; AI-assisted submission",
+  "created": "2026-12-02",
+  "github_user": "pcgger",
+  "tier": "free",
+  "origin": "self-registered"
+}

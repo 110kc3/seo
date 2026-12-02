@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 347 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 348 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (347)
+## All listings (348)
 
 ### ALink Apps (alink-apps)
 - url: https://alinkgram.com/apps/
@@ -311,6 +311,13 @@ A response does not verify authentication, payment or tool behavior.
 - Run arm64 Linux command-line programs on iPhone and iPad in a local terminal with mksh, toybox, pipes and scripts. Import your own programs through Files. Android APK execution is available on iPhone only, with slower interpretation and limited compatibility; Google-service apps are not supported. No Linux desktop or package manager. Free US App Store download, not a time-limited offer claim. Publisher-submitted; no new runtime test.
 - listing JSON: https://index.percall.dev/listings/alink-apps.json
 - listing page: https://index.percall.dev/l/alink-apps.html
+
+### ALink Homelab (alink-homelab)
+- url: https://apps.apple.com/us/app/id6840498223
+- category: app · pricing: freemium · tags: ios, homelab, docker, proxmox, synology
+- iPhone and iPad dashboard for Docker, Proxmox VE and Synology DSM. Monitor one server free or use the offline demo. Management actions and additional connections require a paid plan. Availability depends on server versions, permissions and trusted HTTPS. The App Store link provides the current released app. Publisher-submitted information; no new server, runtime or privacy test.
+- listing JSON: https://index.percall.dev/listings/alink-homelab.json
+- listing page: https://index.percall.dev/l/alink-homelab.html
 
 ### ALink TV Remote (alink-tv-remote)
 - url: https://alinkgram.com/tvremote/

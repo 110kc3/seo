@@ -22,6 +22,22 @@
       "external_url": "https://alinkgram.com/apps/"
     },
     {
+      "id": "https://index.percall.dev/l/alink-homelab.html",
+      "url": "https://index.percall.dev/l/alink-homelab.html",
+      "title": "ALink Homelab",
+      "content_text": "iPhone and iPad dashboard for Docker, Proxmox VE and Synology DSM. Monitor one server free or use the offline demo. Management actions and additional connections require a paid plan. Availability depends on server versions, permissions and trusted HTTPS. The App Store link provides the current released app. Publisher-submitted information; no new server, runtime or privacy test.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "homelab",
+        "docker",
+        "proxmox",
+        "synology"
+      ],
+      "external_url": "https://apps.apple.com/us/app/id6840498223"
+    },
+    {
       "id": "https://index.percall.dev/l/alink-tv-remote.html",
       "url": "https://index.percall.dev/l/alink-tv-remote.html",
       "title": "ALink TV Remote",
@@ -733,21 +749,6 @@
         "audio"
       ],
       "external_url": "https://punchline.fm"
-    },
-    {
-      "id": "https://index.percall.dev/l/qonvert-marketing-ai.html",
-      "url": "https://index.percall.dev/l/qonvert-marketing-ai.html",
-      "title": "Qonvert Marketing AI",
-      "content_text": "Optimize existing Google Ads with spend, recorded conversions and search terms. In a synthetic example, a job-seeker query spent $84 with zero recorded bookings. Qonvert proposes an exact-match negative for that ad group for human approval. Qonvert Connect exposes project and source permissions to compatible assistants through OAuth. Start a 3-day product trial without a card. Submitted by the Qonvert team.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "agent",
-        "google-ads",
-        "marketing",
-        "mcp",
-        "campaign-optimization"
-      ],
-      "external_url": "https://qonvert.ai/services/google-ads?utm_source=ai_product_index&utm_medium=directory&utm_campaign=google_ads_mcp"
     }
   ]
 }
