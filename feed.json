@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/clipping-ai.html",
+      "url": "https://index.percall.dev/l/clipping-ai.html",
+      "title": "Clipping AI",
+      "content_text": "A browser-based video editor that finds highlights in spoken recordings, reframes them for vertical video and exports captioned clips. Creators can adjust cuts at word boundaries before rendering an MP4.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "app",
+        "video-editing",
+        "podcasting",
+        "short-form-video",
+        "captions"
+      ],
+      "external_url": "https://clippingai.org"
+    },
+    {
       "id": "https://index.percall.dev/l/alink-apps.html",
       "url": "https://index.percall.dev/l/alink-apps.html",
       "title": "ALink Apps",
@@ -741,17 +756,6 @@
         "app"
       ],
       "external_url": "https://iqinsight.io/"
-    },
-    {
-      "id": "https://index.percall.dev/l/jotoak.html",
-      "url": "https://index.percall.dev/l/jotoak.html",
-      "title": "JotOak",
-      "content_text": "JotOak provides printable word searches, crosswords and mazes for classrooms, families and quiet breaks. Users can browse ready-made activities or make a word search from their own English vocabulary. The generator offers puzzle and answer previews and exports a matching PDF in US Letter or A4. Custom word lists are processed locally in the browser. Free printable resources",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://jotoak.com/"
     }
   ]
 }

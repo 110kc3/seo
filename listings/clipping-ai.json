@@ -1,0 +1,21 @@
+{
+  "slug": "clipping-ai",
+  "name": "Clipping AI",
+  "url": "https://clippingai.org",
+  "description": "A browser-based video editor that finds highlights in spoken recordings, reframes them for vertical video and exports captioned clips. Creators can adjust cuts at word boundaries before rendering an MP4.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://clippingai.org/llms.txt"
+  },
+  "tags": [
+    "video-editing",
+    "podcasting",
+    "short-form-video",
+    "captions"
+  ],
+  "created": "2026-12-03",
+  "github_user": "Djackey",
+  "tier": "free",
+  "origin": "self-registered"
+}

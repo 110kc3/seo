@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Clipping AI</title>
+    <link>https://index.percall.dev/l/clipping-ai.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/clipping-ai.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A browser-based video editor that finds highlights in spoken recordings, reframes them for vertical video and exports captioned clips. Creators can adjust cuts at word boundaries before rendering an MP4.</description>
+  </item>
+  <item>
     <title>ALink Apps</title>
     <link>https://index.percall.dev/l/alink-apps.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/alink-apps.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Take a free 40-question reasoning test with no signup. View an estimated score and explore an optional one-time paid report. Freemium: free test, estimated score, theoretical percentile and four-area breakdown; optional USD 6.99 one-time report; no subscription.</description>
-  </item>
-  <item>
-    <title>JotOak</title>
-    <link>https://index.percall.dev/l/jotoak.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/jotoak.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>JotOak provides printable word searches, crosswords and mazes for classrooms, families and quiet breaks. Users can browse ready-made activities or make a word search from their own English vocabulary. The generator offers puzzle and answer previews and exports a matching PDF in US Letter or A4. Custom word lists are processed locally in the browser. Free printable resources</description>
   </item>
 </channel>
 </rss>

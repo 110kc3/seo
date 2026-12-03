@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 352 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 353 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (352)
+## All listings (353)
+
+### Clipping AI (clipping-ai)
+- url: https://clippingai.org
+- category: app · pricing: freemium · tags: video-editing, podcasting, short-form-video, captions
+- A browser-based video editor that finds highlights in spoken recordings, reframes them for vertical video and exports captioned clips. Creators can adjust cuts at word boundaries before rendering an MP4.
+- llms_txt: https://clippingai.org/llms.txt
+- listing JSON: https://index.percall.dev/listings/clipping-ai.json
+- listing page: https://index.percall.dev/l/clipping-ai.html
 
 ### ALink Apps (alink-apps)
 - url: https://alinkgram.com/apps/
