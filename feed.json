@@ -46,6 +46,21 @@
       "external_url": "https://play.google.com/store/apps/details?id=local.livebridge.free"
     },
     {
+      "id": "https://index.percall.dev/l/mekiru.html",
+      "url": "https://index.percall.dev/l/mekiru.html",
+      "title": "Mekiru Game Guides",
+      "content_text": "Independent, free Fortnite and Roblox game guides for quests, settings, redemption codes, and tier lists. The site publishes step-by-step walkthroughs and provides an llms.txt file pointing to its main guides and resources.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "other",
+        "fortnite",
+        "roblox",
+        "game-guides",
+        "gaming"
+      ],
+      "external_url": "https://mekiru.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/alink-apps.html",
       "url": "https://index.percall.dev/l/alink-apps.html",
       "title": "ALink Apps",
@@ -741,21 +756,6 @@
         "agents"
       ],
       "external_url": "https://fable-drop-nine.vercel.app"
-    },
-    {
-      "id": "https://index.percall.dev/l/fasciaspring.html",
-      "url": "https://index.percall.dev/l/fasciaspring.html",
-      "title": "FasciaSpring",
-      "content_text": "Free 5-10 minute fascia-release routines for stiff, sitting bodies — neck, shoulders and hips — no signup required.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app",
-        "health",
-        "mobility",
-        "desk-worker",
-        "fitness"
-      ],
-      "external_url": "https://fasciaspring.xyz/"
     }
   ]
 }

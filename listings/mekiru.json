@@ -1,0 +1,21 @@
+{
+  "slug": "mekiru",
+  "name": "Mekiru Game Guides",
+  "url": "https://mekiru.com/",
+  "description": "Independent, free Fortnite and Roblox game guides for quests, settings, redemption codes, and tier lists. The site publishes step-by-step walkthroughs and provides an llms.txt file pointing to its main guides and resources.",
+  "category": "other",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://mekiru.com/llms.txt"
+  },
+  "tags": [
+    "fortnite",
+    "roblox",
+    "game-guides",
+    "gaming"
+  ],
+  "created": "2026-12-03",
+  "github_user": "vicguo53",
+  "tier": "free",
+  "origin": "self-registered"
+}

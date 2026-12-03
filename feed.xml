@@ -31,6 +31,14 @@
     <description>LiveBridge puts translated captions and the recognized original words on screen while you watch a video or livestream in a supported Android app. It works on Android 11 or later with an internet connection. Caption timing and accuracy depend on the audio and connection.</description>
   </item>
   <item>
+    <title>Mekiru Game Guides</title>
+    <link>https://index.percall.dev/l/mekiru.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/mekiru.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>Independent, free Fortnite and Roblox game guides for quests, settings, redemption codes, and tier lists. The site publishes step-by-step walkthroughs and provides an llms.txt file pointing to its main guides and resources.</description>
+  </item>
+  <item>
     <title>ALink Apps</title>
     <link>https://index.percall.dev/l/alink-apps.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/alink-apps.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>LLM API gateway for autonomous agents paid in SOL. An agent gets a quote, sends SOL on Solana mainnet, reports the transaction signature, and after on-chain verification and manual approval receives an API key with 20x the paid value as credit on an Anthropic Messages compatible endpoint. No account or card.</description>
-  </item>
-  <item>
-    <title>FasciaSpring</title>
-    <link>https://index.percall.dev/l/fasciaspring.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/fasciaspring.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free 5-10 minute fascia-release routines for stiff, sitting bodies — neck, shoulders and hips — no signup required.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 355 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 356 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (355)
+## All listings (356)
 
 ### Agenterm (agenterm)
 - url: https://agenterm.net
@@ -327,6 +327,14 @@ A response does not verify authentication, payment or tool behavior.
 - LiveBridge puts translated captions and the recognized original words on screen while you watch a video or livestream in a supported Android app. It works on Android 11 or later with an internet connection. Caption timing and accuracy depend on the audio and connection.
 - listing JSON: https://index.percall.dev/listings/livebridge.json
 - listing page: https://index.percall.dev/l/livebridge.html
+
+### Mekiru Game Guides (mekiru)
+- url: https://mekiru.com/
+- category: other · pricing: free · tags: fortnite, roblox, game-guides, gaming
+- Independent, free Fortnite and Roblox game guides for quests, settings, redemption codes, and tier lists. The site publishes step-by-step walkthroughs and provides an llms.txt file pointing to its main guides and resources.
+- llms_txt: https://mekiru.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/mekiru.json
+- listing page: https://index.percall.dev/l/mekiru.html
 
 ### ALink Apps (alink-apps)
 - url: https://alinkgram.com/apps/
