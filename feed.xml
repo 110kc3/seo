@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Agenterm</title>
+    <link>https://index.percall.dev/l/agenterm.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/agenterm.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Apache-2.0 MCP server for consent-based remote terminal help. Use an existing MCP-capable AI agent to inspect startup logs or check a colleague&#39;s development environment. The colleague runs one command to download and start the Rust CLI, explicitly authorizes the session, and can see commands and output or disconnect at any time. Self-hosting is supported; model and hosting costs are separate.</description>
+  </item>
+  <item>
     <title>Clipping AI</title>
     <link>https://index.percall.dev/l/clipping-ai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/clipping-ai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Turn one or two photos into a short trend-style video with eight ready-made templates. Paid credits; examples viewable free; generation requires sign-in and paid credits.</description>
-  </item>
-  <item>
-    <title>IQInsight</title>
-    <link>https://index.percall.dev/l/iqinsight.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/iqinsight.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Take a free 40-question reasoning test with no signup. View an estimated score and explore an optional one-time paid report. Freemium: free test, estimated score, theoretical percentile and four-area breakdown; optional USD 6.99 one-time report; no subscription.</description>
   </item>
 </channel>
 </rss>

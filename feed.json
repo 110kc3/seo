@@ -6,6 +6,20 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/agenterm.html",
+      "url": "https://index.percall.dev/l/agenterm.html",
+      "title": "Agenterm",
+      "content_text": "Apache-2.0 MCP server for consent-based remote terminal help. Use an existing MCP-capable AI agent to inspect startup logs or check a colleague's development environment. The colleague runs one command to download and start the Rust CLI, explicitly authorizes the session, and can see commands and output or disconnect at any time. Self-hosting is supported; model and hosting costs are separate.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "mcp",
+        "remote-terminal",
+        "developer-tools",
+        "self-hosted"
+      ],
+      "external_url": "https://agenterm.net"
+    },
+    {
       "id": "https://index.percall.dev/l/clipping-ai.html",
       "url": "https://index.percall.dev/l/clipping-ai.html",
       "title": "Clipping AI",
@@ -745,17 +759,6 @@
         "creator-tools"
       ],
       "external_url": "https://genjutsuaimaker.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/iqinsight.html",
-      "url": "https://index.percall.dev/l/iqinsight.html",
-      "title": "IQInsight",
-      "content_text": "Take a free 40-question reasoning test with no signup. View an estimated score and explore an optional one-time paid report. Freemium: free test, estimated score, theoretical percentile and four-area breakdown; optional USD 6.99 one-time report; no subscription.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://iqinsight.io/"
     }
   ]
 }

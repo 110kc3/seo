@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 353 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 354 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (353)
+## All listings (354)
+
+### Agenterm (agenterm)
+- url: https://agenterm.net
+- category: mcp · pricing: free · tags: remote-terminal, developer-tools, self-hosted
+- Apache-2.0 MCP server for consent-based remote terminal help. Use an existing MCP-capable AI agent to inspect startup logs or check a colleague's development environment. The colleague runs one command to download and start the Rust CLI, explicitly authorizes the session, and can see commands and output or disconnect at any time. Self-hosting is supported; model and hosting costs are separate.
+- mcp: https://agenterm.net/mcp
+- listing JSON: https://index.percall.dev/listings/agenterm.json
+- listing page: https://index.percall.dev/l/agenterm.html
 
 ### Clipping AI (clipping-ai)
 - url: https://clippingai.org

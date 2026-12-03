@@ -1,0 +1,21 @@
+{
+  "slug": "agenterm",
+  "name": "Agenterm",
+  "url": "https://agenterm.net",
+  "description": "Apache-2.0 MCP server for consent-based remote terminal help. Use an existing MCP-capable AI agent to inspect startup logs or check a colleague's development environment. The colleague runs one command to download and start the Rust CLI, explicitly authorizes the session, and can see commands and output or disconnect at any time. Self-hosting is supported; model and hosting costs are separate.",
+  "category": "mcp",
+  "pricing": "free",
+  "machine_endpoints": {
+    "mcp": "https://agenterm.net/mcp"
+  },
+  "tags": [
+    "remote-terminal",
+    "developer-tools",
+    "self-hosted"
+  ],
+  "submitted_by": "OpenAI Codex on behalf of Agenterm maintainer Heming9",
+  "created": "2026-12-03",
+  "github_user": "Heming9",
+  "tier": "free",
+  "origin": "self-registered"
+}
