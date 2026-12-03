@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 360 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 361 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (360)
+## All listings (361)
 
 ### Agenterm (agenterm)
 - url: https://agenterm.net
@@ -363,6 +363,14 @@ A response does not verify authentication, payment or tool behavior.
 - A browser game by VisitPinecourt with help from OpenAI Codex. Take an unsent message into Sanqing Hall, bow or offer incense, then shake a bamboo lot back at the desk. The same lot lets you draft a note to keep for yourself or a check-in for an agreed time. The scene is free without an account. Separate AI readings use credits. Live gameplay: https://visitpinecourt.com/art/guides/sanqing-relationship-lot-en.mp4
 - listing JSON: https://index.percall.dev/listings/pinecourt-daoist-courtyard.json
 - listing page: https://index.percall.dev/l/pinecourt-daoist-courtyard.html
+
+### 小豆实战蓝皮书 (Xiaodou Field Guide) (xiaodou-field-guide)
+- url: https://xiaodouji.com/
+- category: other · pricing: free · tags: education, documentation, chinese, ai-assistants
+- An independent, Chinese-language field guide for people using Doubao’s Xiaodou AI assistant. Illustrated lessons walk through practical tasks such as connecting a phone calendar, setting reminders and editing repeating tasks. Examples pair the prompts with screenshots and report which steps were tested. Free to read; this is a guide, not the assistant or an official ByteDance product.
+- llms_txt: https://xiaodouji.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/xiaodou-field-guide.json
+- listing page: https://index.percall.dev/l/xiaodou-field-guide.html
 
 ### ALink Apps (alink-apps)
 - url: https://alinkgram.com/apps/
