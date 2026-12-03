@@ -117,6 +117,20 @@
       "external_url": "https://visitpinecourt.com/?lang=en&desk=lots&start=relationship-hall-visit&utm_source=aiproductindex&utm_medium=directory&utm_campaign=lingqian-argument-pause#room/lots"
     },
     {
+      "id": "https://index.percall.dev/l/sound-tools.html",
+      "url": "https://index.percall.dev/l/sound-tools.html",
+      "title": "Sound Tools",
+      "content_text": "Free in-browser tools for audio trimming and conversion, speech transcription, drum sequencing and four-track stem separation. Audio processing runs on the device with no account required.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "app",
+        "audio",
+        "transcription",
+        "browser"
+      ],
+      "external_url": "https://soundtools.app/"
+    },
+    {
       "id": "https://index.percall.dev/l/xiaodou-field-guide.html",
       "url": "https://index.percall.dev/l/xiaodou-field-guide.html",
       "title": "小豆实战蓝皮书 (Xiaodou Field Guide)",
@@ -739,22 +753,6 @@
         "guides"
       ],
       "external_url": "https://misidegame.net/"
-    },
-    {
-      "id": "https://index.percall.dev/l/aesir-domain-diagnostics.html",
-      "url": "https://index.percall.dev/l/aesir-domain-diagnostics.html",
-      "title": "Aesir Domain Diagnostics",
-      "content_text": "Public DNS, HTTPS and security-header checks for agents. Nineteen endpoints return JSON and use x402 USDC on Base. Pricing ranges from 0.003 to 0.079 USDC per call. OpenAPI defines inputs and responses; a 402 supplies live payment requirements.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "api",
-        "x402",
-        "dns",
-        "https",
-        "security",
-        "base"
-      ],
-      "external_url": "https://m2m-wallet-proof-codina.pages.dev/services"
     }
   ]
 }

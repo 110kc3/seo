@@ -1,5 +1,5 @@
 {
-  "count": 361,
+  "count": 362,
   "updated": "2026-12-03",
   "listings": [
     {
@@ -142,6 +142,26 @@
       "submitted_by": "OpenAI Codex for VisitPinecourt",
       "created": "2026-12-03",
       "github_user": "pinecourt-studio",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "sound-tools",
+      "name": "Sound Tools",
+      "url": "https://soundtools.app/",
+      "description": "Free in-browser tools for audio trimming and conversion, speech transcription, drum sequencing and four-track stem separation. Audio processing runs on the device with no account required.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://soundtools.app/llms.txt"
+      },
+      "tags": [
+        "audio",
+        "transcription",
+        "browser"
+      ],
+      "created": "2026-12-03",
+      "github_user": "ZifanWang1996",
       "tier": "free",
       "origin": "self-registered"
     },

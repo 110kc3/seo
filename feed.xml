@@ -71,6 +71,14 @@
     <description>A browser game by VisitPinecourt with help from OpenAI Codex. Take an unsent message into Sanqing Hall, bow or offer incense, then shake a bamboo lot back at the desk. The same lot lets you draft a note to keep for yourself or a check-in for an agreed time. The scene is free without an account. Separate AI readings use credits. Live gameplay: https://visitpinecourt.com/art/guides/sanqing-relationship-lot-en.mp4</description>
   </item>
   <item>
+    <title>Sound Tools</title>
+    <link>https://index.percall.dev/l/sound-tools.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/sound-tools.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Free in-browser tools for audio trimming and conversion, speech transcription, drum sequencing and four-track stem separation. Audio processing runs on the device with no account required.</description>
+  </item>
+  <item>
     <title>小豆实战蓝皮书 (Xiaodou Field Guide)</title>
     <link>https://index.percall.dev/l/xiaodou-field-guide.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/xiaodou-field-guide.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>MiSideGame.net is an independent MiSide fan guide. It explains AIHASTO&#39;s Windows game, links to its official Steam release, discusses platform availability and provides spoiler-conscious getting-started and endings guides. It also curates separate browser horror and room-escape games.</description>
-  </item>
-  <item>
-    <title>Aesir Domain Diagnostics</title>
-    <link>https://index.percall.dev/l/aesir-domain-diagnostics.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/aesir-domain-diagnostics.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Public DNS, HTTPS and security-header checks for agents. Nineteen endpoints return JSON and use x402 USDC on Base. Pricing ranges from 0.003 to 0.079 USDC per call. OpenAPI defines inputs and responses; a 402 supplies live payment requirements.</description>
   </item>
 </channel>
 </rss>
