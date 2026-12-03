@@ -35,6 +35,21 @@
       "external_url": "https://clippingai.org"
     },
     {
+      "id": "https://index.percall.dev/l/deedarc-bridging-finance-calculator.html",
+      "url": "https://index.percall.dev/l/deedarc-bridging-finance-calculator.html",
+      "title": "DeedArc Bridging Finance Calculator",
+      "content_text": "A free browser calculator for UK limited companies estimating short-term borrowing secured against investment or commercial property. Enter example property, loan and term details to estimate net proceeds, fees, interest and repayment and check whether projected refinance proceeds cover repayment. No account is required for the calculator.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "app",
+        "finance",
+        "calculator",
+        "uk",
+        "real-estate"
+      ],
+      "external_url": "https://deedarc.com/quote/"
+    },
+    {
       "id": "https://index.percall.dev/l/livebridge.html",
       "url": "https://index.percall.dev/l/livebridge.html",
       "title": "LiveBridge",
@@ -739,20 +754,6 @@
         "virtual-try-on"
       ],
       "external_url": "https://aichangehair.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/ai-photo-generator-studio.html",
-      "url": "https://index.percall.dev/l/ai-photo-generator-studio.html",
-      "title": "AI Photo Generator Studio",
-      "content_text": "Create realistic images from text or edit existing photos in a browser, with dedicated tools for portraits and headshots.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app",
-        "image-generation",
-        "photo-editing",
-        "headshots"
-      ],
-      "external_url": "https://aiphotogenerator.studio/"
     }
   ]
 }

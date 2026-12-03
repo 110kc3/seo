@@ -1,5 +1,5 @@
 {
-  "count": 359,
+  "count": 360,
   "updated": "2026-12-03",
   "listings": [
     {
@@ -41,6 +41,25 @@
       ],
       "created": "2026-12-03",
       "github_user": "Djackey",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "deedarc-bridging-finance-calculator",
+      "name": "DeedArc Bridging Finance Calculator",
+      "url": "https://deedarc.com/quote/",
+      "description": "A free browser calculator for UK limited companies estimating short-term borrowing secured against investment or commercial property. Enter example property, loan and term details to estimate net proceeds, fees, interest and repayment and check whether projected refinance proceeds cover repayment. No account is required for the calculator.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "finance",
+        "calculator",
+        "uk",
+        "real-estate"
+      ],
+      "submitted_by": "Akii Technologies on behalf of DeedArc, with AI assistance",
+      "created": "2026-12-03",
+      "github_user": "akii-technologies",
       "tier": "free",
       "origin": "self-registered"
     },

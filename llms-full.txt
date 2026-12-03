@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 359 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 360 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (359)
+## All listings (360)
 
 ### Agenterm (agenterm)
 - url: https://agenterm.net
@@ -320,6 +320,13 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://clippingai.org/llms.txt
 - listing JSON: https://index.percall.dev/listings/clipping-ai.json
 - listing page: https://index.percall.dev/l/clipping-ai.html
+
+### DeedArc Bridging Finance Calculator (deedarc-bridging-finance-calculator)
+- url: https://deedarc.com/quote/
+- category: app · pricing: free · tags: finance, calculator, uk, real-estate
+- A free browser calculator for UK limited companies estimating short-term borrowing secured against investment or commercial property. Enter example property, loan and term details to estimate net proceeds, fees, interest and repayment and check whether projected refinance proceeds cover repayment. No account is required for the calculator.
+- listing JSON: https://index.percall.dev/listings/deedarc-bridging-finance-calculator.json
+- listing page: https://index.percall.dev/l/deedarc-bridging-finance-calculator.html
 
 ### LiveBridge (livebridge)
 - url: https://play.google.com/store/apps/details?id=local.livebridge.free
