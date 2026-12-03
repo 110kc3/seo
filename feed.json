@@ -57,6 +57,22 @@
       "external_url": "https://livegen.ai/"
     },
     {
+      "id": "https://index.percall.dev/l/loretry.html",
+      "url": "https://index.percall.dev/l/loretry.html",
+      "title": "Loretry",
+      "content_text": "Loretry provides reusable Skills for creating short animated concept explainers with Codex. Start from an article, lesson note, or source document and use motion to show one numerical or physical relationship. The public catalog includes a sine-wave explainer with a rotating wheel and moving paper. Selected Skills are free; downloads require Loretry sign-in. Submitted on behalf of Loretry with AI assistance.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "app",
+        "animated-explainers",
+        "education",
+        "agent-skills",
+        "video",
+        "codex"
+      ],
+      "external_url": "https://loretry.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/mekiru.html",
       "url": "https://index.percall.dev/l/mekiru.html",
       "title": "Mekiru Game Guides",
@@ -737,20 +753,6 @@
         "formatting"
       ],
       "external_url": "https://book2pub.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/creambook.html",
-      "url": "https://index.percall.dev/l/creambook.html",
-      "title": "Creambook",
-      "content_text": "Hand-tested Ninja CREAMi recipes with macros per pint, respin notes and one-tap Deluxe scaling.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app",
-        "cooking",
-        "recipes",
-        "ninja-creami"
-      ],
-      "external_url": "https://creambook.xyz/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "count": 358,
+  "count": 359,
   "updated": "2026-12-03",
   "listings": [
     {
@@ -65,6 +65,25 @@
       "pricing": "freemium",
       "created": "2026-12-03",
       "github_user": "zhengzhongwei999-cmd",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "loretry",
+      "name": "Loretry",
+      "url": "https://loretry.dev/",
+      "description": "Loretry provides reusable Skills for creating short animated concept explainers with Codex. Start from an article, lesson note, or source document and use motion to show one numerical or physical relationship. The public catalog includes a sine-wave explainer with a rotating wheel and moving paper. Selected Skills are free; downloads require Loretry sign-in. Submitted on behalf of Loretry with AI assistance.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "animated-explainers",
+        "education",
+        "agent-skills",
+        "video",
+        "codex"
+      ],
+      "created": "2026-12-03",
+      "github_user": "xDylanLong",
       "tier": "free",
       "origin": "self-registered"
     },

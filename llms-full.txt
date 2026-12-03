@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 358 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 359 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (358)
+## All listings (359)
 
 ### Agenterm (agenterm)
 - url: https://agenterm.net
@@ -334,6 +334,13 @@ A response does not verify authentication, payment or tool behavior.
 - Browser-based AI video filter for live streams. When a viewer triggers with Bits, Channel Points, subs, raids or tips, the camera feed becomes a character, an outfit or a scene for 10 to 300 seconds, then the real camera returns. Runs in a browser and generates in the cloud, no GPU or VTuber rig, captured in OBS.
 - listing JSON: https://index.percall.dev/listings/livegen.json
 - listing page: https://index.percall.dev/l/livegen.html
+
+### Loretry (loretry)
+- url: https://loretry.dev/
+- category: app · pricing: freemium · tags: animated-explainers, education, agent-skills, video, codex
+- Loretry provides reusable Skills for creating short animated concept explainers with Codex. Start from an article, lesson note, or source document and use motion to show one numerical or physical relationship. The public catalog includes a sine-wave explainer with a rotating wheel and moving paper. Selected Skills are free; downloads require Loretry sign-in. Submitted on behalf of Loretry with AI assistance.
+- listing JSON: https://index.percall.dev/listings/loretry.json
+- listing page: https://index.percall.dev/l/loretry.html
 
 ### Mekiru Game Guides (mekiru)
 - url: https://mekiru.com/
