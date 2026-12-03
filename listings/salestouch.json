@@ -2,7 +2,7 @@
   "slug": "salestouch",
   "name": "SalesTouch",
   "url": "https://www.salestouch.io",
-  "description": "Stop losing hours to list building, tab switching, copy-paste research, and forgotten follow-ups. SalesTouch is the LinkedIn MCP that gives Claude, Codex, and other MCP-compatible AI agents the tools to find relevant prospects, research profiles and companies, start contextual conversations, and keep replies and follow-ups moving. You stay in control with scoped OAuth permissions, approvals for sensitive actions, daily limits, human-paced queues, cooldowns, and activity visibility.",
+  "description": "SalesTouch gives Claude, Codex, and other MCP-compatible clients tools to find and research prospects on LinkedIn. Agents can read profiles, companies, posts, and conversations, build prospect lists from LinkedIn searches or Sales Navigator, and manage invitations, messages, and follow-ups. The remote server connects through scoped OAuth.",
   "category": "mcp",
   "pricing": "paid",
   "machine_endpoints": {
@@ -19,5 +19,6 @@
   "created": "2026-10-24",
   "github_user": "antoineDsh",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2026-12-03"
 }

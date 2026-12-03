@@ -102,6 +102,22 @@
       "external_url": "https://visitpinecourt.com/?lang=en&desk=lots&start=relationship-hall-visit&utm_source=aiproductindex&utm_medium=directory&utm_campaign=lingqian-argument-pause#room/lots"
     },
     {
+      "id": "https://index.percall.dev/l/salestouch.html",
+      "url": "https://index.percall.dev/l/salestouch.html",
+      "title": "SalesTouch",
+      "content_text": "SalesTouch gives Claude, Codex, and other MCP-compatible clients tools to find and research prospects on LinkedIn. Agents can read profiles, companies, posts, and conversations, build prospect lists from LinkedIn searches or Sales Navigator, and manage invitations, messages, and follow-ups. The remote server connects through scoped OAuth.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "mcp",
+        "linkedin",
+        "prospecting",
+        "sales",
+        "outreach",
+        "mcp"
+      ],
+      "external_url": "https://www.salestouch.io"
+    },
+    {
       "id": "https://index.percall.dev/l/alink-apps.html",
       "url": "https://index.percall.dev/l/alink-apps.html",
       "title": "ALink Apps",
@@ -737,22 +753,6 @@
         "headshots"
       ],
       "external_url": "https://aiphotogenerator.studio/"
-    },
-    {
-      "id": "https://index.percall.dev/l/book2pub.html",
-      "url": "https://index.percall.dev/l/book2pub.html",
-      "title": "Book2Pub",
-      "content_text": "Book2Pub is an AI book generator for Amazon KDP. Authors can turn an idea into a picture book, a novel or a puzzle book, or format an existing Word or Markdown manuscript. It exports a print-ready interior and a full-wrap cover PDF. Free trial includes 800 credits and one watermarked picture book; exporting costs zero credits. Paid checkout is not open yet. Not affiliated with Amazon; no ranking guarantees.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app",
-        "book-generator",
-        "kdp",
-        "self-publishing",
-        "writing",
-        "formatting"
-      ],
-      "external_url": "https://book2pub.com/"
     }
   ]
 }
