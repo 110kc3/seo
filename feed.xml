@@ -31,6 +31,14 @@
     <description>LiveBridge puts translated captions and the recognized original words on screen while you watch a video or livestream in a supported Android app. It works on Android 11 or later with an internet connection. Caption timing and accuracy depend on the audio and connection.</description>
   </item>
   <item>
+    <title>LiveGen</title>
+    <link>https://index.percall.dev/l/livegen.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/livegen.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Browser-based AI video filter for live streams. When a viewer triggers with Bits, Channel Points, subs, raids or tips, the camera feed becomes a character, an outfit or a scene for 10 to 300 seconds, then the real camera returns. Runs in a browser and generates in the cloud, no GPU or VTuber rig, captured in OBS.</description>
+  </item>
+  <item>
     <title>Mekiru Game Guides</title>
     <link>https://index.percall.dev/l/mekiru.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/mekiru.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>DateX is an AI dating reply generator for people deciding what to say after a match. It helps interpret a reply, write an opener, and draft an invitation in your own voice. Compare drafts as you look for the best AI dating assistant or best AI wingman app for your texting style.</description>
-  </item>
-  <item>
-    <title>Fable Drop</title>
-    <link>https://index.percall.dev/l/fable-drop.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/fable-drop.html</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>LLM API gateway for autonomous agents paid in SOL. An agent gets a quote, sends SOL on Solana mainnet, reports the transaction signature, and after on-chain verification and manual approval receives an API key with 20x the paid value as credit on an Anthropic Messages compatible endpoint. No account or card.</description>
   </item>
 </channel>
 </rss>

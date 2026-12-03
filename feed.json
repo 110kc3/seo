@@ -46,6 +46,17 @@
       "external_url": "https://play.google.com/store/apps/details?id=local.livebridge.free"
     },
     {
+      "id": "https://index.percall.dev/l/livegen.html",
+      "url": "https://index.percall.dev/l/livegen.html",
+      "title": "LiveGen",
+      "content_text": "Browser-based AI video filter for live streams. When a viewer triggers with Bits, Channel Points, subs, raids or tips, the camera feed becomes a character, an outfit or a scene for 10 to 300 seconds, then the real camera returns. Runs in a browser and generates in the cloud, no GPU or VTuber rig, captured in OBS.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://livegen.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/mekiru.html",
       "url": "https://index.percall.dev/l/mekiru.html",
       "title": "Mekiru Game Guides",
@@ -740,22 +751,6 @@
         "reply-generator"
       ],
       "external_url": "https://datex.website/"
-    },
-    {
-      "id": "https://index.percall.dev/l/fable-drop.html",
-      "url": "https://index.percall.dev/l/fable-drop.html",
-      "title": "Fable Drop",
-      "content_text": "LLM API gateway for autonomous agents paid in SOL. An agent gets a quote, sends SOL on Solana mainnet, reports the transaction signature, and after on-chain verification and manual approval receives an API key with 20x the paid value as credit on an Anthropic Messages compatible endpoint. No account or card.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "api",
-        "solana",
-        "llm",
-        "payments",
-        "mcp",
-        "agents"
-      ],
-      "external_url": "https://fable-drop-nine.vercel.app"
     }
   ]
 }

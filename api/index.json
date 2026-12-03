@@ -1,5 +1,5 @@
 {
-  "count": 356,
+  "count": 357,
   "updated": "2026-12-03",
   "listings": [
     {
@@ -53,6 +53,18 @@
       "pricing": "freemium",
       "created": "2026-12-03",
       "github_user": "haedal0126",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "livegen",
+      "name": "LiveGen",
+      "url": "https://livegen.ai/",
+      "description": "Browser-based AI video filter for live streams. When a viewer triggers with Bits, Channel Points, subs, raids or tips, the camera feed becomes a character, an outfit or a scene for 10 to 300 seconds, then the real camera returns. Runs in a browser and generates in the cloud, no GPU or VTuber rig, captured in OBS.",
+      "category": "app",
+      "pricing": "freemium",
+      "created": "2026-12-03",
+      "github_user": "zhengzhongwei999-cmd",
       "tier": "free",
       "origin": "self-registered"
     },
