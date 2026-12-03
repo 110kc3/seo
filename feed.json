@@ -72,6 +72,20 @@
       "external_url": "https://mekiru.com/"
     },
     {
+      "id": "https://index.percall.dev/l/pinecourt-daoist-courtyard.html",
+      "url": "https://index.percall.dev/l/pinecourt-daoist-courtyard.html",
+      "title": "Pinecourt: A Daoist Courtyard",
+      "content_text": "A browser game by VisitPinecourt with help from OpenAI Codex. Take an unsent message into Sanqing Hall, bow or offer incense, then shake a bamboo lot back at the desk. The same lot lets you draft a note to keep for yourself or a check-in for an agreed time. The scene is free without an account. Separate AI readings use credits. Live gameplay: https://visitpinecourt.com/art/guides/sanqing-relationship-lot-en.mp4",
+      "date_published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "app",
+        "browser-game",
+        "ai-assisted",
+        "interactive-fiction"
+      ],
+      "external_url": "https://visitpinecourt.com/?lang=en&desk=lots&start=relationship-hall-visit&utm_source=aiproductindex&utm_medium=directory&utm_campaign=lingqian-argument-pause#room/lots"
+    },
+    {
       "id": "https://index.percall.dev/l/alink-apps.html",
       "url": "https://index.percall.dev/l/alink-apps.html",
       "title": "ALink Apps",
@@ -737,20 +751,6 @@
         "ninja-creami"
       ],
       "external_url": "https://creambook.xyz/"
-    },
-    {
-      "id": "https://index.percall.dev/l/datex.html",
-      "url": "https://index.percall.dev/l/datex.html",
-      "title": "DateX",
-      "content_text": "DateX is an AI dating reply generator for people deciding what to say after a match. It helps interpret a reply, write an opener, and draft an invitation in your own voice. Compare drafts as you look for the best AI dating assistant or best AI wingman app for your texting style.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "app",
-        "dating",
-        "dating-assistant",
-        "reply-generator"
-      ],
-      "external_url": "https://datex.website/"
     }
   ]
 }
