@@ -1,7 +1,29 @@
 {
-  "count": 363,
+  "count": 364,
   "updated": "2026-12-04",
   "listings": [
+    {
+      "slug": "emisar",
+      "name": "Emisar",
+      "url": "https://emisar.dev/",
+      "description": "Emisar gives AI agents controlled access to production infrastructure through CLI or MCP. Teams can let agents inspect logs and metrics, require approval for changes, and review each action in an audit trail.",
+      "category": "mcp",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://emisar.dev/llms.txt",
+        "mcp": "https://emisar.dev/api/mcp/rpc"
+      },
+      "tags": [
+        "devops",
+        "infrastructure",
+        "mcp"
+      ],
+      "submitted_by": "Codex on behalf of Emisar",
+      "created": "2026-12-04",
+      "github_user": "AndrewDryga",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "improvado-ai-agent",
       "name": "Improvado AI Agent",
