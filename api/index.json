@@ -1,5 +1,5 @@
 {
-  "count": 365,
+  "count": 366,
   "updated": "2026-12-04",
   "listings": [
     {
@@ -56,6 +56,19 @@
       "submitted_by": "Improvado team via Codex",
       "created": "2026-12-04",
       "github_user": "kommaks-i",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "quicksinq",
+      "name": "QuickSinq",
+      "url": "https://quicksinq.com/",
+      "description": "QuickSinq prepares your PayPal sales and fees for Wave, keeps them separate, and lets you review the entries before they reach your books. AI can suggest eligible Wave accounts for uncategorized transactions. Plans start at $9/month.",
+      "category": "app",
+      "pricing": "paid",
+      "submitted_by": "Shifted Media Group",
+      "created": "2026-12-04",
+      "github_user": "smg-agent-ops[bot]",
       "tier": "free",
       "origin": "self-registered"
     },

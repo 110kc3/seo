@@ -46,6 +46,17 @@
       "external_url": "https://improvado.io/products/ai-agent"
     },
     {
+      "id": "https://index.percall.dev/l/quicksinq.html",
+      "url": "https://index.percall.dev/l/quicksinq.html",
+      "title": "QuickSinq",
+      "content_text": "QuickSinq prepares your PayPal sales and fees for Wave, keeps them separate, and lets you review the entries before they reach your books. AI can suggest eligible Wave accounts for uncategorized transactions. Plans start at $9/month.",
+      "date_published": "2026-12-04T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://quicksinq.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/agenterm.html",
       "url": "https://index.percall.dev/l/agenterm.html",
       "title": "Agenterm",
@@ -736,20 +747,6 @@
         "marketing"
       ],
       "external_url": "https://trybounty.ai/agent/adopsqaassistant"
-    },
-    {
-      "id": "https://index.percall.dev/l/curverush-run.html",
-      "url": "https://index.percall.dev/l/curverush-run.html",
-      "title": "Curve Rush Guide",
-      "content_text": "CurveRush.run is an independent browser arcade site with a Curve Rush player and practical controls and troubleshooting guides. Hold to build speed on a slope, release on the climb to jump, and aim for the next downhill surface. It also links to related playable arcade games.",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "app",
-        "browser",
-        "gaming",
-        "guides"
-      ],
-      "external_url": "https://curverush.run/"
     }
   ]
 }
