@@ -1,7 +1,20 @@
 {
-  "count": 364,
+  "count": 365,
   "updated": "2026-12-04",
   "listings": [
+    {
+      "slug": "ai-health-export",
+      "name": "AI Health Export",
+      "url": "https://aihealthexport.com/",
+      "description": "Chat with your Apple Health data and connected medical records in the app, or export a CSV to use in a spreadsheet or AI tool. Recently redesigned for Duo.",
+      "category": "app",
+      "pricing": "freemium",
+      "submitted_by": "Shifted Media Group",
+      "created": "2026-12-04",
+      "github_user": "smg-agent-ops[bot]",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "emisar",
       "name": "Emisar",

@@ -6,6 +6,17 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/ai-health-export.html",
+      "url": "https://index.percall.dev/l/ai-health-export.html",
+      "title": "AI Health Export",
+      "content_text": "Chat with your Apple Health data and connected medical records in the app, or export a CSV to use in a spreadsheet or AI tool. Recently redesigned for Duo.",
+      "date_published": "2026-12-04T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://aihealthexport.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/emisar.html",
       "url": "https://index.percall.dev/l/emisar.html",
       "title": "Emisar",
@@ -739,20 +750,6 @@
         "guides"
       ],
       "external_url": "https://curverush.run/"
-    },
-    {
-      "id": "https://index.percall.dev/l/fiddlebops-work.html",
-      "url": "https://index.percall.dev/l/fiddlebops-work.html",
-      "title": "FiddleBops",
-      "content_text": "FiddleBops.work is an independent website for FiddleBops and related browser music games. Its player lets visitors drag sound icons onto animated performers and layer beats, melodies and effects. The site also provides a wiki, a beginner guide and character references. The browser player needs no download or account.",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "app",
-        "browser",
-        "gaming",
-        "guides"
-      ],
-      "external_url": "https://fiddlebops.work/"
     }
   ]
 }

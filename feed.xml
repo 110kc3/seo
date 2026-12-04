@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>AI Health Export</title>
+    <link>https://index.percall.dev/l/ai-health-export.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/ai-health-export.html</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Chat with your Apple Health data and connected medical records in the app, or export a CSV to use in a spreadsheet or AI tool. Recently redesigned for Duo.</description>
+  </item>
+  <item>
     <title>Emisar</title>
     <link>https://index.percall.dev/l/emisar.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/emisar.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>CurveRush.run is an independent browser arcade site with a Curve Rush player and practical controls and troubleshooting guides. Hold to build speed on a slope, release on the climb to jump, and aim for the next downhill surface. It also links to related playable arcade games.</description>
-  </item>
-  <item>
-    <title>FiddleBops</title>
-    <link>https://index.percall.dev/l/fiddlebops-work.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/fiddlebops-work.html</guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>FiddleBops.work is an independent website for FiddleBops and related browser music games. Its player lets visitors drag sound icons onto animated performers and layer beats, melodies and effects. The site also provides a wiki, a beginner guide and character references. The browser player needs no download or account.</description>
   </item>
 </channel>
 </rss>

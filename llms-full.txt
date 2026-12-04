@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 364 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 365 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (364)
+## All listings (365)
+
+### AI Health Export (ai-health-export)
+- url: https://aihealthexport.com/
+- category: app · pricing: freemium
+- Chat with your Apple Health data and connected medical records in the app, or export a CSV to use in a spreadsheet or AI tool. Recently redesigned for Duo.
+- listing JSON: https://index.percall.dev/listings/ai-health-export.json
+- listing page: https://index.percall.dev/l/ai-health-export.html
 
 ### Emisar (emisar)
 - url: https://emisar.dev/
