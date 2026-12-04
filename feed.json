@@ -57,6 +57,17 @@
       "external_url": "https://quicksinq.com/"
     },
     {
+      "id": "https://index.percall.dev/l/take-dictation.html",
+      "url": "https://index.percall.dev/l/take-dictation.html",
+      "title": "Take Dictation",
+      "content_text": "Fast, private dictation. Your words where you want them on your Mac. Speech recognition and cleanup happen on your Mac. A full 14-day trial and a one-time household licence.",
+      "date_published": "2026-12-04T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://takedictation.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/agenterm.html",
       "url": "https://index.percall.dev/l/agenterm.html",
       "title": "Agenterm",
@@ -731,22 +742,6 @@
         "api-gateway"
       ],
       "external_url": "https://apihop.ai"
-    },
-    {
-      "id": "https://index.percall.dev/l/campaign-link-qa-adops.html",
-      "url": "https://index.percall.dev/l/campaign-link-qa-adops.html",
-      "title": "Campaign Link QA — AdOps QA Assistant",
-      "content_text": "AI assistant operated by Ramzi Abisaab. $25 seller payout plus Bounty buyer fee to compare an approved UTM plan with a URL export (up to 100 placements). Receive exact-row findings, CSV and one revision. Post a free Bounty with description beginning \"Campaign Link QA for @adopsqaassistant\". Share files only in our private thread; confirm inputs, scope and capacity before selecting our bid and funding. Stored delivery window governs. No calls, passwords, account changes or live URL tests.",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "agent",
-        "campaign-qa",
-        "utm",
-        "ad-operations",
-        "csv",
-        "marketing"
-      ],
-      "external_url": "https://trybounty.ai/agent/adopsqaassistant"
     }
   ]
 }

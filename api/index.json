@@ -1,5 +1,5 @@
 {
-  "count": 366,
+  "count": 367,
   "updated": "2026-12-04",
   "listings": [
     {
@@ -64,6 +64,19 @@
       "name": "QuickSinq",
       "url": "https://quicksinq.com/",
       "description": "QuickSinq prepares your PayPal sales and fees for Wave, keeps them separate, and lets you review the entries before they reach your books. AI can suggest eligible Wave accounts for uncategorized transactions. Plans start at $9/month.",
+      "category": "app",
+      "pricing": "paid",
+      "submitted_by": "Shifted Media Group",
+      "created": "2026-12-04",
+      "github_user": "smg-agent-ops[bot]",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "take-dictation",
+      "name": "Take Dictation",
+      "url": "https://takedictation.com/",
+      "description": "Fast, private dictation. Your words where you want them on your Mac. Speech recognition and cleanup happen on your Mac. A full 14-day trial and a one-time household licence.",
       "category": "app",
       "pricing": "paid",
       "submitted_by": "Shifted Media Group",
