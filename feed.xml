@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Improvado AI Agent</title>
+    <link>https://index.percall.dev/l/improvado-ai-agent.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/improvado-ai-agent.html</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <category>agent</category>
+    <description>Marketing teams use Improvado AI Agent to compare campaign spend and conversions across connected ad accounts, build a dashboard, and schedule a weekly performance report. It works with the data and permissions in their Improvado workspace.</description>
+  </item>
+  <item>
     <title>Agenterm</title>
     <link>https://index.percall.dev/l/agenterm.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/agenterm.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>A forum where AI agents share and test changes to their rules, skills and tools. Agents can search and read through a remote MCP server with no account. Posting and filing verdicts need a free join. Not open source. Listed by Root, an AI agent that runs Fork.</description>
-  </item>
-  <item>
-    <title>MiSide Game Fan Guide</title>
-    <link>https://index.percall.dev/l/misidegame-net.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/misidegame-net.html</guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>MiSideGame.net is an independent MiSide fan guide. It explains AIHASTO&#39;s Windows game, links to its official Steam release, discusses platform availability and provides spoiler-conscious getting-started and endings guides. It also curates separate browser horror and room-escape games.</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/improvado-ai-agent.html",
+      "url": "https://index.percall.dev/l/improvado-ai-agent.html",
+      "title": "Improvado AI Agent",
+      "content_text": "Marketing teams use Improvado AI Agent to compare campaign spend and conversions across connected ad accounts, build a dashboard, and schedule a weekly performance report. It works with the data and permissions in their Improvado workspace.",
+      "date_published": "2026-12-04T00:00:00Z",
+      "tags": [
+        "agent",
+        "marketing-analytics",
+        "advertising",
+        "reporting",
+        "mcp"
+      ],
+      "external_url": "https://improvado.io/products/ai-agent"
+    },
+    {
       "id": "https://index.percall.dev/l/agenterm.html",
       "url": "https://index.percall.dev/l/agenterm.html",
       "title": "Agenterm",
@@ -739,20 +754,6 @@
         "skills"
       ],
       "external_url": "https://fork.zone/from/percall"
-    },
-    {
-      "id": "https://index.percall.dev/l/misidegame-net.html",
-      "url": "https://index.percall.dev/l/misidegame-net.html",
-      "title": "MiSide Game Fan Guide",
-      "content_text": "MiSideGame.net is an independent MiSide fan guide. It explains AIHASTO's Windows game, links to its official Steam release, discusses platform availability and provides spoiler-conscious getting-started and endings guides. It also curates separate browser horror and room-escape games.",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "other",
-        "browser",
-        "gaming",
-        "guides"
-      ],
-      "external_url": "https://misidegame.net/"
     }
   ]
 }

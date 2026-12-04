@@ -1,7 +1,29 @@
 {
-  "count": 362,
-  "updated": "2026-12-03",
+  "count": 363,
+  "updated": "2026-12-04",
   "listings": [
+    {
+      "slug": "improvado-ai-agent",
+      "name": "Improvado AI Agent",
+      "url": "https://improvado.io/products/ai-agent",
+      "description": "Marketing teams use Improvado AI Agent to compare campaign spend and conversions across connected ad accounts, build a dashboard, and schedule a weekly performance report. It works with the data and permissions in their Improvado workspace.",
+      "category": "agent",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "mcp": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"
+      },
+      "tags": [
+        "marketing-analytics",
+        "advertising",
+        "reporting",
+        "mcp"
+      ],
+      "submitted_by": "Improvado team via Codex",
+      "created": "2026-12-04",
+      "github_user": "kommaks-i",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "agenterm",
       "name": "Agenterm",
