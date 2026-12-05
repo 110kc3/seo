@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/aitransdub.html",
+      "url": "https://index.percall.dev/l/aitransdub.html",
+      "title": "AITransDub",
+      "content_text": "AITransDub is a web workspace for preparing spoken media for multilingual content. It converts supported video or audio sources into transcript text, supports subtitle translation and provides text-to-speech voice generation. Free usage limits and optional subscriptions are available.",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "app",
+        "transcription",
+        "subtitle-translation",
+        "text-to-speech",
+        "video",
+        "localization"
+      ],
+      "external_url": "https://aitransdub.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/chainiq-crypto-cost-basis.html",
       "url": "https://index.percall.dev/l/chainiq-crypto-cost-basis.html",
       "title": "ChainIQ Crypto Cost Basis CSV",
@@ -726,21 +742,6 @@
         "fictional-data"
       ],
       "external_url": "https://dylan-harbour-desk.impactlayer.workers.dev/distribution/otra.html"
-    },
-    {
-      "id": "https://index.percall.dev/l/humanshot-geo-probe.html",
-      "url": "https://index.percall.dev/l/humanshot-geo-probe.html",
-      "title": "HumanShot GEO Probe",
-      "content_text": "API for running ChatGPT web searches from South Korea, Japan, or the United States and retrieving the answer with available source links. POST /v1/chat costs 0.06 USDC on Solana per request via x402 v2.",
-      "date_published": "2026-11-30T00:00:00Z",
-      "tags": [
-        "api",
-        "geo",
-        "ai-search",
-        "x402",
-        "solana"
-      ],
-      "external_url": "https://humanshot.dev"
     }
   ]
 }

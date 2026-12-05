@@ -1,7 +1,27 @@
 {
-  "count": 371,
+  "count": 372,
   "updated": "2026-12-05",
   "listings": [
+    {
+      "slug": "aitransdub",
+      "name": "AITransDub",
+      "url": "https://aitransdub.com/",
+      "description": "AITransDub is a web workspace for preparing spoken media for multilingual content. It converts supported video or audio sources into transcript text, supports subtitle translation and provides text-to-speech voice generation. Free usage limits and optional subscriptions are available.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "transcription",
+        "subtitle-translation",
+        "text-to-speech",
+        "video",
+        "localization"
+      ],
+      "submitted_by": "AITransDub, submitted with AI assistance",
+      "created": "2026-12-05",
+      "github_user": "shineforever",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "chainiq-crypto-cost-basis",
       "name": "ChainIQ Crypto Cost Basis CSV",
