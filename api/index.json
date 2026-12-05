@@ -1,5 +1,5 @@
 {
-  "count": 369,
+  "count": 370,
   "updated": "2026-12-05",
   "listings": [
     {
@@ -22,6 +22,27 @@
       ],
       "created": "2026-12-05",
       "github_user": "kbogseth",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "getreelmaker",
+      "name": "GetReelMaker",
+      "url": "https://getreelmaker.com/",
+      "description": "GetReelMaker is an AI reel maker that turns text prompts or product photos into vertical short videos for Reels, Shorts, and TikTok.",
+      "category": "app",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://getreelmaker.com/llms.txt"
+      },
+      "tags": [
+        "aivideo",
+        "reels",
+        "shortvideo",
+        "imagetovideo"
+      ],
+      "created": "2026-12-05",
+      "github_user": "Ninglz",
       "tier": "free",
       "origin": "self-registered"
     },

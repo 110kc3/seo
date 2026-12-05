@@ -15,6 +15,14 @@
     <description>Generate an itemized cost-basis CSV from 1–128 supplied USD spot trade fills for 0.05 USDC on Base via x402. Inspect a free fictional sample or get a quote through MCP. Larger orders are quoted separately.</description>
   </item>
   <item>
+    <title>GetReelMaker</title>
+    <link>https://index.percall.dev/l/getreelmaker.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/getreelmaker.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>GetReelMaker is an AI reel maker that turns text prompts or product photos into vertical short videos for Reels, Shorts, and TikTok.</description>
+  </item>
+  <item>
     <title>GoAnyAPI</title>
     <link>https://index.percall.dev/l/goanyapi.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/goanyapi.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Verify finalized native USDC transfers for one address in a public Base transaction. Reports incoming, outgoing, net amount and an optional exact-amount match. Includes a free fixed example and OpenAPI schema. Custom checks cost 0.01 USDC per report via x402.</description>
-  </item>
-  <item>
-    <title>Sciloom</title>
-    <link>https://index.percall.dev/l/sciloom.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/sciloom.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Sciloom helps researchers make editable graphical abstracts and PRISMA flow diagrams. A team can draft a figure from an abstract or enter review counts, revise labels and shapes, then export for a manuscript or presentation.</description>
   </item>
 </channel>
 </rss>
