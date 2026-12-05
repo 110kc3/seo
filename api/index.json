@@ -1,5 +1,5 @@
 {
-  "count": 372,
+  "count": 373,
   "updated": "2026-12-05",
   "listings": [
     {
@@ -19,6 +19,24 @@
       "submitted_by": "AITransDub, submitted with AI assistance",
       "created": "2026-12-05",
       "github_user": "shineforever",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "beardstyles",
+      "name": "BeardStyles",
+      "url": "https://beardstyles.org/",
+      "description": "Preview beard and mustache styles on an uploaded selfie before trimming or visiting a barber. A public style library and quiz are free; AI previews require an account and offer a limited free allowance with paid upgrades.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "ai-photo-editor",
+        "virtual-try-on",
+        "grooming"
+      ],
+      "submitted_by": "Submitted on behalf of the BeardStyles team",
+      "created": "2026-12-05",
+      "github_user": "zhangxingmao",
       "tier": "free",
       "origin": "self-registered"
     },

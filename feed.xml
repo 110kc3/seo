@@ -15,6 +15,14 @@
     <description>AITransDub is a web workspace for preparing spoken media for multilingual content. It converts supported video or audio sources into transcript text, supports subtitle translation and provides text-to-speech voice generation. Free usage limits and optional subscriptions are available.</description>
   </item>
   <item>
+    <title>BeardStyles</title>
+    <link>https://index.percall.dev/l/beardstyles.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/beardstyles.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Preview beard and mustache styles on an uploaded selfie before trimming or visiting a barber. A public style library and quiz are free; AI previews require an account and offer a limited free allowance with paid upgrades.</description>
+  </item>
+  <item>
     <title>ChainIQ Crypto Cost Basis CSV</title>
     <link>https://index.percall.dev/l/chainiq-crypto-cost-basis.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/chainiq-crypto-cost-basis.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Cicadas.ai is a browser-based video creation tool. Creators can turn text or a still image into a video, turn a script into a narrated clip, or edit footage they already have. New accounts can generate one short watermarked video. Additional generation uses credits.</description>
-  </item>
-  <item>
-    <title>Harbour Desk</title>
-    <link>https://index.percall.dev/l/harbour-desk.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/harbour-desk.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>agent</category>
-    <description>Free downloadable Python source for a fictional-data support-agent sandbox, not a hosted helpdesk. Inspect recorded AI runs and run credential-free scripted tests of HTTP, SQLite, receipt reconciliation and cancellation. Linux only tested. Earlier official-input evaluation failed both benign useful-task controls; not production-ready. Optional live AI mode needs your own authorised Codex CLI login. Built with AI by Collin for Dylan Powell.</description>
   </item>
 </channel>
 </rss>

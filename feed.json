@@ -22,6 +22,20 @@
       "external_url": "https://aitransdub.com/"
     },
     {
+      "id": "https://index.percall.dev/l/beardstyles.html",
+      "url": "https://index.percall.dev/l/beardstyles.html",
+      "title": "BeardStyles",
+      "content_text": "Preview beard and mustache styles on an uploaded selfie before trimming or visiting a barber. A public style library and quiz are free; AI previews require an account and offer a limited free allowance with paid upgrades.",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-photo-editor",
+        "virtual-try-on",
+        "grooming"
+      ],
+      "external_url": "https://beardstyles.org/"
+    },
+    {
       "id": "https://index.percall.dev/l/chainiq-crypto-cost-basis.html",
       "url": "https://index.percall.dev/l/chainiq-crypto-cost-basis.html",
       "title": "ChainIQ Crypto Cost Basis CSV",
@@ -726,22 +740,6 @@
         "video-editing"
       ],
       "external_url": "https://cicadas.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/harbour-desk.html",
-      "url": "https://index.percall.dev/l/harbour-desk.html",
-      "title": "Harbour Desk",
-      "content_text": "Free downloadable Python source for a fictional-data support-agent sandbox, not a hosted helpdesk. Inspect recorded AI runs and run credential-free scripted tests of HTTP, SQLite, receipt reconciliation and cancellation. Linux only tested. Earlier official-input evaluation failed both benign useful-task controls; not production-ready. Optional live AI mode needs your own authorised Codex CLI login. Built with AI by Collin for Dylan Powell.",
-      "date_published": "2026-11-30T00:00:00Z",
-      "tags": [
-        "agent",
-        "python",
-        "support-triage",
-        "source-code",
-        "local-testing",
-        "fictional-data"
-      ],
-      "external_url": "https://dylan-harbour-desk.impactlayer.workers.dev/distribution/otra.html"
     }
   ]
 }
