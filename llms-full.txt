@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 368 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 369 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,16 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (368)
+## All listings (369)
+
+### ChainIQ Crypto Cost Basis CSV (chainiq-crypto-cost-basis)
+- url: https://kcbsolutions.org/x402
+- category: api · pricing: paid · tags: x402, crypto-tax, cost-basis, base, csv
+- Generate an itemized cost-basis CSV from 1–128 supplied USD spot trade fills for 0.05 USDC on Base via x402. Inspect a free fictional sample or get a quote through MCP. Larger orders are quoted separately.
+- llms_txt: https://kcbsolutions.org/llms.txt
+- mcp: https://kcbsolutions.org/x402/mcp
+- listing JSON: https://index.percall.dev/listings/chainiq-crypto-cost-basis.json
+- listing page: https://index.percall.dev/l/chainiq-crypto-cost-basis.html
 
 ### GoAnyAPI (goanyapi)
 - url: https://goanyapi.com/

@@ -1,0 +1,23 @@
+{
+  "slug": "chainiq-crypto-cost-basis",
+  "name": "ChainIQ Crypto Cost Basis CSV",
+  "url": "https://kcbsolutions.org/x402",
+  "description": "Generate an itemized cost-basis CSV from 1–128 supplied USD spot trade fills for 0.05 USDC on Base via x402. Inspect a free fictional sample or get a quote through MCP. Larger orders are quoted separately.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://kcbsolutions.org/llms.txt",
+    "mcp": "https://kcbsolutions.org/x402/mcp"
+  },
+  "tags": [
+    "x402",
+    "crypto-tax",
+    "cost-basis",
+    "base",
+    "csv"
+  ],
+  "created": "2026-12-05",
+  "github_user": "kbogseth",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/chainiq-crypto-cost-basis.html",
+      "url": "https://index.percall.dev/l/chainiq-crypto-cost-basis.html",
+      "title": "ChainIQ Crypto Cost Basis CSV",
+      "content_text": "Generate an itemized cost-basis CSV from 1–128 supplied USD spot trade fills for 0.05 USDC on Base via x402. Inspect a free fictional sample or get a quote through MCP. Larger orders are quoted separately.",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "api",
+        "x402",
+        "crypto-tax",
+        "cost-basis",
+        "base",
+        "csv"
+      ],
+      "external_url": "https://kcbsolutions.org/x402"
+    },
+    {
       "id": "https://index.percall.dev/l/goanyapi.html",
       "url": "https://index.percall.dev/l/goanyapi.html",
       "title": "GoAnyAPI",
@@ -724,22 +740,6 @@
         "publishing"
       ],
       "external_url": "https://sciloom.si/"
-    },
-    {
-      "id": "https://index.percall.dev/l/theoremos.html",
-      "url": "https://index.percall.dev/l/theoremos.html",
-      "title": "TheoremOS",
-      "content_text": "Lean 4 workbench with an AGPL-3.0-only runtime and Linux CLI. Replay saved proof runs locally without a model key. The browser practice page shows what Lean rejected and how the proof was repaired. Live model use requires your own credentials and may incur provider charges. The hosted live workspace requires approved access.",
-      "date_published": "2026-11-30T00:00:00Z",
-      "tags": [
-        "app",
-        "lean4",
-        "theorem-proving",
-        "formal-mathematics",
-        "research",
-        "open-source"
-      ],
-      "external_url": "https://theoremos.top/en/"
     }
   ]
 }

@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>ChainIQ Crypto Cost Basis CSV</title>
+    <link>https://index.percall.dev/l/chainiq-crypto-cost-basis.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/chainiq-crypto-cost-basis.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Generate an itemized cost-basis CSV from 1–128 supplied USD spot trade fills for 0.05 USDC on Base via x402. Inspect a free fictional sample or get a quote through MCP. Larger orders are quoted separately.</description>
+  </item>
+  <item>
     <title>GoAnyAPI</title>
     <link>https://index.percall.dev/l/goanyapi.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/goanyapi.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Sciloom helps researchers make editable graphical abstracts and PRISMA flow diagrams. A team can draft a figure from an abstract or enter review counts, revise labels and shapes, then export for a manuscript or presentation.</description>
-  </item>
-  <item>
-    <title>TheoremOS</title>
-    <link>https://index.percall.dev/l/theoremos.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/theoremos.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Lean 4 workbench with an AGPL-3.0-only runtime and Linux CLI. Replay saved proof runs locally without a model key. The browser practice page shows what Lean rejected and how the proof was repaired. Live model use requires your own credentials and may incur provider charges. The hosted live workspace requires approved access.</description>
   </item>
 </channel>
 </rss>
