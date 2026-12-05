@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>GoAnyAPI</title>
+    <link>https://index.percall.dev/l/goanyapi.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/goanyapi.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>GoAnyAPI provides structured search, SEO, keyword, backlink, website traffic and advertising transparency data for software developers and AI agents. Access via authenticated REST APIs, MCP or CLI with a shared usage-based credit balance. Official documentation and an API tester describe endpoint inputs, outputs and costs.</description>
+  </item>
+  <item>
     <title>Telo</title>
     <link>https://index.percall.dev/l/telo-blynkai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/telo-blynkai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Lean 4 workbench with an AGPL-3.0-only runtime and Linux CLI. Replay saved proof runs locally without a model key. The browser practice page shows what Lean rejected and how the proof was repaired. Live model use requires your own credentials and may incur provider charges. The hosted live workspace requires approved access.</description>
-  </item>
-  <item>
-    <title>GoVisit Agent Skills</title>
-    <link>https://index.percall.dev/l/govisit-agent-skills.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/govisit-agent-skills.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>agent</category>
-    <description>26 MIT-licensed portable Agent Skills in GoVisit Toolkit v0.2.4 for travel discovery, content retrieval, catalog statistics, supported availability searches, and published policy lookup. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and other agents through GoVisit’s public hosted MCP endpoint.</description>
   </item>
 </channel>
 </rss>

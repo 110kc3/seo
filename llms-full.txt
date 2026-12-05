@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 367 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 368 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,16 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (367)
+## All listings (368)
+
+### GoAnyAPI (goanyapi)
+- url: https://goanyapi.com/
+- category: api · pricing: paid · tags: seo, developer-tools, data, mcp, search
+- GoAnyAPI provides structured search, SEO, keyword, backlink, website traffic and advertising transparency data for software developers and AI agents. Access via authenticated REST APIs, MCP or CLI with a shared usage-based credit balance. Official documentation and an API tester describe endpoint inputs, outputs and costs.
+- llms_txt: https://goanyapi.com/llms.txt
+- mcp: https://goanyapi.com/mcp
+- listing JSON: https://index.percall.dev/listings/goanyapi.json
+- listing page: https://index.percall.dev/l/goanyapi.html
 
 ### AI Health Export (ai-health-export)
 - url: https://aihealthexport.com/
