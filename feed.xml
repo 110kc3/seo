@@ -31,6 +31,14 @@
     <description>GoAnyAPI provides structured search, SEO, keyword, backlink, website traffic and advertising transparency data for software developers and AI agents. Access via authenticated REST APIs, MCP or CLI with a shared usage-based credit balance. Official documentation and an API tester describe endpoint inputs, outputs and costs.</description>
   </item>
   <item>
+    <title>LinkToText</title>
+    <link>https://index.percall.dev/l/linktotext.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/linktotext.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>LinkToText converts supported public video and audio links, including Instagram Reels, into clean, searchable transcripts. Users can also upload media and reuse the text for captions, subtitles, research notes and content planning.</description>
+  </item>
+  <item>
     <title>Telo</title>
     <link>https://index.percall.dev/l/telo-blynkai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/telo-blynkai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>API for running ChatGPT web searches from South Korea, Japan, or the United States and retrieving the answer with available source links. POST /v1/chat costs 0.06 USDC on Solana per request via x402 v2.</description>
-  </item>
-  <item>
-    <title>Pocket Editions Receipt Check</title>
-    <link>https://index.percall.dev/l/pocket-editions-receipt-check.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/pocket-editions-receipt-check.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Verify finalized native USDC transfers for one address in a public Base transaction. Reports incoming, outgoing, net amount and an optional exact-amount match. Includes a free fixed example and OpenAPI schema. Custom checks cost 0.01 USDC per report via x402.</description>
   </item>
 </channel>
 </rss>

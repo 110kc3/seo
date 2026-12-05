@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 370 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 371 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (370)
+## All listings (371)
 
 ### ChainIQ Crypto Cost Basis CSV (chainiq-crypto-cost-basis)
 - url: https://kcbsolutions.org/x402
@@ -330,6 +330,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://goanyapi.com/mcp
 - listing JSON: https://index.percall.dev/listings/goanyapi.json
 - listing page: https://index.percall.dev/l/goanyapi.html
+
+### LinkToText (linktotext)
+- url: https://linktotext.co/
+- category: app · pricing: freemium · tags: transcription, video-to-text, captions, audio-to-text, content-creators
+- LinkToText converts supported public video and audio links, including Instagram Reels, into clean, searchable transcripts. Users can also upload media and reuse the text for captions, subtitles, research notes and content planning.
+- listing JSON: https://index.percall.dev/listings/linktotext.json
+- listing page: https://index.percall.dev/l/linktotext.html
 
 ### AI Health Export (ai-health-export)
 - url: https://aihealthexport.com/

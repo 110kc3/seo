@@ -1,5 +1,5 @@
 {
-  "count": 370,
+  "count": 371,
   "updated": "2026-12-05",
   "listings": [
     {
@@ -65,6 +65,26 @@
         "search"
       ],
       "submitted_by": "GoAnyAPI, submitted with AI assistance",
+      "created": "2026-12-05",
+      "github_user": "shineforever",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "linktotext",
+      "name": "LinkToText",
+      "url": "https://linktotext.co/",
+      "description": "LinkToText converts supported public video and audio links, including Instagram Reels, into clean, searchable transcripts. Users can also upload media and reuse the text for captions, subtitles, research notes and content planning.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "transcription",
+        "video-to-text",
+        "captions",
+        "audio-to-text",
+        "content-creators"
+      ],
+      "submitted_by": "LinkToText, submitted with AI assistance",
       "created": "2026-12-05",
       "github_user": "shineforever",
       "tier": "free",
