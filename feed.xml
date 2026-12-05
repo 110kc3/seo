@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Telo</title>
+    <link>https://index.percall.dev/l/telo-blynkai.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/telo-blynkai.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Telo is an AI health coach for iPhone and Apple Watch. It brings Apple Health sleep, workouts, heart rate variability and daily readiness together with a health log. Its optional Codex and Claude Desktop plugins let users ask about the health data they authorize.</description>
+  </item>
+  <item>
     <title>Cookie Hive (Give You Cookie Give Me Cookie)</title>
     <link>https://index.percall.dev/l/cookie-hive.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/cookie-hive.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>agent</category>
     <description>26 MIT-licensed portable Agent Skills in GoVisit Toolkit v0.2.4 for travel discovery, content retrieval, catalog statistics, supported availability searches, and published policy lookup. Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and other agents through GoVisit’s public hosted MCP endpoint.</description>
-  </item>
-  <item>
-    <title>GoVisit Tools</title>
-    <link>https://index.percall.dev/l/govisit-mcp.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/govisit-mcp.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>A free hosted MCP server for travel discovery. Search destinations and places, and read published travel and developer content through 26 read-only tools. Connect over Streamable HTTP without a GoVisit API key. GoVisit Toolkit v0.2.4 adds policy reading and refreshes the portable skill descriptions.</description>
   </item>
 </channel>
 </rss>

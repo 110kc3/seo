@@ -1379,7 +1379,7 @@ A response does not verify authentication, payment or tool behavior.
 - listing page: https://index.percall.dev/l/octuo.html
 
 ### Telo (telo-blynkai)
-- url: https://telo.ferryman.app/
+- url: https://telo.blynkai.app/
 - category: app · pricing: freemium · tags: apple-health, health-log, ios, mcp
 - Telo is an AI health coach for iPhone and Apple Watch. It brings Apple Health sleep, workouts, heart rate variability and daily readiness together with a health log. Its optional Codex and Claude Desktop plugins let users ask about the health data they authorize.
 - mcp: https://api.incubator.blynkai.app/v1/health/mcp
