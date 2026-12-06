@@ -39,6 +39,14 @@
     <description>Android app for fictional male portraits from text or 20+ style presets, without a selfie. Free ad-supported tier includes up to 5 images and 3 videos daily. Optional subscription adds negative prompts and higher video limits. Prompts are processed on servers; internet is required. This is an app, not a browser generator. Google Play: https://play.google.com/store/apps/details?id=com.picker.sdhandsome . Developer-submitted with AI assistance.</description>
   </item>
   <item>
+    <title>Photo Picker: Film Camera</title>
+    <link>https://index.percall.dev/l/photo-picker-pickersoft.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/photo-picker-pickersoft.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Film-look camera, photo editor, 4-cut strips and AI restoration. Free basic features; selected films and features require Pro. Optional rewarded ads. Some film saves and AI edits upload media for server processing; ordinary edits run on-device. Shared albums store uploaded files on a server. Android: https://play.google.com/store/apps/details?id=com.picker.restorepicker . iOS: https://apps.apple.com/app/id6793898846 . Developer PickerSoft; AI-assisted submission.</description>
+  </item>
+  <item>
     <title>Solo Lemon MCP for Ukrainian Founder News</title>
     <link>https://index.percall.dev/l/solo-lemon-founder-news.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/solo-lemon-founder-news.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Photo and contact organizer for iPhone. Review duplicates and similar shots before removal. Free review/removal handles similar photos one group at a time; Pro adds batch tools and video compression. Selected-photo backup uses the system Files picker and read-back SHA-256 checks; verify the destination independently before deleting originals. Pro is optional and has separate purchase/trial terms. Publisher-submitted.</description>
-  </item>
-  <item>
-    <title>ALink Pro</title>
-    <link>https://index.percall.dev/l/alink-pro.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/alink-pro.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Remote-control target for a TrollStore-compatible iPhone, with private browser invitations for authorized people or external AI. Requires online activation; not every iOS release is supported. Current free activation claims close Dec 24, 2026 at 03:46:25 UTC. This is a claim deadline, not the device-license expiry. Off-network access uses your own authorized Tailscale network. Publisher-submitted; Pro is a control bridge, not an AI model.</description>
   </item>
 </channel>
 </rss>
