@@ -87,6 +87,14 @@
     <description>Review published EU tenders by CPV and prioritise leads by the original tender dates. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html</description>
   </item>
   <item>
+    <title>Google Trends History Review | HTF Agentic</title>
+    <link>https://index.percall.dev/l/htf-google-trends-history-review.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/htf-google-trends-history-review.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Review Google Trends CSVs or licensed archives for leaders, missing periods and source values. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/google-trends-history-review.html</description>
+  </item>
+  <item>
     <title>Keyword Planner Export Review | HTF Agentic</title>
     <link>https://index.percall.dev/l/htf-keyword-demand-evidence.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/htf-keyword-demand-evidence.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Launchry provides video Skills for coding agents. Choose a launch or feature-demo sample, add a product brief and your own screenshots or recordings, then review an editable project and the rendered video. Selected Skills are free. The public installation guide covers a local MCP package and device authorization for supported clients. Model, API and rendering costs are separate. Submitted on behalf of Launchry with AI assistance.</description>
-  </item>
-  <item>
-    <title>Modelflare</title>
-    <link>https://index.percall.dev/l/modelflare.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/modelflare.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>AI API gateway: one OpenAI-compatible API key and base URL for GPT, Claude, Gemini, Grok and image/video models. Pay-as-you-go credits, no subscription. Docs: https://docs.modelflare.dev/</description>
   </item>
 </channel>
 </rss>

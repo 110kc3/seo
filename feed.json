@@ -152,6 +152,20 @@
       "external_url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review"
     },
     {
+      "id": "https://index.percall.dev/l/htf-google-trends-history-review.html",
+      "url": "https://index.percall.dev/l/htf-google-trends-history-review.html",
+      "title": "Google Trends History Review | HTF Agentic",
+      "content_text": "Review Google Trends CSVs or licensed archives for leaders, missing periods and source values. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/google-trends-history-review.html",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "google-trends",
+        "analytics"
+      ],
+      "external_url": "https://apify.com/apifmcpfactory/google-trends-history-review"
+    },
+    {
       "id": "https://index.percall.dev/l/htf-keyword-demand-evidence.html",
       "url": "https://index.percall.dev/l/htf-keyword-demand-evidence.html",
       "title": "Keyword Planner Export Review | HTF Agentic",
@@ -716,17 +730,6 @@
         "marketing"
       ],
       "external_url": "https://launchry.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/modelflare.html",
-      "url": "https://index.percall.dev/l/modelflare.html",
-      "title": "Modelflare",
-      "content_text": "AI API gateway: one OpenAI-compatible API key and base URL for GPT, Claude, Gemini, Grok and image/video models. Pay-as-you-go credits, no subscription. Docs: https://docs.modelflare.dev/",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "api"
-      ],
-      "external_url": "https://modelflare.dev"
     }
   ]
 }

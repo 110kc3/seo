@@ -1,5 +1,5 @@
 {
-  "count": 391,
+  "count": 392,
   "updated": "2026-12-06",
   "listings": [
     {
@@ -195,6 +195,27 @@
         "mcp",
         "procurement",
         "research"
+      ],
+      "submitted_by": "HTF Agentic",
+      "created": "2026-12-06",
+      "github_user": "apifymcpfactory-droid",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "htf-google-trends-history-review",
+      "name": "Google Trends History Review | HTF Agentic",
+      "url": "https://apify.com/apifmcpfactory/google-trends-history-review",
+      "description": "Review Google Trends CSVs or licensed archives for leaders, missing periods and source values. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/google-trends-history-review.html",
+      "category": "mcp",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "mcp": "https://mcp.apify.com?tools=apifmcpfactory/google-trends-history-review"
+      },
+      "tags": [
+        "mcp",
+        "google-trends",
+        "analytics"
       ],
       "submitted_by": "HTF Agentic",
       "created": "2026-12-06",
