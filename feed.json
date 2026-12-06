@@ -110,6 +110,21 @@
       "external_url": "https://apify.com/apifmcpfactory/creative-cut-comparison"
     },
     {
+      "id": "https://index.percall.dev/l/htf-news-coverage-evidence.html",
+      "url": "https://index.percall.dev/l/htf-news-coverage-evidence.html",
+      "title": "News Coverage Evidence | HTF Agentic",
+      "content_text": "Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/news-coverage-evidence.html",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "news",
+        "gdelt",
+        "research"
+      ],
+      "external_url": "https://apify.com/apifmcpfactory/news-coverage-evidence"
+    },
+    {
       "id": "https://index.percall.dev/l/photo-picker-pickersoft.html",
       "url": "https://index.percall.dev/l/photo-picker-pickersoft.html",
       "title": "Photo Picker: Film Camera",
@@ -718,21 +733,6 @@
         "magi-2"
       ],
       "external_url": "https://magivideos.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/marquorum.html",
-      "url": "https://index.percall.dev/l/marquorum.html",
-      "title": "Marquorum",
-      "content_text": "Marquorum is a free affiliate network and partner dashboard for creators promoting Agentic Services, starting with Revenue Scout for sales prospecting. Approved partners can create referral links, access promotional materials, and track attribution, commissions and payouts. Eligible referred customer subscriptions earn recurring commission at 25%, 30% or 35% depending on tier. Payouts are monthly in USD via PayPal from a $50 eligible balance.",
-      "date_published": "2026-12-01T00:00:00Z",
-      "tags": [
-        "app",
-        "affiliate-marketing",
-        "creator-economy",
-        "referral-tracking",
-        "agentic-services"
-      ],
-      "external_url": "https://marquorum.com/"
     }
   ]
 }

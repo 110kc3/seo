@@ -1,5 +1,5 @@
 {
-  "count": 383,
+  "count": 384,
   "updated": "2026-12-06",
   "listings": [
     {
@@ -132,6 +132,28 @@
         "video",
         "editing",
         "media"
+      ],
+      "submitted_by": "HTF Agentic",
+      "created": "2026-12-06",
+      "github_user": "apifymcpfactory-droid",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "htf-news-coverage-evidence",
+      "name": "News Coverage Evidence | HTF Agentic",
+      "url": "https://apify.com/apifmcpfactory/news-coverage-evidence",
+      "description": "Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/news-coverage-evidence.html",
+      "category": "mcp",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "mcp": "https://mcp.apify.com?tools=apifmcpfactory/news-coverage-evidence"
+      },
+      "tags": [
+        "mcp",
+        "news",
+        "gdelt",
+        "research"
       ],
       "submitted_by": "HTF Agentic",
       "created": "2026-12-06",
