@@ -71,6 +71,14 @@
     <description>Review public Lever jobs entering a saved search, changing or needing a source check. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html</description>
   </item>
   <item>
+    <title>EU Procurement Lead Review | HTF Agentic</title>
+    <link>https://index.percall.dev/l/htf-eu-procurement-lead-review.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/htf-eu-procurement-lead-review.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Review published EU tenders by CPV and prioritise leads by the original tender dates. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html</description>
+  </item>
+  <item>
     <title>Keyword Planner Export Review | HTF Agentic</title>
     <link>https://index.percall.dev/l/htf-keyword-demand-evidence.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/htf-keyword-demand-evidence.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Blogo helps B2B editors plan articles from site content and search signals. Editors can confirm a writing plan and review draft claims before Markdown export or handoff to WordPress. REST and remote MCP documentation is public.</description>
-  </item>
-  <item>
-    <title>Chart My Stitch</title>
-    <link>https://index.percall.dev/l/chart-my-stitch.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/chart-my-stitch.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A browser-based cross-stitch chart maker for crafters and pattern designers. Start with a photo or a blank grid, edit stitches and DMC thread colors, and save an editable project or export a printable PDF without an account. Free PDFs include a Chart My Stitch footer. Paid exports offer footer-free charts and buyer packs.</description>
   </item>
 </channel>
 </rss>

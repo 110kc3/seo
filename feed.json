@@ -124,6 +124,20 @@
       "external_url": "https://apify.com/apifmcpfactory/employer-job-change-monitor"
     },
     {
+      "id": "https://index.percall.dev/l/htf-eu-procurement-lead-review.html",
+      "url": "https://index.percall.dev/l/htf-eu-procurement-lead-review.html",
+      "title": "EU Procurement Lead Review | HTF Agentic",
+      "content_text": "Review published EU tenders by CPV and prioritise leads by the original tender dates. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "procurement",
+        "research"
+      ],
+      "external_url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review"
+    },
+    {
       "id": "https://index.percall.dev/l/htf-keyword-demand-evidence.html",
       "url": "https://index.percall.dev/l/htf-keyword-demand-evidence.html",
       "title": "Keyword Planner Export Review | HTF Agentic",
@@ -714,22 +728,6 @@
         "mcp"
       ],
       "external_url": "https://www.blogo.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/chart-my-stitch.html",
-      "url": "https://index.percall.dev/l/chart-my-stitch.html",
-      "title": "Chart My Stitch",
-      "content_text": "A browser-based cross-stitch chart maker for crafters and pattern designers. Start with a photo or a blank grid, edit stitches and DMC thread colors, and save an editable project or export a printable PDF without an account. Free PDFs include a Chart My Stitch footer. Paid exports offer footer-free charts and buyer packs.",
-      "date_published": "2026-12-01T00:00:00Z",
-      "tags": [
-        "app",
-        "cross-stitch",
-        "pattern-maker",
-        "craft",
-        "design-tools",
-        "web-app"
-      ],
-      "external_url": "https://chartmystitch.com/"
     }
   ]
 }
