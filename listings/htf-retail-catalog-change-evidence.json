@@ -1,0 +1,22 @@
+{
+  "slug": "htf-retail-catalog-change-evidence",
+  "name": "Barcode Price History | HTF Agentic",
+  "url": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence",
+  "description": "Compare dated barcode price observations from Open Prices by retailer, date and currency. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/barcode-price-history.html",
+  "category": "mcp",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "mcp": "https://mcp.apify.com?tools=apifmcpfactory/retail-catalog-change-evidence"
+  },
+  "tags": [
+    "mcp",
+    "retail",
+    "analytics",
+    "product-data"
+  ],
+  "submitted_by": "HTF Agentic",
+  "created": "2026-12-06",
+  "github_user": "apifymcpfactory-droid",
+  "tier": "free",
+  "origin": "self-registered"
+}

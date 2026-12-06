@@ -140,6 +140,21 @@
       "external_url": "https://apify.com/apifmcpfactory/news-coverage-evidence"
     },
     {
+      "id": "https://index.percall.dev/l/htf-retail-catalog-change-evidence.html",
+      "url": "https://index.percall.dev/l/htf-retail-catalog-change-evidence.html",
+      "title": "Barcode Price History | HTF Agentic",
+      "content_text": "Compare dated barcode price observations from Open Prices by retailer, date and currency. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/barcode-price-history.html",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "retail",
+        "analytics",
+        "product-data"
+      ],
+      "external_url": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence"
+    },
+    {
       "id": "https://index.percall.dev/l/photo-picker-pickersoft.html",
       "url": "https://index.percall.dev/l/photo-picker-pickersoft.html",
       "title": "Photo Picker: Film Camera",
@@ -718,21 +733,6 @@
         "llms-txt"
       ],
       "external_url": "https://jingxuan-fuye.pages.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/kaomojibox.html",
-      "url": "https://index.percall.dev/l/kaomojibox.html",
-      "title": "KaomojiBox",
-      "content_text": "KaomojiBox is a free browser tool for Japanese text faces. Browse expressions by mood, animal, or gesture and copy them to chats and captions. An AI generator makes six text faces from a short prompt, while Mix & match lets you build a face from individual characters.",
-      "date_published": "2026-12-01T00:00:00Z",
-      "tags": [
-        "app",
-        "kaomoji",
-        "text-faces",
-        "creative-tools",
-        "japanese"
-      ],
-      "external_url": "https://kaomojibox.com/"
     }
   ]
 }

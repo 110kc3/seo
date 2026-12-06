@@ -79,6 +79,14 @@
     <description>Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/news-coverage-evidence.html</description>
   </item>
   <item>
+    <title>Barcode Price History | HTF Agentic</title>
+    <link>https://index.percall.dev/l/htf-retail-catalog-change-evidence.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/htf-retail-catalog-change-evidence.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Compare dated barcode price observations from Open Prices by retailer, date and currency. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/barcode-price-history.html</description>
+  </item>
+  <item>
     <title>Photo Picker: Film Camera</title>
     <link>https://index.percall.dev/l/photo-picker-pickersoft.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/photo-picker-pickersoft.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>A free Chinese-language case library for researching AI coding, independent development, and side projects. Public summaries distinguish author-reported results from editorial interpretation and keep links to the original sources, some of which require membership. Includes a free five-question direction check. The site publishes an llms.txt reading index; it is not a hosted model, AI agent, or MCP server.</description>
-  </item>
-  <item>
-    <title>KaomojiBox</title>
-    <link>https://index.percall.dev/l/kaomojibox.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/kaomojibox.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>KaomojiBox is a free browser tool for Japanese text faces. Browse expressions by mood, animal, or gesture and copy them to chats and captions. An AI generator makes six text faces from a short prompt, while Mix &amp; match lets you build a face from individual characters.</description>
   </item>
 </channel>
 </rss>
