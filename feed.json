@@ -36,6 +36,21 @@
       "external_url": "https://www.pickersoft.com/en/apps/aibeauty/"
     },
     {
+      "id": "https://index.percall.dev/l/ai-handsome-pickersoft.html",
+      "url": "https://index.percall.dev/l/ai-handsome-pickersoft.html",
+      "title": "AI Handsome by PickerSoft",
+      "content_text": "Android app for fictional male portraits from text or 20+ style presets, without a selfie. Free ad-supported tier includes up to 5 images and 3 videos daily. Optional subscription adds negative prompts and higher video limits. Prompts are processed on servers; internet is required. This is an app, not a browser generator. Google Play: https://play.google.com/store/apps/details?id=com.picker.sdhandsome . Developer-submitted with AI assistance.",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "app",
+        "male-portraits",
+        "ai-image-generation",
+        "android",
+        "character-design"
+      ],
+      "external_url": "https://www.pickersoft.com/en/apps/sdhandsome/"
+    },
+    {
       "id": "https://index.percall.dev/l/solo-lemon-founder-news.html",
       "url": "https://index.percall.dev/l/solo-lemon-founder-news.html",
       "title": "Solo Lemon MCP for Ukrainian Founder News",
@@ -721,22 +736,6 @@
         "productivity"
       ],
       "external_url": "https://alinkgram.com/rdp/"
-    },
-    {
-      "id": "https://index.percall.dev/l/alink-remote.html",
-      "url": "https://index.percall.dev/l/alink-remote.html",
-      "title": "ALink Remote",
-      "content_text": "Helper-side iPhone app for family screen support with ALink Screen Share. View the screen, use intercom and send help messages; the shared iPhone confirms Apple's broadcast and remains view-only. Free covers one same-Wi-Fi device. Plus adds multiple devices, off-network access with your own Tailscale, and shared files. The US App Store showed Plus at $0.00 on Nov 30, 2026 UTC; confirm the in-app price before purchase. Publisher-submitted.",
-      "date_published": "2026-11-30T00:00:00Z",
-      "tags": [
-        "app",
-        "ios",
-        "screen-sharing",
-        "family-support",
-        "intercom",
-        "remote-assistance"
-      ],
-      "external_url": "https://alinkgram.com/remote/"
     }
   ]
 }
