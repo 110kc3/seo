@@ -55,6 +55,14 @@
     <description>REST API for asynchronous image and video generation. Retrieve the public model catalog without an account to inspect inputs, availability, and USD prices. Generation requests require a private bearer API key, an Idempotency-Key and prepaid balance. Poll the task ID for status and completed output URLs. Developer documentation: https://gikyapi.com/docs/.</description>
   </item>
   <item>
+    <title>Creative Cut Comparison | HTF Agentic</title>
+    <link>https://index.percall.dev/l/htf-creative-cut-comparison.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/htf-creative-cut-comparison.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Compare two of your own MP4 edits for opening and pacing against the same brief. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/creative-cut-comparison.html</description>
+  </item>
+  <item>
     <title>Photo Picker: Film Camera</title>
     <link>https://index.percall.dev/l/photo-picker-pickersoft.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/photo-picker-pickersoft.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Marquorum is a free affiliate network and partner dashboard for creators promoting Agentic Services, starting with Revenue Scout for sales prospecting. Approved partners can create referral links, access promotional materials, and track attribution, commissions and payouts. Eligible referred customer subscriptions earn recurring commission at 25%, 30% or 35% depending on tier. Payouts are monthly in USD via PayPal from a $50 eligible balance.</description>
-  </item>
-  <item>
-    <title>WAMO (万模汇)</title>
-    <link>https://index.percall.dev/l/wamo-aiwmh.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/wamo-aiwmh.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>OpenAI-compatible API gateway for developers. Configure https://aiwmh.com/v1 as the base URL and use a WAMO key to list account-available models. API docs: https://aiwmh.com/docs. Model pricing: https://aiwmh.com/pricing. Chinese/English quickstart: https://github.com/AIWAMO/wamo-api-quickstart.</description>
   </item>
 </channel>
 </rss>

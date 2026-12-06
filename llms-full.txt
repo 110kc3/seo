@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 382 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 383 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (382)
+## All listings (383)
 
 ### AI Anime by PickerSoft (ai-anime-pickersoft)
 - url: https://www.pickersoft.com/en/apps/sdanim/
@@ -347,6 +347,14 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://gikyapi.com/openapi.json
 - listing JSON: https://index.percall.dev/listings/giky-api.json
 - listing page: https://index.percall.dev/l/giky-api.html
+
+### Creative Cut Comparison | HTF Agentic (htf-creative-cut-comparison)
+- url: https://apify.com/apifmcpfactory/creative-cut-comparison
+- category: mcp · pricing: paid · tags: mcp, video, editing, media
+- Compare two of your own MP4 edits for opening and pacing against the same brief. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/creative-cut-comparison.html
+- mcp: https://mcp.apify.com?tools=apifmcpfactory/creative-cut-comparison
+- listing JSON: https://index.percall.dev/listings/htf-creative-cut-comparison.json
+- listing page: https://index.percall.dev/l/htf-creative-cut-comparison.html
 
 ### Photo Picker: Film Camera (photo-picker-pickersoft)
 - url: https://www.pickersoft.com/en/apps/photopicker/

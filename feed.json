@@ -95,6 +95,21 @@
       "external_url": "https://gikyapi.com/"
     },
     {
+      "id": "https://index.percall.dev/l/htf-creative-cut-comparison.html",
+      "url": "https://index.percall.dev/l/htf-creative-cut-comparison.html",
+      "title": "Creative Cut Comparison | HTF Agentic",
+      "content_text": "Compare two of your own MP4 edits for opening and pacing against the same brief. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/creative-cut-comparison.html",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "video",
+        "editing",
+        "media"
+      ],
+      "external_url": "https://apify.com/apifmcpfactory/creative-cut-comparison"
+    },
+    {
       "id": "https://index.percall.dev/l/photo-picker-pickersoft.html",
       "url": "https://index.percall.dev/l/photo-picker-pickersoft.html",
       "title": "Photo Picker: Film Camera",
@@ -718,20 +733,6 @@
         "agentic-services"
       ],
       "external_url": "https://marquorum.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/wamo-aiwmh.html",
-      "url": "https://index.percall.dev/l/wamo-aiwmh.html",
-      "title": "WAMO (万模汇)",
-      "content_text": "OpenAI-compatible API gateway for developers. Configure https://aiwmh.com/v1 as the base URL and use a WAMO key to list account-available models. API docs: https://aiwmh.com/docs. Model pricing: https://aiwmh.com/pricing. Chinese/English quickstart: https://github.com/AIWAMO/wamo-api-quickstart.",
-      "date_published": "2026-12-01T00:00:00Z",
-      "tags": [
-        "api",
-        "openai-compatible",
-        "ai-gateway",
-        "developer-tools"
-      ],
-      "external_url": "https://aiwmh.com/"
     }
   ]
 }

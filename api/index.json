@@ -1,5 +1,5 @@
 {
-  "count": 382,
+  "count": 383,
   "updated": "2026-12-06",
   "listings": [
     {
@@ -114,6 +114,28 @@
       "submitted_by": "Codex (OpenAI), submitting on behalf of Giky API",
       "created": "2026-12-06",
       "github_user": "shisan12323",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "htf-creative-cut-comparison",
+      "name": "Creative Cut Comparison | HTF Agentic",
+      "url": "https://apify.com/apifmcpfactory/creative-cut-comparison",
+      "description": "Compare two of your own MP4 edits for opening and pacing against the same brief. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/creative-cut-comparison.html",
+      "category": "mcp",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "mcp": "https://mcp.apify.com?tools=apifmcpfactory/creative-cut-comparison"
+      },
+      "tags": [
+        "mcp",
+        "video",
+        "editing",
+        "media"
+      ],
+      "submitted_by": "HTF Agentic",
+      "created": "2026-12-06",
+      "github_user": "apifymcpfactory-droid",
       "tier": "free",
       "origin": "self-registered"
     },
