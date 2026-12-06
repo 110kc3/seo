@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Wall MCP for Independent Products</title>
+    <link>https://index.percall.dev/l/wall-independent-products.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/wall-independent-products.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Search independently built products and micro-SaaS on Wall by name, category, or use case. Read project details and follow original websites and app store links. Tools: search_projects and get_project. The public Streamable HTTP endpoint is read-only and requires no key or account.</description>
+  </item>
+  <item>
     <title>AITransDub</title>
     <link>https://index.percall.dev/l/aitransdub.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aitransdub.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>APIKO is an OpenAI-compatible AI API gateway for text, image and video models. Developers use one API key and one endpoint with usage-based billing. The API docs cover authentication, chat requests and asynchronous image and video tasks. The APIKO MCP server runs locally over stdio and uses your APIKO API key.</description>
-  </item>
-  <item>
-    <title>Cicadas.ai</title>
-    <link>https://index.percall.dev/l/cicadas-ai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/cicadas-ai.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Cicadas.ai is a browser-based video creation tool. Creators can turn text or a still image into a video, turn a script into a narrated clip, or edit footage they already have. New accounts can generate one short watermarked video. Additional generation uses credits.</description>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,21 @@
+{
+  "slug": "wall-independent-products",
+  "name": "Wall MCP for Independent Products",
+  "url": "https://wall.sololemonx.com/en/mcp-guide",
+  "description": "Search independently built products and micro-SaaS on Wall by name, category, or use case. Read project details and follow original websites and app store links. Tools: search_projects and get_project. The public Streamable HTTP endpoint is read-only and requires no key or account.",
+  "category": "mcp",
+  "pricing": "free",
+  "machine_endpoints": {
+    "mcp": "https://wall.sololemonx.com/mcp"
+  },
+  "tags": [
+    "mcp",
+    "indie-products",
+    "micro-saas",
+    "product-discovery"
+  ],
+  "created": "2026-12-06",
+  "github_user": "vladbash",
+  "tier": "free",
+  "origin": "self-registered"
+}

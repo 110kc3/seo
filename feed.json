@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/wall-independent-products.html",
+      "url": "https://index.percall.dev/l/wall-independent-products.html",
+      "title": "Wall MCP for Independent Products",
+      "content_text": "Search independently built products and micro-SaaS on Wall by name, category, or use case. Read project details and follow original websites and app store links. Tools: search_projects and get_project. The public Streamable HTTP endpoint is read-only and requires no key or account.",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "indie-products",
+        "micro-saas",
+        "product-discovery"
+      ],
+      "external_url": "https://wall.sololemonx.com/en/mcp-guide"
+    },
+    {
       "id": "https://index.percall.dev/l/aitransdub.html",
       "url": "https://index.percall.dev/l/aitransdub.html",
       "title": "AITransDub",
@@ -725,21 +740,6 @@
         "mcp"
       ],
       "external_url": "https://apiko.app/docs/introduction"
-    },
-    {
-      "id": "https://index.percall.dev/l/cicadas-ai.html",
-      "url": "https://index.percall.dev/l/cicadas-ai.html",
-      "title": "Cicadas.ai",
-      "content_text": "Cicadas.ai is a browser-based video creation tool. Creators can turn text or a still image into a video, turn a script into a narrated clip, or edit footage they already have. New accounts can generate one short watermarked video. Additional generation uses credits.",
-      "date_published": "2026-11-30T00:00:00Z",
-      "tags": [
-        "app",
-        "video",
-        "text-to-video",
-        "image-to-video",
-        "video-editing"
-      ],
-      "external_url": "https://cicadas.ai/"
     }
   ]
 }
