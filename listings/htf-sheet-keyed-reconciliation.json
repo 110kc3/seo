@@ -1,0 +1,21 @@
+{
+  "slug": "htf-sheet-keyed-reconciliation",
+  "name": "Google Sheets Keyed Reconciliation | HTF Agentic",
+  "url": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation",
+  "description": "Preview Google Sheets changes by SKU, verify approved writes, and export the review. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html",
+  "category": "mcp",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "mcp": "https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation"
+  },
+  "tags": [
+    "mcp",
+    "spreadsheet",
+    "reconciliation"
+  ],
+  "submitted_by": "HTF Agentic",
+  "created": "2026-12-06",
+  "github_user": "apifymcpfactory-droid",
+  "tier": "free",
+  "origin": "self-registered"
+}

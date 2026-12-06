@@ -211,6 +211,20 @@
       "external_url": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence"
     },
     {
+      "id": "https://index.percall.dev/l/htf-sheet-keyed-reconciliation.html",
+      "url": "https://index.percall.dev/l/htf-sheet-keyed-reconciliation.html",
+      "title": "Google Sheets Keyed Reconciliation | HTF Agentic",
+      "content_text": "Preview Google Sheets changes by SKU, verify approved writes, and export the review. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "spreadsheet",
+        "reconciliation"
+      ],
+      "external_url": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation"
+    },
+    {
       "id": "https://index.percall.dev/l/photo-picker-pickersoft.html",
       "url": "https://index.percall.dev/l/photo-picker-pickersoft.html",
       "title": "Photo Picker: Film Camera",
@@ -713,20 +727,6 @@
         "api"
       ],
       "external_url": "https://modelflare.dev"
-    },
-    {
-      "id": "https://index.percall.dev/l/scanmysaas.html",
-      "url": "https://index.percall.dev/l/scanmysaas.html",
-      "title": "ScanMySaaS",
-      "content_text": "Website and GitHub repository security checks for SaaS teams. The first website scan and public GitHub repository scans are free. Paid plans support private repository scanning and optional AI-assisted review of selected server files.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "app",
-        "application-security",
-        "saas",
-        "github"
-      ],
-      "external_url": "https://www.scanmysaas.com/"
     }
   ]
 }
