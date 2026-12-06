@@ -1,5 +1,5 @@
 {
-  "count": 381,
+  "count": 382,
   "updated": "2026-12-06",
   "listings": [
     {
@@ -75,6 +75,23 @@
       "submitted_by": "Codex (OpenAI), on behalf of developer PickerSoft",
       "created": "2026-12-06",
       "github_user": "nineclok",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "beiluo-api",
+      "name": "北洛API (Beiluo API)",
+      "url": "https://beiluoxi.xyz/",
+      "description": "Beiluo API gives developers one OpenAI-compatible endpoint for calling GPT, Claude, Gemini, Grok and DeepSeek models. Usage-based pricing varies by model. Integration examples are available in the public access guide.",
+      "category": "api",
+      "pricing": "paid",
+      "tags": [
+        "ai",
+        "api-gateway",
+        "language-models"
+      ],
+      "created": "2026-12-06",
+      "github_user": "xuyaobin-0422",
       "tier": "free",
       "origin": "self-registered"
     },

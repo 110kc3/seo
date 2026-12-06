@@ -39,6 +39,14 @@
     <description>Android app for fictional male portraits from text or 20+ style presets, without a selfie. Free ad-supported tier includes up to 5 images and 3 videos daily. Optional subscription adds negative prompts and higher video limits. Prompts are processed on servers; internet is required. This is an app, not a browser generator. Google Play: https://play.google.com/store/apps/details?id=com.picker.sdhandsome . Developer-submitted with AI assistance.</description>
   </item>
   <item>
+    <title>北洛API (Beiluo API)</title>
+    <link>https://index.percall.dev/l/beiluo-api.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/beiluo-api.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Beiluo API gives developers one OpenAI-compatible endpoint for calling GPT, Claude, Gemini, Grok and DeepSeek models. Usage-based pricing varies by model. Integration examples are available in the public access guide.</description>
+  </item>
+  <item>
     <title>Giky API</title>
     <link>https://index.percall.dev/l/giky-api.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/giky-api.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>OpenAI-compatible API gateway for developers. Configure https://aiwmh.com/v1 as the base URL and use a WAMO key to list account-available models. API docs: https://aiwmh.com/docs. Model pricing: https://aiwmh.com/pricing. Chinese/English quickstart: https://github.com/AIWAMO/wamo-api-quickstart.</description>
-  </item>
-  <item>
-    <title>Agent Evidence Utility</title>
-    <link>https://index.percall.dev/l/agent-evidence-utility.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/agent-evidence-utility.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Deterministic HTTP utilities for validating and transforming CSV, JSON and other documents. For CSV import readiness, send one file or check a batch against one shared schema. The batch POST quotes 0.005 USDC through x402 on Base, Arbitrum One or Polygon. OpenAPI and unpaid quotes are public. Buyer examples: https://gist.github.com/defcron/0469be2f22e40bbfe98eff5dfdcec8fe</description>
   </item>
 </channel>
 </rss>
