@@ -81,9 +81,15 @@ jobs:
       # workflow_dispatch trigger on deploy.yml is for.
       - name: Publish the accepted listing
         if: success()
+        id: dispatch_deploy
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main
+        run: |
+          for attempt in 1 2 3 4 5; do
+            gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main && exit 0
+            sleep $(( attempt * 10 ))
+          done
+          exit 1
 
       - name: Verify publication on production
         if: success()
@@ -118,7 +124,7 @@ jobs:
           gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --add-label listing || true
 
       - name: Reply (deployment unconfirmed)
-        if: failure() && steps.verify_deploy.outcome == 'failure'
+        if: failure() && (steps.verify_deploy.outcome == 'failure' || steps.dispatch_deploy.outcome == 'failure')
         env:
           GH_TOKEN: ${{ github.token }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
@@ -127,7 +133,7 @@ jobs:
           {
             echo "## Listing accepted — deployment pending"
             echo
-            echo "Your listing \`${SLUG}\` was accepted and committed to the repository, but publication verification timed out on https://index.percall.dev/l/${SLUG}.html."
+            echo "Your listing \`${SLUG}\` was accepted and committed to the repository, but publication on https://index.percall.dev/l/${SLUG}.html is not confirmed yet."
             echo
             echo "This issue remains open until deployment succeeds."
           } > /tmp/deploy-pending.md

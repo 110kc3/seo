@@ -17,6 +17,13 @@ unpublished. The test now reads the homepage template; successful deploys close 
 registration issues once their page returns 200; liveness reports are posted closed and
 supersede older ones. Contributor PR #428 proposed the same test fix.
 
+### 2026-12-06 — registration dispatch hardening
+
+Registration #487 (`ai-argue-pickersoft`) was committed but its deploy dispatch returned
+a transient HTTP 502, so the issue stayed open without a reply. A later deploy published
+it; it was closed manually with the live URL. The intake run now retries the dispatch and
+posts a "deployment pending" comment if it still fails, so deploys close such issues.
+
 ### Accepted next work
 
 - [ ] Read the 7 December scheduled health run once: it should be green, or each

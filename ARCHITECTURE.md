@@ -291,6 +291,10 @@ incident is assigned to the repository owner so GitHub notifies them; while it s
 open, a failing deploy comments with an owner mention once the last bot alert is at
 least 24 hours old. Two outages (19 and 7 days) went unnoticed with an unassigned
 incident open.
+The intake run retries the deploy dispatch up to five times. If dispatch still fails,
+the issue receives the same "deployment pending" comment so the next successful deploy
+closes it; on 6 December a single HTTP 502 from the dispatch API left #487 open with
+no reply although its listing was committed and later published.
 Weekly liveness reports are posted as closed records because strikes and delisting
 are applied by the workflow itself; posting one also closes any older open report.
 
