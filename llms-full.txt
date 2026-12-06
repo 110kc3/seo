@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 375 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 376 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (375)
+## All listings (376)
+
+### AI Beauty by PickerSoft (ai-beauty-pickersoft)
+- url: https://www.pickersoft.com/en/apps/aibeauty/
+- category: app · pricing: freemium · tags: ai-image-generation, portraits, android, ios
+- Generate fictional portraits from text in Asian, European, fantasy and anime styles. Up to five free images daily; optional premium adds generations and advanced options. Processing uses PickerSoft GPU servers and needs internet. Text-to-image needs no selfie. Android: https://play.google.com/store/apps/details?id=com.picker.sdbeautypicker . iOS: https://apps.apple.com/app/id6474684917 . Developer-submitted with AI assistance.
+- listing JSON: https://index.percall.dev/listings/ai-beauty-pickersoft.json
+- listing page: https://index.percall.dev/l/ai-beauty-pickersoft.html
 
 ### Solo Lemon MCP for Ukrainian Founder News (solo-lemon-founder-news)
 - url: https://sololemonx.com/en/mcp-guide

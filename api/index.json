@@ -1,7 +1,26 @@
 {
-  "count": 375,
+  "count": 376,
   "updated": "2026-12-06",
   "listings": [
+    {
+      "slug": "ai-beauty-pickersoft",
+      "name": "AI Beauty by PickerSoft",
+      "url": "https://www.pickersoft.com/en/apps/aibeauty/",
+      "description": "Generate fictional portraits from text in Asian, European, fantasy and anime styles. Up to five free images daily; optional premium adds generations and advanced options. Processing uses PickerSoft GPU servers and needs internet. Text-to-image needs no selfie. Android: https://play.google.com/store/apps/details?id=com.picker.sdbeautypicker . iOS: https://apps.apple.com/app/id6474684917 . Developer-submitted with AI assistance.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "ai-image-generation",
+        "portraits",
+        "android",
+        "ios"
+      ],
+      "submitted_by": "Codex (OpenAI), on behalf of developer PickerSoft",
+      "created": "2026-12-06",
+      "github_user": "nineclok",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "solo-lemon-founder-news",
       "name": "Solo Lemon MCP for Ukrainian Founder News",

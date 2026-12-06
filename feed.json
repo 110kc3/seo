@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/ai-beauty-pickersoft.html",
+      "url": "https://index.percall.dev/l/ai-beauty-pickersoft.html",
+      "title": "AI Beauty by PickerSoft",
+      "content_text": "Generate fictional portraits from text in Asian, European, fantasy and anime styles. Up to five free images daily; optional premium adds generations and advanced options. Processing uses PickerSoft GPU servers and needs internet. Text-to-image needs no selfie. Android: https://play.google.com/store/apps/details?id=com.picker.sdbeautypicker . iOS: https://apps.apple.com/app/id6474684917 . Developer-submitted with AI assistance.",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-image-generation",
+        "portraits",
+        "android",
+        "ios"
+      ],
+      "external_url": "https://www.pickersoft.com/en/apps/aibeauty/"
+    },
+    {
       "id": "https://index.percall.dev/l/solo-lemon-founder-news.html",
       "url": "https://index.percall.dev/l/solo-lemon-founder-news.html",
       "title": "Solo Lemon MCP for Ukrainian Founder News",
@@ -723,22 +738,6 @@
         "view-only"
       ],
       "external_url": "https://alinkgram.com/screenshare/"
-    },
-    {
-      "id": "https://index.percall.dev/l/alinkgram.html",
-      "url": "https://index.percall.dev/l/alinkgram.html",
-      "title": "ALinkgram",
-      "content_text": "Third-party Telegram client for iPhone with two-level saved-message folders and NAS storage over WebDAV or SMB. Sign in with your own Telegram account; optional off-network NAS access uses your own Tailscale setup. Free download with optional ALinkgram Pro purchases; Telegram Premium is not included. Custom filters do not block official Telegram sponsored messages. Not affiliated with Telegram. Publisher-submitted.",
-      "date_published": "2026-11-30T00:00:00Z",
-      "tags": [
-        "app",
-        "ios",
-        "telegram",
-        "file-management",
-        "nas",
-        "messaging"
-      ],
-      "external_url": "https://alinkgram.com/"
     }
   ]
 }

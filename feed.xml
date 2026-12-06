@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>AI Beauty by PickerSoft</title>
+    <link>https://index.percall.dev/l/ai-beauty-pickersoft.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/ai-beauty-pickersoft.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Generate fictional portraits from text in Asian, European, fantasy and anime styles. Up to five free images daily; optional premium adds generations and advanced options. Processing uses PickerSoft GPU servers and needs internet. Text-to-image needs no selfie. Android: https://play.google.com/store/apps/details?id=com.picker.sdbeautypicker . iOS: https://apps.apple.com/app/id6474684917 . Developer-submitted with AI assistance.</description>
+  </item>
+  <item>
     <title>Solo Lemon MCP for Ukrainian Founder News</title>
     <link>https://index.percall.dev/l/solo-lemon-founder-news.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/solo-lemon-founder-news.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>iPhone app for showing your screen to a trusted helper using ALink Remote. The owner starts and confirms Apple&#39;s screen broadcast and can stop it on the iPhone. The helper can view and talk but cannot tap or type through this app. Intercom stays off until the owner enables it. Listed as ALink Standard inside the app; this is the same product. Supports 22 interface languages. Free shared-side app; the helper&#39;s separate Plus features have their own terms. Publisher-submitted.</description>
-  </item>
-  <item>
-    <title>ALinkgram</title>
-    <link>https://index.percall.dev/l/alinkgram.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/alinkgram.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Third-party Telegram client for iPhone with two-level saved-message folders and NAS storage over WebDAV or SMB. Sign in with your own Telegram account; optional off-network NAS access uses your own Tailscale setup. Free download with optional ALinkgram Pro purchases; Telegram Premium is not included. Custom filters do not block official Telegram sponsored messages. Not affiliated with Telegram. Publisher-submitted.</description>
   </item>
 </channel>
 </rss>
