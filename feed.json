@@ -110,6 +110,21 @@
       "external_url": "https://apify.com/apifmcpfactory/creative-cut-comparison"
     },
     {
+      "id": "https://index.percall.dev/l/htf-keyword-demand-evidence.html",
+      "url": "https://index.percall.dev/l/htf-keyword-demand-evidence.html",
+      "title": "Keyword Planner Export Review | HTF Agentic",
+      "content_text": "Review Google Keyword Planner exports, keeping search ranges, missing values and bid currency. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "seo",
+        "keywords",
+        "analytics"
+      ],
+      "external_url": "https://apify.com/apifmcpfactory/keyword-demand-evidence"
+    },
+    {
       "id": "https://index.percall.dev/l/htf-news-coverage-evidence.html",
       "url": "https://index.percall.dev/l/htf-news-coverage-evidence.html",
       "title": "News Coverage Evidence | HTF Agentic",
@@ -718,21 +733,6 @@
         "japanese"
       ],
       "external_url": "https://kaomojibox.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/magi-videos.html",
-      "url": "https://index.percall.dev/l/magi-videos.html",
-      "title": "MAGI Videos",
-      "content_text": "Independent browser app for generating 5- or 10-second MAGI-2 videos from a text prompt or starting image, with optional sound. Video generation uses one-time credit packs. The standalone browser prompt builder is free without an account.",
-      "date_published": "2026-12-01T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-video",
-        "text-to-video",
-        "image-to-video",
-        "magi-2"
-      ],
-      "external_url": "https://magivideos.com/"
     }
   ]
 }
