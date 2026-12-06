@@ -302,6 +302,22 @@
       "external_url": "https://sverk.ai"
     },
     {
+      "id": "https://index.percall.dev/l/tg-ai.html",
+      "url": "https://index.percall.dev/l/tg-ai.html",
+      "title": "TG AI",
+      "content_text": "Fast cross-platform Telegram client for Android, iOS, Windows and macOS with built-in AI assistant for message summaries, chat translation, voice-to-text transcription and smart replies.",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "app",
+        "telegram",
+        "ai-assistant",
+        "messaging",
+        "translation",
+        "transcription"
+      ],
+      "external_url": "https://tgapp.ai"
+    },
+    {
       "id": "https://index.percall.dev/l/wall-independent-products.html",
       "url": "https://index.percall.dev/l/wall-independent-products.html",
       "title": "Wall MCP for Independent Products",
@@ -720,17 +736,6 @@
         "apple-watch"
       ],
       "external_url": "https://alinkgram.com/tvremote/"
-    },
-    {
-      "id": "https://index.percall.dev/l/fonsora.html",
-      "url": "https://index.percall.dev/l/fonsora.html",
-      "title": "Fonsora data catalog",
-      "content_text": "Find and cite public dataset editions through a keyless HTTP API. Inspect original sources and edition-specific reuse terms, and verify available CSV or Parquet downloads. Agent quickstart: https://fonsora.net/agents/",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "api"
-      ],
-      "external_url": "https://fonsora.net/"
     }
   ]
 }

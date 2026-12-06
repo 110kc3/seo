@@ -1,5 +1,5 @@
 {
-  "count": 394,
+  "count": 395,
   "updated": "2026-12-06",
   "listings": [
     {
@@ -408,6 +408,28 @@
         "ad-blocker",
         "privacy",
         "anti-phishing"
+      ],
+      "created": "2026-12-06",
+      "github_user": "gacson",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "tg-ai",
+      "name": "TG AI",
+      "url": "https://tgapp.ai",
+      "description": "Fast cross-platform Telegram client for Android, iOS, Windows and macOS with built-in AI assistant for message summaries, chat translation, voice-to-text transcription and smart replies.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://tgapp.ai/llms.txt"
+      },
+      "tags": [
+        "telegram",
+        "ai-assistant",
+        "messaging",
+        "translation",
+        "transcription"
       ],
       "created": "2026-12-06",
       "github_user": "gacson",

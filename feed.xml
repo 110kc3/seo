@@ -167,6 +167,14 @@
     <description>Fast AI web browser for Windows, Android and iOS with built-in ad &amp; tracker blocker, floating AI chat assistant over any page, in-place page translation, and local scam &amp; phishing warnings.</description>
   </item>
   <item>
+    <title>TG AI</title>
+    <link>https://index.percall.dev/l/tg-ai.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/tg-ai.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Fast cross-platform Telegram client for Android, iOS, Windows and macOS with built-in AI assistant for message summaries, chat translation, voice-to-text transcription and smart replies.</description>
+  </item>
+  <item>
     <title>Wall MCP for Independent Products</title>
     <link>https://index.percall.dev/l/wall-independent-products.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/wall-independent-products.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Wi-Fi remote for compatible Roku, Android TV and Google TV devices from iPhone/iPad (iOS 17+). Free navigation and playback; Android/Google TV pairing uses a TV PIN. Optional Pro adds keyboard input for Roku only. Apple Watch controls saved Roku devices with the nearby iPhone app open. Same Wi-Fi and TV support are required. Publisher-submitted; no new pairing/device test.</description>
-  </item>
-  <item>
-    <title>Fonsora data catalog</title>
-    <link>https://index.percall.dev/l/fonsora.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/fonsora.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Find and cite public dataset editions through a keyless HTTP API. Inspect original sources and edition-specific reuse terms, and verify available CSV or Parquet downloads. Agent quickstart: https://fonsora.net/agents/</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 394 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 395 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (394)
+## All listings (395)
 
 ### AI Anime by PickerSoft (ai-anime-pickersoft)
 - url: https://www.pickersoft.com/en/apps/sdanim/
@@ -457,6 +457,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://sverk.ai/llms.txt
 - listing JSON: https://index.percall.dev/listings/sverk-ai-browser.json
 - listing page: https://index.percall.dev/l/sverk-ai-browser.html
+
+### TG AI (tg-ai)
+- url: https://tgapp.ai
+- category: app · pricing: freemium · tags: telegram, ai-assistant, messaging, translation, transcription
+- Fast cross-platform Telegram client for Android, iOS, Windows and macOS with built-in AI assistant for message summaries, chat translation, voice-to-text transcription and smart replies.
+- llms_txt: https://tgapp.ai/llms.txt
+- listing JSON: https://index.percall.dev/listings/tg-ai.json
+- listing page: https://index.percall.dev/l/tg-ai.html
 
 ### Wall MCP for Independent Products (wall-independent-products)
 - url: https://wall.sololemonx.com/en/mcp-guide
