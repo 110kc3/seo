@@ -140,6 +140,20 @@
       "external_url": "https://apify.com/apifmcpfactory/news-coverage-evidence"
     },
     {
+      "id": "https://index.percall.dev/l/htf-pdf-toolkit.html",
+      "url": "https://index.percall.dev/l/htf-pdf-toolkit.html",
+      "title": "PDF Toolkit | HTF Agentic",
+      "content_text": "Merge, split, compress, convert, rotate and watermark PDFs, including batch jobs. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/pdf-toolkit.html",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "pdf",
+        "documents"
+      ],
+      "external_url": "https://apify.com/apifmcpfactory/pdf-toolkit"
+    },
+    {
       "id": "https://index.percall.dev/l/htf-retail-catalog-change-evidence.html",
       "url": "https://index.percall.dev/l/htf-retail-catalog-change-evidence.html",
       "title": "Barcode Price History | HTF Agentic",
@@ -717,22 +731,6 @@
         "web-crawling"
       ],
       "external_url": "https://fetchfox.ai/?utm_source=percall_index&utm_medium=agent_directory&utm_campaign=agent_discovery_20261201"
-    },
-    {
-      "id": "https://index.percall.dev/l/jingxuan-fuye-selected-side-projects.html",
-      "url": "https://index.percall.dev/l/jingxuan-fuye-selected-side-projects.html",
-      "title": "精选副业 | Selected Side Projects",
-      "content_text": "A free Chinese-language case library for researching AI coding, independent development, and side projects. Public summaries distinguish author-reported results from editorial interpretation and keep links to the original sources, some of which require membership. Includes a free five-question direction check. The site publishes an llms.txt reading index; it is not a hosted model, AI agent, or MCP server.",
-      "date_published": "2026-12-01T00:00:00Z",
-      "tags": [
-        "other",
-        "ai-coding",
-        "indie-developers",
-        "case-studies",
-        "chinese",
-        "llms-txt"
-      ],
-      "external_url": "https://jingxuan-fuye.pages.dev/"
     }
   ]
 }

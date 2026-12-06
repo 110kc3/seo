@@ -1,5 +1,5 @@
 {
-  "count": 386,
+  "count": 387,
   "updated": "2026-12-06",
   "listings": [
     {
@@ -176,6 +176,27 @@
         "news",
         "gdelt",
         "research"
+      ],
+      "submitted_by": "HTF Agentic",
+      "created": "2026-12-06",
+      "github_user": "apifymcpfactory-droid",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "htf-pdf-toolkit",
+      "name": "PDF Toolkit | HTF Agentic",
+      "url": "https://apify.com/apifmcpfactory/pdf-toolkit",
+      "description": "Merge, split, compress, convert, rotate and watermark PDFs, including batch jobs. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/pdf-toolkit.html",
+      "category": "mcp",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "mcp": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit"
+      },
+      "tags": [
+        "mcp",
+        "pdf",
+        "documents"
       ],
       "submitted_by": "HTF Agentic",
       "created": "2026-12-06",
