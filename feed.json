@@ -21,6 +21,21 @@
       "external_url": "https://www.pickersoft.com/en/apps/sdanim/"
     },
     {
+      "id": "https://index.percall.dev/l/ai-argue-pickersoft.html",
+      "url": "https://index.percall.dev/l/ai-argue-pickersoft.html",
+      "title": "AI Argue: Debate Battle Game",
+      "content_text": "Debate six AI opponents in 12-turn battles with AI scoring. Three free battles daily, no ads or login; optional PRO subscription unlocks unlimited battles. Dialogue is fictional, not factual advice. AI processing uses servers and needs internet. Android: https://play.google.com/store/apps/details?id=com.picker.arguepicker . iOS: https://apps.apple.com/app/id6798248940 . Submitted for developer PickerSoft with AI assistance.",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "app",
+        "debate",
+        "ai-game",
+        "android",
+        "ios"
+      ],
+      "external_url": "https://www.pickersoft.com/en/apps/arguepicker/"
+    },
+    {
       "id": "https://index.percall.dev/l/ai-beauty-pickersoft.html",
       "url": "https://index.percall.dev/l/ai-beauty-pickersoft.html",
       "title": "AI Beauty by PickerSoft",
@@ -720,22 +735,6 @@
         "remote-assistance"
       ],
       "external_url": "https://alinkgram.com/pro/"
-    },
-    {
-      "id": "https://index.percall.dev/l/alink-rdp.html",
-      "url": "https://index.percall.dev/l/alink-rdp.html",
-      "title": "ALink RDP",
-      "content_text": "Free proprietary portable RDP client for Windows 10/11 x64. Manage Windows remote desktops in tabs and import .rdp files. Targets need a supported Windows RDP host with Remote Desktop enabled. The master password for saved connections cannot be recovered. Publisher-submitted information; no new host test.",
-      "date_published": "2026-11-30T00:00:00Z",
-      "tags": [
-        "app",
-        "windows",
-        "rdp",
-        "remote-desktop",
-        "portable",
-        "productivity"
-      ],
-      "external_url": "https://alinkgram.com/rdp/"
     }
   ]
 }

@@ -15,6 +15,14 @@
     <description>Android app for text-to-anime illustrations in 30+ styles and image-to-video. Free daily limits include 5 images and 3 videos. Some styles require Pro; optional image and video subscriptions are separate. Generation runs on PickerSoft cloud servers and needs internet. Characters are AI-generated fiction. Google Play: https://play.google.com/store/apps/details?id=com.picker.sdanim . Developer-submitted with AI assistance.</description>
   </item>
   <item>
+    <title>AI Argue: Debate Battle Game</title>
+    <link>https://index.percall.dev/l/ai-argue-pickersoft.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/ai-argue-pickersoft.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Debate six AI opponents in 12-turn battles with AI scoring. Three free battles daily, no ads or login; optional PRO subscription unlocks unlimited battles. Dialogue is fictional, not factual advice. AI processing uses servers and needs internet. Android: https://play.google.com/store/apps/details?id=com.picker.arguepicker . iOS: https://apps.apple.com/app/id6798248940 . Submitted for developer PickerSoft with AI assistance.</description>
+  </item>
+  <item>
     <title>AI Beauty by PickerSoft</title>
     <link>https://index.percall.dev/l/ai-beauty-pickersoft.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/ai-beauty-pickersoft.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Remote-control target for a TrollStore-compatible iPhone, with private browser invitations for authorized people or external AI. Requires online activation; not every iOS release is supported. Current free activation claims close Dec 24, 2026 at 03:46:25 UTC. This is a claim deadline, not the device-license expiry. Off-network access uses your own authorized Tailscale network. Publisher-submitted; Pro is a control bridge, not an AI model.</description>
-  </item>
-  <item>
-    <title>ALink RDP</title>
-    <link>https://index.percall.dev/l/alink-rdp.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/alink-rdp.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free proprietary portable RDP client for Windows 10/11 x64. Manage Windows remote desktops in tabs and import .rdp files. Targets need a supported Windows RDP host with Remote Desktop enabled. The master password for saved connections cannot be recovered. Publisher-submitted information; no new host test.</description>
   </item>
 </channel>
 </rss>

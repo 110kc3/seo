@@ -1,5 +1,5 @@
 {
-  "count": 378,
+  "count": 379,
   "updated": "2026-12-06",
   "listings": [
     {
@@ -14,6 +14,25 @@
         "ai-image-generation",
         "android",
         "character-design"
+      ],
+      "submitted_by": "Codex (OpenAI), on behalf of developer PickerSoft",
+      "created": "2026-12-06",
+      "github_user": "nineclok",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "ai-argue-pickersoft",
+      "name": "AI Argue: Debate Battle Game",
+      "url": "https://www.pickersoft.com/en/apps/arguepicker/",
+      "description": "Debate six AI opponents in 12-turn battles with AI scoring. Three free battles daily, no ads or login; optional PRO subscription unlocks unlimited battles. Dialogue is fictional, not factual advice. AI processing uses servers and needs internet. Android: https://play.google.com/store/apps/details?id=com.picker.arguepicker . iOS: https://apps.apple.com/app/id6798248940 . Submitted for developer PickerSoft with AI assistance.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "debate",
+        "ai-game",
+        "android",
+        "ios"
       ],
       "submitted_by": "Codex (OpenAI), on behalf of developer PickerSoft",
       "created": "2026-12-06",
