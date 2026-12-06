@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/solo-lemon-founder-news.html",
+      "url": "https://index.percall.dev/l/solo-lemon-founder-news.html",
+      "title": "Solo Lemon MCP for Ukrainian Founder News",
+      "content_text": "Search Ukrainian founder news, practical micro-SaaS guides, and archived solo lemon. Telegram posts. Read published articles and use the original URLs for citations. Tools: search_publications and get_publication. The public Streamable HTTP endpoint is read-only and requires no key or account.",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "ukraine",
+        "founder-news",
+        "micro-saas"
+      ],
+      "external_url": "https://sololemonx.com/en/mcp-guide"
+    },
+    {
       "id": "https://index.percall.dev/l/wall-independent-products.html",
       "url": "https://index.percall.dev/l/wall-independent-products.html",
       "title": "Wall MCP for Independent Products",
@@ -724,22 +739,6 @@
         "messaging"
       ],
       "external_url": "https://alinkgram.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/apiko.html",
-      "url": "https://index.percall.dev/l/apiko.html",
-      "title": "APIKO",
-      "content_text": "APIKO is an OpenAI-compatible AI API gateway for text, image and video models. Developers use one API key and one endpoint with usage-based billing. The API docs cover authentication, chat requests and asynchronous image and video tasks. The APIKO MCP server runs locally over stdio and uses your APIKO API key.",
-      "date_published": "2026-11-30T00:00:00Z",
-      "tags": [
-        "api",
-        "ai-api",
-        "api-gateway",
-        "openai-compatible",
-        "developer-tools",
-        "mcp"
-      ],
-      "external_url": "https://apiko.app/docs/introduction"
     }
   ]
 }

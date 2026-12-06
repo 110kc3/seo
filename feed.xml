@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Solo Lemon MCP for Ukrainian Founder News</title>
+    <link>https://index.percall.dev/l/solo-lemon-founder-news.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/solo-lemon-founder-news.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Search Ukrainian founder news, practical micro-SaaS guides, and archived solo lemon. Telegram posts. Read published articles and use the original URLs for citations. Tools: search_publications and get_publication. The public Streamable HTTP endpoint is read-only and requires no key or account.</description>
+  </item>
+  <item>
     <title>Wall MCP for Independent Products</title>
     <link>https://index.percall.dev/l/wall-independent-products.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/wall-independent-products.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Third-party Telegram client for iPhone with two-level saved-message folders and NAS storage over WebDAV or SMB. Sign in with your own Telegram account; optional off-network NAS access uses your own Tailscale setup. Free download with optional ALinkgram Pro purchases; Telegram Premium is not included. Custom filters do not block official Telegram sponsored messages. Not affiliated with Telegram. Publisher-submitted.</description>
-  </item>
-  <item>
-    <title>APIKO</title>
-    <link>https://index.percall.dev/l/apiko.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/apiko.html</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>APIKO is an OpenAI-compatible AI API gateway for text, image and video models. Developers use one API key and one endpoint with usage-based billing. The API docs cover authentication, chat requests and asynchronous image and video tasks. The APIKO MCP server runs locally over stdio and uses your APIKO API key.</description>
   </item>
 </channel>
 </rss>

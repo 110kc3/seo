@@ -1,7 +1,28 @@
 {
-  "count": 374,
+  "count": 375,
   "updated": "2026-12-06",
   "listings": [
+    {
+      "slug": "solo-lemon-founder-news",
+      "name": "Solo Lemon MCP for Ukrainian Founder News",
+      "url": "https://sololemonx.com/en/mcp-guide",
+      "description": "Search Ukrainian founder news, practical micro-SaaS guides, and archived solo lemon. Telegram posts. Read published articles and use the original URLs for citations. Tools: search_publications and get_publication. The public Streamable HTTP endpoint is read-only and requires no key or account.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "mcp": "https://sololemonx.com/mcp"
+      },
+      "tags": [
+        "mcp",
+        "ukraine",
+        "founder-news",
+        "micro-saas"
+      ],
+      "created": "2026-12-06",
+      "github_user": "vladbash",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "wall-independent-products",
       "name": "Wall MCP for Independent Products",
