@@ -159,6 +159,14 @@
     <description>Search Ukrainian founder news, practical micro-SaaS guides, and archived solo lemon. Telegram posts. Read published articles and use the original URLs for citations. Tools: search_publications and get_publication. The public Streamable HTTP endpoint is read-only and requires no key or account.</description>
   </item>
   <item>
+    <title>Sverk AI Browser</title>
+    <link>https://index.percall.dev/l/sverk-ai-browser.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/sverk-ai-browser.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Fast AI web browser for Windows, Android and iOS with built-in ad &amp; tracker blocker, floating AI chat assistant over any page, in-place page translation, and local scam &amp; phishing warnings.</description>
+  </item>
+  <item>
     <title>Wall MCP for Independent Products</title>
     <link>https://index.percall.dev/l/wall-independent-products.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/wall-independent-products.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Find and cite public dataset editions through a keyless HTTP API. Inspect original sources and edition-specific reuse terms, and verify available CSV or Parquet downloads. Agent quickstart: https://fonsora.net/agents/</description>
-  </item>
-  <item>
-    <title>Gabsy</title>
-    <link>https://index.percall.dev/l/gabsy.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/gabsy.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Dictate text and edit a selected passage by voice on Apple silicon Macs running macOS 26 or later. Speech recognition and polishing can run offline after model setup.</description>
   </item>
 </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "count": 393,
+  "count": 394,
   "updated": "2026-12-06",
   "listings": [
     {
@@ -389,6 +389,28 @@
       ],
       "created": "2026-12-06",
       "github_user": "vladbash",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "sverk-ai-browser",
+      "name": "Sverk AI Browser",
+      "url": "https://sverk.ai",
+      "description": "Fast AI web browser for Windows, Android and iOS with built-in ad & tracker blocker, floating AI chat assistant over any page, in-place page translation, and local scam & phishing warnings.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://sverk.ai/llms.txt"
+      },
+      "tags": [
+        "browser",
+        "ai-browser",
+        "ad-blocker",
+        "privacy",
+        "anti-phishing"
+      ],
+      "created": "2026-12-06",
+      "github_user": "gacson",
       "tier": "free",
       "origin": "self-registered"
     },

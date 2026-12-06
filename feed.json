@@ -286,6 +286,22 @@
       "external_url": "https://sololemonx.com/en/mcp-guide"
     },
     {
+      "id": "https://index.percall.dev/l/sverk-ai-browser.html",
+      "url": "https://index.percall.dev/l/sverk-ai-browser.html",
+      "title": "Sverk AI Browser",
+      "content_text": "Fast AI web browser for Windows, Android and iOS with built-in ad & tracker blocker, floating AI chat assistant over any page, in-place page translation, and local scam & phishing warnings.",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "app",
+        "browser",
+        "ai-browser",
+        "ad-blocker",
+        "privacy",
+        "anti-phishing"
+      ],
+      "external_url": "https://sverk.ai"
+    },
+    {
       "id": "https://index.percall.dev/l/wall-independent-products.html",
       "url": "https://index.percall.dev/l/wall-independent-products.html",
       "title": "Wall MCP for Independent Products",
@@ -715,21 +731,6 @@
         "api"
       ],
       "external_url": "https://fonsora.net/"
-    },
-    {
-      "id": "https://index.percall.dev/l/gabsy.html",
-      "url": "https://index.percall.dev/l/gabsy.html",
-      "title": "Gabsy",
-      "content_text": "Dictate text and edit a selected passage by voice on Apple silicon Macs running macOS 26 or later. Speech recognition and polishing can run offline after model setup.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "app",
-        "dictation",
-        "macos",
-        "voice-editing",
-        "on-device"
-      ],
-      "external_url": "https://gabsy.dev/"
     }
   ]
 }
