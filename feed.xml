@@ -63,6 +63,14 @@
     <description>Compare two of your own MP4 edits for opening and pacing against the same brief. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/creative-cut-comparison.html</description>
   </item>
   <item>
+    <title>Domain Health Audit | HTF Agentic</title>
+    <link>https://index.percall.dev/l/htf-domain-health-audit.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/htf-domain-health-audit.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/domain-health-audit.html</description>
+  </item>
+  <item>
     <title>Employer Job Change Monitor | HTF Agentic</title>
     <link>https://index.percall.dev/l/htf-employer-job-change-monitor.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/htf-employer-job-change-monitor.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Website and GitHub repository security checks for SaaS teams. The first website scan and public GitHub repository scans are free. Paid plans support private repository scanning and optional AI-assisted review of selected server files.</description>
-  </item>
-  <item>
-    <title>Blogo</title>
-    <link>https://index.percall.dev/l/blogo.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/blogo.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Blogo helps B2B editors plan articles from site content and search signals. Editors can confirm a writing plan and review draft claims before Markdown export or handoff to WordPress. REST and remote MCP documentation is public.</description>
   </item>
 </channel>
 </rss>

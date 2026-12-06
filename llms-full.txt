@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 389 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 390 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (389)
+## All listings (390)
 
 ### AI Anime by PickerSoft (ai-anime-pickersoft)
 - url: https://www.pickersoft.com/en/apps/sdanim/
@@ -355,6 +355,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mcp.apify.com?tools=apifmcpfactory/creative-cut-comparison
 - listing JSON: https://index.percall.dev/listings/htf-creative-cut-comparison.json
 - listing page: https://index.percall.dev/l/htf-creative-cut-comparison.html
+
+### Domain Health Audit | HTF Agentic (htf-domain-health-audit)
+- url: https://apify.com/apifmcpfactory/domain-health-audit
+- category: mcp · pricing: paid · tags: mcp, dns, email-authentication
+- Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/domain-health-audit.html
+- mcp: https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit
+- listing JSON: https://index.percall.dev/listings/htf-domain-health-audit.json
+- listing page: https://index.percall.dev/l/htf-domain-health-audit.html
 
 ### Employer Job Change Monitor | HTF Agentic (htf-employer-job-change-monitor)
 - url: https://apify.com/apifmcpfactory/employer-job-change-monitor

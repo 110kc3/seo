@@ -110,6 +110,20 @@
       "external_url": "https://apify.com/apifmcpfactory/creative-cut-comparison"
     },
     {
+      "id": "https://index.percall.dev/l/htf-domain-health-audit.html",
+      "url": "https://index.percall.dev/l/htf-domain-health-audit.html",
+      "title": "Domain Health Audit | HTF Agentic",
+      "content_text": "Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/domain-health-audit.html",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "dns",
+        "email-authentication"
+      ],
+      "external_url": "https://apify.com/apifmcpfactory/domain-health-audit"
+    },
+    {
       "id": "https://index.percall.dev/l/htf-employer-job-change-monitor.html",
       "url": "https://index.percall.dev/l/htf-employer-job-change-monitor.html",
       "title": "Employer Job Change Monitor | HTF Agentic",
@@ -713,21 +727,6 @@
         "github"
       ],
       "external_url": "https://www.scanmysaas.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/blogo.html",
-      "url": "https://index.percall.dev/l/blogo.html",
-      "title": "Blogo",
-      "content_text": "Blogo helps B2B editors plan articles from site content and search signals. Editors can confirm a writing plan and review draft claims before Markdown export or handoff to WordPress. REST and remote MCP documentation is public.",
-      "date_published": "2026-12-01T00:00:00Z",
-      "tags": [
-        "app",
-        "content-marketing",
-        "editorial-workflow",
-        "writing",
-        "mcp"
-      ],
-      "external_url": "https://www.blogo.ai/"
     }
   ]
 }
