@@ -228,13 +228,15 @@
       "id": "https://index.percall.dev/l/htf-sheet-keyed-reconciliation.html",
       "url": "https://index.percall.dev/l/htf-sheet-keyed-reconciliation.html",
       "title": "Google Sheets Keyed Reconciliation | HTF Agentic",
-      "content_text": "Preview Google Sheets changes by SKU, verify approved writes, and export the review. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html",
+      "content_text": "Approve supplier catalogue changes in Google Sheets. Review old and proposed values by SKU, then verify the approved write. Inspect a four-cell fictional preview without signing in or running anything: https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=percall&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=percall-sheets-approval-01",
       "date_published": "2026-12-06T00:00:00Z",
       "tags": [
         "mcp",
         "mcp",
         "spreadsheet",
-        "reconciliation"
+        "reconciliation",
+        "supplier",
+        "sku"
       ],
       "external_url": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation"
     },
