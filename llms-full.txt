@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 380 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 381 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (380)
+## All listings (381)
 
 ### AI Anime by PickerSoft (ai-anime-pickersoft)
 - url: https://www.pickersoft.com/en/apps/sdanim/
@@ -332,6 +332,14 @@ A response does not verify authentication, payment or tool behavior.
 - Android app for fictional male portraits from text or 20+ style presets, without a selfie. Free ad-supported tier includes up to 5 images and 3 videos daily. Optional subscription adds negative prompts and higher video limits. Prompts are processed on servers; internet is required. This is an app, not a browser generator. Google Play: https://play.google.com/store/apps/details?id=com.picker.sdhandsome . Developer-submitted with AI assistance.
 - listing JSON: https://index.percall.dev/listings/ai-handsome-pickersoft.json
 - listing page: https://index.percall.dev/l/ai-handsome-pickersoft.html
+
+### Giky API (giky-api)
+- url: https://gikyapi.com/
+- category: api · pricing: paid · tags: video-generation, image-generation, model-catalog, rest-api
+- REST API for asynchronous image and video generation. Retrieve the public model catalog without an account to inspect inputs, availability, and USD prices. Generation requests require a private bearer API key, an Idempotency-Key and prepaid balance. Poll the task ID for status and completed output URLs. Developer documentation: https://gikyapi.com/docs/.
+- openapi: https://gikyapi.com/openapi.json
+- listing JSON: https://index.percall.dev/listings/giky-api.json
+- listing page: https://index.percall.dev/l/giky-api.html
 
 ### Photo Picker: Film Camera (photo-picker-pickersoft)
 - url: https://www.pickersoft.com/en/apps/photopicker/

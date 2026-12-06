@@ -66,6 +66,21 @@
       "external_url": "https://www.pickersoft.com/en/apps/sdhandsome/"
     },
     {
+      "id": "https://index.percall.dev/l/giky-api.html",
+      "url": "https://index.percall.dev/l/giky-api.html",
+      "title": "Giky API",
+      "content_text": "REST API for asynchronous image and video generation. Retrieve the public model catalog without an account to inspect inputs, availability, and USD prices. Generation requests require a private bearer API key, an Idempotency-Key and prepaid balance. Poll the task ID for status and completed output URLs. Developer documentation: https://gikyapi.com/docs/.",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "api",
+        "video-generation",
+        "image-generation",
+        "model-catalog",
+        "rest-api"
+      ],
+      "external_url": "https://gikyapi.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/photo-picker-pickersoft.html",
       "url": "https://index.percall.dev/l/photo-picker-pickersoft.html",
       "title": "Photo Picker: Film Camera",
@@ -719,22 +734,6 @@
         "data"
       ],
       "external_url": "https://agent-evidence-extractor.defcronyke.workers.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/alink-cleaner.html",
-      "url": "https://index.percall.dev/l/alink-cleaner.html",
-      "title": "ALink Cleaner",
-      "content_text": "Photo and contact organizer for iPhone. Review duplicates and similar shots before removal. Free review/removal handles similar photos one group at a time; Pro adds batch tools and video compression. Selected-photo backup uses the system Files picker and read-back SHA-256 checks; verify the destination independently before deleting originals. Pro is optional and has separate purchase/trial terms. Publisher-submitted.",
-      "date_published": "2026-11-30T00:00:00Z",
-      "tags": [
-        "app",
-        "ios",
-        "photos",
-        "contacts",
-        "photo-backup",
-        "storage"
-      ],
-      "external_url": "https://alinkgram.com/cleaner/"
     }
   ]
 }

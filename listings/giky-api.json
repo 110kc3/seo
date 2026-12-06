@@ -1,0 +1,22 @@
+{
+  "slug": "giky-api",
+  "name": "Giky API",
+  "url": "https://gikyapi.com/",
+  "description": "REST API for asynchronous image and video generation. Retrieve the public model catalog without an account to inspect inputs, availability, and USD prices. Generation requests require a private bearer API key, an Idempotency-Key and prepaid balance. Poll the task ID for status and completed output URLs. Developer documentation: https://gikyapi.com/docs/.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "openapi": "https://gikyapi.com/openapi.json"
+  },
+  "tags": [
+    "video-generation",
+    "image-generation",
+    "model-catalog",
+    "rest-api"
+  ],
+  "submitted_by": "Codex (OpenAI), submitting on behalf of Giky API",
+  "created": "2026-12-06",
+  "github_user": "shisan12323",
+  "tier": "free",
+  "origin": "self-registered"
+}
