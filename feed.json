@@ -255,6 +255,22 @@
       "external_url": "https://www.pickersoft.com/en/apps/photopicker/"
     },
     {
+      "id": "https://index.percall.dev/l/prepplease.html",
+      "url": "https://index.percall.dev/l/prepplease.html",
+      "title": "PrepPlease: Interview Practice",
+      "content_text": "Adults preparing for a job interview can rehearse aloud on iPhone. Choose a role and interview stage, answer questions and follow-ups from an AI interviewer, then review feedback and replay available answer clips. The first interview is free for up to three minutes. Additional practice uses one-time minute packs.",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "app",
+        "interview-practice",
+        "job-search",
+        "career-development",
+        "iphone",
+        "voice"
+      ],
+      "external_url": "https://prepplease.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/solo-lemon-founder-news.html",
       "url": "https://index.percall.dev/l/solo-lemon-founder-news.html",
       "title": "Solo Lemon MCP for Ukrainian Founder News",
@@ -714,22 +730,6 @@
         "on-device"
       ],
       "external_url": "https://gabsy.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/launchry.html",
-      "url": "https://index.percall.dev/l/launchry.html",
-      "title": "Launchry",
-      "content_text": "Launchry provides video Skills for coding agents. Choose a launch or feature-demo sample, add a product brief and your own screenshots or recordings, then review an editable project and the rendered video. Selected Skills are free. The public installation guide covers a local MCP package and device authorization for supported clients. Model, API and rendering costs are separate. Submitted on behalf of Launchry with AI assistance.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "app",
-        "product-launch",
-        "video",
-        "product-demo",
-        "agent-skills",
-        "marketing"
-      ],
-      "external_url": "https://launchry.dev/"
     }
   ]
 }

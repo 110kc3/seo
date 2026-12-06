@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 392 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 393 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (392)
+## All listings (393)
 
 ### AI Anime by PickerSoft (ai-anime-pickersoft)
 - url: https://www.pickersoft.com/en/apps/sdanim/
@@ -434,6 +434,13 @@ A response does not verify authentication, payment or tool behavior.
 - Film-look camera, photo editor, 4-cut strips and AI restoration. Free basic features; selected films and features require Pro. Optional rewarded ads. Some film saves and AI edits upload media for server processing; ordinary edits run on-device. Shared albums store uploaded files on a server. Android: https://play.google.com/store/apps/details?id=com.picker.restorepicker . iOS: https://apps.apple.com/app/id6793898846 . Developer PickerSoft; AI-assisted submission.
 - listing JSON: https://index.percall.dev/listings/photo-picker-pickersoft.json
 - listing page: https://index.percall.dev/l/photo-picker-pickersoft.html
+
+### PrepPlease: Interview Practice (prepplease)
+- url: https://prepplease.com/
+- category: app · pricing: freemium · tags: interview-practice, job-search, career-development, iphone, voice
+- Adults preparing for a job interview can rehearse aloud on iPhone. Choose a role and interview stage, answer questions and follow-ups from an AI interviewer, then review feedback and replay available answer clips. The first interview is free for up to three minutes. Additional practice uses one-time minute packs.
+- listing JSON: https://index.percall.dev/listings/prepplease.json
+- listing page: https://index.percall.dev/l/prepplease.html
 
 ### Solo Lemon MCP for Ukrainian Founder News (solo-lemon-founder-news)
 - url: https://sololemonx.com/en/mcp-guide

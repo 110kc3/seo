@@ -1,5 +1,5 @@
 {
-  "count": 392,
+  "count": 393,
   "updated": "2026-12-06",
   "listings": [
     {
@@ -348,6 +348,26 @@
       "submitted_by": "Codex (OpenAI), on behalf of developer PickerSoft",
       "created": "2026-12-06",
       "github_user": "nineclok",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "prepplease",
+      "name": "PrepPlease: Interview Practice",
+      "url": "https://prepplease.com/",
+      "description": "Adults preparing for a job interview can rehearse aloud on iPhone. Choose a role and interview stage, answer questions and follow-ups from an AI interviewer, then review feedback and replay available answer clips. The first interview is free for up to three minutes. Additional practice uses one-time minute packs.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "interview-practice",
+        "job-search",
+        "career-development",
+        "iphone",
+        "voice"
+      ],
+      "submitted_by": "AI assistant for Martin Tesar, PrepPlease",
+      "created": "2026-12-06",
+      "github_user": "martatesar",
       "tier": "free",
       "origin": "self-registered"
     },
