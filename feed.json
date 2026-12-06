@@ -110,6 +110,20 @@
       "external_url": "https://apify.com/apifmcpfactory/creative-cut-comparison"
     },
     {
+      "id": "https://index.percall.dev/l/htf-employer-job-change-monitor.html",
+      "url": "https://index.percall.dev/l/htf-employer-job-change-monitor.html",
+      "title": "Employer Job Change Monitor | HTF Agentic",
+      "content_text": "Review public Lever jobs entering a saved search, changing or needing a source check. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "jobs",
+        "monitoring"
+      ],
+      "external_url": "https://apify.com/apifmcpfactory/employer-job-change-monitor"
+    },
+    {
       "id": "https://index.percall.dev/l/htf-keyword-demand-evidence.html",
       "url": "https://index.percall.dev/l/htf-keyword-demand-evidence.html",
       "title": "Keyword Planner Export Review | HTF Agentic",
@@ -716,21 +730,6 @@
         "web-app"
       ],
       "external_url": "https://chartmystitch.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/fetchfox.html",
-      "url": "https://index.percall.dev/l/fetchfox.html",
-      "title": "FetchFox",
-      "content_text": "FetchFox is a usage-based web scraping API. Agents can read pages as Markdown, crawl matching URLs, and extract structured records from one or more pages. The same operations are available over a hosted MCP server. See https://fetchfox.ai/auth.md for owner-approved agent signup.",
-      "date_published": "2026-12-01T00:00:00Z",
-      "tags": [
-        "api",
-        "web-scraping",
-        "structured-data",
-        "mcp",
-        "web-crawling"
-      ],
-      "external_url": "https://fetchfox.ai/?utm_source=percall_index&utm_medium=agent_directory&utm_campaign=agent_discovery_20261201"
     }
   ]
 }

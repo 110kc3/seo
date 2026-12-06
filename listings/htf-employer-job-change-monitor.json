@@ -1,0 +1,21 @@
+{
+  "slug": "htf-employer-job-change-monitor",
+  "name": "Employer Job Change Monitor | HTF Agentic",
+  "url": "https://apify.com/apifmcpfactory/employer-job-change-monitor",
+  "description": "Review public Lever jobs entering a saved search, changing or needing a source check. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html",
+  "category": "mcp",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "mcp": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-change-monitor"
+  },
+  "tags": [
+    "mcp",
+    "jobs",
+    "monitoring"
+  ],
+  "submitted_by": "HTF Agentic",
+  "created": "2026-12-06",
+  "github_user": "apifymcpfactory-droid",
+  "tier": "free",
+  "origin": "self-registered"
+}
