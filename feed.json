@@ -33,6 +33,22 @@
       "external_url": "https://tryklakk.com/en/windows/#website-windows"
     },
     {
+      "id": "https://index.percall.dev/l/photo-tool-shed.html",
+      "url": "https://index.percall.dev/l/photo-tool-shed.html",
+      "title": "Photo Tool Shed",
+      "content_text": "Photo Tool Shed is a collection of free tools for everyday image work. Resize or compress batches of photos, convert HEIC and WebP files to more widely supported formats, crop a picture to a fixed aspect ratio, pick colors from an image or combine photos into a PDF. The tools process files on your device and are available in English and Russian without an account.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "tags": [
+        "app",
+        "photo",
+        "image-editing",
+        "compression",
+        "file-conversion",
+        "design"
+      ],
+      "external_url": "https://phototoolshed.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/seller-tool-shed.html",
       "url": "https://index.percall.dev/l/seller-tool-shed.html",
       "title": "Seller Tool Shed",
@@ -721,22 +737,6 @@
         "mcp"
       ],
       "external_url": "https://www.salestouch.io"
-    },
-    {
-      "id": "https://index.percall.dev/l/alink-apps.html",
-      "url": "https://index.percall.dev/l/alink-apps.html",
-      "title": "ALink Apps",
-      "content_text": "Run arm64 Linux command-line programs on iPhone and iPad in a local terminal with mksh, toybox, pipes and scripts. Import your own programs through Files. Android APK execution is available on iPhone only, with slower interpretation and limited compatibility; Google-service apps are not supported. No Linux desktop or package manager. Free US App Store download, not a time-limited offer claim. Publisher-submitted; no new runtime test.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "app",
-        "ios",
-        "linux",
-        "terminal",
-        "command-line",
-        "android-apk"
-      ],
-      "external_url": "https://alinkgram.com/apps/"
     }
   ]
 }

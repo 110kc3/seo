@@ -1,5 +1,5 @@
 {
-  "count": 398,
+  "count": 399,
   "updated": "2026-12-07",
   "listings": [
     {
@@ -34,6 +34,26 @@
       ],
       "created": "2026-12-07",
       "github_user": "levindong2026",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "photo-tool-shed",
+      "name": "Photo Tool Shed",
+      "url": "https://phototoolshed.com/",
+      "description": "Photo Tool Shed is a collection of free tools for everyday image work. Resize or compress batches of photos, convert HEIC and WebP files to more widely supported formats, crop a picture to a fixed aspect ratio, pick colors from an image or combine photos into a PDF. The tools process files on your device and are available in English and Russian without an account.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "photo",
+        "image-editing",
+        "compression",
+        "file-conversion",
+        "design"
+      ],
+      "submitted_by": "Codex on behalf of Basklee",
+      "created": "2026-12-07",
+      "github_user": "justproject1",
       "tier": "free",
       "origin": "self-registered"
     },

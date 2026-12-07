@@ -23,6 +23,14 @@
     <description>Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.4 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.</description>
   </item>
   <item>
+    <title>Photo Tool Shed</title>
+    <link>https://index.percall.dev/l/photo-tool-shed.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/photo-tool-shed.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Photo Tool Shed is a collection of free tools for everyday image work. Resize or compress batches of photos, convert HEIC and WebP files to more widely supported formats, crop a picture to a fixed aspect ratio, pick colors from an image or combine photos into a PDF. The tools process files on your device and are available in English and Russian without an account.</description>
+  </item>
+  <item>
     <title>Seller Tool Shed</title>
     <link>https://index.percall.dev/l/seller-tool-shed.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/seller-tool-shed.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>SalesTouch gives Claude, Codex, and other MCP-compatible clients tools to find and research prospects on LinkedIn. Agents can read profiles, companies, posts, and conversations, build prospect lists from LinkedIn searches or Sales Navigator, and manage invitations, messages, and follow-ups. The remote server connects through scoped OAuth.</description>
-  </item>
-  <item>
-    <title>ALink Apps</title>
-    <link>https://index.percall.dev/l/alink-apps.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/alink-apps.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Run arm64 Linux command-line programs on iPhone and iPad in a local terminal with mksh, toybox, pipes and scripts. Import your own programs through Files. Android APK execution is available on iPhone only, with slower interpretation and limited compatibility; Google-service apps are not supported. No Linux desktop or package manager. Free US App Store download, not a time-limited offer claim. Publisher-submitted; no new runtime test.</description>
   </item>
 </channel>
 </rss>
