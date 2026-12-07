@@ -17,6 +17,22 @@
       "external_url": "https://gimmepage.com/"
     },
     {
+      "id": "https://index.percall.dev/l/klakk.html",
+      "url": "https://index.percall.dev/l/klakk.html",
+      "title": "Klakk",
+      "content_text": "Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.4 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "tags": [
+        "app",
+        "windows",
+        "desktop",
+        "keyboard",
+        "audio",
+        "trial"
+      ],
+      "external_url": "https://tryklakk.com/en/windows/#website-windows"
+    },
+    {
       "id": "https://index.percall.dev/l/seller-tool-shed.html",
       "url": "https://index.percall.dev/l/seller-tool-shed.html",
       "title": "Seller Tool Shed",
@@ -721,22 +737,6 @@
         "android-apk"
       ],
       "external_url": "https://alinkgram.com/apps/"
-    },
-    {
-      "id": "https://index.percall.dev/l/alink-homelab.html",
-      "url": "https://index.percall.dev/l/alink-homelab.html",
-      "title": "ALink Homelab",
-      "content_text": "iPhone and iPad dashboard for Docker, Proxmox VE and Synology DSM. Monitor one server free or use the offline demo. Management actions and additional connections require a paid plan. Availability depends on server versions, permissions and trusted HTTPS. The App Store link provides the current released app. Publisher-submitted information; no new server, runtime or privacy test.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "app",
-        "ios",
-        "homelab",
-        "docker",
-        "proxmox",
-        "synology"
-      ],
-      "external_url": "https://apps.apple.com/us/app/id6840498223"
     }
   ]
 }
