@@ -6,6 +6,17 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/gimmepage.html",
+      "url": "https://index.percall.dev/l/gimmepage.html",
+      "title": "GimmePage",
+      "content_text": "GimmePage is Oddbench’s hosted API for fetching a known public web page as Markdown, HTML, plain text, or structured JSON. Optional browser rendering handles pages that need JavaScript. Access requires a bearer API key and a prepaid credit balance with a $5 minimum top-up. Submitted by Oddbench with AI assistance.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "tags": [
+        "api"
+      ],
+      "external_url": "https://gimmepage.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/ai-anime-pickersoft.html",
       "url": "https://index.percall.dev/l/ai-anime-pickersoft.html",
       "title": "AI Anime by PickerSoft",
@@ -722,22 +733,6 @@
         "ipados"
       ],
       "external_url": "https://alinkgram.com/rdp/iphone/"
-    },
-    {
-      "id": "https://index.percall.dev/l/alink-tv-remote.html",
-      "url": "https://index.percall.dev/l/alink-tv-remote.html",
-      "title": "ALink TV Remote",
-      "content_text": "Wi-Fi remote for compatible Roku, Android TV and Google TV devices from iPhone/iPad (iOS 17+). Free navigation and playback; Android/Google TV pairing uses a TV PIN. Optional Pro adds keyboard input for Roku only. Apple Watch controls saved Roku devices with the nearby iPhone app open. Same Wi-Fi and TV support are required. Publisher-submitted; no new pairing/device test.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "app",
-        "ios",
-        "roku",
-        "android-tv",
-        "tv-remote",
-        "apple-watch"
-      ],
-      "external_url": "https://alinkgram.com/tvremote/"
     }
   ]
 }

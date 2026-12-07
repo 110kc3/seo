@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>GimmePage</title>
+    <link>https://index.percall.dev/l/gimmepage.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/gimmepage.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>GimmePage is Oddbench’s hosted API for fetching a known public web page as Markdown, HTML, plain text, or structured JSON. Optional browser rendering handles pages that need JavaScript. Access requires a bearer API key and a prepaid credit balance with a $5 minimum top-up. Submitted by Oddbench with AI assistance.</description>
+  </item>
+  <item>
     <title>AI Anime by PickerSoft</title>
     <link>https://index.percall.dev/l/ai-anime-pickersoft.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/ai-anime-pickersoft.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>iPhone and iPad client (iOS 17+) for authorized Windows RDP and Mac Screen Sharing/VNC connections. Keep sessions in tabs and use touch, trackpad, keyboard or mouse. This mobile edition is separate from the Windows client. The destination needs a supported enabled service and reachable network; Windows Home cannot host RDP. Optional Firebase statistics choices apply. Free US download; publisher-submitted, no new connection test.</description>
-  </item>
-  <item>
-    <title>ALink TV Remote</title>
-    <link>https://index.percall.dev/l/alink-tv-remote.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/alink-tv-remote.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Wi-Fi remote for compatible Roku, Android TV and Google TV devices from iPhone/iPad (iOS 17+). Free navigation and playback; Android/Google TV pairing uses a TV PIN. Optional Pro adds keyboard input for Roku only. Apple Watch controls saved Roku devices with the nearby iPhone app open. Same Wi-Fi and TV support are required. Publisher-submitted; no new pairing/device test.</description>
   </item>
 </channel>
 </rss>

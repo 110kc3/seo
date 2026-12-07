@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 395 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 396 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,16 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (395)
+## All listings (396)
+
+### GimmePage (gimmepage)
+- url: https://gimmepage.com/
+- category: api · pricing: paid
+- GimmePage is Oddbench’s hosted API for fetching a known public web page as Markdown, HTML, plain text, or structured JSON. Optional browser rendering handles pages that need JavaScript. Access requires a bearer API key and a prepaid credit balance with a $5 minimum top-up. Submitted by Oddbench with AI assistance.
+- llms_txt: https://gimmepage.com/llms.txt
+- mcp: https://gimmepage.com/mcp
+- listing JSON: https://index.percall.dev/listings/gimmepage.json
+- listing page: https://index.percall.dev/l/gimmepage.html
 
 ### AI Anime by PickerSoft (ai-anime-pickersoft)
 - url: https://www.pickersoft.com/en/apps/sdanim/

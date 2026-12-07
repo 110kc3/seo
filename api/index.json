@@ -1,7 +1,23 @@
 {
-  "count": 395,
-  "updated": "2026-12-06",
+  "count": 396,
+  "updated": "2026-12-07",
   "listings": [
+    {
+      "slug": "gimmepage",
+      "name": "GimmePage",
+      "url": "https://gimmepage.com/",
+      "description": "GimmePage is Oddbench’s hosted API for fetching a known public web page as Markdown, HTML, plain text, or structured JSON. Optional browser rendering handles pages that need JavaScript. Access requires a bearer API key and a prepaid credit balance with a $5 minimum top-up. Submitted by Oddbench with AI assistance.",
+      "category": "api",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://gimmepage.com/llms.txt",
+        "mcp": "https://gimmepage.com/mcp"
+      },
+      "created": "2026-12-07",
+      "github_user": "Nik5036350",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "ai-anime-pickersoft",
       "name": "AI Anime by PickerSoft",
