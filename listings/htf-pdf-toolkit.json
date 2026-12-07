@@ -2,7 +2,7 @@
   "slug": "htf-pdf-toolkit",
   "name": "PDF Toolkit | HTF Agentic",
   "url": "https://apify.com/apifmcpfactory/pdf-toolkit",
-  "description": "Merge, split, compress, convert, rotate and watermark PDFs, including batch jobs. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/pdf-toolkit.html",
+  "description": "Check catalogue links after compression or extract a page before replacing a live PDF. Open the fictional two-page preflight at https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html?utm_source=percall&utm_medium=referral&utm_campaign=pdf-toolkit-001&utm_content=percall-pdf-catalogue-preflight-01#catalogue-preflight before authorising a run. Apify bills usage. See the separate MCPize edition at https://mcpize.com/mcp/pdf-toolkit-mcp for its limits and pricing.",
   "category": "mcp",
   "pricing": "paid",
   "machine_endpoints": {
@@ -11,11 +11,14 @@
   "tags": [
     "mcp",
     "pdf",
-    "documents"
+    "documents",
+    "catalogues",
+    "compression"
   ],
   "submitted_by": "HTF Agentic",
   "created": "2026-12-06",
   "github_user": "apifymcpfactory-droid",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2026-12-07"
 }
