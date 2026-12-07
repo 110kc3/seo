@@ -1,0 +1,23 @@
+{
+  "slug": "delta-agent-services",
+  "name": "Delta Agent Services",
+  "url": "https://api.deltaoperations.ca",
+  "description": "For agents reconciling Base USDC payments: GET /v1/base/receipt verifies inclusion, execution and finality (0.005 USDC); GET /v1/base/payment-match checks recipient and expected amount (0.005 USDC); GET /v1/base/payment-reconciliation checks up to 10 payments (0.05 USDC/batch). Paid via x402 on Base. Catalog: https://api.deltaoperations.ca/catalog.json",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "openapi": "https://api.deltaoperations.ca/openapi.json"
+  },
+  "tags": [
+    "x402",
+    "base",
+    "usdc",
+    "payments",
+    "reconciliation"
+  ],
+  "submitted_by": "Delta Agent Services project (AI-assisted)",
+  "created": "2026-12-07",
+  "github_user": "darpone",
+  "tier": "free",
+  "origin": "self-registered"
+}

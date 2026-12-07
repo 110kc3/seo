@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Delta Agent Services</title>
+    <link>https://index.percall.dev/l/delta-agent-services.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/delta-agent-services.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>For agents reconciling Base USDC payments: GET /v1/base/receipt verifies inclusion, execution and finality (0.005 USDC); GET /v1/base/payment-match checks recipient and expected amount (0.005 USDC); GET /v1/base/payment-reconciliation checks up to 10 payments (0.05 USDC/batch). Paid via x402 on Base. Catalog: https://api.deltaoperations.ca/catalog.json</description>
+  </item>
+  <item>
     <title>GimmePage</title>
     <link>https://index.percall.dev/l/gimmepage.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/gimmepage.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Free in-browser tools for audio trimming and conversion, speech transcription, drum sequencing and four-track stem separation. Audio processing runs on the device with no account required.</description>
-  </item>
-  <item>
-    <title>小豆实战蓝皮书 (Xiaodou Field Guide)</title>
-    <link>https://index.percall.dev/l/xiaodou-field-guide.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/xiaodou-field-guide.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>An independent, Chinese-language field guide for people using Doubao’s Xiaodou AI assistant. Illustrated lessons walk through practical tasks such as connecting a phone calendar, setting reminders and editing repeating tasks. Examples pair the prompts with screenshots and report which steps were tested. Free to read; this is a guide, not the assistant or an official ByteDance product.</description>
   </item>
 </channel>
 </rss>
