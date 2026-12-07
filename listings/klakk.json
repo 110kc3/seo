@@ -1,7 +1,7 @@
 {
   "slug": "klakk",
   "name": "Klakk",
-  "url": "https://tryklakk.com/en/windows/#website-windows",
+  "url": "https://tryklakk.com/en/windows/?utm_source=ai_product_index&utm_medium=referral&utm_campaign=windows_directory#website-windows",
   "description": "Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.4 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.",
   "category": "app",
   "pricing": "paid",
@@ -15,5 +15,6 @@
   "created": "2026-12-07",
   "github_user": "levindong2026",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2026-12-07"
 }
