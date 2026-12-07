@@ -63,6 +63,22 @@
       "external_url": "https://openmewhen.app/"
     },
     {
+      "id": "https://index.percall.dev/l/parle-french-pronunciation.html",
+      "url": "https://index.percall.dev/l/parle-french-pronunciation.html",
+      "title": "Parle Français: Learn French",
+      "content_text": "French pronunciation and speaking practice for beginners on iPhone and iPad. Watch subtitled French scenes, replay a line and record a reply. Four First Contact missions and 35 sound references are free. Optional Premium opens all 128 missions. Free browser practice is linked on the official website.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "tags": [
+        "app",
+        "french",
+        "pronunciation",
+        "language-learning",
+        "education",
+        "ios"
+      ],
+      "external_url": "https://getparle.app/app/"
+    },
+    {
       "id": "https://index.percall.dev/l/photo-tool-shed.html",
       "url": "https://index.percall.dev/l/photo-tool-shed.html",
       "title": "Photo Tool Shed",
@@ -722,20 +738,6 @@
         "interactive-fiction"
       ],
       "external_url": "https://visitpinecourt.com/?lang=en&desk=lots&start=relationship-hall-visit&utm_source=aiproductindex&utm_medium=directory&utm_campaign=lingqian-argument-pause#room/lots"
-    },
-    {
-      "id": "https://index.percall.dev/l/sound-tools.html",
-      "url": "https://index.percall.dev/l/sound-tools.html",
-      "title": "Sound Tools",
-      "content_text": "Free in-browser tools for audio trimming and conversion, speech transcription, drum sequencing and four-track stem separation. Audio processing runs on the device with no account required.",
-      "date_published": "2026-12-03T00:00:00Z",
-      "tags": [
-        "app",
-        "audio",
-        "transcription",
-        "browser"
-      ],
-      "external_url": "https://soundtools.app/"
     }
   ]
 }

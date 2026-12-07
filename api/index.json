@@ -1,5 +1,5 @@
 {
-  "count": 401,
+  "count": 402,
   "updated": "2026-12-07",
   "listings": [
     {
@@ -79,6 +79,29 @@
       "submitted_by": "OpenMeWhen",
       "created": "2026-12-07",
       "github_user": "waymonsam",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "parle-french-pronunciation",
+      "name": "Parle Français: Learn French",
+      "url": "https://getparle.app/app/",
+      "description": "French pronunciation and speaking practice for beginners on iPhone and iPad. Watch subtitled French scenes, replay a line and record a reply. Four First Contact missions and 35 sound references are free. Optional Premium opens all 128 missions. Free browser practice is linked on the official website.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://getparle.app/llms.txt"
+      },
+      "tags": [
+        "french",
+        "pronunciation",
+        "language-learning",
+        "education",
+        "ios"
+      ],
+      "submitted_by": "Codex on behalf of Parle",
+      "created": "2026-12-07",
+      "github_user": "levindong2026",
       "tier": "free",
       "origin": "self-registered"
     },

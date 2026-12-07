@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 401 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 402 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (401)
+## All listings (402)
 
 ### Delta Agent Services (delta-agent-services)
 - url: https://api.deltaoperations.ca
@@ -336,6 +336,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://openmewhen.app/llms.txt
 - listing JSON: https://index.percall.dev/listings/openmewhen.json
 - listing page: https://index.percall.dev/l/openmewhen.html
+
+### Parle Français: Learn French (parle-french-pronunciation)
+- url: https://getparle.app/app/
+- category: app · pricing: freemium · tags: french, pronunciation, language-learning, education, ios
+- French pronunciation and speaking practice for beginners on iPhone and iPad. Watch subtitled French scenes, replay a line and record a reply. Four First Contact missions and 35 sound references are free. Optional Premium opens all 128 missions. Free browser practice is linked on the official website.
+- llms_txt: https://getparle.app/llms.txt
+- listing JSON: https://index.percall.dev/listings/parle-french-pronunciation.json
+- listing page: https://index.percall.dev/l/parle-french-pronunciation.html
 
 ### Photo Tool Shed (photo-tool-shed)
 - url: https://phototoolshed.com/
