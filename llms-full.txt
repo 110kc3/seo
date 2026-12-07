@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 399 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 400 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (399)
+## All listings (400)
 
 ### GimmePage (gimmepage)
 - url: https://gimmepage.com/
@@ -320,6 +320,14 @@ A response does not verify authentication, payment or tool behavior.
 - Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.4 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.
 - listing JSON: https://index.percall.dev/listings/klakk.json
 - listing page: https://index.percall.dev/l/klakk.html
+
+### OpenMeWhen (openmewhen)
+- url: https://openmewhen.app/
+- category: app · pricing: free · tags: digital-letters, gifts, browser-app
+- Write and send up to six digital Open When letters in one private link for a friend, partner or family member. The recipient chooses a letter to open when its prompt fits. The free browser tool needs no account or app download.
+- llms_txt: https://openmewhen.app/llms.txt
+- listing JSON: https://index.percall.dev/listings/openmewhen.json
+- listing page: https://index.percall.dev/l/openmewhen.html
 
 ### Photo Tool Shed (photo-tool-shed)
 - url: https://phototoolshed.com/

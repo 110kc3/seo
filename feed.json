@@ -33,6 +33,20 @@
       "external_url": "https://tryklakk.com/en/windows/?utm_source=ai_product_index&utm_medium=referral&utm_campaign=windows_directory#website-windows"
     },
     {
+      "id": "https://index.percall.dev/l/openmewhen.html",
+      "url": "https://index.percall.dev/l/openmewhen.html",
+      "title": "OpenMeWhen",
+      "content_text": "Write and send up to six digital Open When letters in one private link for a friend, partner or family member. The recipient chooses a letter to open when its prompt fits. The free browser tool needs no account or app download.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "tags": [
+        "app",
+        "digital-letters",
+        "gifts",
+        "browser-app"
+      ],
+      "external_url": "https://openmewhen.app/"
+    },
+    {
       "id": "https://index.percall.dev/l/photo-tool-shed.html",
       "url": "https://index.percall.dev/l/photo-tool-shed.html",
       "title": "Photo Tool Shed",
@@ -721,22 +735,6 @@
         "ai-assistants"
       ],
       "external_url": "https://xiaodouji.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/salestouch.html",
-      "url": "https://index.percall.dev/l/salestouch.html",
-      "title": "SalesTouch",
-      "content_text": "SalesTouch gives Claude, Codex, and other MCP-compatible clients tools to find and research prospects on LinkedIn. Agents can read profiles, companies, posts, and conversations, build prospect lists from LinkedIn searches or Sales Navigator, and manage invitations, messages, and follow-ups. The remote server connects through scoped OAuth.",
-      "date_published": "2026-12-03T00:00:00Z",
-      "tags": [
-        "mcp",
-        "linkedin",
-        "prospecting",
-        "sales",
-        "outreach",
-        "mcp"
-      ],
-      "external_url": "https://www.salestouch.io"
     }
   ]
 }

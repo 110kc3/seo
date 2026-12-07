@@ -23,6 +23,14 @@
     <description>Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.4 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.</description>
   </item>
   <item>
+    <title>OpenMeWhen</title>
+    <link>https://index.percall.dev/l/openmewhen.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/openmewhen.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Write and send up to six digital Open When letters in one private link for a friend, partner or family member. The recipient chooses a letter to open when its prompt fits. The free browser tool needs no account or app download.</description>
+  </item>
+  <item>
     <title>Photo Tool Shed</title>
     <link>https://index.percall.dev/l/photo-tool-shed.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/photo-tool-shed.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>An independent, Chinese-language field guide for people using Doubao’s Xiaodou AI assistant. Illustrated lessons walk through practical tasks such as connecting a phone calendar, setting reminders and editing repeating tasks. Examples pair the prompts with screenshots and report which steps were tested. Free to read; this is a guide, not the assistant or an official ByteDance product.</description>
-  </item>
-  <item>
-    <title>SalesTouch</title>
-    <link>https://index.percall.dev/l/salestouch.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/salestouch.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>SalesTouch gives Claude, Codex, and other MCP-compatible clients tools to find and research prospects on LinkedIn. Agents can read profiles, companies, posts, and conversations, build prospect lists from LinkedIn searches or Sales Navigator, and manage invitations, messages, and follow-ups. The remote server connects through scoped OAuth.</description>
   </item>
 </channel>
 </rss>

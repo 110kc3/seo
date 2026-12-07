@@ -1,5 +1,5 @@
 {
-  "count": 399,
+  "count": 400,
   "updated": "2026-12-07",
   "listings": [
     {
@@ -37,6 +37,27 @@
       "tier": "free",
       "origin": "self-registered",
       "updated": "2026-12-07"
+    },
+    {
+      "slug": "openmewhen",
+      "name": "OpenMeWhen",
+      "url": "https://openmewhen.app/",
+      "description": "Write and send up to six digital Open When letters in one private link for a friend, partner or family member. The recipient chooses a letter to open when its prompt fits. The free browser tool needs no account or app download.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://openmewhen.app/llms.txt"
+      },
+      "tags": [
+        "digital-letters",
+        "gifts",
+        "browser-app"
+      ],
+      "submitted_by": "OpenMeWhen",
+      "created": "2026-12-07",
+      "github_user": "waymonsam",
+      "tier": "free",
+      "origin": "self-registered"
     },
     {
       "slug": "photo-tool-shed",
