@@ -1,34 +1,27 @@
 {
   "$comment": "Liveness of a rotating sample of the x402 catalog. Alive means the host answered at all — 402 and 401 are correct answers here, so only transport failures and 5xx count against an endpoint. Entries are flagged after 2 consecutive misses and never hidden from search.",
   "source": "Coinbase CDP x402 Bazaar",
-  "probed_at": "2026-11-30",
-  "catalog_size": 39949,
-  "cursor": 19,
+  "probed_at": "2026-12-07",
+  "catalog_size": 46921,
+  "cursor": 20,
   "slice": 600,
-  "stride": 66,
-  "runs_per_full_pass": 66,
+  "stride": 78,
+  "runs_per_full_pass": 78,
   "window": {
     "probed": 600,
-    "ok": 592,
-    "unreachable": 8,
+    "ok": 598,
+    "unreachable": 2,
     "untestable": 0
   },
-  "answered_share": 0.9867,
-  "confirmed_unreachable": 2,
-  "tracked_unreachable": 37,
+  "answered_share": 0.9967,
+  "confirmed_unreachable": 1,
+  "tracked_unreachable": 23,
   "unreachable": [
     {
       "url": "https://polynews.news/api/v1/feed",
       "reason": "timeout after 8000ms",
       "misses": 3,
       "since": "2026-09-21",
-      "last_checked": "2026-11-16"
-    },
-    {
-      "url": "https://api.jpverify.com/mcp#jp_invoice_registration_verify#jp_invoice_registration_verify",
-      "reason": "timeout after 8000ms",
-      "misses": 2,
-      "since": "2026-11-09",
       "last_checked": "2026-11-16"
     },
     {
@@ -55,13 +48,6 @@
     {
       "url": "https://straits.live/api/premium/brief",
       "reason": "HTTP 500",
-      "misses": 1,
-      "since": "2026-08-10",
-      "last_checked": "2026-08-10"
-    },
-    {
-      "url": "https://twitter.use.x402atlas.com/community-tweets",
-      "reason": "timeout after 8000ms",
       "misses": 1,
       "since": "2026-08-10",
       "last_checked": "2026-08-10"
@@ -95,13 +81,6 @@
       "last_checked": "2026-09-14"
     },
     {
-      "url": "https://toll402.dev/v1/t/mst_vn_validate",
-      "reason": "HTTP 502",
-      "misses": 1,
-      "since": "2026-09-14",
-      "last_checked": "2026-09-14"
-    },
-    {
       "url": "https://api.brazilayer.com/v1/fundos/carteira/:cnpj",
       "reason": "timeout after 8000ms",
       "misses": 1,
@@ -114,13 +93,6 @@
       "misses": 1,
       "since": "2026-09-21",
       "last_checked": "2026-09-21"
-    },
-    {
-      "url": "https://toll402.dev/v1/t/orgnr_se_validate",
-      "reason": "HTTP 502",
-      "misses": 1,
-      "since": "2026-09-28",
-      "last_checked": "2026-09-28"
     },
     {
       "url": "https://apexfaucet.xyz/api/x402/arc-eurc",
@@ -151,25 +123,11 @@
       "last_checked": "2026-10-19"
     },
     {
-      "url": "https://sweetai.tiamatcrypto.com/api/v1/bazaar/organic-ranking",
-      "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-10-19",
-      "last_checked": "2026-10-19"
-    },
-    {
       "url": "https://x402-v2-mint-rag-chunker.vercel.app/v1/rag-chunk",
       "reason": "HTTP 503",
       "misses": 1,
       "since": "2026-11-02",
       "last_checked": "2026-11-02"
-    },
-    {
-      "url": "https://saylorinnovations.com/api/evm/ethereum/erc1155-balance/:address/:address2/1",
-      "reason": "HTTP 503",
-      "misses": 1,
-      "since": "2026-11-09",
-      "last_checked": "2026-11-09"
     },
     {
       "url": "https://deepcounterfeit.com/v1/x402/prebuy/:mint",
@@ -179,27 +137,6 @@
       "last_checked": "2026-11-16"
     },
     {
-      "url": "https://opendata402.com/v1/ecb/policy-rates",
-      "reason": "HTTP 502",
-      "misses": 1,
-      "since": "2026-11-16",
-      "last_checked": "2026-11-16"
-    },
-    {
-      "url": "https://saylorinnovations.com/api/evm/bsc/block/:number",
-      "reason": "HTTP 503",
-      "misses": 1,
-      "since": "2026-11-16",
-      "last_checked": "2026-11-16"
-    },
-    {
-      "url": "https://api.cortexcloud.org/v1/webhooks/whale-alerts",
-      "reason": "HTTP 530",
-      "misses": 1,
-      "since": "2026-11-23",
-      "last_checked": "2026-11-23"
-    },
-    {
       "url": "https://api.liquidagent.ai/v1/gas",
       "reason": "UND_ERR_HEADERS_OVERFLOW",
       "misses": 1,
@@ -207,50 +144,8 @@
       "last_checked": "2026-11-23"
     },
     {
-      "url": "https://mintintel.35-171-220-195.sslip.io/v1/base/receipt/:hash",
-      "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-11-23",
-      "last_checked": "2026-11-23"
-    },
-    {
-      "url": "https://www.ryanseslow.com/wp-json/rsmad/v1/x402/v2/park",
-      "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-11-23",
-      "last_checked": "2026-11-23"
-    },
-    {
-      "url": "https://api.ai-open-models.com/v1/auto/chat/completions",
-      "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-11-30",
-      "last_checked": "2026-11-30"
-    },
-    {
       "url": "https://api.brazilayer.com/v1/cnpj/empresa/:cnpj",
       "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-11-30",
-      "last_checked": "2026-11-30"
-    },
-    {
-      "url": "https://api.newsgurus.ai/x402/prediction/markets",
-      "reason": "HTTP 530",
-      "misses": 1,
-      "since": "2026-11-30",
-      "last_checked": "2026-11-30"
-    },
-    {
-      "url": "https://api.shrinkwise.io/v1/split/pdf",
-      "reason": "ENOTFOUND",
-      "misses": 1,
-      "since": "2026-11-30",
-      "last_checked": "2026-11-30"
-    },
-    {
-      "url": "https://mintintel.35-171-220-195.sslip.io/v1/base/token/:token",
-      "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
       "misses": 1,
       "since": "2026-11-30",
       "last_checked": "2026-11-30"
@@ -270,11 +165,18 @@
       "last_checked": "2026-11-30"
     },
     {
-      "url": "https://x402-agent-api.onrender.com/api/v1/sec-filing-sections",
+      "url": "https://x402-seller-m8nx.onrender.com/email-validate",
       "reason": "HTTP 503",
       "misses": 1,
-      "since": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://x402.sumeria.ar/v1/base/perfil/:direccion",
+      "reason": "HTTP 530",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
     }
   ]
 }

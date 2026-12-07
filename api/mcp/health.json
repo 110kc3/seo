@@ -1,21 +1,21 @@
 {
   "$comment": "Liveness of a rotating sample of the mcp catalog. Alive means the host answered at all — 402 and 401 are correct answers here, so only transport failures and 5xx count against an endpoint. Entries are flagged after 2 consecutive misses and never hidden from search.",
   "source": "Official MCP Registry",
-  "probed_at": "2026-11-30",
+  "probed_at": "2026-12-07",
   "catalog_size": 16526,
-  "cursor": 19,
+  "cursor": 20,
   "slice": 600,
   "stride": 27,
   "runs_per_full_pass": 27,
   "window": {
     "probed": 600,
-    "ok": 525,
-    "unreachable": 66,
-    "untestable": 9
+    "ok": 521,
+    "unreachable": 74,
+    "untestable": 5
   },
-  "answered_share": 0.8883,
-  "confirmed_unreachable": 140,
-  "tracked_unreachable": 986,
+  "answered_share": 0.8756,
+  "confirmed_unreachable": 152,
+  "tracked_unreachable": 1048,
   "unreachable": [
     {
       "url": "https://crypto.rjctdlabs.xyz/sse",
@@ -270,6 +270,13 @@
       "last_checked": "2026-11-23"
     },
     {
+      "url": "https://curve.mcp.junct.dev/mcp",
+      "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+      "misses": 2,
+      "since": "2026-08-03",
+      "last_checked": "2026-12-07"
+    },
+    {
       "url": "https://databr.api.br/mcp",
       "reason": "ECONNRESET",
       "misses": 2,
@@ -424,6 +431,13 @@
       "last_checked": "2026-09-28"
     },
     {
+      "url": "https://api.zuluworksai.com/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 2,
+      "since": "2026-08-10",
+      "last_checked": "2026-12-07"
+    },
+    {
       "url": "https://byterovermemory.clauxel.com/mcp",
       "reason": "ENOTFOUND",
       "misses": 2,
@@ -436,6 +450,20 @@
       "misses": 2,
       "since": "2026-08-10",
       "last_checked": "2026-10-19"
+    },
+    {
+      "url": "https://domain.selflabbs.com/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 2,
+      "since": "2026-08-10",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp-mt.wishpool.app/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 2,
+      "since": "2026-08-10",
+      "last_checked": "2026-12-07"
     },
     {
       "url": "https://mcp-pl.wishpool.app/mcp",
@@ -457,6 +485,13 @@
       "misses": 2,
       "since": "2026-08-10",
       "last_checked": "2026-10-05"
+    },
+    {
+      "url": "https://mcp.docfork.com",
+      "reason": "ENOTFOUND",
+      "misses": 2,
+      "since": "2026-08-10",
+      "last_checked": "2026-12-07"
     },
     {
       "url": "https://mcp.kai-agi.com/mcp",
@@ -520,6 +555,13 @@
       "misses": 2,
       "since": "2026-08-10",
       "last_checked": "2026-08-24"
+    },
+    {
+      "url": "https://agentmonitorrelay.clauxel.com/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 2,
+      "since": "2026-08-17",
+      "last_checked": "2026-12-07"
     },
     {
       "url": "https://api.moltdj.com/mcp/",
@@ -711,6 +753,13 @@
       "last_checked": "2026-09-07"
     },
     {
+      "url": "https://openings-vote-drilling-initially.trycloudflare.com/mcp/event-callback-planner",
+      "reason": "ENOTFOUND",
+      "misses": 2,
+      "since": "2026-08-24",
+      "last_checked": "2026-12-07"
+    },
+    {
       "url": "https://openings-vote-drilling-initially.trycloudflare.com/mcp/operations-schedule-builder",
       "reason": "ENOTFOUND",
       "misses": 2,
@@ -802,6 +851,20 @@
       "last_checked": "2026-10-05"
     },
     {
+      "url": "https://mcp-hr.wishpool.app/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 2,
+      "since": "2026-08-26",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.knowledge-raven.com/mcp",
+      "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "misses": 2,
+      "since": "2026-08-26",
+      "last_checked": "2026-12-07"
+    },
+    {
       "url": "https://metisagent.co/mcp",
       "reason": "ENOTFOUND",
       "misses": 2,
@@ -851,6 +914,13 @@
       "last_checked": "2026-11-02"
     },
     {
+      "url": "https://siliconbridge.xyz/mcp",
+      "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "misses": 2,
+      "since": "2026-08-26",
+      "last_checked": "2026-12-07"
+    },
+    {
       "url": "https://antibody-package-occasional-floppy.trycloudflare.com/mcp/content-review-mode/downstream",
       "reason": "ENOTFOUND",
       "misses": 2,
@@ -870,6 +940,13 @@
       "misses": 2,
       "since": "2026-08-31",
       "last_checked": "2026-09-28"
+    },
+    {
+      "url": "https://api.nordicdata.cloud/mcp",
+      "reason": "HTTP 526",
+      "misses": 2,
+      "since": "2026-08-31",
+      "last_checked": "2026-12-07"
     },
     {
       "url": "https://api.satoshiapi.io/mcp",
@@ -919,6 +996,13 @@
       "misses": 2,
       "since": "2026-08-31",
       "last_checked": "2026-11-09"
+    },
+    {
+      "url": "https://logi-id.wishpool.app/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 2,
+      "since": "2026-08-31",
+      "last_checked": "2026-12-07"
     },
     {
       "url": "https://mcp-ae.wishpool.app/mcp",
@@ -1187,13 +1271,6 @@
       "last_checked": "2026-08-03"
     },
     {
-      "url": "https://curve.mcp.junct.dev/mcp",
-      "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
-      "misses": 1,
-      "since": "2026-08-03",
-      "last_checked": "2026-08-03"
-    },
-    {
       "url": "https://echomindr.com/mcp/",
       "reason": "ENOTFOUND",
       "misses": 1,
@@ -1390,13 +1467,6 @@
       "last_checked": "2026-08-10"
     },
     {
-      "url": "https://api.zuluworksai.com/mcp",
-      "reason": "ENOTFOUND",
-      "misses": 1,
-      "since": "2026-08-10",
-      "last_checked": "2026-08-10"
-    },
-    {
       "url": "https://clawagent-production.up.railway.app/mcp/sse",
       "reason": "timeout after 8000ms",
       "misses": 1,
@@ -1405,13 +1475,6 @@
     },
     {
       "url": "https://coralquery.clauxel.com/mcp",
-      "reason": "ENOTFOUND",
-      "misses": 1,
-      "since": "2026-08-10",
-      "last_checked": "2026-08-10"
-    },
-    {
-      "url": "https://domain.selflabbs.com/mcp",
       "reason": "ENOTFOUND",
       "misses": 1,
       "since": "2026-08-10",
@@ -1468,20 +1531,6 @@
     },
     {
       "url": "https://mcp-il.wishpool.app/mcp",
-      "reason": "ENOTFOUND",
-      "misses": 1,
-      "since": "2026-08-10",
-      "last_checked": "2026-08-10"
-    },
-    {
-      "url": "https://mcp-mt.wishpool.app/mcp",
-      "reason": "ENOTFOUND",
-      "misses": 1,
-      "since": "2026-08-10",
-      "last_checked": "2026-08-10"
-    },
-    {
-      "url": "https://mcp.docfork.com",
       "reason": "ENOTFOUND",
       "misses": 1,
       "since": "2026-08-10",
@@ -1553,13 +1602,6 @@
     {
       "url": "https://agent-tools.cloud/mcp-discovery/",
       "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-08-17",
-      "last_checked": "2026-08-17"
-    },
-    {
-      "url": "https://agentmonitorrelay.clauxel.com/mcp",
-      "reason": "ENOTFOUND",
       "misses": 1,
       "since": "2026-08-17",
       "last_checked": "2026-08-17"
@@ -1950,13 +1992,6 @@
       "last_checked": "2026-08-24"
     },
     {
-      "url": "https://openings-vote-drilling-initially.trycloudflare.com/mcp/event-callback-planner",
-      "reason": "ENOTFOUND",
-      "misses": 1,
-      "since": "2026-08-24",
-      "last_checked": "2026-08-24"
-    },
-    {
       "url": "https://simplyestate.co.uk/api/ai/mcp",
       "reason": "timeout after 8000ms",
       "misses": 1,
@@ -2006,13 +2041,6 @@
       "last_checked": "2026-08-26"
     },
     {
-      "url": "https://mcp-hr.wishpool.app/mcp",
-      "reason": "ENOTFOUND",
-      "misses": 1,
-      "since": "2026-08-26",
-      "last_checked": "2026-08-26"
-    },
-    {
       "url": "https://mcp.ansvar.eu/uk-livestock/mcp",
       "reason": "ENOTFOUND",
       "misses": 1,
@@ -2022,13 +2050,6 @@
     {
       "url": "https://mcp.bykaranteli.com/",
       "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-08-26",
-      "last_checked": "2026-08-26"
-    },
-    {
-      "url": "https://mcp.knowledge-raven.com/mcp",
-      "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
       "misses": 1,
       "since": "2026-08-26",
       "last_checked": "2026-08-26"
@@ -2057,13 +2078,6 @@
     {
       "url": "https://rtkcontext.clauxel.com/mcp",
       "reason": "ENOTFOUND",
-      "misses": 1,
-      "since": "2026-08-26",
-      "last_checked": "2026-08-26"
-    },
-    {
-      "url": "https://siliconbridge.xyz/mcp",
-      "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
       "misses": 1,
       "since": "2026-08-26",
       "last_checked": "2026-08-26"
@@ -2111,13 +2125,6 @@
       "last_checked": "2026-08-31"
     },
     {
-      "url": "https://api.nordicdata.cloud/mcp",
-      "reason": "HTTP 525",
-      "misses": 1,
-      "since": "2026-08-31",
-      "last_checked": "2026-08-31"
-    },
-    {
       "url": "https://donotact.com/mcp",
       "reason": "ECONNREFUSED",
       "misses": 1,
@@ -2155,13 +2162,6 @@
     {
       "url": "https://lmk.today/api/ucp/mcp",
       "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-08-31",
-      "last_checked": "2026-08-31"
-    },
-    {
-      "url": "https://logi-id.wishpool.app/mcp",
-      "reason": "ENOTFOUND",
       "misses": 1,
       "since": "2026-08-31",
       "last_checked": "2026-08-31"
@@ -6918,6 +6918,440 @@
       "misses": 1,
       "since": "2026-11-30",
       "last_checked": "2026-11-30"
+    },
+    {
+      "url": "https://agent-commons.alexlabs.dev/mcp",
+      "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://ainetcafe.com/mcp/build?s=registry",
+      "reason": "HTTP 530",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://antibody-package-occasional-floppy.trycloudflare.com/mcp/project-code-notes/upstream",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://api.dynt.ai/mcp",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://api.govideo.stream/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://api.meok.ai/v1/a2a/rate-limiter",
+      "reason": "HTTP 530",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://api.minnas.io/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://api.payload.cool/mcp/",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://api.sygnliq.com/mcp",
+      "reason": "HTTP 530",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://arkolith.com/api/mcp",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://binance.mcp.junct.dev/mcp",
+      "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://coinbucha.com/api/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://connect.joinnod.com/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://cryptogenesis.duckdns.org/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://drafturl.com/mcp/transport",
+      "reason": "HTTP 530",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://estimator-mcp.justfix.app/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://holiday-photo-plus.vercel.app/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://ib.phos.nz/mcp/",
+      "reason": "HTTP 502",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://iknowthepilot.com.au/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://inv-pe.wishpool.app/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://inxy.ai/api/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://kellyruns.xyz/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://lazareus.xyz/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://lifi-mcp.tenzro.network/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp-pt.wishpool.app/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.ansvar.eu/uk-farm-subsidies/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.bopmarket.store/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.civis.run/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.data-pulse.my/engine",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.deepgent.net/v1/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.fantopy.ai/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.globalping.io/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.mydatapass.app/api/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.namiko.lt/mcp",
+      "reason": "HTTP 502",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.robotscope.net/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.syndicatelinks.co/mcp",
+      "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.toolzy.io/api/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.trustpack.lt/mcp",
+      "reason": "HTTP 502",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.volcanodog.com/sse",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://mcp.web3auth.io",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://oathready.ca/api/mcp",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://openings-vote-drilling-initially.trycloudflare.com/mcp/account-report-recipe-planner",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://openings-vote-drilling-initially.trycloudflare.com/mcp/purchase-draft-desk",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://openings-vote-drilling-initially.trycloudflare.com/mcp/support-case-workbench",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://password-strength.api.klymax402.com/mcp",
+      "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://phano.ai/api/v1/mcp",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://pressuredesk.autonomyforge.dev/mcp/http",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://rssfeedmcp.dev/mcp",
+      "reason": "ECONNREFUSED",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://sdk.api.foam.ai/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://shelf.thirdmade.net/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://slavonic.valksor.com/mcp",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://socialbridge-mcp.vercel.app/mcp",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://ssl-checker.api.klymax402.com/mcp",
+      "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://stock-price.api.klymax402.com/mcp",
+      "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://timezone-converter.api.klymax402.com/mcp",
+      "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://token-intel-x402.echolonius.deno.net/mcp",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://tooloracle.io/incident/mcp/",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://twitter-scraper.api.klymax402.com/mcp",
+      "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://urgent-clean-occupied-catalogs.trycloudflare.com/mcp2/",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://whichmodel.dev/mcp",
+      "reason": "CERT_HAS_EXPIRED",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://wormhole.mcp.junct.dev/mcp",
+      "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.bridgetoagent.com/api/mcp",
+      "reason": "CERT_HAS_EXPIRED",
+      "misses": 1,
+      "since": "2026-12-07",
+      "last_checked": "2026-12-07"
     }
   ]
 }
