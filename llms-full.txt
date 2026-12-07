@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 396 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 397 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (396)
+## All listings (397)
 
 ### GimmePage (gimmepage)
 - url: https://gimmepage.com/
@@ -313,6 +313,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://gimmepage.com/mcp
 - listing JSON: https://index.percall.dev/listings/gimmepage.json
 - listing page: https://index.percall.dev/l/gimmepage.html
+
+### Seller Tool Shed (seller-tool-shed)
+- url: https://sellertoolshed.com/
+- category: app · pricing: free · tags: ecommerce, calculators, inventory, pricing, barcodes
+- A browser-based collection for online sellers. Enter an order price, shipping and product costs to compare estimated marketplace fees and profit. The free tools also generate barcode labels and provide a downloadable stock worksheet. Published by Basklee in English and Russian.
+- listing JSON: https://index.percall.dev/listings/seller-tool-shed.json
+- listing page: https://index.percall.dev/l/seller-tool-shed.html
 
 ### AI Anime by PickerSoft (ai-anime-pickersoft)
 - url: https://www.pickersoft.com/en/apps/sdanim/

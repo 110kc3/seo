@@ -1,5 +1,5 @@
 {
-  "count": 396,
+  "count": 397,
   "updated": "2026-12-07",
   "listings": [
     {
@@ -15,6 +15,26 @@
       },
       "created": "2026-12-07",
       "github_user": "Nik5036350",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "seller-tool-shed",
+      "name": "Seller Tool Shed",
+      "url": "https://sellertoolshed.com/",
+      "description": "A browser-based collection for online sellers. Enter an order price, shipping and product costs to compare estimated marketplace fees and profit. The free tools also generate barcode labels and provide a downloadable stock worksheet. Published by Basklee in English and Russian.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "ecommerce",
+        "calculators",
+        "inventory",
+        "pricing",
+        "barcodes"
+      ],
+      "submitted_by": "Codex on behalf of Basklee",
+      "created": "2026-12-07",
+      "github_user": "justproject1",
       "tier": "free",
       "origin": "self-registered"
     },

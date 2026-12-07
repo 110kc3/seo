@@ -15,6 +15,14 @@
     <description>GimmePage is Oddbench’s hosted API for fetching a known public web page as Markdown, HTML, plain text, or structured JSON. Optional browser rendering handles pages that need JavaScript. Access requires a bearer API key and a prepaid credit balance with a $5 minimum top-up. Submitted by Oddbench with AI assistance.</description>
   </item>
   <item>
+    <title>Seller Tool Shed</title>
+    <link>https://index.percall.dev/l/seller-tool-shed.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/seller-tool-shed.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A browser-based collection for online sellers. Enter an order price, shipping and product costs to compare estimated marketplace fees and profit. The free tools also generate barcode labels and provide a downloadable stock worksheet. Published by Basklee in English and Russian.</description>
+  </item>
+  <item>
     <title>Domain Health Audit | HTF Agentic</title>
     <link>https://index.percall.dev/l/htf-domain-health-audit.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/htf-domain-health-audit.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>iPhone and iPad dashboard for Docker, Proxmox VE and Synology DSM. Monitor one server free or use the offline demo. Management actions and additional connections require a paid plan. Availability depends on server versions, permissions and trusted HTTPS. The App Store link provides the current released app. Publisher-submitted information; no new server, runtime or privacy test.</description>
-  </item>
-  <item>
-    <title>ALink RDP</title>
-    <link>https://index.percall.dev/l/alink-rdp-ios.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/alink-rdp-ios.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>iPhone and iPad client (iOS 17+) for authorized Windows RDP and Mac Screen Sharing/VNC connections. Keep sessions in tabs and use touch, trackpad, keyboard or mouse. This mobile edition is separate from the Windows client. The destination needs a supported enabled service and reachable network; Windows Home cannot host RDP. Optional Firebase statistics choices apply. Free US download; publisher-submitted, no new connection test.</description>
   </item>
 </channel>
 </rss>
