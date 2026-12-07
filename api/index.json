@@ -159,7 +159,7 @@
       "slug": "htf-domain-health-audit",
       "name": "Domain Health Audit | HTF Agentic",
       "url": "https://apify.com/apifmcpfactory/domain-health-audit",
-      "description": "Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/domain-health-audit.html",
+      "description": "Prepare website migration sign-off for authorised domains. Review bulk DNS, WHOIS, TLS certificates, HTTP and published email records in a dated report. Inspect a fictional portfolio handoff before sign-in or a run: https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html?utm_source=percall&utm_medium=referral&utm_campaign=htf-20261206-domain-msp-001&utm_content=percall-domain-batch-signoff-01. Apify OAuth or a token is required to run the Actor. Apify bills usage.",
       "category": "mcp",
       "pricing": "paid",
       "machine_endpoints": {
@@ -168,13 +168,16 @@
       "tags": [
         "mcp",
         "dns",
-        "email-authentication"
+        "email-authentication",
+        "migration",
+        "tls"
       ],
       "submitted_by": "HTF Agentic",
       "created": "2026-12-06",
       "github_user": "apifymcpfactory-droid",
       "tier": "free",
-      "origin": "self-registered"
+      "origin": "self-registered",
+      "updated": "2026-12-07"
     },
     {
       "slug": "htf-employer-job-change-monitor",
