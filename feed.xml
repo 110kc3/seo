@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Free AI Image Editor</title>
+    <link>https://index.percall.dev/l/free-ai-image-editor.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/free-ai-image-editor.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Browser-based AI image editing with plain-language prompts, local repainting, printed-text editing and layered PSD export. Includes an AI background generator and free on-device image compression, resizing, conversion, blurring and grid splitting. Limited daily free AI use with optional one-time credit packs.</description>
+  </item>
+  <item>
     <title>Generowanie Obrazów</title>
     <link>https://index.percall.dev/l/generowanie-obrazow.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/generowanie-obrazow.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A free browser calculator for UK limited companies estimating short-term borrowing secured against investment or commercial property. Enter example property, loan and term details to estimate net proceeds, fees, interest and repayment and check whether projected refinance proceeds cover repayment. No account is required for the calculator.</description>
-  </item>
-  <item>
-    <title>LiveBridge</title>
-    <link>https://index.percall.dev/l/livebridge.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/livebridge.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>LiveBridge puts translated captions and the recognized original words on screen while you watch a video or livestream in a supported Android app. It works on Android 11 or later with an internet connection. Caption timing and accuracy depend on the audio and connection.</description>
   </item>
 </channel>
 </rss>

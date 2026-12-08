@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/free-ai-image-editor.html",
+      "url": "https://index.percall.dev/l/free-ai-image-editor.html",
+      "title": "Free AI Image Editor",
+      "content_text": "Browser-based AI image editing with plain-language prompts, local repainting, printed-text editing and layered PSD export. Includes an AI background generator and free on-device image compression, resizing, conversion, blurring and grid splitting. Limited daily free AI use with optional one-time credit packs.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "app",
+        "image-editing",
+        "design",
+        "psd",
+        "backgrounds",
+        "browser-tools"
+      ],
+      "external_url": "https://free-ai-image-editor.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/generowanie-obrazow.html",
       "url": "https://index.percall.dev/l/generowanie-obrazow.html",
       "title": "Generowanie Obrazów",
@@ -724,17 +740,6 @@
         "real-estate"
       ],
       "external_url": "https://deedarc.com/quote/"
-    },
-    {
-      "id": "https://index.percall.dev/l/livebridge.html",
-      "url": "https://index.percall.dev/l/livebridge.html",
-      "title": "LiveBridge",
-      "content_text": "LiveBridge puts translated captions and the recognized original words on screen while you watch a video or livestream in a supported Android app. It works on Android 11 or later with an internet connection. Caption timing and accuracy depend on the audio and connection.",
-      "date_published": "2026-12-03T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://play.google.com/store/apps/details?id=local.livebridge.free"
     }
   ]
 }

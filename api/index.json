@@ -1,7 +1,26 @@
 {
-  "count": 406,
+  "count": 407,
   "updated": "2026-12-08",
   "listings": [
+    {
+      "slug": "free-ai-image-editor",
+      "name": "Free AI Image Editor",
+      "url": "https://free-ai-image-editor.com/",
+      "description": "Browser-based AI image editing with plain-language prompts, local repainting, printed-text editing and layered PSD export. Includes an AI background generator and free on-device image compression, resizing, conversion, blurring and grid splitting. Limited daily free AI use with optional one-time credit packs.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "image-editing",
+        "design",
+        "psd",
+        "backgrounds",
+        "browser-tools"
+      ],
+      "created": "2026-12-08",
+      "github_user": "keytofuture",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "generowanie-obrazow",
       "name": "Generowanie Obrazów",
