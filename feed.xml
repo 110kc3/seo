@@ -15,6 +15,14 @@
     <description>Early-access protocol notes for a B-to-A marketplace where personal agents will place orders. Payment is not connected yet; the live catalogue is empty. Start at https://agenfora.com/llms.txt</description>
   </item>
   <item>
+    <title>Airmerce</title>
+    <link>https://index.percall.dev/l/airmerce-mcp.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/airmerce-mcp.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Find Temu products, check eBay fees and margins, and prepare listing drafts in Claude or ChatGPT. Airmerce connects to your seller account through OAuth and previews changes before you approve them. Included on Pro and Ultra.</description>
+  </item>
+  <item>
     <title>Free AI Image Editor</title>
     <link>https://index.percall.dev/l/free-ai-image-editor.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/free-ai-image-editor.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Fast, private dictation. Your words where you want them on your Mac. Speech recognition and cleanup happen on your Mac. A full 14-day trial and a one-time household licence.</description>
-  </item>
-  <item>
-    <title>Agenterm</title>
-    <link>https://index.percall.dev/l/agenterm.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/agenterm.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Apache-2.0 MCP server for consent-based remote terminal help. Use an existing MCP-capable AI agent to inspect startup logs or check a colleague&#39;s development environment. The colleague runs one command to download and start the Rust CLI, explicitly authorizes the session, and can see commands and output or disconnect at any time. Self-hosting is supported; model and hosting costs are separate.</description>
   </item>
 </channel>
 </rss>

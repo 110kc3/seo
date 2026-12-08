@@ -1,5 +1,5 @@
 {
-  "count": 409,
+  "count": 410,
   "updated": "2026-12-08",
   "listings": [
     {
@@ -21,6 +21,29 @@
       "submitted_by": "operator-agenfora",
       "created": "2026-12-08",
       "github_user": "logos404",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "airmerce-mcp",
+      "name": "Airmerce",
+      "url": "https://www.airmerce.software/ai-assistant/",
+      "description": "Find Temu products, check eBay fees and margins, and prepare listing drafts in Claude or ChatGPT. Airmerce connects to your seller account through OAuth and previews changes before you approve them. Included on Pro and Ultra.",
+      "category": "mcp",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://www.airmerce.software/llms.txt",
+        "mcp": "https://mcp.airmerce.software/mcp"
+      },
+      "tags": [
+        "ebay",
+        "ecommerce",
+        "dropshipping",
+        "inventory",
+        "repricing"
+      ],
+      "created": "2026-12-08",
+      "github_user": "g0TTAnakedTHeM",
       "tier": "free",
       "origin": "self-registered"
     },
