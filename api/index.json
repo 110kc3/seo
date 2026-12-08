@@ -1,5 +1,5 @@
 {
-  "count": 410,
+  "count": 411,
   "updated": "2026-12-08",
   "listings": [
     {
@@ -144,6 +144,18 @@
       "pricing": "paid",
       "created": "2026-12-08",
       "github_user": "switchfrog-app",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "versebloom",
+      "name": "VerseBloom",
+      "url": "https://verse-bloom.com/",
+      "description": "VerseBloom is a bilingual Bible reading companion. Its random Bible verse reader and topical Scripture guides are available free without an account. Optional AI-assisted matching suggests an existing passage and a brief reflection prompt for a reader's situation, with a limited free allowance and paid plans for higher limits. Submitted on behalf of the product team with AI assistance.",
+      "category": "app",
+      "pricing": "freemium",
+      "created": "2026-12-08",
+      "github_user": "nawangyuhua-start",
       "tier": "free",
       "origin": "self-registered"
     },
