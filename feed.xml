@@ -63,6 +63,14 @@
     <description>Hosted MCP server and REST API for recruiting and sales prospecting. Search professional profiles by role, company, location, skills, or education; organize prospects in projects; review available work contact data; and prepare authorized outreach, subject to workspace permissions and data availability. Pricing: Free US$0; Pro US$40 per workspace/month billed monthly, or US$348 per workspace/year (US$29/month equivalent) billed yearly; Enterprise custom annual contract.</description>
   </item>
   <item>
+    <title>HappyWan Video Prompts Guide</title>
+    <link>https://index.percall.dev/l/happywan-video-prompts.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/happywan-video-prompts.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Prompt structure for AI video plus 15 written templates with timed beats, camera moves and sound, each tied to one video concept. Templates were written for this page and have not yet been run here.</description>
+  </item>
+  <item>
     <title>ShopAIPro</title>
     <link>https://index.percall.dev/l/shopaipro.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/shopaipro.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Emisar gives AI agents controlled access to production infrastructure through CLI or MCP. Teams can let agents inspect logs and metrics, require approval for changes, and review each action in an audit trail.</description>
-  </item>
-  <item>
-    <title>Improvado AI Agent</title>
-    <link>https://index.percall.dev/l/improvado-ai-agent.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/improvado-ai-agent.html</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>agent</category>
-    <description>Marketing teams use Improvado AI Agent to compare campaign spend and conversions across connected ad accounts, build a dashboard, and schedule a weekly performance report. It works with the data and permissions in their Improvado workspace.</description>
   </item>
 </channel>
 </rss>

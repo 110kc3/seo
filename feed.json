@@ -110,6 +110,17 @@
       "external_url": "https://graviola.dev/"
     },
     {
+      "id": "https://index.percall.dev/l/happywan-video-prompts.html",
+      "url": "https://index.percall.dev/l/happywan-video-prompts.html",
+      "title": "HappyWan Video Prompts Guide",
+      "content_text": "Prompt structure for AI video plus 15 written templates with timed beats, camera moves and sound, each tied to one video concept. Templates were written for this page and have not yet been run here.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://happywanvid.com/prompts"
+    },
+    {
       "id": "https://index.percall.dev/l/shopaipro.html",
       "url": "https://index.percall.dev/l/shopaipro.html",
       "title": "ShopAIPro",
@@ -727,21 +738,6 @@
         "mcp"
       ],
       "external_url": "https://emisar.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/improvado-ai-agent.html",
-      "url": "https://index.percall.dev/l/improvado-ai-agent.html",
-      "title": "Improvado AI Agent",
-      "content_text": "Marketing teams use Improvado AI Agent to compare campaign spend and conversions across connected ad accounts, build a dashboard, and schedule a weekly performance report. It works with the data and permissions in their Improvado workspace.",
-      "date_published": "2026-12-04T00:00:00Z",
-      "tags": [
-        "agent",
-        "marketing-analytics",
-        "advertising",
-        "reporting",
-        "mcp"
-      ],
-      "external_url": "https://improvado.io/products/ai-agent"
     }
   ]
 }
