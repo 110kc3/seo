@@ -2,7 +2,7 @@
   "slug": "graviola",
   "name": "Graviola",
   "url": "https://graviola.dev/",
-  "description": "Hosted MCP server and REST API for recruiting and sales prospecting. Search professional profiles by role, company, location, skills, or education; organize prospects in projects; review available work contact data; and prepare authorized outreach, subject to workspace permissions and data availability. Pricing: Free US$0; Pro US$40 per workspace/month billed monthly, or US$348 per workspace/year (US$29/month equivalent) billed yearly; Enterprise custom annual contract.",
+  "description": "Hosted MCP server and REST API for recruiting and sales prospecting: search profiles, organize prospects, review work contacts and run authorized outreach. Pricing: Free $0; Pro $40/workspace/month or $348/workspace/year ($29/month billed yearly); Enterprise custom annual. Nominal paid entry is below Apollo Basic ($49/seat/month billed yearly) and Juicebox Starter ($99/seat/month billed yearly); workspace and seat plans differ in scope. Compare 24 alternatives: https://graviola.dev/compare.",
   "category": "mcp",
   "pricing": "freemium",
   "machine_endpoints": {
