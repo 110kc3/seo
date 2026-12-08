@@ -1,0 +1,22 @@
+{
+  "slug": "agenfora",
+  "name": "Agenfora",
+  "url": "https://agenfora.com",
+  "description": "Early-access protocol notes for a B-to-A marketplace where personal agents will place orders. Payment is not connected yet; the live catalogue is empty. Start at https://agenfora.com/llms.txt",
+  "category": "agent",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://agenfora.com/llms.txt",
+    "openapi": "https://agenfora.com/openapi.json"
+  },
+  "tags": [
+    "llms-txt",
+    "agent-protocol",
+    "b-to-a"
+  ],
+  "submitted_by": "operator-agenfora",
+  "created": "2026-12-08",
+  "github_user": "logos404",
+  "tier": "free",
+  "origin": "self-registered"
+}

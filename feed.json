@@ -6,6 +6,20 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/agenfora.html",
+      "url": "https://index.percall.dev/l/agenfora.html",
+      "title": "Agenfora",
+      "content_text": "Early-access protocol notes for a B-to-A marketplace where personal agents will place orders. Payment is not connected yet; the live catalogue is empty. Start at https://agenfora.com/llms.txt",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "agent",
+        "llms-txt",
+        "agent-protocol",
+        "b-to-a"
+      ],
+      "external_url": "https://agenfora.com"
+    },
+    {
       "id": "https://index.percall.dev/l/free-ai-image-editor.html",
       "url": "https://index.percall.dev/l/free-ai-image-editor.html",
       "title": "Free AI Image Editor",
@@ -725,21 +739,6 @@
         "captions"
       ],
       "external_url": "https://clippingai.org"
-    },
-    {
-      "id": "https://index.percall.dev/l/deedarc-bridging-finance-calculator.html",
-      "url": "https://index.percall.dev/l/deedarc-bridging-finance-calculator.html",
-      "title": "DeedArc Bridging Finance Calculator",
-      "content_text": "A free browser calculator for UK limited companies estimating short-term borrowing secured against investment or commercial property. Enter example property, loan and term details to estimate net proceeds, fees, interest and repayment and check whether projected refinance proceeds cover repayment. No account is required for the calculator.",
-      "date_published": "2026-12-03T00:00:00Z",
-      "tags": [
-        "app",
-        "finance",
-        "calculator",
-        "uk",
-        "real-estate"
-      ],
-      "external_url": "https://deedarc.com/quote/"
     }
   ]
 }

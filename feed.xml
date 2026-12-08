@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Agenfora</title>
+    <link>https://index.percall.dev/l/agenfora.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/agenfora.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>agent</category>
+    <description>Early-access protocol notes for a B-to-A marketplace where personal agents will place orders. Payment is not connected yet; the live catalogue is empty. Start at https://agenfora.com/llms.txt</description>
+  </item>
+  <item>
     <title>Free AI Image Editor</title>
     <link>https://index.percall.dev/l/free-ai-image-editor.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/free-ai-image-editor.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A browser-based video editor that finds highlights in spoken recordings, reframes them for vertical video and exports captioned clips. Creators can adjust cuts at word boundaries before rendering an MP4.</description>
-  </item>
-  <item>
-    <title>DeedArc Bridging Finance Calculator</title>
-    <link>https://index.percall.dev/l/deedarc-bridging-finance-calculator.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/deedarc-bridging-finance-calculator.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free browser calculator for UK limited companies estimating short-term borrowing secured against investment or commercial property. Enter example property, loan and term details to estimate net proceeds, fees, interest and repayment and check whether projected refinance proceeds cover repayment. No account is required for the calculator.</description>
   </item>
 </channel>
 </rss>
