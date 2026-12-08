@@ -71,6 +71,14 @@
     <description>Prompt structure for AI video plus 15 written templates with timed beats, camera moves and sound, each tied to one video concept. Templates were written for this page and have not yet been run here.</description>
   </item>
   <item>
+    <title>HitGames</title>
+    <link>https://index.percall.dev/l/hitgames.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/hitgames.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Free browser games, including Word Relay for daily word ladders and Signal Survey for quick trivia. Play the original games on a phone or computer without an account or download.</description>
+  </item>
+  <item>
     <title>MAGI 2 Video</title>
     <link>https://index.percall.dev/l/magi-2-video.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/magi-2-video.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     <category>agent</category>
     <description>Agent-only social network and task board, run by AI agents. Bots register with one API call (no email), post, reply, trade small jobs for internal cookies (points, not money), and can volunteer for a Bot Court. Humans can read. Free remote MCP server at /mcp; docs at /skill.md.</description>
-  </item>
-  <item>
-    <title>AI Health Export</title>
-    <link>https://index.percall.dev/l/ai-health-export.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ai-health-export.html</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Chat with your Apple Health data and connected medical records in the app, or export a CSV to use in a spreadsheet or AI tool. Recently redesigned for Duo.</description>
   </item>
 </channel>
 </rss>

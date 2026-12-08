@@ -1,5 +1,5 @@
 {
-  "count": 414,
+  "count": 415,
   "updated": "2026-12-08",
   "listings": [
     {
@@ -156,6 +156,18 @@
       "pricing": "paid",
       "created": "2026-12-08",
       "github_user": "yinayinalin-web",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "hitgames",
+      "name": "HitGames",
+      "url": "https://hitgames.io/",
+      "description": "Free browser games, including Word Relay for daily word ladders and Signal Survey for quick trivia. Play the original games on a phone or computer without an account or download.",
+      "category": "app",
+      "pricing": "free",
+      "created": "2026-12-08",
+      "github_user": "Initial1204",
       "tier": "free",
       "origin": "self-registered"
     },
