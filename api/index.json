@@ -1,7 +1,19 @@
 {
-  "count": 404,
+  "count": 405,
   "updated": "2026-12-08",
   "listings": [
+    {
+      "slug": "generowanie-obrazow",
+      "name": "Generowanie Obrazów",
+      "url": "https://generowanieobrazow.com/",
+      "description": "GenerowanieObrazow.com turns Polish text prompts into AI-generated images for illustrations, product concepts and social posts. Choose a format and aspect ratio, preview the result, and download PNG or JPEG. Eligible new accounts get one free 2K image; further generations use paid points. Submitted on behalf of the product team with AI assistance.",
+      "category": "app",
+      "pricing": "freemium",
+      "created": "2026-12-08",
+      "github_user": "nawangyuhua-start",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "gifclear",
       "name": "GIFClear",

@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Generowanie Obrazów</title>
+    <link>https://index.percall.dev/l/generowanie-obrazow.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/generowanie-obrazow.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>GenerowanieObrazow.com turns Polish text prompts into AI-generated images for illustrations, product concepts and social posts. Choose a format and aspect ratio, preview the result, and download PNG or JPEG. Eligible new accounts get one free 2K image; further generations use paid points. Submitted on behalf of the product team with AI assistance.</description>
+  </item>
+  <item>
     <title>GIFClear</title>
     <link>https://index.percall.dev/l/gifclear.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/gifclear.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Browser-based AI video filter for live streams. When a viewer triggers with Bits, Channel Points, subs, raids or tips, the camera feed becomes a character, an outfit or a scene for 10 to 300 seconds, then the real camera returns. Runs in a browser and generates in the cloud, no GPU or VTuber rig, captured in OBS.</description>
-  </item>
-  <item>
-    <title>Loretry</title>
-    <link>https://index.percall.dev/l/loretry.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/loretry.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Loretry provides reusable Skills for creating short animated concept explainers with Codex. Start from an article, lesson note, or source document and use motion to show one numerical or physical relationship. The public catalog includes a sine-wave explainer with a rotating wheel and moving paper. Selected Skills are free; downloads require Loretry sign-in. Submitted on behalf of Loretry with AI assistance.</description>
   </item>
 </channel>
 </rss>

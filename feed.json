@@ -6,6 +6,17 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/generowanie-obrazow.html",
+      "url": "https://index.percall.dev/l/generowanie-obrazow.html",
+      "title": "Generowanie Obrazów",
+      "content_text": "GenerowanieObrazow.com turns Polish text prompts into AI-generated images for illustrations, product concepts and social posts. Choose a format and aspect ratio, preview the result, and download PNG or JPEG. Eligible new accounts get one free 2K image; further generations use paid points. Submitted on behalf of the product team with AI assistance.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://generowanieobrazow.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/gifclear.html",
       "url": "https://index.percall.dev/l/gifclear.html",
       "title": "GIFClear",
@@ -724,22 +735,6 @@
         "app"
       ],
       "external_url": "https://livegen.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/loretry.html",
-      "url": "https://index.percall.dev/l/loretry.html",
-      "title": "Loretry",
-      "content_text": "Loretry provides reusable Skills for creating short animated concept explainers with Codex. Start from an article, lesson note, or source document and use motion to show one numerical or physical relationship. The public catalog includes a sine-wave explainer with a rotating wheel and moving paper. Selected Skills are free; downloads require Loretry sign-in. Submitted on behalf of Loretry with AI assistance.",
-      "date_published": "2026-12-03T00:00:00Z",
-      "tags": [
-        "app",
-        "animated-explainers",
-        "education",
-        "agent-skills",
-        "video",
-        "codex"
-      ],
-      "external_url": "https://loretry.dev/"
     }
   ]
 }
