@@ -21,6 +21,22 @@
       "external_url": "https://gifclear.com/"
     },
     {
+      "id": "https://index.percall.dev/l/graviola.html",
+      "url": "https://index.percall.dev/l/graviola.html",
+      "title": "Graviola",
+      "content_text": "Hosted MCP server and REST API for recruiting and sales prospecting. Search professional profiles by role, company, location, skills, or education; organize prospects in projects; review available work contact data; and prepare authorized outreach, subject to workspace permissions and data availability. Pricing: Free US$0; Pro US$29 per workspace/month; Enterprise annual custom pricing.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "mcp",
+        "recruiting",
+        "sales-prospecting",
+        "people-search",
+        "mcp",
+        "rest-api"
+      ],
+      "external_url": "https://graviola.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/delta-agent-services.html",
       "url": "https://index.percall.dev/l/delta-agent-services.html",
       "title": "Delta Agent Services",
@@ -724,21 +740,6 @@
         "codex"
       ],
       "external_url": "https://loretry.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/mekiru.html",
-      "url": "https://index.percall.dev/l/mekiru.html",
-      "title": "Mekiru Game Guides",
-      "content_text": "Independent, free Fortnite and Roblox game guides for quests, settings, redemption codes, and tier lists. The site publishes step-by-step walkthroughs and provides an llms.txt file pointing to its main guides and resources.",
-      "date_published": "2026-12-03T00:00:00Z",
-      "tags": [
-        "other",
-        "fortnite",
-        "roblox",
-        "game-guides",
-        "gaming"
-      ],
-      "external_url": "https://mekiru.com/"
     }
   ]
 }

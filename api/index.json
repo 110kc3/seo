@@ -1,5 +1,5 @@
 {
-  "count": 403,
+  "count": 404,
   "updated": "2026-12-08",
   "listings": [
     {
@@ -18,6 +18,31 @@
       "submitted_by": "OpenAI Codex on behalf of GIFClear",
       "created": "2026-12-08",
       "github_user": "CunmingLiu",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "graviola",
+      "name": "Graviola",
+      "url": "https://graviola.dev/",
+      "description": "Hosted MCP server and REST API for recruiting and sales prospecting. Search professional profiles by role, company, location, skills, or education; organize prospects in projects; review available work contact data; and prepare authorized outreach, subject to workspace permissions and data availability. Pricing: Free US$0; Pro US$29 per workspace/month; Enterprise annual custom pricing.",
+      "category": "mcp",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://graviola.dev/llms.txt",
+        "openapi": "https://api.graviola.dev/api/v1/openapi.json",
+        "mcp": "https://mcp.graviola.dev/api/mcp"
+      },
+      "tags": [
+        "recruiting",
+        "sales-prospecting",
+        "people-search",
+        "mcp",
+        "rest-api"
+      ],
+      "submitted_by": "Toni / Heuv Technologies",
+      "created": "2026-12-08",
+      "github_user": "tonipcv",
       "tier": "free",
       "origin": "self-registered"
     },
