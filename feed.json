@@ -121,6 +121,22 @@
       "external_url": "https://happywanvid.com/prompts"
     },
     {
+      "id": "https://index.percall.dev/l/magi-2-video.html",
+      "url": "https://index.percall.dev/l/magi-2-video.html",
+      "title": "MAGI 2 Video",
+      "content_text": "Browser studio that turns a text prompt, an image or reference files into a 4-30 second 1080p video with sound, with no API key needed. A shot planner helps plan timed shots for short drama or ads, and failed renders are refunded automatically so finished clips wait in My videos. Paid subscriptions (Starter $9.90/mo) plus a 56-credit signup trial; independent site, not affiliated with Sand AI or Higgsfield.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-video",
+        "text-to-video",
+        "image-to-video",
+        "video-creation",
+        "short-drama"
+      ],
+      "external_url": "https://magi2vid.org/"
+    },
+    {
       "id": "https://index.percall.dev/l/shopaipro.html",
       "url": "https://index.percall.dev/l/shopaipro.html",
       "title": "ShopAIPro",
@@ -724,20 +740,6 @@
         "app"
       ],
       "external_url": "https://aihealthexport.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/emisar.html",
-      "url": "https://index.percall.dev/l/emisar.html",
-      "title": "Emisar",
-      "content_text": "Emisar gives AI agents controlled access to production infrastructure through CLI or MCP. Teams can let agents inspect logs and metrics, require approval for changes, and review each action in an audit trail.",
-      "date_published": "2026-12-04T00:00:00Z",
-      "tags": [
-        "mcp",
-        "devops",
-        "infrastructure",
-        "mcp"
-      ],
-      "external_url": "https://emisar.dev/"
     }
   ]
 }

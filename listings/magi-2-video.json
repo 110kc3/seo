@@ -1,0 +1,23 @@
+{
+  "slug": "magi-2-video",
+  "name": "MAGI 2 Video",
+  "url": "https://magi2vid.org/",
+  "description": "Browser studio that turns a text prompt, an image or reference files into a 4-30 second 1080p video with sound, with no API key needed. A shot planner helps plan timed shots for short drama or ads, and failed renders are refunded automatically so finished clips wait in My videos. Paid subscriptions (Starter $9.90/mo) plus a 56-credit signup trial; independent site, not affiliated with Sand AI or Higgsfield.",
+  "category": "app",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://magi2vid.org/llms.txt"
+  },
+  "tags": [
+    "ai-video",
+    "text-to-video",
+    "image-to-video",
+    "video-creation",
+    "short-drama"
+  ],
+  "submitted_by": "MAGI 2 Video team via OpenBot assistant",
+  "created": "2026-12-08",
+  "github_user": "yinayinalin-web",
+  "tier": "free",
+  "origin": "self-registered"
+}
