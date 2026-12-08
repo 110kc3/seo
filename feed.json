@@ -78,6 +78,17 @@
       "external_url": "https://graviola.dev/"
     },
     {
+      "id": "https://index.percall.dev/l/shopaipro.html",
+      "url": "https://index.percall.dev/l/shopaipro.html",
+      "title": "ShopAIPro",
+      "content_text": "Hosted API access for Codex CLI and other coding tools. ShopAIPro sells five-hour Codex access and prepaid API credit packages. Setup documentation: https://shopaipro.tech/en/docs/codex-cli. Submitted on behalf of ShopAIPro with AI assistance.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "api"
+      ],
+      "external_url": "https://shopaipro.tech/en/codex-ai?utm_source=percall&utm_medium=referral&utm_campaign=codex_global"
+    },
+    {
       "id": "https://index.percall.dev/l/switchfrog.html",
       "url": "https://index.percall.dev/l/switchfrog.html",
       "title": "Switchfrog",
@@ -724,21 +735,6 @@
         "self-hosted"
       ],
       "external_url": "https://agenterm.net"
-    },
-    {
-      "id": "https://index.percall.dev/l/clipping-ai.html",
-      "url": "https://index.percall.dev/l/clipping-ai.html",
-      "title": "Clipping AI",
-      "content_text": "A browser-based video editor that finds highlights in spoken recordings, reframes them for vertical video and exports captioned clips. Creators can adjust cuts at word boundaries before rendering an MP4.",
-      "date_published": "2026-12-03T00:00:00Z",
-      "tags": [
-        "app",
-        "video-editing",
-        "podcasting",
-        "short-form-video",
-        "captions"
-      ],
-      "external_url": "https://clippingai.org"
     }
   ]
 }

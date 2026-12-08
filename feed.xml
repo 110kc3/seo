@@ -47,6 +47,14 @@
     <description>Hosted MCP server and REST API for recruiting and sales prospecting. Search professional profiles by role, company, location, skills, or education; organize prospects in projects; review available work contact data; and prepare authorized outreach, subject to workspace permissions and data availability. Pricing: Free US$0; Pro US$40 per workspace/month billed monthly, or US$348 per workspace/year (US$29/month equivalent) billed yearly; Enterprise custom annual contract.</description>
   </item>
   <item>
+    <title>ShopAIPro</title>
+    <link>https://index.percall.dev/l/shopaipro.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/shopaipro.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Hosted API access for Codex CLI and other coding tools. ShopAIPro sells five-hour Codex access and prepaid API credit packages. Setup documentation: https://shopaipro.tech/en/docs/codex-cli. Submitted on behalf of ShopAIPro with AI assistance.</description>
+  </item>
+  <item>
     <title>Switchfrog</title>
     <link>https://index.percall.dev/l/switchfrog.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/switchfrog.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Apache-2.0 MCP server for consent-based remote terminal help. Use an existing MCP-capable AI agent to inspect startup logs or check a colleague&#39;s development environment. The colleague runs one command to download and start the Rust CLI, explicitly authorizes the session, and can see commands and output or disconnect at any time. Self-hosting is supported; model and hosting costs are separate.</description>
-  </item>
-  <item>
-    <title>Clipping AI</title>
-    <link>https://index.percall.dev/l/clipping-ai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/clipping-ai.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A browser-based video editor that finds highlights in spoken recordings, reframes them for vertical video and exports captioned clips. Creators can adjust cuts at word boundaries before rendering an MP4.</description>
   </item>
 </channel>
 </rss>
