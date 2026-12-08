@@ -322,7 +322,7 @@ A response does not verify authentication, payment or tool behavior.
 ### Graviola (graviola)
 - url: https://graviola.dev/
 - category: mcp · pricing: freemium · tags: recruiting, sales-prospecting, people-search, mcp, rest-api
-- Hosted MCP server and REST API for recruiting and sales prospecting. Search professional profiles by role, company, location, skills, or education; organize prospects in projects; review available work contact data; and prepare authorized outreach, subject to workspace permissions and data availability. Pricing: Free US$0; Pro US$29 per workspace/month; Enterprise annual custom pricing.
+- Hosted MCP server and REST API for recruiting and sales prospecting. Search professional profiles by role, company, location, skills, or education; organize prospects in projects; review available work contact data; and prepare authorized outreach, subject to workspace permissions and data availability. Pricing: Free US$0; Pro US$40 per workspace/month billed monthly, or US$348 per workspace/year (US$29/month equivalent) billed yearly; Enterprise custom annual contract.
 - llms_txt: https://graviola.dev/llms.txt
 - openapi: https://api.graviola.dev/api/v1/openapi.json
 - mcp: https://mcp.graviola.dev/api/mcp
