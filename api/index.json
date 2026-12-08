@@ -1,5 +1,5 @@
 {
-  "count": 405,
+  "count": 406,
   "updated": "2026-12-08",
   "listings": [
     {
@@ -58,6 +58,18 @@
       "tier": "free",
       "origin": "self-registered",
       "updated": "2026-12-08"
+    },
+    {
+      "slug": "switchfrog",
+      "name": "Switchfrog",
+      "url": "https://switchfrog.com",
+      "description": "Switchfrog gives you real-time visibility into AI agents using your site and what they do on it.",
+      "category": "app",
+      "pricing": "paid",
+      "created": "2026-12-08",
+      "github_user": "switchfrog-app",
+      "tier": "free",
+      "origin": "self-registered"
     },
     {
       "slug": "delta-agent-services",

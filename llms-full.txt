@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 405 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 406 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (405)
+## All listings (406)
 
 ### Generowanie Obrazów (generowanie-obrazow)
 - url: https://generowanieobrazow.com/
@@ -328,6 +328,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mcp.graviola.dev/api/mcp
 - listing JSON: https://index.percall.dev/listings/graviola.json
 - listing page: https://index.percall.dev/l/graviola.html
+
+### Switchfrog (switchfrog)
+- url: https://switchfrog.com
+- category: app · pricing: paid
+- Switchfrog gives you real-time visibility into AI agents using your site and what they do on it.
+- listing JSON: https://index.percall.dev/listings/switchfrog.json
+- listing page: https://index.percall.dev/l/switchfrog.html
 
 ### Delta Agent Services (delta-agent-services)
 - url: https://api.deltaoperations.ca

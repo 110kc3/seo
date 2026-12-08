@@ -48,6 +48,17 @@
       "external_url": "https://graviola.dev/"
     },
     {
+      "id": "https://index.percall.dev/l/switchfrog.html",
+      "url": "https://index.percall.dev/l/switchfrog.html",
+      "title": "Switchfrog",
+      "content_text": "Switchfrog gives you real-time visibility into AI agents using your site and what they do on it.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://switchfrog.com"
+    },
+    {
       "id": "https://index.percall.dev/l/delta-agent-services.html",
       "url": "https://index.percall.dev/l/delta-agent-services.html",
       "title": "Delta Agent Services",
@@ -724,17 +735,6 @@
         "app"
       ],
       "external_url": "https://play.google.com/store/apps/details?id=local.livebridge.free"
-    },
-    {
-      "id": "https://index.percall.dev/l/livegen.html",
-      "url": "https://index.percall.dev/l/livegen.html",
-      "title": "LiveGen",
-      "content_text": "Browser-based AI video filter for live streams. When a viewer triggers with Bits, Channel Points, subs, raids or tips, the camera feed becomes a character, an outfit or a scene for 10 to 300 seconds, then the real camera returns. Runs in a browser and generates in the cloud, no GPU or VTuber rig, captured in OBS.",
-      "date_published": "2026-12-03T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://livegen.ai/"
     }
   ]
 }
