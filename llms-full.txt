@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 411 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 412 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (411)
+## All listings (412)
 
 ### Agenfora (agenfora)
 - url: https://agenfora.com
@@ -322,6 +322,15 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mcp.airmerce.software/mcp
 - listing JSON: https://index.percall.dev/listings/airmerce-mcp.json
 - listing page: https://index.percall.dev/l/airmerce-mcp.html
+
+### Eventory (eventory)
+- url: https://eventory.ai/mcp
+- category: mcp · pricing: freemium · tags: tickets, events, market-data, ticketmaster, viagogo
+- Remote MCP server (OAuth, Streamable HTTP) with live ticket market data: event search, viagogo resale sales, listings and prices, Ticketmaster stock per section and artist popularity. Works in ChatGPT, Claude, Cursor and VS Code at https://mcp.eventory.ai/mcp. 100 free credits a month.
+- llms_txt: https://eventory.ai/llms.txt
+- mcp: https://mcp.eventory.ai/mcp
+- listing JSON: https://index.percall.dev/listings/eventory.json
+- listing page: https://index.percall.dev/l/eventory.html
 
 ### Free AI Image Editor (free-ai-image-editor)
 - url: https://free-ai-image-editor.com/

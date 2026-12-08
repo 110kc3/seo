@@ -23,6 +23,14 @@
     <description>Find Temu products, check eBay fees and margins, and prepare listing drafts in Claude or ChatGPT. Airmerce connects to your seller account through OAuth and previews changes before you approve them. Included on Pro and Ultra.</description>
   </item>
   <item>
+    <title>Eventory</title>
+    <link>https://index.percall.dev/l/eventory.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/eventory.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Remote MCP server (OAuth, Streamable HTTP) with live ticket market data: event search, viagogo resale sales, listings and prices, Ticketmaster stock per section and artist popularity. Works in ChatGPT, Claude, Cursor and VS Code at https://mcp.eventory.ai/mcp. 100 free credits a month.</description>
+  </item>
+  <item>
     <title>Free AI Image Editor</title>
     <link>https://index.percall.dev/l/free-ai-image-editor.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/free-ai-image-editor.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     <category>agent</category>
     <description>Marketing teams use Improvado AI Agent to compare campaign spend and conversions across connected ad accounts, build a dashboard, and schedule a weekly performance report. It works with the data and permissions in their Improvado workspace.</description>
-  </item>
-  <item>
-    <title>QuickSinq</title>
-    <link>https://index.percall.dev/l/quicksinq.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/quicksinq.html</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>QuickSinq prepares your PayPal sales and fees for Wave, keeps them separate, and lets you review the entries before they reach your books. AI can suggest eligible Wave accounts for uncategorized transactions. Plans start at $9/month.</description>
   </item>
 </channel>
 </rss>

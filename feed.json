@@ -36,6 +36,22 @@
       "external_url": "https://www.airmerce.software/ai-assistant/"
     },
     {
+      "id": "https://index.percall.dev/l/eventory.html",
+      "url": "https://index.percall.dev/l/eventory.html",
+      "title": "Eventory",
+      "content_text": "Remote MCP server (OAuth, Streamable HTTP) with live ticket market data: event search, viagogo resale sales, listings and prices, Ticketmaster stock per section and artist popularity. Works in ChatGPT, Claude, Cursor and VS Code at https://mcp.eventory.ai/mcp. 100 free credits a month.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "mcp",
+        "tickets",
+        "events",
+        "market-data",
+        "ticketmaster",
+        "viagogo"
+      ],
+      "external_url": "https://eventory.ai/mcp"
+    },
+    {
       "id": "https://index.percall.dev/l/free-ai-image-editor.html",
       "url": "https://index.percall.dev/l/free-ai-image-editor.html",
       "title": "Free AI Image Editor",
@@ -726,17 +742,6 @@
         "mcp"
       ],
       "external_url": "https://improvado.io/products/ai-agent"
-    },
-    {
-      "id": "https://index.percall.dev/l/quicksinq.html",
-      "url": "https://index.percall.dev/l/quicksinq.html",
-      "title": "QuickSinq",
-      "content_text": "QuickSinq prepares your PayPal sales and fees for Wave, keeps them separate, and lets you review the entries before they reach your books. AI can suggest eligible Wave accounts for uncategorized transactions. Plans start at $9/month.",
-      "date_published": "2026-12-04T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://quicksinq.com/"
     }
   ]
 }

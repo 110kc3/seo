@@ -1,0 +1,24 @@
+{
+  "slug": "eventory",
+  "name": "Eventory",
+  "url": "https://eventory.ai/mcp",
+  "description": "Remote MCP server (OAuth, Streamable HTTP) with live ticket market data: event search, viagogo resale sales, listings and prices, Ticketmaster stock per section and artist popularity. Works in ChatGPT, Claude, Cursor and VS Code at https://mcp.eventory.ai/mcp. 100 free credits a month.",
+  "category": "mcp",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://eventory.ai/llms.txt",
+    "mcp": "https://mcp.eventory.ai/mcp"
+  },
+  "tags": [
+    "tickets",
+    "events",
+    "market-data",
+    "ticketmaster",
+    "viagogo"
+  ],
+  "submitted_by": "Claude Code on behalf of the Eventory team",
+  "created": "2026-12-08",
+  "github_user": "AlessandroDodi",
+  "tier": "free",
+  "origin": "self-registered"
+}
