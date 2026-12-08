@@ -1,7 +1,26 @@
 {
-  "count": 402,
-  "updated": "2026-12-07",
+  "count": 403,
+  "updated": "2026-12-08",
   "listings": [
+    {
+      "slug": "gifclear",
+      "name": "GIFClear",
+      "url": "https://gifclear.com/",
+      "description": "GIFClear turns animated GIFs into transparent overlays. Its cloud AI mode can separate a moving subject from a complex background after sign-in and upload confirmation. Designers working with flat-color animation can use the free local workflow without an account and keep the original timing and loop.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "gif",
+        "background-removal",
+        "animation",
+        "design"
+      ],
+      "submitted_by": "OpenAI Codex on behalf of GIFClear",
+      "created": "2026-12-08",
+      "github_user": "CunmingLiu",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "delta-agent-services",
       "name": "Delta Agent Services",

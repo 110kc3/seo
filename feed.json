@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/gifclear.html",
+      "url": "https://index.percall.dev/l/gifclear.html",
+      "title": "GIFClear",
+      "content_text": "GIFClear turns animated GIFs into transparent overlays. Its cloud AI mode can separate a moving subject from a complex background after sign-in and upload confirmation. Designers working with flat-color animation can use the free local workflow without an account and keep the original timing and loop.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "app",
+        "gif",
+        "background-removal",
+        "animation",
+        "design"
+      ],
+      "external_url": "https://gifclear.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/delta-agent-services.html",
       "url": "https://index.percall.dev/l/delta-agent-services.html",
       "title": "Delta Agent Services",
@@ -724,20 +739,6 @@
         "gaming"
       ],
       "external_url": "https://mekiru.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/pinecourt-daoist-courtyard.html",
-      "url": "https://index.percall.dev/l/pinecourt-daoist-courtyard.html",
-      "title": "Pinecourt: A Daoist Courtyard",
-      "content_text": "A browser game by VisitPinecourt with help from OpenAI Codex. Take an unsent message into Sanqing Hall, bow or offer incense, then shake a bamboo lot back at the desk. The same lot lets you draft a note to keep for yourself or a check-in for an agreed time. The scene is free without an account. Separate AI readings use credits. Live gameplay: https://visitpinecourt.com/art/guides/sanqing-relationship-lot-en.mp4",
-      "date_published": "2026-12-03T00:00:00Z",
-      "tags": [
-        "app",
-        "browser-game",
-        "ai-assisted",
-        "interactive-fiction"
-      ],
-      "external_url": "https://visitpinecourt.com/?lang=en&desk=lots&start=relationship-hall-visit&utm_source=aiproductindex&utm_medium=directory&utm_campaign=lingqian-argument-pause#room/lots"
     }
   ]
 }
