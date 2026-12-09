@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 426 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 427 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (426)
+## All listings (427)
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/
@@ -311,6 +311,13 @@ A response does not verify authentication, payment or tool behavior.
 - Browser AI video editor that turns long recordings into short clips: it transcribes the audio, scores the strongest moments, and generates hooks and captions. Upload MP4, MOV or WEBM, or link a supported direct file, storage or Twitch/Kick video; a single public YouTube video is supported with permission confirmation. Free account with 100 credits, Starter $19/mo for 2,000 monthly credits. English and Spanish. No automatic publishing to social networks.
 - listing JSON: https://index.percall.dev/listings/aishorto.json
 - listing page: https://index.percall.dev/l/aishorto.html
+
+### Genjutsu AI (genjutsu-ai)
+- url: https://genjutsuai.dev
+- category: app · pricing: freemium · tags: ai-video, video-editor, character-swap
+- Free browser-based AI video editor for character swaps, motion edits, and style prompts with a free 4-second Lite preview and optional one-time credit packs.
+- listing JSON: https://index.percall.dev/listings/genjutsu-ai.json
+- listing page: https://index.percall.dev/l/genjutsu-ai.html
 
 ### Anime Affection Types (hitgames-anime-affection-types)
 - url: https://hitgames.io/games/anime-affection-types/

@@ -17,6 +17,20 @@
       "external_url": "https://aishorto.com/"
     },
     {
+      "id": "https://index.percall.dev/l/genjutsu-ai.html",
+      "url": "https://index.percall.dev/l/genjutsu-ai.html",
+      "title": "Genjutsu AI",
+      "content_text": "Free browser-based AI video editor for character swaps, motion edits, and style prompts with a free 4-second Lite preview and optional one-time credit packs.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-video",
+        "video-editor",
+        "character-swap"
+      ],
+      "external_url": "https://genjutsuai.dev"
+    },
+    {
       "id": "https://index.percall.dev/l/hitgames-anime-affection-types.html",
       "url": "https://index.percall.dev/l/hitgames-anime-affection-types.html",
       "title": "Anime Affection Types",
@@ -718,21 +732,6 @@
         "voice"
       ],
       "external_url": "https://prepplease.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/solo-lemon-founder-news.html",
-      "url": "https://index.percall.dev/l/solo-lemon-founder-news.html",
-      "title": "Solo Lemon MCP for Ukrainian Founder News",
-      "content_text": "Search Ukrainian founder news, practical micro-SaaS guides, and archived solo lemon. Telegram posts. Read published articles and use the original URLs for citations. Tools: search_publications and get_publication. The public Streamable HTTP endpoint is read-only and requires no key or account.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "ukraine",
-        "founder-news",
-        "micro-saas"
-      ],
-      "external_url": "https://sololemonx.com/en/mcp-guide"
     }
   ]
 }
