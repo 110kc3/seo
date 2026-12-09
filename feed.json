@@ -17,6 +17,21 @@
       "external_url": "https://aishorto.com/"
     },
     {
+      "id": "https://index.percall.dev/l/hitgames-signal-survey.html",
+      "url": "https://index.percall.dev/l/hitgames-signal-survey.html",
+      "title": "Signal Survey",
+      "content_text": "A free daily browser trivia game by HitGames. Type one answer per question over six prompts, choosing a track that rewards familiar answers, unusual answers or date-based answers. Also includes an archive and untimed practice.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "trivia",
+        "daily",
+        "browser-game",
+        "quiz"
+      ],
+      "external_url": "https://hitgames.io/games/signal-survey/"
+    },
+    {
       "id": "https://index.percall.dev/l/hitgames-word-relay.html",
       "url": "https://index.percall.dev/l/hitgames-word-relay.html",
       "title": "Word Relay",
@@ -721,20 +736,6 @@
         "localization"
       ],
       "external_url": "https://aitransdub.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/beardstyles.html",
-      "url": "https://index.percall.dev/l/beardstyles.html",
-      "title": "BeardStyles",
-      "content_text": "Preview beard and mustache styles on an uploaded selfie before trimming or visiting a barber. A public style library and quiz are free; AI previews require an account and offer a limited free allowance with paid upgrades.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-photo-editor",
-        "virtual-try-on",
-        "grooming"
-      ],
-      "external_url": "https://beardstyles.org/"
     }
   ]
 }

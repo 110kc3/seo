@@ -1,5 +1,5 @@
 {
-  "count": 421,
+  "count": 422,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -11,6 +11,25 @@
       "pricing": "freemium",
       "created": "2026-12-09",
       "github_user": "yinayinalin-web",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "hitgames-signal-survey",
+      "name": "Signal Survey",
+      "url": "https://hitgames.io/games/signal-survey/",
+      "description": "A free daily browser trivia game by HitGames. Type one answer per question over six prompts, choosing a track that rewards familiar answers, unusual answers or date-based answers. Also includes an archive and untimed practice.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "trivia",
+        "daily",
+        "browser-game",
+        "quiz"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-09",
+      "github_user": "Initial1204",
       "tier": "free",
       "origin": "self-registered"
     },
