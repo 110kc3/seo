@@ -64,6 +64,21 @@
       "external_url": "https://santainhouse.com/"
     },
     {
+      "id": "https://index.percall.dev/l/text-tool-shed.html",
+      "url": "https://index.percall.dev/l/text-tool-shed.html",
+      "title": "Text Tool Shed",
+      "content_text": "Free browser tools for counting words, checking readability, comparing drafts, cleaning pasted text and sorting lists. Includes Unicode, Morse and binary converters and a symbol library. Text is processed on the device. No account, with English and Russian interfaces.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "text",
+        "writing",
+        "productivity",
+        "browser-tools"
+      ],
+      "external_url": "https://texttoolshed.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/agenfora.html",
       "url": "https://index.percall.dev/l/agenfora.html",
       "title": "Agenfora",
@@ -721,21 +736,6 @@
         "csv"
       ],
       "external_url": "https://kcbsolutions.org/x402"
-    },
-    {
-      "id": "https://index.percall.dev/l/getreelmaker.html",
-      "url": "https://index.percall.dev/l/getreelmaker.html",
-      "title": "GetReelMaker",
-      "content_text": "GetReelMaker is an AI reel maker that turns text prompts or product photos into vertical short videos for Reels, Shorts, and TikTok.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "tags": [
-        "app",
-        "aivideo",
-        "reels",
-        "shortvideo",
-        "imagetovideo"
-      ],
-      "external_url": "https://getreelmaker.com/"
     }
   ]
 }

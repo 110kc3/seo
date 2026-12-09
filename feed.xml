@@ -39,6 +39,14 @@
     <description>Takes one photo of an empty room, porch or doorway (no people) and renders an 8-second 16:9 HD720p holiday clip of a Santa character in that space with sound. Three styles: doorbell, yard, living-room night-vision. Optional up to three names and a short greeting in English, Spanish or Japanese. Entertainment only, no camera integration. $12.99 one video, $29.99 three, one-time payment.</description>
   </item>
   <item>
+    <title>Text Tool Shed</title>
+    <link>https://index.percall.dev/l/text-tool-shed.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/text-tool-shed.html</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Free browser tools for counting words, checking readability, comparing drafts, cleaning pasted text and sorting lists. Includes Unicode, Morse and binary converters and a symbol library. Text is processed on the device. No account, with English and Russian interfaces.</description>
+  </item>
+  <item>
     <title>Agenfora</title>
     <link>https://index.percall.dev/l/agenfora.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/agenfora.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Generate an itemized cost-basis CSV from 1–128 supplied USD spot trade fills for 0.05 USDC on Base via x402. Inspect a free fictional sample or get a quote through MCP. Larger orders are quoted separately.</description>
-  </item>
-  <item>
-    <title>GetReelMaker</title>
-    <link>https://index.percall.dev/l/getreelmaker.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/getreelmaker.html</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>GetReelMaker is an AI reel maker that turns text prompts or product photos into vertical short videos for Reels, Shorts, and TikTok.</description>
   </item>
 </channel>
 </rss>

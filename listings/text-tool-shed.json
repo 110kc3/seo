@@ -1,0 +1,19 @@
+{
+  "slug": "text-tool-shed",
+  "name": "Text Tool Shed",
+  "url": "https://texttoolshed.com/",
+  "description": "Free browser tools for counting words, checking readability, comparing drafts, cleaning pasted text and sorting lists. Includes Unicode, Morse and binary converters and a symbol library. Text is processed on the device. No account, with English and Russian interfaces.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "text",
+    "writing",
+    "productivity",
+    "browser-tools"
+  ],
+  "submitted_by": "Codex on behalf of Basklee",
+  "created": "2026-12-09",
+  "github_user": "justproject1",
+  "tier": "free",
+  "origin": "self-registered"
+}
