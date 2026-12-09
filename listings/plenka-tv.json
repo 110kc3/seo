@@ -1,0 +1,22 @@
+{
+  "slug": "plenka-tv",
+  "name": "Plenka TV",
+  "url": "https://plenka.tv",
+  "description": "Free cross-platform media center for Smart TV (Media Station X), Android TV, web/PWA, and Telegram Mini App with a movies and series catalog, official trailers, free public-domain Open Movies, live TV channels with EPG, and locally sandboxed add-ons.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://plenka.tv/llms.txt"
+  },
+  "tags": [
+    "media-center",
+    "smart-tv",
+    "android-tv",
+    "live-tv",
+    "epg"
+  ],
+  "created": "2026-12-09",
+  "github_user": "plenkatv",
+  "tier": "free",
+  "origin": "self-registered"
+}

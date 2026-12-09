@@ -33,6 +33,22 @@
       "external_url": "https://imgdesk.org/"
     },
     {
+      "id": "https://index.percall.dev/l/plenka-tv.html",
+      "url": "https://index.percall.dev/l/plenka-tv.html",
+      "title": "Plenka TV",
+      "content_text": "Free cross-platform media center for Smart TV (Media Station X), Android TV, web/PWA, and Telegram Mini App with a movies and series catalog, official trailers, free public-domain Open Movies, live TV channels with EPG, and locally sandboxed add-ons.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "media-center",
+        "smart-tv",
+        "android-tv",
+        "live-tv",
+        "epg"
+      ],
+      "external_url": "https://plenka.tv"
+    },
+    {
       "id": "https://index.percall.dev/l/santa-in-house.html",
       "url": "https://index.percall.dev/l/santa-in-house.html",
       "title": "Santa in House",
@@ -720,22 +736,6 @@
         "imagetovideo"
       ],
       "external_url": "https://getreelmaker.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/goanyapi.html",
-      "url": "https://index.percall.dev/l/goanyapi.html",
-      "title": "GoAnyAPI",
-      "content_text": "GoAnyAPI provides structured search, SEO, keyword, backlink, website traffic and advertising transparency data for software developers and AI agents. Access via authenticated REST APIs, MCP or CLI with a shared usage-based credit balance. Official documentation and an API tester describe endpoint inputs, outputs and costs.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "tags": [
-        "api",
-        "seo",
-        "developer-tools",
-        "data",
-        "mcp",
-        "search"
-      ],
-      "external_url": "https://goanyapi.com/"
     }
   ]
 }

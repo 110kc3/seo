@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 418 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 419 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (418)
+## All listings (419)
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/
@@ -318,6 +318,14 @@ A response does not verify authentication, payment or tool behavior.
 - ImgDesk is a Nano Banana image creation and editing workspace for portraits, product imagery and visual styles from text, reference photos or examples. Paid one-time credits historically start at $5/50; no auto-renewal. Homepage verified accessible Dec 9 after intermittent outages; core generation untested. Submitted by authorized representative Richer Ren with AI assistance.
 - listing JSON: https://index.percall.dev/listings/imgdesk.json
 - listing page: https://index.percall.dev/l/imgdesk.html
+
+### Plenka TV (plenka-tv)
+- url: https://plenka.tv
+- category: app · pricing: free · tags: media-center, smart-tv, android-tv, live-tv, epg
+- Free cross-platform media center for Smart TV (Media Station X), Android TV, web/PWA, and Telegram Mini App with a movies and series catalog, official trailers, free public-domain Open Movies, live TV channels with EPG, and locally sandboxed add-ons.
+- llms_txt: https://plenka.tv/llms.txt
+- listing JSON: https://index.percall.dev/listings/plenka-tv.json
+- listing page: https://index.percall.dev/l/plenka-tv.html
 
 ### Santa in House (santa-in-house)
 - url: https://santainhouse.com/
