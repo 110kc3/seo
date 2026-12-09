@@ -165,6 +165,20 @@
       "external_url": "https://jpegtopdf.org"
     },
     {
+      "id": "https://index.percall.dev/l/magi-2-ai-video-generator.html",
+      "url": "https://index.percall.dev/l/magi-2-ai-video-generator.html",
+      "title": "MAGI-2 AI Video Generator",
+      "content_text": "Independent browser AI video creation studio (not affiliated with Sand.ai) offering free daily script drafts and frame previews, with full video renders via sign-in and credits from $3.99/wk or $5.99 pack.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-video",
+        "text-to-video",
+        "video-generator"
+      ],
+      "external_url": "https://magi-2aivideo.com"
+    },
+    {
       "id": "https://index.percall.dev/l/petpicto.html",
       "url": "https://index.percall.dev/l/petpicto.html",
       "title": "PetPicto",
@@ -711,21 +725,6 @@
         "research"
       ],
       "external_url": "https://apify.com/apifmcpfactory/news-coverage-evidence"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-retail-catalog-change-evidence.html",
-      "url": "https://index.percall.dev/l/htf-retail-catalog-change-evidence.html",
-      "title": "Barcode Price History | HTF Agentic",
-      "content_text": "Compare dated barcode price observations from Open Prices by retailer, date and currency. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/barcode-price-history.html",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "retail",
-        "analytics",
-        "product-data"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence"
     }
   ]
 }

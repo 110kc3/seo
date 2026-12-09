@@ -1,5 +1,5 @@
 {
-  "count": 430,
+  "count": 431,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -193,6 +193,23 @@
         "pdf",
         "jpeg-to-pdf",
         "converter"
+      ],
+      "created": "2026-12-09",
+      "github_user": "kaiorahubdesk-seo",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "magi-2-ai-video-generator",
+      "name": "MAGI-2 AI Video Generator",
+      "url": "https://magi-2aivideo.com",
+      "description": "Independent browser AI video creation studio (not affiliated with Sand.ai) offering free daily script drafts and frame previews, with full video renders via sign-in and credits from $3.99/wk or $5.99 pack.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "ai-video",
+        "text-to-video",
+        "video-generator"
       ],
       "created": "2026-12-09",
       "github_user": "kaiorahubdesk-seo",

@@ -95,6 +95,14 @@
     <description>Free private browser tool to convert JPG, JPEG, and PNG images into clean PDF documents locally without uploading files or adding watermarks.</description>
   </item>
   <item>
+    <title>MAGI-2 AI Video Generator</title>
+    <link>https://index.percall.dev/l/magi-2-ai-video-generator.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/magi-2-ai-video-generator.html</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Independent browser AI video creation studio (not affiliated with Sand.ai) offering free daily script drafts and frame previews, with full video renders via sign-in and credits from $3.99/wk or $5.99 pack.</description>
+  </item>
+  <item>
     <title>PetPicto</title>
     <link>https://index.percall.dev/l/petpicto.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/petpicto.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/news-coverage-evidence.html</description>
-  </item>
-  <item>
-    <title>Barcode Price History | HTF Agentic</title>
-    <link>https://index.percall.dev/l/htf-retail-catalog-change-evidence.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/htf-retail-catalog-change-evidence.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Compare dated barcode price observations from Open Prices by retailer, date and currency. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/barcode-price-history.html</description>
   </item>
 </channel>
 </rss>

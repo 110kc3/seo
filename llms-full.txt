@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 430 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 431 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (430)
+## All listings (431)
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/
@@ -381,6 +381,13 @@ A response does not verify authentication, payment or tool behavior.
 - Free private browser tool to convert JPG, JPEG, and PNG images into clean PDF documents locally without uploading files or adding watermarks.
 - listing JSON: https://index.percall.dev/listings/jpeg-to-pdf.json
 - listing page: https://index.percall.dev/l/jpeg-to-pdf.html
+
+### MAGI-2 AI Video Generator (magi-2-ai-video-generator)
+- url: https://magi-2aivideo.com
+- category: app · pricing: freemium · tags: ai-video, text-to-video, video-generator
+- Independent browser AI video creation studio (not affiliated with Sand.ai) offering free daily script drafts and frame previews, with full video renders via sign-in and credits from $3.99/wk or $5.99 pack.
+- listing JSON: https://index.percall.dev/listings/magi-2-ai-video-generator.json
+- listing page: https://index.percall.dev/l/magi-2-ai-video-generator.html
 
 ### PetPicto (petpicto)
 - url: https://petpicto.com
