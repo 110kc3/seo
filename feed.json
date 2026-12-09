@@ -17,6 +17,21 @@
       "external_url": "https://aishorto.com/"
     },
     {
+      "id": "https://index.percall.dev/l/santa-in-house.html",
+      "url": "https://index.percall.dev/l/santa-in-house.html",
+      "title": "Santa in House",
+      "content_text": "Takes one photo of an empty room, porch or doorway (no people) and renders an 8-second 16:9 HD720p holiday clip of a Santa character in that space with sound. Three styles: doorbell, yard, living-room night-vision. Optional up to three names and a short greeting in English, Spanish or Japanese. Entertainment only, no camera integration. $12.99 one video, $29.99 three, one-time payment.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "holiday",
+        "video-generation",
+        "photo-to-video",
+        "consumer"
+      ],
+      "external_url": "https://santainhouse.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/agenfora.html",
       "url": "https://index.percall.dev/l/agenfora.html",
       "title": "Agenfora",
@@ -721,21 +736,6 @@
         "content-creators"
       ],
       "external_url": "https://linktotext.co/"
-    },
-    {
-      "id": "https://index.percall.dev/l/telo-blynkai.html",
-      "url": "https://index.percall.dev/l/telo-blynkai.html",
-      "title": "Telo",
-      "content_text": "Telo is an AI health coach for iPhone and Apple Watch. It brings Apple Health sleep, workouts, heart rate variability and daily readiness together with a health log. Its optional Codex and Claude Desktop plugins let users ask about the health data they authorize.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "tags": [
-        "app",
-        "apple-health",
-        "health-log",
-        "ios",
-        "mcp"
-      ],
-      "external_url": "https://telo.blynkai.app/"
     }
   ]
 }

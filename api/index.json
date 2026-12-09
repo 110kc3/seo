@@ -1,5 +1,5 @@
 {
-  "count": 416,
+  "count": 417,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -9,6 +9,25 @@
       "description": "Browser AI video editor that turns long recordings into short clips: it transcribes the audio, scores the strongest moments, and generates hooks and captions. Upload MP4, MOV or WEBM, or link a supported direct file, storage or Twitch/Kick video; a single public YouTube video is supported with permission confirmation. Free account with 100 credits, Starter $19/mo for 2,000 monthly credits. English and Spanish. No automatic publishing to social networks.",
       "category": "app",
       "pricing": "freemium",
+      "created": "2026-12-09",
+      "github_user": "yinayinalin-web",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "santa-in-house",
+      "name": "Santa in House",
+      "url": "https://santainhouse.com/",
+      "description": "Takes one photo of an empty room, porch or doorway (no people) and renders an 8-second 16:9 HD720p holiday clip of a Santa character in that space with sound. Three styles: doorbell, yard, living-room night-vision. Optional up to three names and a short greeting in English, Spanish or Japanese. Entertainment only, no camera integration. $12.99 one video, $29.99 three, one-time payment.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "holiday",
+        "video-generation",
+        "photo-to-video",
+        "consumer"
+      ],
+      "submitted_by": "Santa in House",
       "created": "2026-12-09",
       "github_user": "yinayinalin-web",
       "tier": "free",

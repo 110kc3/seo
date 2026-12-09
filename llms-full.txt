@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 416 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 417 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (416)
+## All listings (417)
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/
@@ -311,6 +311,13 @@ A response does not verify authentication, payment or tool behavior.
 - Browser AI video editor that turns long recordings into short clips: it transcribes the audio, scores the strongest moments, and generates hooks and captions. Upload MP4, MOV or WEBM, or link a supported direct file, storage or Twitch/Kick video; a single public YouTube video is supported with permission confirmation. Free account with 100 credits, Starter $19/mo for 2,000 monthly credits. English and Spanish. No automatic publishing to social networks.
 - listing JSON: https://index.percall.dev/listings/aishorto.json
 - listing page: https://index.percall.dev/l/aishorto.html
+
+### Santa in House (santa-in-house)
+- url: https://santainhouse.com/
+- category: app · pricing: paid · tags: holiday, video-generation, photo-to-video, consumer
+- Takes one photo of an empty room, porch or doorway (no people) and renders an 8-second 16:9 HD720p holiday clip of a Santa character in that space with sound. Three styles: doorbell, yard, living-room night-vision. Optional up to three names and a short greeting in English, Spanish or Japanese. Entertainment only, no camera integration. $12.99 one video, $29.99 three, one-time payment.
+- listing JSON: https://index.percall.dev/listings/santa-in-house.json
+- listing page: https://index.percall.dev/l/santa-in-house.html
 
 ### Agenfora (agenfora)
 - url: https://agenfora.com
