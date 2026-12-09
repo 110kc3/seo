@@ -193,6 +193,21 @@
       "external_url": "https://petpicto.com"
     },
     {
+      "id": "https://index.percall.dev/l/playdrop-studio.html",
+      "url": "https://index.percall.dev/l/playdrop-studio.html",
+      "title": "PlayDrop Studio",
+      "content_text": "Make and publish a browser game from a written idea. PlayDrop Studio lets creators test a playable version, revise its rules and controls, and share the game at one URL. Creators can also publish from an AI app using the PlayDrop Connector. A free account includes build credits, with paid plans available.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "game-development",
+        "browser-games",
+        "prototyping",
+        "ai-game-maker"
+      ],
+      "external_url": "https://www.playdrop.ai/create"
+    },
+    {
       "id": "https://index.percall.dev/l/plenka-tv.html",
       "url": "https://index.percall.dev/l/plenka-tv.html",
       "title": "Plenka TV",
@@ -710,21 +725,6 @@
         "analytics"
       ],
       "external_url": "https://apify.com/apifmcpfactory/keyword-demand-evidence"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-news-coverage-evidence.html",
-      "url": "https://index.percall.dev/l/htf-news-coverage-evidence.html",
-      "title": "News Coverage Evidence | HTF Agentic",
-      "content_text": "Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/news-coverage-evidence.html",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "news",
-        "gdelt",
-        "research"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/news-coverage-evidence"
     }
   ]
 }

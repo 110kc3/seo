@@ -1,0 +1,23 @@
+{
+  "slug": "playdrop-studio",
+  "name": "PlayDrop Studio",
+  "url": "https://www.playdrop.ai/create",
+  "description": "Make and publish a browser game from a written idea. PlayDrop Studio lets creators test a playable version, revise its rules and controls, and share the game at one URL. Creators can also publish from an AI app using the PlayDrop Connector. A free account includes build credits, with paid plans available.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://www.playdrop.ai/llms.txt",
+    "mcp": "https://www.playdrop.ai/create/connectors"
+  },
+  "tags": [
+    "game-development",
+    "browser-games",
+    "prototyping",
+    "ai-game-maker"
+  ],
+  "submitted_by": "PlayDrop Team (official publisher, assisted by Codex)",
+  "created": "2026-12-09",
+  "github_user": "playdrop-thibaut",
+  "tier": "free",
+  "origin": "self-registered"
+}
