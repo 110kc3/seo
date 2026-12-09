@@ -17,6 +17,21 @@
       "external_url": "https://aishorto.com/"
     },
     {
+      "id": "https://index.percall.dev/l/hitgames-word-relay.html",
+      "url": "https://index.percall.dev/l/hitgames-word-relay.html",
+      "title": "Word Relay",
+      "content_text": "Word Relay is a free daily browser word ladder by HitGames. Change one letter at a time and form a valid English word after every move. Play the shared daily puzzle, use practice or the archive, or try a 60-second Sprint. No account or download is needed.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "word-game",
+        "puzzle",
+        "browser-game",
+        "daily"
+      ],
+      "external_url": "https://hitgames.io/games/word-relay/"
+    },
+    {
       "id": "https://index.percall.dev/l/imgdesk.html",
       "url": "https://index.percall.dev/l/imgdesk.html",
       "title": "ImgDesk",
@@ -720,22 +735,6 @@
         "grooming"
       ],
       "external_url": "https://beardstyles.org/"
-    },
-    {
-      "id": "https://index.percall.dev/l/chainiq-crypto-cost-basis.html",
-      "url": "https://index.percall.dev/l/chainiq-crypto-cost-basis.html",
-      "title": "ChainIQ Crypto Cost Basis CSV",
-      "content_text": "Generate an itemized cost-basis CSV from 1–128 supplied USD spot trade fills for 0.05 USDC on Base via x402. Inspect a free fictional sample or get a quote through MCP. Larger orders are quoted separately.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "tags": [
-        "api",
-        "x402",
-        "crypto-tax",
-        "cost-basis",
-        "base",
-        "csv"
-      ],
-      "external_url": "https://kcbsolutions.org/x402"
     }
   ]
 }

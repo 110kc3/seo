@@ -1,5 +1,5 @@
 {
-  "count": 420,
+  "count": 421,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -11,6 +11,25 @@
       "pricing": "freemium",
       "created": "2026-12-09",
       "github_user": "yinayinalin-web",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "hitgames-word-relay",
+      "name": "Word Relay",
+      "url": "https://hitgames.io/games/word-relay/",
+      "description": "Word Relay is a free daily browser word ladder by HitGames. Change one letter at a time and form a valid English word after every move. Play the shared daily puzzle, use practice or the archive, or try a 60-second Sprint. No account or download is needed.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "word-game",
+        "puzzle",
+        "browser-game",
+        "daily"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-09",
+      "github_user": "Initial1204",
       "tier": "free",
       "origin": "self-registered"
     },

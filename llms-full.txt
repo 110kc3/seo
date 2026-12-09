@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 420 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 421 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (420)
+## All listings (421)
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/
@@ -311,6 +311,13 @@ A response does not verify authentication, payment or tool behavior.
 - Browser AI video editor that turns long recordings into short clips: it transcribes the audio, scores the strongest moments, and generates hooks and captions. Upload MP4, MOV or WEBM, or link a supported direct file, storage or Twitch/Kick video; a single public YouTube video is supported with permission confirmation. Free account with 100 credits, Starter $19/mo for 2,000 monthly credits. English and Spanish. No automatic publishing to social networks.
 - listing JSON: https://index.percall.dev/listings/aishorto.json
 - listing page: https://index.percall.dev/l/aishorto.html
+
+### Word Relay (hitgames-word-relay)
+- url: https://hitgames.io/games/word-relay/
+- category: app · pricing: free · tags: word-game, puzzle, browser-game, daily
+- Word Relay is a free daily browser word ladder by HitGames. Change one letter at a time and form a valid English word after every move. Play the shared daily puzzle, use practice or the archive, or try a 60-second Sprint. No account or download is needed.
+- listing JSON: https://index.percall.dev/listings/hitgames-word-relay.json
+- listing page: https://index.percall.dev/l/hitgames-word-relay.html
 
 ### ImgDesk (imgdesk)
 - url: https://imgdesk.org/
