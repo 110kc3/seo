@@ -1,5 +1,5 @@
 {
-  "count": 424,
+  "count": 425,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -64,6 +64,25 @@
         "word-game",
         "daily",
         "browser-game"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-09",
+      "github_user": "Initial1204",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "hitgames-virtue-compass",
+      "name": "Virtue Compass",
+      "url": "https://hitgames.io/games/virtue-compass/",
+      "description": "A free interactive self-reflection quiz by HitGames. Respond to 14 or 28 everyday scenarios and see your strongest tendencies across seven classical virtues, along with a small habit to try.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "quiz",
+        "self-reflection",
+        "learning",
+        "web-app"
       ],
       "submitted_by": "Codex",
       "created": "2026-12-09",

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 424 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 425 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (424)
+## All listings (425)
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/
@@ -332,6 +332,13 @@ A response does not verify authentication, payment or tool behavior.
 - A free daily rare-answer trivia game from HitGames. Name a valid English answer for each prompt. Less obvious valid answers score more. Play the shared Daily Dive or try practice without an account or download.
 - listing JSON: https://index.percall.dev/listings/hitgames-trench-signal.json
 - listing page: https://index.percall.dev/l/hitgames-trench-signal.html
+
+### Virtue Compass (hitgames-virtue-compass)
+- url: https://hitgames.io/games/virtue-compass/
+- category: app · pricing: free · tags: quiz, self-reflection, learning, web-app
+- A free interactive self-reflection quiz by HitGames. Respond to 14 or 28 everyday scenarios and see your strongest tendencies across seven classical virtues, along with a small habit to try.
+- listing JSON: https://index.percall.dev/listings/hitgames-virtue-compass.json
+- listing page: https://index.percall.dev/l/hitgames-virtue-compass.html
 
 ### Word Relay (hitgames-word-relay)
 - url: https://hitgames.io/games/word-relay/
