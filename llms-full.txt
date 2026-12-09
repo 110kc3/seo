@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 417 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 418 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (417)
+## All listings (418)
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/
@@ -311,6 +311,13 @@ A response does not verify authentication, payment or tool behavior.
 - Browser AI video editor that turns long recordings into short clips: it transcribes the audio, scores the strongest moments, and generates hooks and captions. Upload MP4, MOV or WEBM, or link a supported direct file, storage or Twitch/Kick video; a single public YouTube video is supported with permission confirmation. Free account with 100 credits, Starter $19/mo for 2,000 monthly credits. English and Spanish. No automatic publishing to social networks.
 - listing JSON: https://index.percall.dev/listings/aishorto.json
 - listing page: https://index.percall.dev/l/aishorto.html
+
+### ImgDesk (imgdesk)
+- url: https://imgdesk.org/
+- category: app · pricing: paid · tags: image-generation, image-editing, nano-banana, portraits, product-images
+- ImgDesk is a Nano Banana image creation and editing workspace for portraits, product imagery and visual styles from text, reference photos or examples. Paid one-time credits historically start at $5/50; no auto-renewal. Homepage verified accessible Dec 9 after intermittent outages; core generation untested. Submitted by authorized representative Richer Ren with AI assistance.
+- listing JSON: https://index.percall.dev/listings/imgdesk.json
+- listing page: https://index.percall.dev/l/imgdesk.html
 
 ### Santa in House (santa-in-house)
 - url: https://santainhouse.com/

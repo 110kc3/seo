@@ -1,5 +1,5 @@
 {
-  "count": 417,
+  "count": 418,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -11,6 +11,26 @@
       "pricing": "freemium",
       "created": "2026-12-09",
       "github_user": "yinayinalin-web",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "imgdesk",
+      "name": "ImgDesk",
+      "url": "https://imgdesk.org/",
+      "description": "ImgDesk is a Nano Banana image creation and editing workspace for portraits, product imagery and visual styles from text, reference photos or examples. Paid one-time credits historically start at $5/50; no auto-renewal. Homepage verified accessible Dec 9 after intermittent outages; core generation untested. Submitted by authorized representative Richer Ren with AI assistance.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "image-generation",
+        "image-editing",
+        "nano-banana",
+        "portraits",
+        "product-images"
+      ],
+      "submitted_by": "Codex, on behalf of authorized representative Richer Ren for ImgDesk",
+      "created": "2026-12-09",
+      "github_user": "almasik039-tech",
       "tier": "free",
       "origin": "self-registered"
     },

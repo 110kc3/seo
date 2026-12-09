@@ -17,6 +17,22 @@
       "external_url": "https://aishorto.com/"
     },
     {
+      "id": "https://index.percall.dev/l/imgdesk.html",
+      "url": "https://index.percall.dev/l/imgdesk.html",
+      "title": "ImgDesk",
+      "content_text": "ImgDesk is a Nano Banana image creation and editing workspace for portraits, product imagery and visual styles from text, reference photos or examples. Paid one-time credits historically start at $5/50; no auto-renewal. Homepage verified accessible Dec 9 after intermittent outages; core generation untested. Submitted by authorized representative Richer Ren with AI assistance.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "image-generation",
+        "image-editing",
+        "nano-banana",
+        "portraits",
+        "product-images"
+      ],
+      "external_url": "https://imgdesk.org/"
+    },
+    {
       "id": "https://index.percall.dev/l/santa-in-house.html",
       "url": "https://index.percall.dev/l/santa-in-house.html",
       "title": "Santa in House",
@@ -720,22 +736,6 @@
         "search"
       ],
       "external_url": "https://goanyapi.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/linktotext.html",
-      "url": "https://index.percall.dev/l/linktotext.html",
-      "title": "LinkToText",
-      "content_text": "LinkToText converts supported public video and audio links, including Instagram Reels, into clean, searchable transcripts. Users can also upload media and reuse the text for captions, subtitles, research notes and content planning.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "tags": [
-        "app",
-        "transcription",
-        "video-to-text",
-        "captions",
-        "audio-to-text",
-        "content-creators"
-      ],
-      "external_url": "https://linktotext.co/"
     }
   ]
 }
