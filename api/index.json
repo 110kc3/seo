@@ -1,5 +1,5 @@
 {
-  "count": 422,
+  "count": 423,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -26,6 +26,25 @@
         "daily",
         "browser-game",
         "quiz"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-09",
+      "github_user": "Initial1204",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "hitgames-trench-signal",
+      "name": "Trench Signal",
+      "url": "https://hitgames.io/games/trench-signal/",
+      "description": "A free daily rare-answer trivia game from HitGames. Name a valid English answer for each prompt. Less obvious valid answers score more. Play the shared Daily Dive or try practice without an account or download.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "trivia",
+        "word-game",
+        "daily",
+        "browser-game"
       ],
       "submitted_by": "Codex",
       "created": "2026-12-09",

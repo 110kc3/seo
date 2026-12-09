@@ -23,6 +23,14 @@
     <description>A free daily browser trivia game by HitGames. Type one answer per question over six prompts, choosing a track that rewards familiar answers, unusual answers or date-based answers. Also includes an archive and untimed practice.</description>
   </item>
   <item>
+    <title>Trench Signal</title>
+    <link>https://index.percall.dev/l/hitgames-trench-signal.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-trench-signal.html</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A free daily rare-answer trivia game from HitGames. Name a valid English answer for each prompt. Less obvious valid answers score more. Play the shared Daily Dive or try practice without an account or download.</description>
+  </item>
+  <item>
     <title>Word Relay</title>
     <link>https://index.percall.dev/l/hitgames-word-relay.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/hitgames-word-relay.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Search independently built products and micro-SaaS on Wall by name, category, or use case. Read project details and follow original websites and app store links. Tools: search_projects and get_project. The public Streamable HTTP endpoint is read-only and requires no key or account.</description>
-  </item>
-  <item>
-    <title>AITransDub</title>
-    <link>https://index.percall.dev/l/aitransdub.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/aitransdub.html</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>AITransDub is a web workspace for preparing spoken media for multilingual content. It converts supported video or audio sources into transcript text, supports subtitle translation and provides text-to-speech voice generation. Free usage limits and optional subscriptions are available.</description>
   </item>
 </channel>
 </rss>
