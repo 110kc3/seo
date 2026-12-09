@@ -1,5 +1,5 @@
 {
-  "count": 425,
+  "count": 426,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -11,6 +11,25 @@
       "pricing": "freemium",
       "created": "2026-12-09",
       "github_user": "yinayinalin-web",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "hitgames-anime-affection-types",
+      "name": "Anime Affection Types",
+      "url": "https://hitgames.io/games/anime-affection-types/",
+      "description": "A free entertainment quiz by HitGames. Choose how to respond to 10 or 20 original anime-style scenes and see which of eight character archetypes best matches your choices.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "anime",
+        "quiz",
+        "interactive",
+        "web-app"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-09",
+      "github_user": "Initial1204",
       "tier": "free",
       "origin": "self-registered"
     },
