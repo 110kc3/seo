@@ -1,7 +1,19 @@
 {
-  "count": 415,
-  "updated": "2026-12-08",
+  "count": 416,
+  "updated": "2026-12-09",
   "listings": [
+    {
+      "slug": "aishorto",
+      "name": "AIshorto",
+      "url": "https://aishorto.com/",
+      "description": "Browser AI video editor that turns long recordings into short clips: it transcribes the audio, scores the strongest moments, and generates hooks and captions. Upload MP4, MOV or WEBM, or link a supported direct file, storage or Twitch/Kick video; a single public YouTube video is supported with permission confirmation. Free account with 100 credits, Starter $19/mo for 2,000 monthly credits. English and Spanish. No automatic publishing to social networks.",
+      "category": "app",
+      "pricing": "freemium",
+      "created": "2026-12-09",
+      "github_user": "yinayinalin-web",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "agenfora",
       "name": "Agenfora",
