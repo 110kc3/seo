@@ -15,6 +15,14 @@
     <description>Browser AI video editor that turns long recordings into short clips: it transcribes the audio, scores the strongest moments, and generates hooks and captions. Upload MP4, MOV or WEBM, or link a supported direct file, storage or Twitch/Kick video; a single public YouTube video is supported with permission confirmation. Free account with 100 credits, Starter $19/mo for 2,000 monthly credits. English and Spanish. No automatic publishing to social networks.</description>
   </item>
   <item>
+    <title>Pancake Moji Simulator</title>
+    <link>https://index.percall.dev/l/hitgames-pancake-moji.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-pancake-moji.html</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A free drawing toy by HitGames. Choose chocolate, strawberry or maple syrup and draw freely on a pancake with touch, a mouse or a keyboard. Save your work as a PNG.</description>
+  </item>
+  <item>
     <title>Signal Survey</title>
     <link>https://index.percall.dev/l/hitgames-signal-survey.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/hitgames-signal-survey.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Fast cross-platform Telegram client for Android, iOS, Windows and macOS with built-in AI assistant for message summaries, chat translation, voice-to-text transcription and smart replies.</description>
-  </item>
-  <item>
-    <title>Wall MCP for Independent Products</title>
-    <link>https://index.percall.dev/l/wall-independent-products.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/wall-independent-products.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Search independently built products and micro-SaaS on Wall by name, category, or use case. Read project details and follow original websites and app store links. Tools: search_projects and get_project. The public Streamable HTTP endpoint is read-only and requires no key or account.</description>
   </item>
 </channel>
 </rss>

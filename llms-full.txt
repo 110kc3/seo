@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 423 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 424 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (423)
+## All listings (424)
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/
@@ -311,6 +311,13 @@ A response does not verify authentication, payment or tool behavior.
 - Browser AI video editor that turns long recordings into short clips: it transcribes the audio, scores the strongest moments, and generates hooks and captions. Upload MP4, MOV or WEBM, or link a supported direct file, storage or Twitch/Kick video; a single public YouTube video is supported with permission confirmation. Free account with 100 credits, Starter $19/mo for 2,000 monthly credits. English and Spanish. No automatic publishing to social networks.
 - listing JSON: https://index.percall.dev/listings/aishorto.json
 - listing page: https://index.percall.dev/l/aishorto.html
+
+### Pancake Moji Simulator (hitgames-pancake-moji)
+- url: https://hitgames.io/games/pancake-moji-simulator/
+- category: app · pricing: free · tags: drawing, creative, browser-game, png
+- A free drawing toy by HitGames. Choose chocolate, strawberry or maple syrup and draw freely on a pancake with touch, a mouse or a keyboard. Save your work as a PNG.
+- listing JSON: https://index.percall.dev/listings/hitgames-pancake-moji.json
+- listing page: https://index.percall.dev/l/hitgames-pancake-moji.html
 
 ### Signal Survey (hitgames-signal-survey)
 - url: https://hitgames.io/games/signal-survey/

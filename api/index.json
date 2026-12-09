@@ -1,5 +1,5 @@
 {
-  "count": 423,
+  "count": 424,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -11,6 +11,25 @@
       "pricing": "freemium",
       "created": "2026-12-09",
       "github_user": "yinayinalin-web",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "hitgames-pancake-moji",
+      "name": "Pancake Moji Simulator",
+      "url": "https://hitgames.io/games/pancake-moji-simulator/",
+      "description": "A free drawing toy by HitGames. Choose chocolate, strawberry or maple syrup and draw freely on a pancake with touch, a mouse or a keyboard. Save your work as a PNG.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "drawing",
+        "creative",
+        "browser-game",
+        "png"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-09",
+      "github_user": "Initial1204",
       "tier": "free",
       "origin": "self-registered"
     },

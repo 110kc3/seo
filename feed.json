@@ -17,6 +17,21 @@
       "external_url": "https://aishorto.com/"
     },
     {
+      "id": "https://index.percall.dev/l/hitgames-pancake-moji.html",
+      "url": "https://index.percall.dev/l/hitgames-pancake-moji.html",
+      "title": "Pancake Moji Simulator",
+      "content_text": "A free drawing toy by HitGames. Choose chocolate, strawberry or maple syrup and draw freely on a pancake with touch, a mouse or a keyboard. Save your work as a PNG.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "drawing",
+        "creative",
+        "browser-game",
+        "png"
+      ],
+      "external_url": "https://hitgames.io/games/pancake-moji-simulator/"
+    },
+    {
       "id": "https://index.percall.dev/l/hitgames-signal-survey.html",
       "url": "https://index.percall.dev/l/hitgames-signal-survey.html",
       "title": "Signal Survey",
@@ -720,21 +735,6 @@
         "transcription"
       ],
       "external_url": "https://tgapp.ai"
-    },
-    {
-      "id": "https://index.percall.dev/l/wall-independent-products.html",
-      "url": "https://index.percall.dev/l/wall-independent-products.html",
-      "title": "Wall MCP for Independent Products",
-      "content_text": "Search independently built products and micro-SaaS on Wall by name, category, or use case. Read project details and follow original websites and app store links. Tools: search_projects and get_project. The public Streamable HTTP endpoint is read-only and requires no key or account.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "indie-products",
-        "micro-saas",
-        "product-discovery"
-      ],
-      "external_url": "https://wall.sololemonx.com/en/mcp-guide"
     }
   ]
 }
