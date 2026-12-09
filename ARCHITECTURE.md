@@ -295,6 +295,12 @@ The intake run retries the deploy dispatch up to five times. If dispatch still f
 the issue receives the same "deployment pending" comment so the next successful deploy
 closes it; on 6 December a single HTTP 502 from the dispatch API left #487 open with
 no reply although its listing was committed and later published.
+GitHub can also drop the `issues: opened` event entirely: #239 (7 November) never
+started a registration run and sat open for a month. `register.yml` therefore also
+accepts `workflow_dispatch` with an `issue_number`, loads that issue from the API
+(refusing closed issues, pull requests and titles without a registration prefix) and
+processes it exactly like an opened event. The deploy sweep dispatches it for any open
+registration issue older than 30 minutes with no bot comment.
 Weekly liveness reports are posted as closed records because strikes and delisting
 are applied by the workflow itself; posting one also closes any older open report.
 

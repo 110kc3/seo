@@ -10,6 +10,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: write
 
 concurrency:
   group: deploy
@@ -137,11 +138,18 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          unanswered_cutoff=$(date -u -d '30 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
           gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 200 \
             --json number,title --jq '.[] | select(.title | test("^\\[(register|update|upgrade)\\]")) | .number' |
           while read -r issue; do
-            slug=$(gh issue view "$issue" --repo "$GITHUB_REPOSITORY" --json comments \
-              --jq '[.comments[] | select(.author.login == "github-actions") | .body | capture("Your listing `(?<s>[a-z0-9-]+)`") | .s] | last // empty')
+            details=$(gh issue view "$issue" --repo "$GITHUB_REPOSITORY" --json comments,createdAt)
+            if jq -e --arg cutoff "$unanswered_cutoff" \
+              '.createdAt < $cutoff and ([.comments[] | select(.author.login == "github-actions")] | length == 0)' <<<"$details" >/dev/null; then
+              echo "::warning::#$issue never received a registration reply; dispatching register"
+              gh workflow run register.yml --repo "$GITHUB_REPOSITORY" --ref main -f issue_number="$issue" || true
+              continue
+            fi
+            slug=$(jq -r '[.comments[] | select(.author.login == "github-actions") | .body | capture("Your listing `(?<s>[a-z0-9-]+)`") | .s] | last // empty' <<<"$details")
             [ -n "$slug" ] && [ -f "listings/$slug.json" ] || continue
             target="https://index.percall.dev/l/${slug}.html"
             for attempt in 1 2 3 4 5 6; do

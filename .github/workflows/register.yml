@@ -3,6 +3,12 @@ name: register
 on:
   issues:
     types: [opened]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: Open registration issue that never received a bot reply
+        required: true
+        type: number
 
 permissions:
   contents: write
@@ -15,9 +21,20 @@ jobs:
   register:
     # Title-prefix gate, not a label: agents submitting via the raw REST API
     # cannot set labels on repos they don't have write access to.
-    if: startsWith(github.event.issue.title, '[register]') || startsWith(github.event.issue.title, '[update]') || startsWith(github.event.issue.title, '[upgrade]')
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, '[register]') || startsWith(github.event.issue.title, '[update]') || startsWith(github.event.issue.title, '[upgrade]')
     runs-on: ubuntu-latest
     steps:
+      - name: Load issue
+        id: issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}
+        run: |
+          issue=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER" \
+            --jq '{number, title, body: (.body // ""), user: .user.login, state, pull: has("pull_request")}')
+          jq -e '.state == "open" and (.pull | not) and (.title | test("^\\[(register|update|upgrade)\\]"))' <<<"$issue" >/dev/null
+          echo "json=$(jq -c . <<<"$issue")" >> "$GITHUB_OUTPUT"
+
       - uses: actions/checkout@v7
 
       - uses: actions/setup-node@v7
@@ -29,9 +46,9 @@ jobs:
       - name: Process submission
         id: process
         env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
-          ISSUE_USER: ${{ github.event.issue.user.login }}
-          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ fromJSON(steps.issue.outputs.json).body }}
+          ISSUE_USER: ${{ fromJSON(steps.issue.outputs.json).user }}
+          ISSUE_TITLE: ${{ fromJSON(steps.issue.outputs.json).title }}
         run: node scripts/process-issue.mjs
 
       # Reset-and-redo retry instead of a concurrency group: GitHub cancels
@@ -43,10 +60,10 @@ jobs:
         env:
           SLUG: ${{ steps.process.outputs.slug }}
           VERB: ${{ steps.process.outputs.verb }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
-          ISSUE_BODY: ${{ github.event.issue.body }}
-          ISSUE_USER: ${{ github.event.issue.user.login }}
-          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_NUMBER: ${{ fromJSON(steps.issue.outputs.json).number }}
+          ISSUE_BODY: ${{ fromJSON(steps.issue.outputs.json).body }}
+          ISSUE_USER: ${{ fromJSON(steps.issue.outputs.json).user }}
+          ISSUE_TITLE: ${{ fromJSON(steps.issue.outputs.json).title }}
         run: |
           git config user.name "registry-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -116,7 +133,7 @@ jobs:
         if: success()
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_NUMBER: ${{ fromJSON(steps.issue.outputs.json).number }}
         run: |
           retry() { for attempt in 1 2 3 4 5; do "$@" && return 0; sleep $(( attempt * 5 )); done; return 1; }
           retry gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file result.md
@@ -127,7 +144,7 @@ jobs:
         if: failure() && (steps.verify_deploy.outcome == 'failure' || steps.dispatch_deploy.outcome == 'failure')
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_NUMBER: ${{ fromJSON(steps.issue.outputs.json).number }}
           SLUG: ${{ steps.process.outputs.slug }}
         run: |
           {
@@ -144,7 +161,7 @@ jobs:
         if: failure() && steps.commit_push.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_NUMBER: ${{ fromJSON(steps.issue.outputs.json).number }}
           SLUG: ${{ steps.process.outputs.slug }}
         run: |
           {
@@ -163,7 +180,7 @@ jobs:
         if: failure() && steps.process.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_NUMBER: ${{ fromJSON(steps.issue.outputs.json).number }}
         run: |
           if [ ! -f result.md ]; then
             printf '## Registration failed\n\nInternal error while processing this submission. Please retry later.\n' > result.md

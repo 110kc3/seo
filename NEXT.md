@@ -17,6 +17,13 @@ unpublished. The test now reads the homepage template; successful deploys close 
 registration issues once their page returns 200; liveness reports are posted closed and
 supersede older ones. Contributor PR #428 proposed the same test fix.
 
+### 2026-12-09 — dropped registration events
+
+Registration #239 (`wholiesmore-agent-checkout`, 7 November) never triggered a
+registration run, so it had no reply for a month. Registration runs can now be
+dispatched by issue number, and every successful deploy dispatches one for open
+registration issues older than 30 minutes without a bot comment.
+
 ### 2026-12-06 — registration dispatch hardening
 
 Registration #487 (`ai-argue-pickersoft`) was committed but its deploy dispatch returned
