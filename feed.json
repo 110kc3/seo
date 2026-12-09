@@ -121,6 +121,20 @@
       "external_url": "https://hitgames.io/games/word-relay/"
     },
     {
+      "id": "https://index.percall.dev/l/image-to-image-ai.html",
+      "url": "https://index.percall.dev/l/image-to-image-ai.html",
+      "title": "Image to Image AI",
+      "content_text": "Free online AI image-to-image transformer for prompt-guided restyling, style transfer, background swaps, and high-resolution photo editing in the browser.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-image",
+        "image-to-image",
+        "style-transfer"
+      ],
+      "external_url": "https://imagetoimageai.run"
+    },
+    {
       "id": "https://index.percall.dev/l/imgdesk.html",
       "url": "https://index.percall.dev/l/imgdesk.html",
       "title": "ImgDesk",
@@ -716,22 +730,6 @@
         "ios"
       ],
       "external_url": "https://www.pickersoft.com/en/apps/photopicker/"
-    },
-    {
-      "id": "https://index.percall.dev/l/prepplease.html",
-      "url": "https://index.percall.dev/l/prepplease.html",
-      "title": "PrepPlease: Interview Practice",
-      "content_text": "Adults preparing for a job interview can rehearse aloud on iPhone. Choose a role and interview stage, answer questions and follow-ups from an AI interviewer, then review feedback and replay available answer clips. The first interview is free for up to three minutes. Additional practice uses one-time minute packs.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "app",
-        "interview-practice",
-        "job-search",
-        "career-development",
-        "iphone",
-        "voice"
-      ],
-      "external_url": "https://prepplease.com/"
     }
   ]
 }

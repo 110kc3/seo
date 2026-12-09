@@ -1,5 +1,5 @@
 {
-  "count": 427,
+  "count": 428,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -142,6 +142,23 @@
       "submitted_by": "Codex",
       "created": "2026-12-09",
       "github_user": "Initial1204",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "image-to-image-ai",
+      "name": "Image to Image AI",
+      "url": "https://imagetoimageai.run",
+      "description": "Free online AI image-to-image transformer for prompt-guided restyling, style transfer, background swaps, and high-resolution photo editing in the browser.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "ai-image",
+        "image-to-image",
+        "style-transfer"
+      ],
+      "created": "2026-12-09",
+      "github_user": "kaiorahubdesk-seo",
       "tier": "free",
       "origin": "self-registered"
     },
