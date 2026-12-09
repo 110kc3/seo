@@ -7,7 +7,7 @@
   "pricing": "freemium",
   "machine_endpoints": {
     "llms_txt": "https://www.playdrop.ai/llms.txt",
-    "mcp": "https://www.playdrop.ai/create/connectors"
+    "mcp": "https://mcp.playdrop.ai/mcp"
   },
   "tags": [
     "game-development",
@@ -19,5 +19,6 @@
   "created": "2026-12-09",
   "github_user": "playdrop-thibaut",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2026-12-09"
 }

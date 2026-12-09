@@ -401,7 +401,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: app · pricing: freemium · tags: game-development, browser-games, prototyping, ai-game-maker
 - Make and publish a browser game from a written idea. PlayDrop Studio lets creators test a playable version, revise its rules and controls, and share the game at one URL. Creators can also publish from an AI app using the PlayDrop Connector. A free account includes build credits, with paid plans available.
 - llms_txt: https://www.playdrop.ai/llms.txt
-- mcp: https://www.playdrop.ai/create/connectors
+- mcp: https://mcp.playdrop.ai/mcp
 - listing JSON: https://index.percall.dev/listings/playdrop-studio.json
 - listing page: https://index.percall.dev/l/playdrop-studio.html
 
