@@ -1,5 +1,5 @@
 {
-  "count": 429,
+  "count": 430,
   "updated": "2026-12-09",
   "listings": [
     {
@@ -193,6 +193,23 @@
         "pdf",
         "jpeg-to-pdf",
         "converter"
+      ],
+      "created": "2026-12-09",
+      "github_user": "kaiorahubdesk-seo",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "petpicto",
+      "name": "PetPicto",
+      "url": "https://petpicto.com",
+      "description": "AI pet portrait generator turning pet and owner photos into studio-quality oil paintings, royal portraits, and watercolor art with 3 free watermarked previews.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "ai-portraits",
+        "pet-portraits",
+        "ai-art"
       ],
       "created": "2026-12-09",
       "github_user": "kaiorahubdesk-seo",

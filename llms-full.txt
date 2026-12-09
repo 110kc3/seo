@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 429 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 430 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (429)
+## All listings (430)
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/
@@ -381,6 +381,13 @@ A response does not verify authentication, payment or tool behavior.
 - Free private browser tool to convert JPG, JPEG, and PNG images into clean PDF documents locally without uploading files or adding watermarks.
 - listing JSON: https://index.percall.dev/listings/jpeg-to-pdf.json
 - listing page: https://index.percall.dev/l/jpeg-to-pdf.html
+
+### PetPicto (petpicto)
+- url: https://petpicto.com
+- category: app · pricing: freemium · tags: ai-portraits, pet-portraits, ai-art
+- AI pet portrait generator turning pet and owner photos into studio-quality oil paintings, royal portraits, and watercolor art with 3 free watermarked previews.
+- listing JSON: https://index.percall.dev/listings/petpicto.json
+- listing page: https://index.percall.dev/l/petpicto.html
 
 ### Plenka TV (plenka-tv)
 - url: https://plenka.tv

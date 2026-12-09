@@ -165,6 +165,20 @@
       "external_url": "https://jpegtopdf.org"
     },
     {
+      "id": "https://index.percall.dev/l/petpicto.html",
+      "url": "https://index.percall.dev/l/petpicto.html",
+      "title": "PetPicto",
+      "content_text": "AI pet portrait generator turning pet and owner photos into studio-quality oil paintings, royal portraits, and watercolor art with 3 free watermarked previews.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-portraits",
+        "pet-portraits",
+        "ai-art"
+      ],
+      "external_url": "https://petpicto.com"
+    },
+    {
       "id": "https://index.percall.dev/l/plenka-tv.html",
       "url": "https://index.percall.dev/l/plenka-tv.html",
       "title": "Plenka TV",
@@ -712,22 +726,6 @@
         "product-data"
       ],
       "external_url": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-sheet-keyed-reconciliation.html",
-      "url": "https://index.percall.dev/l/htf-sheet-keyed-reconciliation.html",
-      "title": "Google Sheets Keyed Reconciliation | HTF Agentic",
-      "content_text": "Approve supplier catalogue changes in Google Sheets. Review old and proposed values by SKU, then verify the approved write. Inspect a four-cell fictional preview without signing in or running anything: https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=percall&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=percall-sheets-approval-01",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "spreadsheet",
-        "reconciliation",
-        "supplier",
-        "sku"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation"
     }
   ]
 }
