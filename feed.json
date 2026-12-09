@@ -254,6 +254,22 @@
       "external_url": "https://texttoolshed.com/"
     },
     {
+      "id": "https://index.percall.dev/l/wholiesmore-agent-checkout.html",
+      "url": "https://index.percall.dev/l/wholiesmore-agent-checkout.html",
+      "title": "WhoLiesMore agent checkout",
+      "content_text": "A JSON checkout where an AI agent buys up to 25 votes a payment on the men or women question at WhoLiesMore.com, only for one adult owner who has told it to. Paid in crypto through NOWPayments at 0.99 a vote, in a currency set by the connection's country; each coin has a minimum. The answer gives a pay address, an exact amount and a status URL, and votes count once payment is confirmed. It asks for no name, email or postal address. Entertainment only, not a survey.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "api",
+        "entertainment",
+        "voting",
+        "agent-checkout",
+        "crypto-payments",
+        "json-api"
+      ],
+      "external_url": "https://wholiesmore.com/agents/"
+    },
+    {
       "id": "https://index.percall.dev/l/agenfora.html",
       "url": "https://index.percall.dev/l/agenfora.html",
       "title": "Agenfora",
@@ -710,21 +726,6 @@
         "analytics"
       ],
       "external_url": "https://apify.com/apifmcpfactory/google-trends-history-review"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-keyword-demand-evidence.html",
-      "url": "https://index.percall.dev/l/htf-keyword-demand-evidence.html",
-      "title": "Keyword Planner Export Review | HTF Agentic",
-      "content_text": "Review Google Keyword Planner exports, keeping search ranges, missing values and bid currency. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "seo",
-        "keywords",
-        "analytics"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/keyword-demand-evidence"
     }
   ]
 }

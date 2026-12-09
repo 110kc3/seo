@@ -143,6 +143,14 @@
     <description>Free browser tools for counting words, checking readability, comparing drafts, cleaning pasted text and sorting lists. Includes Unicode, Morse and binary converters and a symbol library. Text is processed on the device. No account, with English and Russian interfaces.</description>
   </item>
   <item>
+    <title>WhoLiesMore agent checkout</title>
+    <link>https://index.percall.dev/l/wholiesmore-agent-checkout.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/wholiesmore-agent-checkout.html</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>A JSON checkout where an AI agent buys up to 25 votes a payment on the men or women question at WhoLiesMore.com, only for one adult owner who has told it to. Paid in crypto through NOWPayments at 0.99 a vote, in a currency set by the connection&#39;s country; each coin has a minimum. The answer gives a pay address, an exact amount and a status URL, and votes count once payment is confirmed. It asks for no name, email or postal address. Entertainment only, not a survey.</description>
+  </item>
+  <item>
     <title>Agenfora</title>
     <link>https://index.percall.dev/l/agenfora.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/agenfora.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Review Google Trends CSVs or licensed archives for leaders, missing periods and source values. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/google-trends-history-review.html</description>
-  </item>
-  <item>
-    <title>Keyword Planner Export Review | HTF Agentic</title>
-    <link>https://index.percall.dev/l/htf-keyword-demand-evidence.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/htf-keyword-demand-evidence.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Review Google Keyword Planner exports, keeping search ranges, missing values and bid currency. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html</description>
   </item>
 </channel>
 </rss>

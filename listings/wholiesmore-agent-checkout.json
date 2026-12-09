@@ -1,0 +1,22 @@
+{
+  "slug": "wholiesmore-agent-checkout",
+  "name": "WhoLiesMore agent checkout",
+  "url": "https://wholiesmore.com/agents/",
+  "description": "A JSON checkout where an AI agent buys up to 25 votes a payment on the men or women question at WhoLiesMore.com, only for one adult owner who has told it to. Paid in crypto through NOWPayments at 0.99 a vote, in a currency set by the connection's country; each coin has a minimum. The answer gives a pay address, an exact amount and a status URL, and votes count once payment is confirmed. It asks for no name, email or postal address. Entertainment only, not a survey.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://wholiesmore.com/llms.txt"
+  },
+  "tags": [
+    "entertainment",
+    "voting",
+    "agent-checkout",
+    "crypto-payments",
+    "json-api"
+  ],
+  "created": "2026-12-09",
+  "github_user": "wholiesmore99-cell",
+  "tier": "free",
+  "origin": "self-registered"
+}
