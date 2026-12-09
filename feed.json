@@ -151,6 +151,20 @@
       "external_url": "https://imgdesk.org/"
     },
     {
+      "id": "https://index.percall.dev/l/jpeg-to-pdf.html",
+      "url": "https://index.percall.dev/l/jpeg-to-pdf.html",
+      "title": "JPEG to PDF",
+      "content_text": "Free private browser tool to convert JPG, JPEG, and PNG images into clean PDF documents locally without uploading files or adding watermarks.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "app",
+        "pdf",
+        "jpeg-to-pdf",
+        "converter"
+      ],
+      "external_url": "https://jpegtopdf.org"
+    },
+    {
       "id": "https://index.percall.dev/l/plenka-tv.html",
       "url": "https://index.percall.dev/l/plenka-tv.html",
       "title": "Plenka TV",
@@ -714,22 +728,6 @@
         "sku"
       ],
       "external_url": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation"
-    },
-    {
-      "id": "https://index.percall.dev/l/photo-picker-pickersoft.html",
-      "url": "https://index.percall.dev/l/photo-picker-pickersoft.html",
-      "title": "Photo Picker: Film Camera",
-      "content_text": "Film-look camera, photo editor, 4-cut strips and AI restoration. Free basic features; selected films and features require Pro. Optional rewarded ads. Some film saves and AI edits upload media for server processing; ordinary edits run on-device. Shared albums store uploaded files on a server. Android: https://play.google.com/store/apps/details?id=com.picker.restorepicker . iOS: https://apps.apple.com/app/id6793898846 . Developer PickerSoft; AI-assisted submission.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "app",
-        "photo-editing",
-        "film-camera",
-        "ai-restoration",
-        "android",
-        "ios"
-      ],
-      "external_url": "https://www.pickersoft.com/en/apps/photopicker/"
     }
   ]
 }
