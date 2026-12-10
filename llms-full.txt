@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 439 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 440 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (439)
+## All listings (440)
 
 ### Celery - Agentic Pixel Cards (celery-bnb-game)
 - url: https://app.celery.trade/agents/
@@ -350,6 +350,13 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://mikegrid.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/mikegrid-claude-code-codex.json
 - listing page: https://index.percall.dev/l/mikegrid-claude-code-codex.html
+
+### Revzilo (revzilo)
+- url: https://revzilo.com/
+- category: app · pricing: freemium · tags: invoicing, freelancers, small-business, estimates
+- Invoicing for freelancers and small service businesses. USD 0 Free includes unlimited customers/invoices, estimates, branded PDFs, a customer portal and recurring templates. Free account required; no card to start. Plus $9.99/mo; Pro $17.99/mo. Online payments need verified Stripe, initially U.S./USD: Free standard cards 3.0% + $0.60; managed recurring adds 0.7%. Offline payment records have no Revzilo fee. Not full accounting.
+- listing JSON: https://index.percall.dev/listings/revzilo.json
+- listing page: https://index.percall.dev/l/revzilo.html
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/

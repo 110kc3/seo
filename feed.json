@@ -94,6 +94,21 @@
       "external_url": "https://mikegrid.com/claude-code-vs-codex/"
     },
     {
+      "id": "https://index.percall.dev/l/revzilo.html",
+      "url": "https://index.percall.dev/l/revzilo.html",
+      "title": "Revzilo",
+      "content_text": "Invoicing for freelancers and small service businesses. USD 0 Free includes unlimited customers/invoices, estimates, branded PDFs, a customer portal and recurring templates. Free account required; no card to start. Plus $9.99/mo; Pro $17.99/mo. Online payments need verified Stripe, initially U.S./USD: Free standard cards 3.0% + $0.60; managed recurring adds 0.7%. Offline payment records have no Revzilo fee. Not full accounting.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "app",
+        "invoicing",
+        "freelancers",
+        "small-business",
+        "estimates"
+      ],
+      "external_url": "https://revzilo.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/aishorto.html",
       "url": "https://index.percall.dev/l/aishorto.html",
       "title": "AIshorto",
@@ -713,21 +728,6 @@
         "ios"
       ],
       "external_url": "https://www.pickersoft.com/en/apps/aibeauty/"
-    },
-    {
-      "id": "https://index.percall.dev/l/ai-handsome-pickersoft.html",
-      "url": "https://index.percall.dev/l/ai-handsome-pickersoft.html",
-      "title": "AI Handsome by PickerSoft",
-      "content_text": "Android app for fictional male portraits from text or 20+ style presets, without a selfie. Free ad-supported tier includes up to 5 images and 3 videos daily. Optional subscription adds negative prompts and higher video limits. Prompts are processed on servers; internet is required. This is an app, not a browser generator. Google Play: https://play.google.com/store/apps/details?id=com.picker.sdhandsome . Developer-submitted with AI assistance.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "app",
-        "male-portraits",
-        "ai-image-generation",
-        "android",
-        "character-design"
-      ],
-      "external_url": "https://www.pickersoft.com/en/apps/sdhandsome/"
     }
   ]
 }

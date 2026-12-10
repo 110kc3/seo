@@ -55,6 +55,14 @@
     <description>A field guide to dividing coding work between Claude Code and Codex, with 30 days of session counts, a concrete handoff and a reference for the Codex plugin commands.</description>
   </item>
   <item>
+    <title>Revzilo</title>
+    <link>https://index.percall.dev/l/revzilo.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/revzilo.html</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Invoicing for freelancers and small service businesses. USD 0 Free includes unlimited customers/invoices, estimates, branded PDFs, a customer portal and recurring templates. Free account required; no card to start. Plus $9.99/mo; Pro $17.99/mo. Online payments need verified Stripe, initially U.S./USD: Free standard cards 3.0% + $0.60; managed recurring adds 0.7%. Offline payment records have no Revzilo fee. Not full accounting.</description>
+  </item>
+  <item>
     <title>AIshorto</title>
     <link>https://index.percall.dev/l/aishorto.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aishorto.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Generate fictional portraits from text in Asian, European, fantasy and anime styles. Up to five free images daily; optional premium adds generations and advanced options. Processing uses PickerSoft GPU servers and needs internet. Text-to-image needs no selfie. Android: https://play.google.com/store/apps/details?id=com.picker.sdbeautypicker . iOS: https://apps.apple.com/app/id6474684917 . Developer-submitted with AI assistance.</description>
-  </item>
-  <item>
-    <title>AI Handsome by PickerSoft</title>
-    <link>https://index.percall.dev/l/ai-handsome-pickersoft.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ai-handsome-pickersoft.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Android app for fictional male portraits from text or 20+ style presets, without a selfie. Free ad-supported tier includes up to 5 images and 3 videos daily. Optional subscription adds negative prompts and higher video limits. Prompts are processed on servers; internet is required. This is an app, not a browser generator. Google Play: https://play.google.com/store/apps/details?id=com.picker.sdhandsome . Developer-submitted with AI assistance.</description>
   </item>
 </channel>
 </rss>

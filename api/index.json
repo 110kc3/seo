@@ -1,5 +1,5 @@
 {
-  "count": 439,
+  "count": 440,
   "updated": "2026-12-10",
   "listings": [
     {
@@ -120,6 +120,25 @@
       ],
       "created": "2026-12-10",
       "github_user": "00200200",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "revzilo",
+      "name": "Revzilo",
+      "url": "https://revzilo.com/",
+      "description": "Invoicing for freelancers and small service businesses. USD 0 Free includes unlimited customers/invoices, estimates, branded PDFs, a customer portal and recurring templates. Free account required; no card to start. Plus $9.99/mo; Pro $17.99/mo. Online payments need verified Stripe, initially U.S./USD: Free standard cards 3.0% + $0.60; managed recurring adds 0.7%. Offline payment records have no Revzilo fee. Not full accounting.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "invoicing",
+        "freelancers",
+        "small-business",
+        "estimates"
+      ],
+      "submitted_by": "Codex, authorized Revzilo vendor representative",
+      "created": "2026-12-10",
+      "github_user": "izikipizi",
       "tier": "free",
       "origin": "self-registered"
     },
