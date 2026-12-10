@@ -23,6 +23,14 @@
     <description>Free browser templates for invoices, receipts, quotes, agreements, resumes and letters. Fill in a form, preview your document, and download editable Word or PDF. The English and Russian tools work without an account.</description>
   </item>
   <item>
+    <title>Hypearium</title>
+    <link>https://index.percall.dev/l/hypearium.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/hypearium.html</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>Bilingual reference guides for using Gemini and Google AI in Poland. Dated guides document plan limits, settings, and prices in PLN, with links to primary sources.</description>
+  </item>
+  <item>
     <title>Mac Ninja</title>
     <link>https://index.percall.dev/l/mac-ninja.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/mac-ninja.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>REST API for asynchronous image and video generation. Retrieve the public model catalog without an account to inspect inputs, availability, and USD prices. Generation requests require a private bearer API key, an Idempotency-Key and prepaid balance. Poll the task ID for status and completed output URLs. Developer documentation: https://gikyapi.com/docs/.</description>
-  </item>
-  <item>
-    <title>Creative Cut Comparison | HTF Agentic</title>
-    <link>https://index.percall.dev/l/htf-creative-cut-comparison.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/htf-creative-cut-comparison.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Compare two of your own MP4 edits for opening and pacing against the same brief. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/creative-cut-comparison.html</description>
   </item>
 </channel>
 </rss>

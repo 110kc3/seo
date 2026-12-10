@@ -37,6 +37,20 @@
       "external_url": "https://doctoolshed.com/"
     },
     {
+      "id": "https://index.percall.dev/l/hypearium.html",
+      "url": "https://index.percall.dev/l/hypearium.html",
+      "title": "Hypearium",
+      "content_text": "Bilingual reference guides for using Gemini and Google AI in Poland. Dated guides document plan limits, settings, and prices in PLN, with links to primary sources.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "other",
+        "gemini",
+        "guides",
+        "poland"
+      ],
+      "external_url": "https://hypearium.com/en/"
+    },
+    {
       "id": "https://index.percall.dev/l/mac-ninja.html",
       "url": "https://index.percall.dev/l/mac-ninja.html",
       "title": "Mac Ninja",
@@ -715,21 +729,6 @@
         "rest-api"
       ],
       "external_url": "https://gikyapi.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-creative-cut-comparison.html",
-      "url": "https://index.percall.dev/l/htf-creative-cut-comparison.html",
-      "title": "Creative Cut Comparison | HTF Agentic",
-      "content_text": "Compare two of your own MP4 edits for opening and pacing against the same brief. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/creative-cut-comparison.html",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "video",
-        "editing",
-        "media"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/creative-cut-comparison"
     }
   ]
 }

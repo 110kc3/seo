@@ -1,0 +1,20 @@
+{
+  "slug": "hypearium",
+  "name": "Hypearium",
+  "url": "https://hypearium.com/en/",
+  "description": "Bilingual reference guides for using Gemini and Google AI in Poland. Dated guides document plan limits, settings, and prices in PLN, with links to primary sources.",
+  "category": "other",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://hypearium.com/llms.txt"
+  },
+  "tags": [
+    "gemini",
+    "guides",
+    "poland"
+  ],
+  "created": "2026-12-10",
+  "github_user": "00200200",
+  "tier": "free",
+  "origin": "self-registered"
+}
