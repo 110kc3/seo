@@ -51,6 +51,20 @@
       "external_url": "https://hypearium.com/en/"
     },
     {
+      "id": "https://index.percall.dev/l/launcharium.html",
+      "url": "https://index.percall.dev/l/launcharium.html",
+      "title": "Launcharium",
+      "content_text": "Free bilingual catalogue of AI product releases. Each entry checks release dates, Polish availability and local prices against dated primary sources.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "other",
+        "ai-releases",
+        "catalogue",
+        "poland"
+      ],
+      "external_url": "https://launcharium.com/en/"
+    },
+    {
       "id": "https://index.percall.dev/l/mac-ninja.html",
       "url": "https://index.percall.dev/l/mac-ninja.html",
       "title": "Mac Ninja",
@@ -714,21 +728,6 @@
         "language-models"
       ],
       "external_url": "https://beiluoxi.xyz/"
-    },
-    {
-      "id": "https://index.percall.dev/l/giky-api.html",
-      "url": "https://index.percall.dev/l/giky-api.html",
-      "title": "Giky API",
-      "content_text": "REST API for asynchronous image and video generation. Retrieve the public model catalog without an account to inspect inputs, availability, and USD prices. Generation requests require a private bearer API key, an Idempotency-Key and prepaid balance. Poll the task ID for status and completed output URLs. Developer documentation: https://gikyapi.com/docs/.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "api",
-        "video-generation",
-        "image-generation",
-        "model-catalog",
-        "rest-api"
-      ],
-      "external_url": "https://gikyapi.com/"
     }
   ]
 }

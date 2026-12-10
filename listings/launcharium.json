@@ -1,0 +1,20 @@
+{
+  "slug": "launcharium",
+  "name": "Launcharium",
+  "url": "https://launcharium.com/en/",
+  "description": "Free bilingual catalogue of AI product releases. Each entry checks release dates, Polish availability and local prices against dated primary sources.",
+  "category": "other",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://launcharium.com/llms.txt"
+  },
+  "tags": [
+    "ai-releases",
+    "catalogue",
+    "poland"
+  ],
+  "created": "2026-12-10",
+  "github_user": "00200200",
+  "tier": "free",
+  "origin": "self-registered"
+}

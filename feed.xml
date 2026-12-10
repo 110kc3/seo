@@ -31,6 +31,14 @@
     <description>Bilingual reference guides for using Gemini and Google AI in Poland. Dated guides document plan limits, settings, and prices in PLN, with links to primary sources.</description>
   </item>
   <item>
+    <title>Launcharium</title>
+    <link>https://index.percall.dev/l/launcharium.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/launcharium.html</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>Free bilingual catalogue of AI product releases. Each entry checks release dates, Polish availability and local prices against dated primary sources.</description>
+  </item>
+  <item>
     <title>Mac Ninja</title>
     <link>https://index.percall.dev/l/mac-ninja.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/mac-ninja.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Beiluo API gives developers one OpenAI-compatible endpoint for calling GPT, Claude, Gemini, Grok and DeepSeek models. Usage-based pricing varies by model. Integration examples are available in the public access guide.</description>
-  </item>
-  <item>
-    <title>Giky API</title>
-    <link>https://index.percall.dev/l/giky-api.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/giky-api.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>REST API for asynchronous image and video generation. Retrieve the public model catalog without an account to inspect inputs, availability, and USD prices. Generation requests require a private bearer API key, an Idempotency-Key and prepaid balance. Poll the task ID for status and completed output URLs. Developer documentation: https://gikyapi.com/docs/.</description>
   </item>
 </channel>
 </rss>
