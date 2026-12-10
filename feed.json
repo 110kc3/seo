@@ -80,6 +80,20 @@
       "external_url": "https://macninjaa.com/"
     },
     {
+      "id": "https://index.percall.dev/l/mikegrid-claude-code-codex.html",
+      "url": "https://index.percall.dev/l/mikegrid-claude-code-codex.html",
+      "title": "MikeGrid: Claude Code and Codex",
+      "content_text": "A field guide to dividing coding work between Claude Code and Codex, with 30 days of session counts, a concrete handoff and a reference for the Codex plugin commands.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "other",
+        "claude-code",
+        "codex",
+        "workflow"
+      ],
+      "external_url": "https://mikegrid.com/claude-code-vs-codex/"
+    },
+    {
       "id": "https://index.percall.dev/l/aishorto.html",
       "url": "https://index.percall.dev/l/aishorto.html",
       "title": "AIshorto",
@@ -714,20 +728,6 @@
         "character-design"
       ],
       "external_url": "https://www.pickersoft.com/en/apps/sdhandsome/"
-    },
-    {
-      "id": "https://index.percall.dev/l/beiluo-api.html",
-      "url": "https://index.percall.dev/l/beiluo-api.html",
-      "title": "北洛API (Beiluo API)",
-      "content_text": "Beiluo API gives developers one OpenAI-compatible endpoint for calling GPT, Claude, Gemini, Grok and DeepSeek models. Usage-based pricing varies by model. Integration examples are available in the public access guide.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "api",
-        "ai",
-        "api-gateway",
-        "language-models"
-      ],
-      "external_url": "https://beiluoxi.xyz/"
     }
   ]
 }

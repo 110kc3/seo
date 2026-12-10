@@ -1,0 +1,20 @@
+{
+  "slug": "mikegrid-claude-code-codex",
+  "name": "MikeGrid: Claude Code and Codex",
+  "url": "https://mikegrid.com/claude-code-vs-codex/",
+  "description": "A field guide to dividing coding work between Claude Code and Codex, with 30 days of session counts, a concrete handoff and a reference for the Codex plugin commands.",
+  "category": "other",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://mikegrid.com/llms.txt"
+  },
+  "tags": [
+    "claude-code",
+    "codex",
+    "workflow"
+  ],
+  "created": "2026-12-10",
+  "github_user": "00200200",
+  "tier": "free",
+  "origin": "self-registered"
+}

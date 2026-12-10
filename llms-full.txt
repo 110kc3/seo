@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 438 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 439 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (438)
+## All listings (439)
 
 ### Celery - Agentic Pixel Cards (celery-bnb-game)
 - url: https://app.celery.trade/agents/
@@ -342,6 +342,14 @@ A response does not verify authentication, payment or tool behavior.
 - Native macOS menu-bar app with configurable AI assistants for files, web tasks and scheduled routines, plus 26 contextual skills and Mac performance tools. It puts idle tabs to sleep and lowers the priority of busy background apps. The core supports macOS 10.15+ and Ninja Bots requires macOS 12+. US$9.99 once for up to three Macs, with a seven-day no-card trial. Connect your own AI plan, API key or local model.
 - listing JSON: https://index.percall.dev/listings/mac-ninja.json
 - listing page: https://index.percall.dev/l/mac-ninja.html
+
+### MikeGrid: Claude Code and Codex (mikegrid-claude-code-codex)
+- url: https://mikegrid.com/claude-code-vs-codex/
+- category: other · pricing: free · tags: claude-code, codex, workflow
+- A field guide to dividing coding work between Claude Code and Codex, with 30 days of session counts, a concrete handoff and a reference for the Codex plugin commands.
+- llms_txt: https://mikegrid.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/mikegrid-claude-code-codex.json
+- listing page: https://index.percall.dev/l/mikegrid-claude-code-codex.html
 
 ### AIshorto (aishorto)
 - url: https://aishorto.com/
