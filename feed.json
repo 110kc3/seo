@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/doc-tool-shed.html",
+      "url": "https://index.percall.dev/l/doc-tool-shed.html",
+      "title": "Doc Tool Shed",
+      "content_text": "Free browser templates for invoices, receipts, quotes, agreements, resumes and letters. Fill in a form, preview your document, and download editable Word or PDF. The English and Russian tools work without an account.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "app",
+        "documents",
+        "invoicing",
+        "pdf",
+        "productivity"
+      ],
+      "external_url": "https://doctoolshed.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/mac-ninja.html",
       "url": "https://index.percall.dev/l/mac-ninja.html",
       "title": "Mac Ninja",
@@ -713,20 +728,6 @@
         "monitoring"
       ],
       "external_url": "https://apify.com/apifmcpfactory/employer-job-change-monitor"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-eu-procurement-lead-review.html",
-      "url": "https://index.percall.dev/l/htf-eu-procurement-lead-review.html",
-      "title": "EU Procurement Lead Review | HTF Agentic",
-      "content_text": "Review published EU tenders by CPV and prioritise leads by the original tender dates. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "procurement",
-        "research"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review"
     }
   ]
 }
