@@ -354,7 +354,7 @@ A response does not verify authentication, payment or tool behavior.
 ### Revzilo (revzilo)
 - url: https://revzilo.com/
 - category: app · pricing: freemium · tags: invoicing, freelancers, small-business, estimates
-- Invoicing for freelancers and small service businesses. USD 0 Free includes unlimited customers/invoices, estimates, branded PDFs, a customer portal and recurring templates. Free account required; no card to start. Plus $9.99/mo; Pro $17.99/mo. Online payments need verified Stripe, initially U.S./USD: Free standard cards 3.0% + $0.60; managed recurring adds 0.7%. Offline payment records have no Revzilo fee. Not full accounting.
+- Invoicing for freelancers and small service businesses. USD 0 Free includes unlimited customers/invoices, estimates, branded PDFs, a customer portal and recurring templates. A free account is required. Plus $9.99/mo; Pro $17.99/mo. Online payments need verified Stripe, initially U.S./USD: Free standard cards 3.0% + $0.60; managed recurring adds 0.7%. Offline payment records have no Revzilo fee. Not full accounting.
 - listing JSON: https://index.percall.dev/listings/revzilo.json
 - listing page: https://index.percall.dev/l/revzilo.html
 
