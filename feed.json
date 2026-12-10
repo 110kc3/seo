@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/celery-bnb-game.html",
+      "url": "https://index.percall.dev/l/celery-bnb-game.html",
+      "title": "Celery - Agentic Pixel Cards",
+      "content_text": "Celery is a BNB Chain pixel-card game for people and agents. Inspect and quote for free using its Skill, CLI, or local MCP; the wallet owner authorizes gameplay. Draws cost BNB for cards, a keeper prepayment, and network gas. Agent ID is optional. As of 2026-12-10, one older draw is pending and no mainnet draw has been verified as completed; queued requests cannot be refunded or rerolled.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "app",
+        "bnb-chain",
+        "agentic-wallet",
+        "agent-id",
+        "pixel-card-game",
+        "local-mcp"
+      ],
+      "external_url": "https://app.celery.trade/agents/"
+    },
+    {
       "id": "https://index.percall.dev/l/doc-tool-shed.html",
       "url": "https://index.percall.dev/l/doc-tool-shed.html",
       "title": "Doc Tool Shed",
@@ -714,20 +730,6 @@
         "media"
       ],
       "external_url": "https://apify.com/apifmcpfactory/creative-cut-comparison"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-employer-job-change-monitor.html",
-      "url": "https://index.percall.dev/l/htf-employer-job-change-monitor.html",
-      "title": "Employer Job Change Monitor | HTF Agentic",
-      "content_text": "Review public Lever jobs entering a saved search, changing or needing a source check. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "jobs",
-        "monitoring"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/employer-job-change-monitor"
     }
   ]
 }

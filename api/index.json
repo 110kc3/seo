@@ -1,7 +1,30 @@
 {
-  "count": 435,
+  "count": 436,
   "updated": "2026-12-10",
   "listings": [
+    {
+      "slug": "celery-bnb-game",
+      "name": "Celery - Agentic Pixel Cards",
+      "url": "https://app.celery.trade/agents/",
+      "description": "Celery is a BNB Chain pixel-card game for people and agents. Inspect and quote for free using its Skill, CLI, or local MCP; the wallet owner authorizes gameplay. Draws cost BNB for cards, a keeper prepayment, and network gas. Agent ID is optional. As of 2026-12-10, one older draw is pending and no mainnet draw has been verified as completed; queued requests cannot be refunded or rerolled.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://app.celery.trade/llms.txt"
+      },
+      "tags": [
+        "bnb-chain",
+        "agentic-wallet",
+        "agent-id",
+        "pixel-card-game",
+        "local-mcp"
+      ],
+      "submitted_by": "Celery project team",
+      "created": "2026-12-10",
+      "github_user": "nocelery-ai",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "doc-tool-shed",
       "name": "Doc Tool Shed",

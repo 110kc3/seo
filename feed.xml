@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Celery - Agentic Pixel Cards</title>
+    <link>https://index.percall.dev/l/celery-bnb-game.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/celery-bnb-game.html</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Celery is a BNB Chain pixel-card game for people and agents. Inspect and quote for free using its Skill, CLI, or local MCP; the wallet owner authorizes gameplay. Draws cost BNB for cards, a keeper prepayment, and network gas. Agent ID is optional. As of 2026-12-10, one older draw is pending and no mainnet draw has been verified as completed; queued requests cannot be refunded or rerolled.</description>
+  </item>
+  <item>
     <title>Doc Tool Shed</title>
     <link>https://index.percall.dev/l/doc-tool-shed.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/doc-tool-shed.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Compare two of your own MP4 edits for opening and pacing against the same brief. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/creative-cut-comparison.html</description>
-  </item>
-  <item>
-    <title>Employer Job Change Monitor | HTF Agentic</title>
-    <link>https://index.percall.dev/l/htf-employer-job-change-monitor.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/htf-employer-job-change-monitor.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Review public Lever jobs entering a saved search, changing or needing a source check. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html</description>
   </item>
 </channel>
 </rss>
