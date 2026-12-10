@@ -31,12 +31,12 @@ test('growth crosses a year boundary', () => {
   assert.deepEqual(growth.months.map((row) => row.month), ['2026-12', '2027-01', '2027-02']);
 });
 
-test('markdown renders a mermaid chart whose series match the growth rows', () => {
+test('markdown renders one table row per month matching the growth rows', () => {
   const block = registryStatsMarkdown([listing('2026-08-10', 'curated'), listing('2026-09-11', 'self-registered')]);
   assert.ok(block.startsWith(STATS_START) && block.endsWith(STATS_END));
-  assert.match(block, /x-axis \["Aug 2026", "Sep 2026"\]/);
-  assert.match(block, /bar \[0, 1\]/);
-  assert.match(block, /line \[1, 2\]/);
+  assert.match(block, /\| Aug 2026 \| 0 \| 1 \| 1 \|/);
+  assert.match(block, /\| Sep 2026 \| 1 \| 0 \| 2 \|/);
+  assert.doesNotMatch(block, /mermaid/);
   assert.match(block, /1 of 2 listings were submitted through the registration issue workflow/);
   assert.match(block, /seed and curated listings, Aug 2026\)/);
 });

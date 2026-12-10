@@ -55,21 +55,14 @@ function handAddedPeriod(months) {
 export function registryStatsMarkdown(listings) {
   const growth = registryGrowth(listings);
   if (!growth.total) return `${STATS_START}\n## Registry growth\n\nNo listings yet.\n${STATS_END}`;
-  const labels = growth.months.map((row) => `"${monthLabel(row.month)}"`).join(', ');
-  const bars = growth.months.map((row) => row.selfRegistered).join(', ');
-  const line = growth.months.map((row) => row.total).join(', ');
+  const rows = growth.months.map((row) => `| ${monthLabel(row.month)} | ${row.selfRegistered} | ${row.handAdded} | ${row.total} |`);
   return [
     STATS_START,
     '## Registry growth',
     '',
-    '```mermaid',
-    'xychart-beta',
-    '    title "Self-registered listings per month (bars) and total listings (line)"',
-    `    x-axis [${labels}]`,
-    '    y-axis "Listings"',
-    `    bar [${bars}]`,
-    `    line [${line}]`,
-    '```',
+    '| Month | Self-registered | Hand-added | Total listings |',
+    '|---|---:|---:|---:|',
+    ...rows,
     '',
     `${growth.selfRegistered} of ${growth.total} listings were submitted through the registration issue workflow.`,
     `The other ${growth.handAdded} were added by hand (seed and curated listings, ${handAddedPeriod(growth.months)}).`,

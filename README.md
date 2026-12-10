@@ -22,14 +22,14 @@ response does not prove successful authentication or tool execution.
 <!-- registry-stats:start -->
 ## Registry growth
 
-```mermaid
-xychart-beta
-    title "Self-registered listings per month (bars) and total listings (line)"
-    x-axis ["Jul 2026", "Aug 2026", "Sep 2026", "Oct 2026", "Nov 2026", "Dec 2026"]
-    y-axis "Listings"
-    bar [0, 7, 50, 86, 155, 101]
-    line [8, 44, 94, 180, 335, 436]
-```
+| Month | Self-registered | Hand-added | Total listings |
+|---|---:|---:|---:|
+| Jul 2026 | 0 | 8 | 8 |
+| Aug 2026 | 7 | 29 | 44 |
+| Sep 2026 | 50 | 0 | 94 |
+| Oct 2026 | 86 | 0 | 180 |
+| Nov 2026 | 155 | 0 | 335 |
+| Dec 2026 | 101 | 0 | 436 |
 
 399 of 436 listings were submitted through the registration issue workflow.
 The other 37 were added by hand (seed and curated listings, Jul 2026 to Aug 2026).
@@ -60,3 +60,13 @@ node scripts/build.mjs
 # Start local worker dev server
 npx wrangler dev
 ```
+
+## Star history
+
+<a href="https://www.star-history.com/#110kc3/seo&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=110kc3/seo&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=110kc3/seo&type=Date" />
+    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=110kc3/seo&type=Date" />
+  </picture>
+</a>
