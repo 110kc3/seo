@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Mac Ninja</title>
+    <link>https://index.percall.dev/l/mac-ninja.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/mac-ninja.html</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Native macOS menu-bar app with configurable AI assistants for files, web tasks and scheduled routines, plus 26 contextual skills and Mac performance tools. It puts idle tabs to sleep and lowers the priority of busy background apps. The core supports macOS 10.15+ and Ninja Bots requires macOS 12+. US$9.99 once for up to three Macs, with a seven-day no-card trial. Connect your own AI plan, API key or local model.</description>
+  </item>
+  <item>
     <title>AIshorto</title>
     <link>https://index.percall.dev/l/aishorto.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aishorto.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Review published EU tenders by CPV and prioritise leads by the original tender dates. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html</description>
-  </item>
-  <item>
-    <title>Google Trends History Review | HTF Agentic</title>
-    <link>https://index.percall.dev/l/htf-google-trends-history-review.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/htf-google-trends-history-review.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Review Google Trends CSVs or licensed archives for leaders, missing periods and source values. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/google-trends-history-review.html</description>
   </item>
 </channel>
 </rss>

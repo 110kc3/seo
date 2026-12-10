@@ -1,7 +1,26 @@
 {
-  "count": 433,
-  "updated": "2026-12-09",
+  "count": 434,
+  "updated": "2026-12-10",
   "listings": [
+    {
+      "slug": "mac-ninja",
+      "name": "Mac Ninja",
+      "url": "https://macninjaa.com/",
+      "description": "Native macOS menu-bar app with configurable AI assistants for files, web tasks and scheduled routines, plus 26 contextual skills and Mac performance tools. It puts idle tabs to sleep and lowers the priority of busy background apps. The core supports macOS 10.15+ and Ninja Bots requires macOS 12+. US$9.99 once for up to three Macs, with a seven-day no-card trial. Connect your own AI plan, API key or local model.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "macos",
+        "productivity",
+        "ai-assistants",
+        "automation"
+      ],
+      "submitted_by": "Codex for Mac Ninja",
+      "created": "2026-12-10",
+      "github_user": "moonlitnayeem-p",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "aishorto",
       "name": "AIshorto",

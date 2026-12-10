@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/mac-ninja.html",
+      "url": "https://index.percall.dev/l/mac-ninja.html",
+      "title": "Mac Ninja",
+      "content_text": "Native macOS menu-bar app with configurable AI assistants for files, web tasks and scheduled routines, plus 26 contextual skills and Mac performance tools. It puts idle tabs to sleep and lowers the priority of busy background apps. The core supports macOS 10.15+ and Ninja Bots requires macOS 12+. US$9.99 once for up to three Macs, with a seven-day no-card trial. Connect your own AI plan, API key or local model.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "app",
+        "macos",
+        "productivity",
+        "ai-assistants",
+        "automation"
+      ],
+      "external_url": "https://macninjaa.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/aishorto.html",
       "url": "https://index.percall.dev/l/aishorto.html",
       "title": "AIshorto",
@@ -712,20 +727,6 @@
         "research"
       ],
       "external_url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-google-trends-history-review.html",
-      "url": "https://index.percall.dev/l/htf-google-trends-history-review.html",
-      "title": "Google Trends History Review | HTF Agentic",
-      "content_text": "Review Google Trends CSVs or licensed archives for leaders, missing periods and source values. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/google-trends-history-review.html",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "google-trends",
-        "analytics"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/google-trends-history-review"
     }
   ]
 }
