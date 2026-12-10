@@ -60,6 +60,13 @@ Hand-edited or workflow-written; everything else is derived.
 
 `scripts/build.mjs` regenerates every derived artifact and is a **pure function of those inputs**: no timestamps, so building twice yields a zero diff. `deploy.yml` asserts this — a dirty tree after a rebuild means someone hand-edited a generated file, and the deploy fails rather than shipping drift.
 
+`README.md` is hand-edited except for the block between the `registry-stats` markers,
+which the build regenerates from each listing's `origin` and `created` fields
+(`scripts/readme-stats.mjs`): a Mermaid chart of self-registered listings per month
+and total listings, plus the self-registered and hand-added (seed and curated) counts.
+The final month runs through the latest registration date rather than the build date,
+so the block stays deterministic. The build fails if the markers are missing.
+
 ## The security boundary
 
 Everything that reaches disk or generated HTML goes through `scripts/validate.mjs`:

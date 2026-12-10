@@ -7,6 +7,7 @@ import { createHash } from 'node:crypto';
 import { validate, esc, jsonLd, normalizeUrl, schemaJson } from './validate.mjs';
 import { assertPublishedAssetSizes } from './asset-sizes.mjs';
 import { resolveX402 } from './x402-config.mjs';
+import { registryStatsMarkdown, replaceStatsBlock } from './readme-stats.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8'));
@@ -358,6 +359,9 @@ if (cfg.indexnow_key) {
 
 writeFileSync(join(ROOT, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${smUrls.join('\n')}\n</urlset>\n`);
+
+const readmePath = join(ROOT, 'README.md');
+writeFileSync(readmePath, replaceStatsBlock(readFileSync(readmePath, 'utf8'), registryStatsMarkdown(listings)));
 
 assertPublishedAssetSizes(ROOT);
 
