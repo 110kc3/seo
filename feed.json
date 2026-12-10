@@ -109,6 +109,20 @@
       "external_url": "https://revzilo.com/"
     },
     {
+      "id": "https://index.percall.dev/l/tickerstat.html",
+      "url": "https://index.percall.dev/l/tickerstat.html",
+      "title": "TickerStat",
+      "content_text": "TickerStat is a free stock research web app with historical financial statements, valuation charts, a global stock screener, and a portfolio tracker. Selected company pages include editor-reviewed AI-generated overviews alongside financial data drawn from company filings.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "app",
+        "finance",
+        "stock-research",
+        "stock-screener"
+      ],
+      "external_url": "https://tickerstat.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/aishorto.html",
       "url": "https://index.percall.dev/l/aishorto.html",
       "title": "AIshorto",
@@ -713,21 +727,6 @@
         "ios"
       ],
       "external_url": "https://www.pickersoft.com/en/apps/arguepicker/"
-    },
-    {
-      "id": "https://index.percall.dev/l/ai-beauty-pickersoft.html",
-      "url": "https://index.percall.dev/l/ai-beauty-pickersoft.html",
-      "title": "AI Beauty by PickerSoft",
-      "content_text": "Generate fictional portraits from text in Asian, European, fantasy and anime styles. Up to five free images daily; optional premium adds generations and advanced options. Processing uses PickerSoft GPU servers and needs internet. Text-to-image needs no selfie. Android: https://play.google.com/store/apps/details?id=com.picker.sdbeautypicker . iOS: https://apps.apple.com/app/id6474684917 . Developer-submitted with AI assistance.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-image-generation",
-        "portraits",
-        "android",
-        "ios"
-      ],
-      "external_url": "https://www.pickersoft.com/en/apps/aibeauty/"
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "slug": "tickerstat",
+  "name": "TickerStat",
+  "url": "https://tickerstat.com/",
+  "description": "TickerStat is a free stock research web app with historical financial statements, valuation charts, a global stock screener, and a portfolio tracker. Selected company pages include editor-reviewed AI-generated overviews alongside financial data drawn from company filings.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "finance",
+    "stock-research",
+    "stock-screener"
+  ],
+  "created": "2026-12-10",
+  "github_user": "commonpepper",
+  "tier": "free",
+  "origin": "self-registered"
+}
