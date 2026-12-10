@@ -63,8 +63,7 @@ Hand-edited or workflow-written; everything else is derived.
 `README.md` is hand-edited except for the block between the `registry-stats` markers,
 which the build regenerates from each listing's `origin` and `created` fields
 (`scripts/readme-stats.mjs`): a monthly table of self-registered, hand-added (seed and
-curated) and total listings, plus summary counts. The README's star-history chart is a
-hand-edited embed of the star-history.com image service, not generated.
+curated) and total listings, plus summary counts.
 The final month runs through the latest registration date rather than the build date,
 so the block stays deterministic. The build fails if the markers are missing.
 
