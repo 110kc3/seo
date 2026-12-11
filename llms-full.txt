@@ -324,7 +324,7 @@ A response does not verify authentication, payment or tool behavior.
 ### Celery - Agentic Pixel Cards (celery-bnb-game)
 - url: https://app.celery.trade/agents/
 - category: app · pricing: freemium · tags: bnb-chain, agentic-wallet, agent-id, pixel-card-game, local-mcp
-- Celery is a BNB Chain pixel-card game for people and agents. Inspect and quote for free using its Skill, CLI, or local MCP; the wallet owner authorizes gameplay. Draws cost BNB for cards, a keeper prepayment, and network gas. Agent ID is optional. As of 2026-12-10, one older draw is pending and no mainnet draw has been verified as completed; queued requests cannot be refunded or rerolled.
+- Celery is a BNB Chain pixel-card game for people and Binance Agentic Wallet agents. Draw, collect eight same-quality positions, fuse or trade. Agent ID is optional. Draws cost BNB for card price, keeper prepayment and gas; the keeper normally settles automatically. Two project-associated draws settled in about 3 and 4 seconds; results vary, and requests cannot be cancelled, refunded or rerolled. Skill security warnings: https://skills.sh/celery-pub/celery-agent/celery/security/snyk
 - llms_txt: https://app.celery.trade/llms.txt
 - listing JSON: https://index.percall.dev/listings/celery-bnb-game.json
 - listing page: https://index.percall.dev/l/celery-bnb-game.html
