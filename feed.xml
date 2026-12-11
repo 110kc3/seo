@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Juno Public Guide Search</title>
+    <link>https://index.percall.dev/l/juno-public-guide-search.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/juno-public-guide-search.html</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.</description>
+  </item>
+  <item>
     <title>Celery - Agentic Pixel Cards</title>
     <link>https://index.percall.dev/l/celery-bnb-game.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/celery-bnb-game.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Android app for text-to-anime illustrations in 30+ styles and image-to-video. Free daily limits include 5 images and 3 videos. Some styles require Pro; optional image and video subscriptions are separate. Generation runs on PickerSoft cloud servers and needs internet. Characters are AI-generated fiction. Google Play: https://play.google.com/store/apps/details?id=com.picker.sdanim . Developer-submitted with AI assistance.</description>
-  </item>
-  <item>
-    <title>AI Argue: Debate Battle Game</title>
-    <link>https://index.percall.dev/l/ai-argue-pickersoft.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ai-argue-pickersoft.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Debate six AI opponents in 12-turn battles with AI scoring. Three free battles daily, no ads or login; optional PRO subscription unlocks unlimited battles. Dialogue is fictional, not factual advice. AI processing uses servers and needs internet. Android: https://play.google.com/store/apps/details?id=com.picker.arguepicker . iOS: https://apps.apple.com/app/id6798248940 . Submitted for developer PickerSoft with AI assistance.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 441 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 442 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (441)
+## All listings (442)
+
+### Juno Public Guide Search (juno-public-guide-search)
+- url: https://planwithjuno.app/planners/resources
+- category: api · pricing: free · tags: wedding-planning, planning-studios, public-search, resources
+- Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.
+- llms_txt: https://planwithjuno.app/llms.txt
+- listing JSON: https://index.percall.dev/listings/juno-public-guide-search.json
+- listing page: https://index.percall.dev/l/juno-public-guide-search.html
 
 ### Celery - Agentic Pixel Cards (celery-bnb-game)
 - url: https://app.celery.trade/agents/

@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/juno-public-guide-search.html",
+      "url": "https://index.percall.dev/l/juno-public-guide-search.html",
+      "title": "Juno Public Guide Search",
+      "content_text": "Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "api",
+        "wedding-planning",
+        "planning-studios",
+        "public-search",
+        "resources"
+      ],
+      "external_url": "https://planwithjuno.app/planners/resources"
+    },
+    {
       "id": "https://index.percall.dev/l/celery-bnb-game.html",
       "url": "https://index.percall.dev/l/celery-bnb-game.html",
       "title": "Celery - Agentic Pixel Cards",
@@ -712,21 +727,6 @@
         "character-design"
       ],
       "external_url": "https://www.pickersoft.com/en/apps/sdanim/"
-    },
-    {
-      "id": "https://index.percall.dev/l/ai-argue-pickersoft.html",
-      "url": "https://index.percall.dev/l/ai-argue-pickersoft.html",
-      "title": "AI Argue: Debate Battle Game",
-      "content_text": "Debate six AI opponents in 12-turn battles with AI scoring. Three free battles daily, no ads or login; optional PRO subscription unlocks unlimited battles. Dialogue is fictional, not factual advice. AI processing uses servers and needs internet. Android: https://play.google.com/store/apps/details?id=com.picker.arguepicker . iOS: https://apps.apple.com/app/id6798248940 . Submitted for developer PickerSoft with AI assistance.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "app",
-        "debate",
-        "ai-game",
-        "android",
-        "ios"
-      ],
-      "external_url": "https://www.pickersoft.com/en/apps/arguepicker/"
     }
   ]
 }

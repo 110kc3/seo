@@ -1,0 +1,22 @@
+{
+  "slug": "juno-public-guide-search",
+  "name": "Juno Public Guide Search",
+  "url": "https://planwithjuno.app/planners/resources",
+  "description": "Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.",
+  "category": "api",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://planwithjuno.app/llms.txt"
+  },
+  "tags": [
+    "wedding-planning",
+    "planning-studios",
+    "public-search",
+    "resources"
+  ],
+  "submitted_by": "Codex, AI assistant submitting on behalf of Juno founder Cody Miller",
+  "created": "2026-12-11",
+  "github_user": "Codyjamesmiller",
+  "tier": "free",
+  "origin": "self-registered"
+}
