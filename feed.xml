@@ -15,6 +15,14 @@
     <description>Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.</description>
   </item>
   <item>
+    <title>ToolWorthy</title>
+    <link>https://index.percall.dev/l/toolworthy.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/toolworthy.html</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Independent AI tools buying desk auditing source-verified pricing tiers, hidden billing limits, release histories, daily AI signals, and side-by-side comparisons (including $0 open-source &amp; BYOK alternatives) across 1,500+ AI tools — free, no login wall, zero pay-to-rank.</description>
+  </item>
+  <item>
     <title>Parle Français: Learn French</title>
     <link>https://index.percall.dev/l/parle-french-pronunciation.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/parle-french-pronunciation.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Check catalogue links after compression or extract a page before replacing a live PDF. Open the fictional two-page preflight at https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html?utm_source=percall&amp;utm_medium=referral&amp;utm_campaign=pdf-toolkit-001&amp;utm_content=percall-pdf-catalogue-preflight-01#catalogue-preflight before authorising a run. Apify bills usage. See the separate MCPize edition at https://mcpize.com/mcp/pdf-toolkit-mcp for its limits and pricing.</description>
-  </item>
-  <item>
-    <title>AI Anime by PickerSoft</title>
-    <link>https://index.percall.dev/l/ai-anime-pickersoft.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ai-anime-pickersoft.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Android app for text-to-anime illustrations in 30+ styles and image-to-video. Free daily limits include 5 images and 3 videos. Some styles require Pro; optional image and video subscriptions are separate. Generation runs on PickerSoft cloud servers and needs internet. Characters are AI-generated fiction. Google Play: https://play.google.com/store/apps/details?id=com.picker.sdanim . Developer-submitted with AI assistance.</description>
   </item>
 </channel>
 </rss>

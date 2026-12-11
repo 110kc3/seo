@@ -21,6 +21,22 @@
       "external_url": "https://planwithjuno.app/planners/resources"
     },
     {
+      "id": "https://index.percall.dev/l/toolworthy.html",
+      "url": "https://index.percall.dev/l/toolworthy.html",
+      "title": "ToolWorthy",
+      "content_text": "Independent AI tools buying desk auditing source-verified pricing tiers, hidden billing limits, release histories, daily AI signals, and side-by-side comparisons (including $0 open-source & BYOK alternatives) across 1,500+ AI tools — free, no login wall, zero pay-to-rank.",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-tools",
+        "pricing",
+        "software-comparison",
+        "benchmarks",
+        "directory"
+      ],
+      "external_url": "https://www.toolworthy.ai"
+    },
+    {
       "id": "https://index.percall.dev/l/parle-french-pronunciation.html",
       "url": "https://index.percall.dev/l/parle-french-pronunciation.html",
       "title": "Parle Français: Learn French",
@@ -712,21 +728,6 @@
         "compression"
       ],
       "external_url": "https://apify.com/apifmcpfactory/pdf-toolkit"
-    },
-    {
-      "id": "https://index.percall.dev/l/ai-anime-pickersoft.html",
-      "url": "https://index.percall.dev/l/ai-anime-pickersoft.html",
-      "title": "AI Anime by PickerSoft",
-      "content_text": "Android app for text-to-anime illustrations in 30+ styles and image-to-video. Free daily limits include 5 images and 3 videos. Some styles require Pro; optional image and video subscriptions are separate. Generation runs on PickerSoft cloud servers and needs internet. Characters are AI-generated fiction. Google Play: https://play.google.com/store/apps/details?id=com.picker.sdanim . Developer-submitted with AI assistance.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "app",
-        "anime",
-        "ai-image-generation",
-        "android",
-        "character-design"
-      ],
-      "external_url": "https://www.pickersoft.com/en/apps/sdanim/"
     }
   ]
 }

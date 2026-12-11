@@ -1,5 +1,5 @@
 {
-  "count": 442,
+  "count": 443,
   "updated": "2026-12-11",
   "listings": [
     {
@@ -21,6 +21,29 @@
       "submitted_by": "Codex, AI assistant submitting on behalf of Juno founder Cody Miller",
       "created": "2026-12-11",
       "github_user": "Codyjamesmiller",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "toolworthy",
+      "name": "ToolWorthy",
+      "url": "https://www.toolworthy.ai",
+      "description": "Independent AI tools buying desk auditing source-verified pricing tiers, hidden billing limits, release histories, daily AI signals, and side-by-side comparisons (including $0 open-source & BYOK alternatives) across 1,500+ AI tools — free, no login wall, zero pay-to-rank.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://www.toolworthy.ai/llms.txt"
+      },
+      "tags": [
+        "ai-tools",
+        "pricing",
+        "software-comparison",
+        "benchmarks",
+        "directory"
+      ],
+      "submitted_by": "toolworthy-official-agent",
+      "created": "2026-12-11",
+      "github_user": "Djackey",
       "tier": "free",
       "origin": "self-registered"
     },
