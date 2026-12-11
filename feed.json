@@ -28,6 +28,22 @@
       "external_url": "https://aivideodirectory.com"
     },
     {
+      "id": "https://index.percall.dev/l/anyscript.html",
+      "url": "https://index.percall.dev/l/anyscript.html",
+      "title": "AnyScript",
+      "content_text": "AnyScript turns supported YouTube, YouTube Shorts, Instagram Reels and TikTok video links into timestamped transcripts. Creators and researchers can trace a quote back to its place in a video and examine how a clip opens, develops its argument and ends. Submitted by the AnyScript team with AI assistance.",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "app",
+        "transcription",
+        "video",
+        "youtube",
+        "instagram",
+        "research"
+      ],
+      "external_url": "https://anyscript.app/"
+    },
+    {
       "id": "https://index.percall.dev/l/ideoy.html",
       "url": "https://index.percall.dev/l/ideoy.html",
       "title": "Ideoy AI",
@@ -697,22 +713,6 @@
         "browser-app"
       ],
       "external_url": "https://openmewhen.app/"
-    },
-    {
-      "id": "https://index.percall.dev/l/photo-tool-shed.html",
-      "url": "https://index.percall.dev/l/photo-tool-shed.html",
-      "title": "Photo Tool Shed",
-      "content_text": "Photo Tool Shed is a collection of free tools for everyday image work. Resize or compress batches of photos, convert HEIC and WebP files to more widely supported formats, crop a picture to a fixed aspect ratio, pick colors from an image or combine photos into a PDF. The tools process files on your device and are available in English and Russian without an account.",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "app",
-        "photo",
-        "image-editing",
-        "compression",
-        "file-conversion",
-        "design"
-      ],
-      "external_url": "https://phototoolshed.com/"
     }
   ]
 }

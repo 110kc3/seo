@@ -1,5 +1,5 @@
 {
-  "count": 446,
+  "count": 447,
   "updated": "2026-12-11",
   "listings": [
     {
@@ -23,6 +23,25 @@
       "pricing": "free",
       "created": "2026-12-11",
       "github_user": "zhangwenhao66",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "anyscript",
+      "name": "AnyScript",
+      "url": "https://anyscript.app/",
+      "description": "AnyScript turns supported YouTube, YouTube Shorts, Instagram Reels and TikTok video links into timestamped transcripts. Creators and researchers can trace a quote back to its place in a video and examine how a clip opens, develops its argument and ends. Submitted by the AnyScript team with AI assistance.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "transcription",
+        "video",
+        "youtube",
+        "instagram",
+        "research"
+      ],
+      "created": "2026-12-11",
+      "github_user": "cjydc",
       "tier": "free",
       "origin": "self-registered"
     },
