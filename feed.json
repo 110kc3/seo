@@ -6,6 +6,17 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/aiglassreview.html",
+      "url": "https://index.percall.dev/l/aiglassreview.html",
+      "title": "AI Glass Review",
+      "content_text": "Compare AI smart glasses side by side across camera quality, battery life, audio, weight, and real-world assistant features.",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "other"
+      ],
+      "external_url": "https://aiglassreview.com"
+    },
+    {
       "id": "https://index.percall.dev/l/ideoy.html",
       "url": "https://index.percall.dev/l/ideoy.html",
       "title": "Ideoy AI",
@@ -707,22 +718,6 @@
         "barcodes"
       ],
       "external_url": "https://sellertoolshed.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-domain-health-audit.html",
-      "url": "https://index.percall.dev/l/htf-domain-health-audit.html",
-      "title": "Domain Health Audit | HTF Agentic",
-      "content_text": "Prepare website migration sign-off for authorised domains. Review bulk DNS, WHOIS, TLS certificates, HTTP and published email records in a dated report. Inspect a fictional portfolio handoff before sign-in or a run: https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html?utm_source=percall&utm_medium=referral&utm_campaign=htf-20261206-domain-msp-001&utm_content=percall-domain-batch-signoff-01. Apify OAuth or a token is required to run the Actor. Apify bills usage.",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "dns",
-        "email-authentication",
-        "migration",
-        "tls"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/domain-health-audit"
     }
   ]
 }

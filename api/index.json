@@ -1,7 +1,19 @@
 {
-  "count": 444,
+  "count": 445,
   "updated": "2026-12-11",
   "listings": [
+    {
+      "slug": "aiglassreview",
+      "name": "AI Glass Review",
+      "url": "https://aiglassreview.com",
+      "description": "Compare AI smart glasses side by side across camera quality, battery life, audio, weight, and real-world assistant features.",
+      "category": "other",
+      "pricing": "free",
+      "created": "2026-12-11",
+      "github_user": "zhangwenhao66",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "ideoy",
       "name": "Ideoy AI",
