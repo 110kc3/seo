@@ -6,6 +6,17 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/ideoy.html",
+      "url": "https://index.percall.dev/l/ideoy.html",
+      "title": "Ideoy AI",
+      "content_text": "Turn text prompts and reference images into polished AI videos and visual concepts in one streamlined web studio.",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://ideoy.ai"
+    },
+    {
       "id": "https://index.percall.dev/l/juno-public-guide-search.html",
       "url": "https://index.percall.dev/l/juno-public-guide-search.html",
       "title": "Juno Public Guide Search",
@@ -712,22 +723,6 @@
         "tls"
       ],
       "external_url": "https://apify.com/apifmcpfactory/domain-health-audit"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-pdf-toolkit.html",
-      "url": "https://index.percall.dev/l/htf-pdf-toolkit.html",
-      "title": "PDF Toolkit | HTF Agentic",
-      "content_text": "Check catalogue links after compression or extract a page before replacing a live PDF. Open the fictional two-page preflight at https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html?utm_source=percall&utm_medium=referral&utm_campaign=pdf-toolkit-001&utm_content=percall-pdf-catalogue-preflight-01#catalogue-preflight before authorising a run. Apify bills usage. See the separate MCPize edition at https://mcpize.com/mcp/pdf-toolkit-mcp for its limits and pricing.",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "pdf",
-        "documents",
-        "catalogues",
-        "compression"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/pdf-toolkit"
     }
   ]
 }

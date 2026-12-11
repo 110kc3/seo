@@ -1,7 +1,19 @@
 {
-  "count": 443,
+  "count": 444,
   "updated": "2026-12-11",
   "listings": [
+    {
+      "slug": "ideoy",
+      "name": "Ideoy AI",
+      "url": "https://ideoy.ai",
+      "description": "Turn text prompts and reference images into polished AI videos and visual concepts in one streamlined web studio.",
+      "category": "app",
+      "pricing": "freemium",
+      "created": "2026-12-11",
+      "github_user": "zhangwenhao66",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "juno-public-guide-search",
       "name": "Juno Public Guide Search",
