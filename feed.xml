@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Bencharium</title>
+    <link>https://index.percall.dev/l/bencharium.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/bencharium.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>Compare AI video and voice tools by the cost of a usable result. Each test shows the tasks, the attempts that failed, the credits spent and the plan prices used in the calculation.</description>
+  </item>
+  <item>
     <title>Lead Scorer MCP</title>
     <link>https://index.percall.dev/l/lead-scorer-mcp.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/lead-scorer-mcp.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>VerseBloom is a bilingual Bible reading companion. Its random Bible verse reader and topical Scripture guides are available free without an account. Optional AI-assisted matching suggests an existing passage and a brief reflection prompt for a reader&#39;s situation, with a limited free allowance and paid plans for higher limits. Submitted on behalf of the product team with AI assistance.</description>
-  </item>
-  <item>
-    <title>Delta Agent Services</title>
-    <link>https://index.percall.dev/l/delta-agent-services.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/delta-agent-services.html</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>For agents reconciling Base USDC payments: GET /v1/base/receipt verifies inclusion, execution and finality (0.005 USDC); GET /v1/base/payment-match checks recipient and expected amount (0.005 USDC); GET /v1/base/payment-reconciliation checks up to 10 payments (0.05 USDC/batch). Paid via x402 on Base. Catalog: https://api.deltaoperations.ca/catalog.json</description>
   </item>
 </channel>
 </rss>

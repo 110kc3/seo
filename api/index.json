@@ -1,7 +1,28 @@
 {
-  "count": 449,
+  "count": 450,
   "updated": "2026-12-12",
   "listings": [
+    {
+      "slug": "bencharium",
+      "name": "Bencharium",
+      "url": "https://bencharium.com/",
+      "description": "Compare AI video and voice tools by the cost of a usable result. Each test shows the tasks, the attempts that failed, the credits spent and the plan prices used in the calculation.",
+      "category": "other",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://bencharium.com/llms.txt"
+      },
+      "tags": [
+        "ai",
+        "benchmarks",
+        "video",
+        "voice"
+      ],
+      "created": "2026-12-12",
+      "github_user": "00200200",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "lead-scorer-mcp",
       "name": "Lead Scorer MCP",

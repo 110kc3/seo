@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/bencharium.html",
+      "url": "https://index.percall.dev/l/bencharium.html",
+      "title": "Bencharium",
+      "content_text": "Compare AI video and voice tools by the cost of a usable result. Each test shows the tasks, the attempts that failed, the credits spent and the plan prices used in the calculation.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "other",
+        "ai",
+        "benchmarks",
+        "video",
+        "voice"
+      ],
+      "external_url": "https://bencharium.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/lead-scorer-mcp.html",
       "url": "https://index.percall.dev/l/lead-scorer-mcp.html",
       "title": "Lead Scorer MCP",
@@ -704,22 +719,6 @@
         "app"
       ],
       "external_url": "https://verse-bloom.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/delta-agent-services.html",
-      "url": "https://index.percall.dev/l/delta-agent-services.html",
-      "title": "Delta Agent Services",
-      "content_text": "For agents reconciling Base USDC payments: GET /v1/base/receipt verifies inclusion, execution and finality (0.005 USDC); GET /v1/base/payment-match checks recipient and expected amount (0.005 USDC); GET /v1/base/payment-reconciliation checks up to 10 payments (0.05 USDC/batch). Paid via x402 on Base. Catalog: https://api.deltaoperations.ca/catalog.json",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "api",
-        "x402",
-        "base",
-        "usdc",
-        "payments",
-        "reconciliation"
-      ],
-      "external_url": "https://api.deltaoperations.ca"
     }
   ]
 }
