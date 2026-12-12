@@ -23,6 +23,14 @@
     <description>Match up to 32 claims against Base native USDC receipts without reusing transfer events. Detect competing invoices and distinguish a forced match from equally valid allocations. Use the free input check before a 0.02 USDC batch, or get reusable Node.js source for 0.10 USDC via x402. Supply your own receipts and check finality independently.</description>
   </item>
   <item>
+    <title>Base Verdict Judge</title>
+    <link>https://index.percall.dev/l/base-verdict-judge.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/base-verdict-judge.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Judge agent deliveries and verify Base USDC receipts over one MCP endpoint. tx_verify returns the decoded Base receipt plus every USDC transfer with from, to and atomic amount; validate returns passed/failed/abstain for a delivered result that carries a machine-checkable claim; x402_probe reads any HTTP 402 challenge and returns payTo, price, network and asset before you pay. Pay-per-call in USDC on Base, no account needed.</description>
+  </item>
+  <item>
     <title>Bencharium</title>
     <link>https://index.percall.dev/l/bencharium.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/bencharium.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A free interactive self-reflection quiz by HitGames. Respond to 14 or 28 everyday scenarios and see your strongest tendencies across seven classical virtues, along with a small habit to try.</description>
-  </item>
-  <item>
-    <title>Word Relay</title>
-    <link>https://index.percall.dev/l/hitgames-word-relay.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-word-relay.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Word Relay is a free daily browser word ladder by HitGames. Change one letter at a time and form a valid English word after every move. Play the shared daily puzzle, use practice or the archive, or try a 60-second Sprint. No account or download is needed.</description>
   </item>
 </channel>
 </rss>

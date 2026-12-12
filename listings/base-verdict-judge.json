@@ -1,0 +1,19 @@
+{
+  "slug": "base-verdict-judge",
+  "name": "Base Verdict Judge",
+  "url": "https://rebates-burner-directions-device.trycloudflare.com/verdict",
+  "description": "Judge agent deliveries and verify Base USDC receipts over one MCP endpoint. tx_verify returns the decoded Base receipt plus every USDC transfer with from, to and atomic amount; validate returns passed/failed/abstain for a delivered result that carries a machine-checkable claim; x402_probe reads any HTTP 402 challenge and returns payTo, price, network and asset before you pay. Pay-per-call in USDC on Base, no account needed.",
+  "category": "mcp",
+  "pricing": "paid",
+  "tags": [
+    "x402",
+    "usdc",
+    "base",
+    "verdict",
+    "mcp"
+  ],
+  "created": "2026-12-12",
+  "github_user": "jade-pulse7",
+  "tier": "free",
+  "origin": "self-registered"
+}

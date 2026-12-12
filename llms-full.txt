@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 473 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 474 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (473)
+## All listings (474)
 
 ### AustinsDomain (austinsdomain)
 - url: https://austinsdomain.com/
@@ -323,6 +323,13 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://base-receipt-match.run402.com/openapi.json
 - listing JSON: https://index.percall.dev/listings/base-receipt-match.json
 - listing page: https://index.percall.dev/l/base-receipt-match.html
+
+### Base Verdict Judge (base-verdict-judge)
+- url: https://rebates-burner-directions-device.trycloudflare.com/verdict
+- category: mcp · pricing: paid · tags: x402, usdc, base, verdict, mcp
+- Judge agent deliveries and verify Base USDC receipts over one MCP endpoint. tx_verify returns the decoded Base receipt plus every USDC transfer with from, to and atomic amount; validate returns passed/failed/abstain for a delivered result that carries a machine-checkable claim; x402_probe reads any HTTP 402 challenge and returns payTo, price, network and asset before you pay. Pay-per-call in USDC on Base, no account needed.
+- listing JSON: https://index.percall.dev/listings/base-verdict-judge.json
+- listing page: https://index.percall.dev/l/base-verdict-judge.html
 
 ### Bencharium (bencharium)
 - url: https://bencharium.com/

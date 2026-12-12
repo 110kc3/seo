@@ -37,6 +37,22 @@
       "external_url": "https://base-receipt-match.run402.com/"
     },
     {
+      "id": "https://index.percall.dev/l/base-verdict-judge.html",
+      "url": "https://index.percall.dev/l/base-verdict-judge.html",
+      "title": "Base Verdict Judge",
+      "content_text": "Judge agent deliveries and verify Base USDC receipts over one MCP endpoint. tx_verify returns the decoded Base receipt plus every USDC transfer with from, to and atomic amount; validate returns passed/failed/abstain for a delivered result that carries a machine-checkable claim; x402_probe reads any HTTP 402 challenge and returns payTo, price, network and asset before you pay. Pay-per-call in USDC on Base, no account needed.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "mcp",
+        "x402",
+        "usdc",
+        "base",
+        "verdict",
+        "mcp"
+      ],
+      "external_url": "https://rebates-burner-directions-device.trycloudflare.com/verdict"
+    },
+    {
       "id": "https://index.percall.dev/l/bencharium.html",
       "url": "https://index.percall.dev/l/bencharium.html",
       "title": "Bencharium",
@@ -720,21 +736,6 @@
         "web-app"
       ],
       "external_url": "https://hitgames.io/games/virtue-compass/"
-    },
-    {
-      "id": "https://index.percall.dev/l/hitgames-word-relay.html",
-      "url": "https://index.percall.dev/l/hitgames-word-relay.html",
-      "title": "Word Relay",
-      "content_text": "Word Relay is a free daily browser word ladder by HitGames. Change one letter at a time and form a valid English word after every move. Play the shared daily puzzle, use practice or the archive, or try a 60-second Sprint. No account or download is needed.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "word-game",
-        "puzzle",
-        "browser-game",
-        "daily"
-      ],
-      "external_url": "https://hitgames.io/games/word-relay/"
     }
   ]
 }
