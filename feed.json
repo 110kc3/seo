@@ -21,6 +21,22 @@
       "external_url": "https://austinsdomain.com/"
     },
     {
+      "id": "https://index.percall.dev/l/base-receipt-match.html",
+      "url": "https://index.percall.dev/l/base-receipt-match.html",
+      "title": "Base Receipt Match",
+      "content_text": "Match up to 32 claims against Base native USDC receipts without reusing transfer events. Detect competing invoices and distinguish a forced match from equally valid allocations. Use the free input check before a 0.02 USDC batch, or get reusable Node.js source for 0.10 USDC via x402. Supply your own receipts and check finality independently.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "api",
+        "usdc",
+        "base",
+        "x402",
+        "reconciliation",
+        "payments"
+      ],
+      "external_url": "https://base-receipt-match.run402.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/bencharium.html",
       "url": "https://index.percall.dev/l/bencharium.html",
       "title": "Bencharium",
@@ -723,20 +739,6 @@
         "product-images"
       ],
       "external_url": "https://imgdesk.org/"
-    },
-    {
-      "id": "https://index.percall.dev/l/jpeg-to-pdf.html",
-      "url": "https://index.percall.dev/l/jpeg-to-pdf.html",
-      "title": "JPEG to PDF",
-      "content_text": "Free private browser tool to convert JPG, JPEG, and PNG images into clean PDF documents locally without uploading files or adding watermarks.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "pdf",
-        "jpeg-to-pdf",
-        "converter"
-      ],
-      "external_url": "https://jpegtopdf.org"
     }
   ]
 }

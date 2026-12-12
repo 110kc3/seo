@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 470 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 471 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (470)
+## All listings (471)
 
 ### AustinsDomain (austinsdomain)
 - url: https://austinsdomain.com/
@@ -314,6 +314,15 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://austinsdomain.com/mcp/v1
 - listing JSON: https://index.percall.dev/listings/austinsdomain.json
 - listing page: https://index.percall.dev/l/austinsdomain.html
+
+### Base Receipt Match (base-receipt-match)
+- url: https://base-receipt-match.run402.com/
+- category: api · pricing: freemium · tags: usdc, base, x402, reconciliation, payments
+- Match up to 32 claims against Base native USDC receipts without reusing transfer events. Detect competing invoices and distinguish a forced match from equally valid allocations. Use the free input check before a 0.02 USDC batch, or get reusable Node.js source for 0.10 USDC via x402. Supply your own receipts and check finality independently.
+- llms_txt: https://base-receipt-match.run402.com/llms.txt
+- openapi: https://base-receipt-match.run402.com/openapi.json
+- listing JSON: https://index.percall.dev/listings/base-receipt-match.json
+- listing page: https://index.percall.dev/l/base-receipt-match.html
 
 ### Bencharium (bencharium)
 - url: https://bencharium.com/

@@ -1,0 +1,23 @@
+{
+  "slug": "base-receipt-match",
+  "name": "Base Receipt Match",
+  "url": "https://base-receipt-match.run402.com/",
+  "description": "Match up to 32 claims against Base native USDC receipts without reusing transfer events. Detect competing invoices and distinguish a forced match from equally valid allocations. Use the free input check before a 0.02 USDC batch, or get reusable Node.js source for 0.10 USDC via x402. Supply your own receipts and check finality independently.",
+  "category": "api",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://base-receipt-match.run402.com/llms.txt",
+    "openapi": "https://base-receipt-match.run402.com/openapi.json"
+  },
+  "tags": [
+    "usdc",
+    "base",
+    "x402",
+    "reconciliation",
+    "payments"
+  ],
+  "created": "2026-12-12",
+  "github_user": "VC9Cool",
+  "tier": "free",
+  "origin": "self-registered"
+}

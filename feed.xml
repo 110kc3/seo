@@ -15,6 +15,14 @@
     <description>Free read-only JSON feeds, an MCP server and an OpenAPI spec for AI agents. Feeds cover what is airing on LiveCore, AI service status, and site changes. No key needed.</description>
   </item>
   <item>
+    <title>Base Receipt Match</title>
+    <link>https://index.percall.dev/l/base-receipt-match.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/base-receipt-match.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Match up to 32 claims against Base native USDC receipts without reusing transfer events. Detect competing invoices and distinguish a forced match from equally valid allocations. Use the free input check before a 0.02 USDC batch, or get reusable Node.js source for 0.10 USDC via x402. Supply your own receipts and check finality independently.</description>
+  </item>
+  <item>
     <title>Bencharium</title>
     <link>https://index.percall.dev/l/bencharium.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/bencharium.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>ImgDesk is a Nano Banana image creation and editing workspace for portraits, product imagery and visual styles from text, reference photos or examples. Paid one-time credits historically start at $5/50; no auto-renewal. Homepage verified accessible Dec 9 after intermittent outages; core generation untested. Submitted by authorized representative Richer Ren with AI assistance.</description>
-  </item>
-  <item>
-    <title>JPEG to PDF</title>
-    <link>https://index.percall.dev/l/jpeg-to-pdf.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/jpeg-to-pdf.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free private browser tool to convert JPG, JPEG, and PNG images into clean PDF documents locally without uploading files or adding watermarks.</description>
   </item>
 </channel>
 </rss>
