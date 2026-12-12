@@ -35,6 +35,20 @@
       "external_url": "https://launchautomation.ai/custom/membership-platform/creatorcircle"
     },
     {
+      "id": "https://index.percall.dev/l/estateops-launch-automation.html",
+      "url": "https://index.percall.dev/l/estateops-launch-automation.html",
+      "title": "EstateOps by Launch Automation",
+      "content_text": "A custom operations workspace for residential real estate brokerages. Brings households, listings, offers, closing coordination and agent assignments together. Atlas helps answer record-based questions; people approve consequential actions. Paid custom scope with a public demonstration.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app",
+        "real-estate",
+        "brokerage",
+        "ai-assistant"
+      ],
+      "external_url": "https://launchautomation.ai/ai-command-center/estateops"
+    },
+    {
       "id": "https://index.percall.dev/l/fundingops-launch-automation.html",
       "url": "https://index.percall.dev/l/fundingops-launch-automation.html",
       "title": "FundingOps by Launch Automation",
@@ -720,21 +734,6 @@
         "app"
       ],
       "external_url": "https://generowanieobrazow.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/gifclear.html",
-      "url": "https://index.percall.dev/l/gifclear.html",
-      "title": "GIFClear",
-      "content_text": "GIFClear turns animated GIFs into transparent overlays. Its cloud AI mode can separate a moving subject from a complex background after sign-in and upload confirmation. Designers working with flat-color animation can use the free local workflow without an account and keep the original timing and loop.",
-      "date_published": "2026-12-08T00:00:00Z",
-      "tags": [
-        "app",
-        "gif",
-        "background-removal",
-        "animation",
-        "design"
-      ],
-      "external_url": "https://gifclear.com/"
     }
   ]
 }

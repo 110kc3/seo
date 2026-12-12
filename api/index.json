@@ -1,5 +1,5 @@
 {
-  "count": 457,
+  "count": 458,
   "updated": "2026-12-12",
   "listings": [
     {
@@ -36,6 +36,24 @@
       "tags": [
         "creators",
         "membership-platform",
+        "ai-assistant"
+      ],
+      "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",
+      "created": "2026-12-12",
+      "github_user": "LaunchAutomationAI",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "estateops-launch-automation",
+      "name": "EstateOps by Launch Automation",
+      "url": "https://launchautomation.ai/ai-command-center/estateops",
+      "description": "A custom operations workspace for residential real estate brokerages. Brings households, listings, offers, closing coordination and agent assignments together. Atlas helps answer record-based questions; people approve consequential actions. Paid custom scope with a public demonstration.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "real-estate",
+        "brokerage",
         "ai-assistant"
       ],
       "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",
