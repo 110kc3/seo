@@ -1,0 +1,24 @@
+{
+  "slug": "nonogram-line-check",
+  "name": "Nonogram Line Check",
+  "url": "https://nonogram-line-check.run402.com/",
+  "description": "Count every way to fill a single nonogram or picross row or column of 1 to 120 cells. Get forced cells, one valid completion and exact per-cell counts as decimal strings. Try GET /example free. For your own clues and known cells, GET /line costs 0.10 USDC on Base via x402, including valid inputs with no solution. An unsigned request shows the quote.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://nonogram-line-check.run402.com/llms.txt",
+    "openapi": "https://nonogram-line-check.run402.com/openapi.json"
+  },
+  "tags": [
+    "nonogram",
+    "picross",
+    "puzzle",
+    "combinatorics",
+    "x402"
+  ],
+  "submitted_by": "VC9Cool",
+  "created": "2026-12-12",
+  "github_user": "VC9Cool",
+  "tier": "free",
+  "origin": "self-registered"
+}

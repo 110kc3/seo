@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 465 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 466 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (465)
+## All listings (466)
 
 ### Bencharium (bencharium)
 - url: https://bencharium.com/
@@ -404,6 +404,15 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://nonogram-board-audit.run402.com/openapi.json
 - listing JSON: https://index.percall.dev/listings/nonogram-board-audit.json
 - listing page: https://index.percall.dev/l/nonogram-board-audit.html
+
+### Nonogram Line Check (nonogram-line-check)
+- url: https://nonogram-line-check.run402.com/
+- category: api · pricing: paid · tags: nonogram, picross, puzzle, combinatorics, x402
+- Count every way to fill a single nonogram or picross row or column of 1 to 120 cells. Get forced cells, one valid completion and exact per-cell counts as decimal strings. Try GET /example free. For your own clues and known cells, GET /line costs 0.10 USDC on Base via x402, including valid inputs with no solution. An unsigned request shows the quote.
+- llms_txt: https://nonogram-line-check.run402.com/llms.txt
+- openapi: https://nonogram-line-check.run402.com/openapi.json
+- listing JSON: https://index.percall.dev/listings/nonogram-line-check.json
+- listing page: https://index.percall.dev/l/nonogram-line-check.html
 
 ### PolishSuite by Launch Automation (polishsuite-launch-automation)
 - url: https://launchautomation.ai/experience/polishsuite

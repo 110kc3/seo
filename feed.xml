@@ -111,6 +111,14 @@
     <description>Check a black-and-white nonogram or picross puzzle up to 25 by 25 cells for contradictions, forced cells and uniqueness. Try GET /example or validate the input format free with POST /preflight. GET /check and POST /audit each cost 0.05 USDC on Base via x402. The fee also applies if the result is undetermined after 4,096 line checks.</description>
   </item>
   <item>
+    <title>Nonogram Line Check</title>
+    <link>https://index.percall.dev/l/nonogram-line-check.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/nonogram-line-check.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Count every way to fill a single nonogram or picross row or column of 1 to 120 cells. Get forced cells, one valid completion and exact per-cell counts as decimal strings. Try GET /example free. For your own clues and known cells, GET /line costs 0.10 USDC on Base via x402, including valid inputs with no solution. An unsigned request shows the quote.</description>
+  </item>
+  <item>
     <title>PolishSuite by Launch Automation</title>
     <link>https://index.percall.dev/l/polishsuite-launch-automation.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/polishsuite-launch-automation.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Free cross-platform media center for Smart TV (Media Station X), Android TV, web/PWA, and Telegram Mini App with a movies and series catalog, official trailers, free public-domain Open Movies, live TV channels with EPG, and locally sandboxed add-ons.</description>
-  </item>
-  <item>
-    <title>Santa in House</title>
-    <link>https://index.percall.dev/l/santa-in-house.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/santa-in-house.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Takes one photo of an empty room, porch or doorway (no people) and renders an 8-second 16:9 HD720p holiday clip of a Santa character in that space with sound. Three styles: doorbell, yard, living-room night-vision. Optional up to three names and a short greeting in English, Spanish or Japanese. Entertainment only, no camera integration. $12.99 one video, $29.99 three, one-time payment.</description>
   </item>
 </channel>
 </rss>
