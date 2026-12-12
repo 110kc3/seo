@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>AustinsDomain</title>
+    <link>https://index.percall.dev/l/austinsdomain.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/austinsdomain.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Free read-only JSON feeds, an MCP server and an OpenAPI spec for AI agents. Feeds cover what is airing on LiveCore, AI service status, and site changes. No key needed.</description>
+  </item>
+  <item>
     <title>Bencharium</title>
     <link>https://index.percall.dev/l/bencharium.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/bencharium.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Make and publish a browser game from a written idea. PlayDrop Studio lets creators test a playable version, revise its rules and controls, and share the game at one URL. Creators can also publish from an AI app using the PlayDrop Connector. A free account includes build credits, with paid plans available.</description>
-  </item>
-  <item>
-    <title>Plenka TV</title>
-    <link>https://index.percall.dev/l/plenka-tv.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/plenka-tv.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free cross-platform media center for Smart TV (Media Station X), Android TV, web/PWA, and Telegram Mini App with a movies and series catalog, official trailers, free public-domain Open Movies, live TV channels with EPG, and locally sandboxed add-ons.</description>
   </item>
 </channel>
 </rss>

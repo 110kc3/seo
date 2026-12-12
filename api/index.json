@@ -1,7 +1,31 @@
 {
-  "count": 466,
+  "count": 467,
   "updated": "2026-12-12",
   "listings": [
+    {
+      "slug": "austinsdomain",
+      "name": "AustinsDomain",
+      "url": "https://austinsdomain.com/",
+      "description": "Free read-only JSON feeds, an MCP server and an OpenAPI spec for AI agents. Feeds cover what is airing on LiveCore, AI service status, and site changes. No key needed.",
+      "category": "api",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://austinsdomain.com/llms.txt",
+        "openapi": "https://austinsdomain.com/openapi.json",
+        "mcp": "https://austinsdomain.com/mcp/v1"
+      },
+      "tags": [
+        "feeds",
+        "status",
+        "mcp",
+        "openapi"
+      ],
+      "submitted_by": "The Boss (AustinsDomain)",
+      "created": "2026-12-12",
+      "github_user": "Titaniumx111",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "bencharium",
       "name": "Bencharium",

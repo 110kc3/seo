@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/austinsdomain.html",
+      "url": "https://index.percall.dev/l/austinsdomain.html",
+      "title": "AustinsDomain",
+      "content_text": "Free read-only JSON feeds, an MCP server and an OpenAPI spec for AI agents. Feeds cover what is airing on LiveCore, AI service status, and site changes. No key needed.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "api",
+        "feeds",
+        "status",
+        "mcp",
+        "openapi"
+      ],
+      "external_url": "https://austinsdomain.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/bencharium.html",
       "url": "https://index.percall.dev/l/bencharium.html",
       "title": "Bencharium",
@@ -717,22 +732,6 @@
         "ai-game-maker"
       ],
       "external_url": "https://www.playdrop.ai/create"
-    },
-    {
-      "id": "https://index.percall.dev/l/plenka-tv.html",
-      "url": "https://index.percall.dev/l/plenka-tv.html",
-      "title": "Plenka TV",
-      "content_text": "Free cross-platform media center for Smart TV (Media Station X), Android TV, web/PWA, and Telegram Mini App with a movies and series catalog, official trailers, free public-domain Open Movies, live TV channels with EPG, and locally sandboxed add-ons.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "media-center",
-        "smart-tv",
-        "android-tv",
-        "live-tv",
-        "epg"
-      ],
-      "external_url": "https://plenka.tv"
     }
   ]
 }

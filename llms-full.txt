@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 466 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 467 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,17 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (466)
+## All listings (467)
+
+### AustinsDomain (austinsdomain)
+- url: https://austinsdomain.com/
+- category: api · pricing: free · tags: feeds, status, mcp, openapi
+- Free read-only JSON feeds, an MCP server and an OpenAPI spec for AI agents. Feeds cover what is airing on LiveCore, AI service status, and site changes. No key needed.
+- llms_txt: https://austinsdomain.com/llms.txt
+- openapi: https://austinsdomain.com/openapi.json
+- mcp: https://austinsdomain.com/mcp/v1
+- listing JSON: https://index.percall.dev/listings/austinsdomain.json
+- listing page: https://index.percall.dev/l/austinsdomain.html
 
 ### Bencharium (bencharium)
 - url: https://bencharium.com/
