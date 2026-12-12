@@ -15,6 +15,14 @@
     <description>Run B2B marketing and sales from your AI agent. Connect over OAuth to a shared Lead Scorer workspace to monitor posts and comments, schedule approved LinkedIn content, qualify prospects and follow opportunities through close. The optional plugin includes reusable workflows. Some enrichment tools consume credits.</description>
   </item>
   <item>
+    <title>Juno Public Guide Search</title>
+    <link>https://index.percall.dev/l/juno-public-guide-search.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/juno-public-guide-search.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.</description>
+  </item>
+  <item>
     <title>AI Glass Review</title>
     <link>https://index.percall.dev/l/aiglassreview.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aiglassreview.html</guid>
@@ -45,14 +53,6 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Turn text prompts and reference images into polished AI videos and visual concepts in one streamlined web studio.</description>
-  </item>
-  <item>
-    <title>Juno Public Guide Search</title>
-    <link>https://index.percall.dev/l/juno-public-guide-search.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/juno-public-guide-search.html</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.</description>
   </item>
   <item>
     <title>ToolWorthy</title>

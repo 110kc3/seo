@@ -22,6 +22,21 @@
       "external_url": "https://lead-scorer.com/mcp-server"
     },
     {
+      "id": "https://index.percall.dev/l/juno-public-guide-search.html",
+      "url": "https://index.percall.dev/l/juno-public-guide-search.html",
+      "title": "Juno Public Guide Search",
+      "content_text": "Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "api",
+        "wedding-planning",
+        "planning-studios",
+        "public-search",
+        "resources"
+      ],
+      "external_url": "https://planwithjuno.app/planners/resources"
+    },
+    {
       "id": "https://index.percall.dev/l/aiglassreview.html",
       "url": "https://index.percall.dev/l/aiglassreview.html",
       "title": "AI Glass Review",
@@ -69,21 +84,6 @@
         "app"
       ],
       "external_url": "https://ideoy.ai"
-    },
-    {
-      "id": "https://index.percall.dev/l/juno-public-guide-search.html",
-      "url": "https://index.percall.dev/l/juno-public-guide-search.html",
-      "title": "Juno Public Guide Search",
-      "content_text": "Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "api",
-        "wedding-planning",
-        "planning-studios",
-        "public-search",
-        "resources"
-      ],
-      "external_url": "https://planwithjuno.app/planners/resources"
     },
     {
       "id": "https://index.percall.dev/l/toolworthy.html",
