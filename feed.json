@@ -198,6 +198,17 @@
       "external_url": "https://launchautomation.ai/ai-command-center/insuranceops"
     },
     {
+      "id": "https://index.percall.dev/l/kismets-ziwei.html",
+      "url": "https://index.percall.dev/l/kismets-ziwei.html",
+      "title": "Kismets AI Zi Wei",
+      "content_text": "English and Chinese web app for exploring Zi Wei Dou Shu, a traditional Chinese astrology system. Sign in to draw a free chart and read a personality snapshot. To try it without sharing a real birthday, use a fictional date and city. For a closer look at one topic, ask a single question about the chart. AI interpretations use optional paid credits. For cultural interest and entertainment.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://ziwei.fatehash.com/en?utm_source=percall&utm_medium=directory&utm_campaign=ml2026&utm_content=askone"
+    },
+    {
       "id": "https://index.percall.dev/l/launch-os.html",
       "url": "https://index.percall.dev/l/launch-os.html",
       "title": "Launch OS by Launch Automation",
@@ -723,22 +734,6 @@
         "style-transfer"
       ],
       "external_url": "https://imagetoimageai.run"
-    },
-    {
-      "id": "https://index.percall.dev/l/imgdesk.html",
-      "url": "https://index.percall.dev/l/imgdesk.html",
-      "title": "ImgDesk",
-      "content_text": "ImgDesk is a Nano Banana image creation and editing workspace for portraits, product imagery and visual styles from text, reference photos or examples. Paid one-time credits historically start at $5/50; no auto-renewal. Homepage verified accessible Dec 9 after intermittent outages; core generation untested. Submitted by authorized representative Richer Ren with AI assistance.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "image-generation",
-        "image-editing",
-        "nano-banana",
-        "portraits",
-        "product-images"
-      ],
-      "external_url": "https://imgdesk.org/"
     }
   ]
 }
