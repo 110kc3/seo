@@ -23,6 +23,14 @@
     <description>Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.</description>
   </item>
   <item>
+    <title>Qianliu API (千流 API)</title>
+    <link>https://index.percall.dev/l/qianliu-api.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/qianliu-api.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Qianliu API is a third-party, pay-as-you-go model gateway. Use the OpenAPI quickstart to check which models a group key can access, then send one paid chat request. Check group prices before generating Seedream 5.5 product images or budgeting MiniMax H3 and Muse Video clips. Match each charge to your usage log.</description>
+  </item>
+  <item>
     <title>AI Glass Review</title>
     <link>https://index.percall.dev/l/aiglassreview.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aiglassreview.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>GimmePage is Oddbench’s hosted API for fetching a known public web page as Markdown, HTML, plain text, or structured JSON. Optional browser rendering handles pages that need JavaScript. Access requires a bearer API key and a prepaid credit balance with a $5 minimum top-up. Submitted by Oddbench with AI assistance.</description>
-  </item>
-  <item>
-    <title>Klakk</title>
-    <link>https://index.percall.dev/l/klakk.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/klakk.html</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.4 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.</description>
   </item>
 </channel>
 </rss>

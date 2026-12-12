@@ -1690,8 +1690,8 @@ A response does not verify authentication, payment or tool behavior.
 
 ### Qianliu API (千流 API) (qianliu-api)
 - url: https://www.plusapi.cn/
-- category: api · pricing: paid · tags: llm-api, chat-completions, video-generation, seedance, minimax-h3
-- Qianliu API is a metered model gateway. Developers can browse group prices before funding an account. The OpenAPI quickstart lists models available to a group key and shows how to send a paid Chat Completions request. Video teams can look up separate Seedance 2.5 and MiniMax H3 rates in the model catalog.
+- category: api · pricing: paid · tags: llm-api, chat-completions, video-generation, muse-video, minimax-h3
+- Qianliu API is a third-party, pay-as-you-go model gateway. Use the OpenAPI quickstart to check which models a group key can access, then send one paid chat request. Check group prices before generating Seedream 5.5 product images or budgeting MiniMax H3 and Muse Video clips. Match each charge to your usage log.
 - llms_txt: https://cvlgthwl97.apifox.cn/llms.txt
 - openapi: https://qianliu-api-tools.deed.page/qianliu-openapi.json
 - listing JSON: https://index.percall.dev/listings/qianliu-api.json

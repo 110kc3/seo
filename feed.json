@@ -37,6 +37,22 @@
       "external_url": "https://planwithjuno.app/planners/resources"
     },
     {
+      "id": "https://index.percall.dev/l/qianliu-api.html",
+      "url": "https://index.percall.dev/l/qianliu-api.html",
+      "title": "Qianliu API (千流 API)",
+      "content_text": "Qianliu API is a third-party, pay-as-you-go model gateway. Use the OpenAPI quickstart to check which models a group key can access, then send one paid chat request. Check group prices before generating Seedream 5.5 product images or budgeting MiniMax H3 and Muse Video clips. Match each charge to your usage log.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "api",
+        "llm-api",
+        "chat-completions",
+        "video-generation",
+        "muse-video",
+        "minimax-h3"
+      ],
+      "external_url": "https://www.plusapi.cn/"
+    },
+    {
       "id": "https://index.percall.dev/l/aiglassreview.html",
       "url": "https://index.percall.dev/l/aiglassreview.html",
       "title": "AI Glass Review",
@@ -699,22 +715,6 @@
         "api"
       ],
       "external_url": "https://gimmepage.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/klakk.html",
-      "url": "https://index.percall.dev/l/klakk.html",
-      "title": "Klakk",
-      "content_text": "Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.4 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "app",
-        "windows",
-        "desktop",
-        "keyboard",
-        "audio",
-        "trial"
-      ],
-      "external_url": "https://tryklakk.com/en/windows/?utm_source=ai_product_index&utm_medium=referral&utm_campaign=windows_directory#website-windows"
     }
   ]
 }
