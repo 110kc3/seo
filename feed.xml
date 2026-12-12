@@ -79,6 +79,14 @@
     <description>Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.</description>
   </item>
   <item>
+    <title>ServiceOps by Launch Automation</title>
+    <link>https://index.percall.dev/l/serviceops-launch-automation.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/serviceops-launch-automation.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A custom business workspace for HVAC and service teams, covering calls, estimates, dispatch, jobs and property history. Atlas assists with record-based questions and human-reviewed actions. Paid custom scope with public sample-data demo; external connections depend on implementation.</description>
+  </item>
+  <item>
     <title>Subnano Browse</title>
     <link>https://index.percall.dev/l/subnano-browse.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/subnano-browse.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Remote MCP server (OAuth, Streamable HTTP) with live ticket market data: event search, viagogo resale sales, listings and prices, Ticketmaster stock per section and artist popularity. Works in ChatGPT, Claude, Cursor and VS Code at https://mcp.eventory.ai/mcp. 100 free credits a month.</description>
-  </item>
-  <item>
-    <title>Free AI Image Editor</title>
-    <link>https://index.percall.dev/l/free-ai-image-editor.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/free-ai-image-editor.html</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Browser-based AI image editing with plain-language prompts, local repainting, printed-text editing and layered PSD export. Includes an AI background generator and free on-device image compression, resizing, conversion, blurring and grid splitting. Limited daily free AI use with optional one-time credit packs.</description>
   </item>
 </channel>
 </rss>

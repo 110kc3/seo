@@ -137,6 +137,20 @@
       "external_url": "https://mydramadb.com/"
     },
     {
+      "id": "https://index.percall.dev/l/serviceops-launch-automation.html",
+      "url": "https://index.percall.dev/l/serviceops-launch-automation.html",
+      "title": "ServiceOps by Launch Automation",
+      "content_text": "A custom business workspace for HVAC and service teams, covering calls, estimates, dispatch, jobs and property history. Atlas assists with record-based questions and human-reviewed actions. Paid custom scope with public sample-data demo; external connections depend on implementation.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app",
+        "hvac",
+        "field-service",
+        "ai-assistant"
+      ],
+      "external_url": "https://launchautomation.ai/ai-command-center/serviceops"
+    },
+    {
       "id": "https://index.percall.dev/l/subnano-browse.html",
       "url": "https://index.percall.dev/l/subnano-browse.html",
       "title": "Subnano Browse",
@@ -721,22 +735,6 @@
         "viagogo"
       ],
       "external_url": "https://eventory.ai/mcp"
-    },
-    {
-      "id": "https://index.percall.dev/l/free-ai-image-editor.html",
-      "url": "https://index.percall.dev/l/free-ai-image-editor.html",
-      "title": "Free AI Image Editor",
-      "content_text": "Browser-based AI image editing with plain-language prompts, local repainting, printed-text editing and layered PSD export. Includes an AI background generator and free on-device image compression, resizing, conversion, blurring and grid splitting. Limited daily free AI use with optional one-time credit packs.",
-      "date_published": "2026-12-08T00:00:00Z",
-      "tags": [
-        "app",
-        "image-editing",
-        "design",
-        "psd",
-        "backgrounds",
-        "browser-tools"
-      ],
-      "external_url": "https://free-ai-image-editor.com/"
     }
   ]
 }

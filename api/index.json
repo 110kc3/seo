@@ -1,5 +1,5 @@
 {
-  "count": 459,
+  "count": 460,
   "updated": "2026-12-12",
   "listings": [
     {
@@ -183,6 +183,24 @@
       "submitted_by": "Codex for MyDramaDB",
       "created": "2026-12-12",
       "github_user": "Jonathan-Greve",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "serviceops-launch-automation",
+      "name": "ServiceOps by Launch Automation",
+      "url": "https://launchautomation.ai/ai-command-center/serviceops",
+      "description": "A custom business workspace for HVAC and service teams, covering calls, estimates, dispatch, jobs and property history. Atlas assists with record-based questions and human-reviewed actions. Paid custom scope with public sample-data demo; external connections depend on implementation.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "hvac",
+        "field-service",
+        "ai-assistant"
+      ],
+      "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",
+      "created": "2026-12-12",
+      "github_user": "LaunchAutomationAI",
       "tier": "free",
       "origin": "self-registered"
     },
