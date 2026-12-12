@@ -1,0 +1,21 @@
+{
+  "slug": "launch-os",
+  "name": "Launch OS by Launch Automation",
+  "url": "https://launchautomation.ai/launch-os",
+  "description": "A business workspace for customers, tasks, notes and follow-ups. Atlas answers questions from business records with evidence; people approve proposed changes. Paid software, with separate AI-provider costs. Public demo available.",
+  "category": "app",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://launchautomation.ai/llms.txt"
+  },
+  "tags": [
+    "small-business",
+    "ai-assistant",
+    "business-operations"
+  ],
+  "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",
+  "created": "2026-12-12",
+  "github_user": "LaunchAutomationAI",
+  "tier": "free",
+  "origin": "self-registered"
+}

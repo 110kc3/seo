@@ -21,6 +21,20 @@
       "external_url": "https://bencharium.com/"
     },
     {
+      "id": "https://index.percall.dev/l/launch-os.html",
+      "url": "https://index.percall.dev/l/launch-os.html",
+      "title": "Launch OS by Launch Automation",
+      "content_text": "A business workspace for customers, tasks, notes and follow-ups. Atlas answers questions from business records with evidence; people approve proposed changes. Paid software, with separate AI-provider costs. Public demo available.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app",
+        "small-business",
+        "ai-assistant",
+        "business-operations"
+      ],
+      "external_url": "https://launchautomation.ai/launch-os"
+    },
+    {
       "id": "https://index.percall.dev/l/lead-scorer-mcp.html",
       "url": "https://index.percall.dev/l/lead-scorer-mcp.html",
       "title": "Lead Scorer MCP",
@@ -712,17 +726,6 @@
         "api"
       ],
       "external_url": "https://shopaipro.tech/en/codex-ai?utm_source=percall&utm_medium=referral&utm_campaign=codex_global"
-    },
-    {
-      "id": "https://index.percall.dev/l/switchfrog.html",
-      "url": "https://index.percall.dev/l/switchfrog.html",
-      "title": "Switchfrog",
-      "content_text": "Switchfrog gives you real-time visibility into AI agents using your site and what they do on it.",
-      "date_published": "2026-12-08T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://switchfrog.com"
     }
   ]
 }
