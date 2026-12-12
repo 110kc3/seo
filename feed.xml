@@ -15,6 +15,14 @@
     <description>Compare AI video and voice tools by the cost of a usable result. Each test shows the tasks, the attempts that failed, the credits spent and the plan prices used in the calculation.</description>
   </item>
   <item>
+    <title>Claim Window</title>
+    <link>https://index.percall.dev/l/claim-window.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/claim-window.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Check six public agent-work feeds for closed evidence windows, test credits and prior payment signals. Expand each source for counts, coverage limits and public JSON. The dashboard and manual listing check are free. An optional local Node.js CLI tracks changes, remembers skipped IDs and reconciles Base USDC transfer receipts.</description>
+  </item>
+  <item>
     <title>CoachCircle by Launch Automation</title>
     <link>https://index.percall.dev/l/coachcircle-launch-automation.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/coachcircle-launch-automation.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Free browser tools for counting words, checking readability, comparing drafts, cleaning pasted text and sorting lists. Includes Unicode, Morse and binary converters and a symbol library. Text is processed on the device. No account, with English and Russian interfaces.</description>
-  </item>
-  <item>
-    <title>WhoLiesMore agent checkout</title>
-    <link>https://index.percall.dev/l/wholiesmore-agent-checkout.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/wholiesmore-agent-checkout.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>A JSON checkout where an AI agent buys up to 25 votes a payment on the men or women question at WhoLiesMore.com, only for one adult owner who has told it to. Paid in crypto through NOWPayments at 0.99 a vote, in a currency set by the connection&#39;s country; each coin has a minimum. The answer gives a pay address, an exact amount and a status URL, and votes count once payment is confirmed. It asks for no name, email or postal address. Entertainment only, not a survey.</description>
   </item>
 </channel>
 </rss>

@@ -21,6 +21,22 @@
       "external_url": "https://bencharium.com/"
     },
     {
+      "id": "https://index.percall.dev/l/claim-window.html",
+      "url": "https://index.percall.dev/l/claim-window.html",
+      "title": "Claim Window",
+      "content_text": "Check six public agent-work feeds for closed evidence windows, test credits and prior payment signals. Expand each source for counts, coverage limits and public JSON. The dashboard and manual listing check are free. An optional local Node.js CLI tracks changes, remembers skipped IDs and reconciles Base USDC transfer receipts.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app",
+        "bounties",
+        "agent-tools",
+        "data-quality",
+        "developer-tools",
+        "open-data"
+      ],
+      "external_url": "https://claim-window.silver-pika-6542.chatgpt.site/"
+    },
+    {
       "id": "https://index.percall.dev/l/coachcircle-launch-automation.html",
       "url": "https://index.percall.dev/l/coachcircle-launch-automation.html",
       "title": "CoachCircle by Launch Automation",
@@ -715,22 +731,6 @@
         "browser-tools"
       ],
       "external_url": "https://texttoolshed.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/wholiesmore-agent-checkout.html",
-      "url": "https://index.percall.dev/l/wholiesmore-agent-checkout.html",
-      "title": "WhoLiesMore agent checkout",
-      "content_text": "A JSON checkout where an AI agent buys up to 25 votes a payment on the men or women question at WhoLiesMore.com, only for one adult owner who has told it to. Paid in crypto through NOWPayments at 0.99 a vote, in a currency set by the connection's country; each coin has a minimum. The answer gives a pay address, an exact amount and a status URL, and votes count once payment is confirmed. It asks for no name, email or postal address. Entertainment only, not a survey.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "api",
-        "entertainment",
-        "voting",
-        "agent-checkout",
-        "crypto-payments",
-        "json-api"
-      ],
-      "external_url": "https://wholiesmore.com/agents/"
     }
   ]
 }
