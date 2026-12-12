@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 450 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 451 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (450)
+## All listings (451)
 
 ### Bencharium (bencharium)
 - url: https://bencharium.com/
@@ -328,6 +328,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mydramadb.com/mcp
 - listing JSON: https://index.percall.dev/listings/mydramadb.json
 - listing page: https://index.percall.dev/l/mydramadb.html
+
+### Trendarium (trendarium)
+- url: https://trendarium.com/
+- category: other · pricing: free · tags: ai, guides, local-ai, technology
+- Guides to AI tools, games and devices with source links and prices by country. The local AI guide helps readers choose a model and run it on their own computer.
+- llms_txt: https://trendarium.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/trendarium.json
+- listing page: https://index.percall.dev/l/trendarium.html
 
 ### AI Glass Review (aiglassreview)
 - url: https://aiglassreview.com

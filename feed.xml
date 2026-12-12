@@ -31,6 +31,14 @@
     <description>Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.</description>
   </item>
   <item>
+    <title>Trendarium</title>
+    <link>https://index.percall.dev/l/trendarium.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/trendarium.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>Guides to AI tools, games and devices with source links and prices by country. The local AI guide helps readers choose a model and run it on their own computer.</description>
+  </item>
+  <item>
     <title>Juno Public Guide Search</title>
     <link>https://index.percall.dev/l/juno-public-guide-search.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/juno-public-guide-search.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Switchfrog gives you real-time visibility into AI agents using your site and what they do on it.</description>
-  </item>
-  <item>
-    <title>VerseBloom</title>
-    <link>https://index.percall.dev/l/versebloom.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/versebloom.html</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>VerseBloom is a bilingual Bible reading companion. Its random Bible verse reader and topical Scripture guides are available free without an account. Optional AI-assisted matching suggests an existing passage and a brief reflection prompt for a reader&#39;s situation, with a limited free allowance and paid plans for higher limits. Submitted on behalf of the product team with AI assistance.</description>
   </item>
 </channel>
 </rss>

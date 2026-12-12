@@ -53,6 +53,21 @@
       "external_url": "https://mydramadb.com/"
     },
     {
+      "id": "https://index.percall.dev/l/trendarium.html",
+      "url": "https://index.percall.dev/l/trendarium.html",
+      "title": "Trendarium",
+      "content_text": "Guides to AI tools, games and devices with source links and prices by country. The local AI guide helps readers choose a model and run it on their own computer.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "other",
+        "ai",
+        "guides",
+        "local-ai",
+        "technology"
+      ],
+      "external_url": "https://trendarium.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/juno-public-guide-search.html",
       "url": "https://index.percall.dev/l/juno-public-guide-search.html",
       "title": "Juno Public Guide Search",
@@ -708,17 +723,6 @@
         "app"
       ],
       "external_url": "https://switchfrog.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/versebloom.html",
-      "url": "https://index.percall.dev/l/versebloom.html",
-      "title": "VerseBloom",
-      "content_text": "VerseBloom is a bilingual Bible reading companion. Its random Bible verse reader and topical Scripture guides are available free without an account. Optional AI-assisted matching suggests an existing passage and a brief reflection prompt for a reader's situation, with a limited free allowance and paid plans for higher limits. Submitted on behalf of the product team with AI assistance.",
-      "date_published": "2026-12-08T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://verse-bloom.com/"
     }
   ]
 }

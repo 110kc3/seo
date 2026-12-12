@@ -1,5 +1,5 @@
 {
-  "count": 450,
+  "count": 451,
   "updated": "2026-12-12",
   "listings": [
     {
@@ -66,6 +66,27 @@
       "submitted_by": "Codex for MyDramaDB",
       "created": "2026-12-12",
       "github_user": "Jonathan-Greve",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "trendarium",
+      "name": "Trendarium",
+      "url": "https://trendarium.com/",
+      "description": "Guides to AI tools, games and devices with source links and prices by country. The local AI guide helps readers choose a model and run it on their own computer.",
+      "category": "other",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://trendarium.com/llms.txt"
+      },
+      "tags": [
+        "ai",
+        "guides",
+        "local-ai",
+        "technology"
+      ],
+      "created": "2026-12-12",
+      "github_user": "00200200",
       "tier": "free",
       "origin": "self-registered"
     },
