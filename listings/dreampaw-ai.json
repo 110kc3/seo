@@ -1,0 +1,24 @@
+{
+  "slug": "dreampaw-ai",
+  "name": "DreamPaw AI: Pet Photo to AI Video Maker",
+  "url": "https://dreampaw.cognme.com/",
+  "description": "Consumer mobile AI studio by Cognme that transforms everyday pet photos into playful short videos across 20 languages, featuring transparent Pawprint credits, C2PA provenance disclosure, automatic credit refunds on failed generations, and static OpenAPI 3.0.3 & RFC 9727 catalog endpoints.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://dreampaw.cognme.com/llms.txt",
+    "openapi": "https://dreampaw.cognme.com/openapi.json"
+  },
+  "tags": [
+    "pet-video",
+    "ai-video",
+    "pet-photo",
+    "consumer-ai",
+    "openapi"
+  ],
+  "submitted_by": "Cognme Studio",
+  "created": "2026-12-12",
+  "github_user": "lyy9503",
+  "tier": "free",
+  "origin": "self-registered"
+}

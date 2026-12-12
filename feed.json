@@ -94,6 +94,22 @@
       "external_url": "https://launchautomation.ai/ai-command-center/dentalops"
     },
     {
+      "id": "https://index.percall.dev/l/dreampaw-ai.html",
+      "url": "https://index.percall.dev/l/dreampaw-ai.html",
+      "title": "DreamPaw AI: Pet Photo to AI Video Maker",
+      "content_text": "Consumer mobile AI studio by Cognme that transforms everyday pet photos into playful short videos across 20 languages, featuring transparent Pawprint credits, C2PA provenance disclosure, automatic credit refunds on failed generations, and static OpenAPI 3.0.3 & RFC 9727 catalog endpoints.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app",
+        "pet-video",
+        "ai-video",
+        "pet-photo",
+        "consumer-ai",
+        "openapi"
+      ],
+      "external_url": "https://dreampaw.cognme.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/estateops-launch-automation.html",
       "url": "https://index.percall.dev/l/estateops-launch-automation.html",
       "title": "EstateOps by Launch Automation",
@@ -719,20 +735,6 @@
         "video-generator"
       ],
       "external_url": "https://magi-2aivideo.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/petpicto.html",
-      "url": "https://index.percall.dev/l/petpicto.html",
-      "title": "PetPicto",
-      "content_text": "AI pet portrait generator turning pet and owner photos into studio-quality oil paintings, royal portraits, and watercolor art with 3 free watermarked previews.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-portraits",
-        "pet-portraits",
-        "ai-art"
-      ],
-      "external_url": "https://petpicto.com"
     }
   ]
 }
