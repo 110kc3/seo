@@ -15,6 +15,14 @@
     <description>Compare AI video and voice tools by the cost of a usable result. Each test shows the tasks, the attempts that failed, the credits spent and the plan prices used in the calculation.</description>
   </item>
   <item>
+    <title>CoachCircle by Launch Automation</title>
+    <link>https://index.percall.dev/l/coachcircle-launch-automation.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/coachcircle-launch-automation.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A branded membership platform for coaches, with goal planning, weekly plans, private opt-in check-in sharing, programs, sessions and replays. The owner command screen includes labeled AI assistance. Paid custom implementation with public demonstration; clients choose what they share with their coach.</description>
+  </item>
+  <item>
     <title>CreatorCircle by Launch Automation</title>
     <link>https://index.percall.dev/l/creatorcircle-launch-automation.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/creatorcircle-launch-automation.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Find Temu products, check eBay fees and margins, and prepare listing drafts in Claude or ChatGPT. Airmerce connects to your seller account through OAuth and previews changes before you approve them. Included on Pro and Ultra.</description>
-  </item>
-  <item>
-    <title>Eventory</title>
-    <link>https://index.percall.dev/l/eventory.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/eventory.html</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Remote MCP server (OAuth, Streamable HTTP) with live ticket market data: event search, viagogo resale sales, listings and prices, Ticketmaster stock per section and artist popularity. Works in ChatGPT, Claude, Cursor and VS Code at https://mcp.eventory.ai/mcp. 100 free credits a month.</description>
   </item>
 </channel>
 </rss>

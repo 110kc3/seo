@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 460 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 461 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (460)
+## All listings (461)
 
 ### Bencharium (bencharium)
 - url: https://bencharium.com/
@@ -312,6 +312,13 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://bencharium.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/bencharium.json
 - listing page: https://index.percall.dev/l/bencharium.html
+
+### CoachCircle by Launch Automation (coachcircle-launch-automation)
+- url: https://launchautomation.ai/custom/membership-platform/coachcircle
+- category: app · pricing: paid · tags: coaches, membership-platform, ai-assistant
+- A branded membership platform for coaches, with goal planning, weekly plans, private opt-in check-in sharing, programs, sessions and replays. The owner command screen includes labeled AI assistance. Paid custom implementation with public demonstration; clients choose what they share with their coach.
+- listing JSON: https://index.percall.dev/listings/coachcircle-launch-automation.json
+- listing page: https://index.percall.dev/l/coachcircle-launch-automation.html
 
 ### CreatorCircle by Launch Automation (creatorcircle-launch-automation)
 - url: https://launchautomation.ai/custom/membership-platform/creatorcircle
