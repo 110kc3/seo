@@ -1,0 +1,21 @@
+{
+  "slug": "fundingops-launch-automation",
+  "name": "FundingOps by Launch Automation",
+  "url": "https://launchautomation.ai/ai-command-center/fundingops",
+  "description": "A custom branded operations workspace for funding consultants and credit restoration teams. Tracks readiness, dispute rounds and applications. Atlas answers from records with linked evidence; people approve changes and messages. Paid custom scope with a public sample-data demo. Lenders make lending decisions.",
+  "category": "app",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://launchautomation.ai/llms.txt"
+  },
+  "tags": [
+    "business-operations",
+    "funding-consultants",
+    "ai-assistant"
+  ],
+  "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",
+  "created": "2026-12-12",
+  "github_user": "LaunchAutomationAI",
+  "tier": "free",
+  "origin": "self-registered"
+}
