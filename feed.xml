@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Lead Scorer MCP</title>
+    <link>https://index.percall.dev/l/lead-scorer-mcp.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/lead-scorer-mcp.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Run B2B marketing and sales from your AI agent. Connect over OAuth to a shared Lead Scorer workspace to monitor posts and comments, schedule approved LinkedIn content, qualify prospects and follow opportunities through close. The optional plugin includes reusable workflows. Some enrichment tools consume credits.</description>
+  </item>
+  <item>
     <title>AI Glass Review</title>
     <link>https://index.percall.dev/l/aiglassreview.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aiglassreview.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.4 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.</description>
-  </item>
-  <item>
-    <title>OpenMeWhen</title>
-    <link>https://index.percall.dev/l/openmewhen.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/openmewhen.html</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Write and send up to six digital Open When letters in one private link for a friend, partner or family member. The recipient chooses a letter to open when its prompt fits. The free browser tool needs no account or app download.</description>
   </item>
 </channel>
 </rss>

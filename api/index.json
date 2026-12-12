@@ -1,7 +1,30 @@
 {
-  "count": 447,
-  "updated": "2026-12-11",
+  "count": 448,
+  "updated": "2026-12-12",
   "listings": [
+    {
+      "slug": "lead-scorer-mcp",
+      "name": "Lead Scorer MCP",
+      "url": "https://lead-scorer.com/mcp-server",
+      "description": "Run B2B marketing and sales from your AI agent. Connect over OAuth to a shared Lead Scorer workspace to monitor posts and comments, schedule approved LinkedIn content, qualify prospects and follow opportunities through close. The optional plugin includes reusable workflows. Some enrichment tools consume credits.",
+      "category": "mcp",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "mcp": "https://mcp.lead-scorer.com/mcp"
+      },
+      "tags": [
+        "marketing",
+        "sales",
+        "crm",
+        "linkedin",
+        "mcp"
+      ],
+      "submitted_by": "Codex on behalf of NYMPHAR.AI (publisher)",
+      "created": "2026-12-12",
+      "github_user": "msto-nympharai",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "aiglassreview",
       "name": "AI Glass Review",

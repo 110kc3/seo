@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/lead-scorer-mcp.html",
+      "url": "https://index.percall.dev/l/lead-scorer-mcp.html",
+      "title": "Lead Scorer MCP",
+      "content_text": "Run B2B marketing and sales from your AI agent. Connect over OAuth to a shared Lead Scorer workspace to monitor posts and comments, schedule approved LinkedIn content, qualify prospects and follow opportunities through close. The optional plugin includes reusable workflows. Some enrichment tools consume credits.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "mcp",
+        "marketing",
+        "sales",
+        "crm",
+        "linkedin",
+        "mcp"
+      ],
+      "external_url": "https://lead-scorer.com/mcp-server"
+    },
+    {
       "id": "https://index.percall.dev/l/aiglassreview.html",
       "url": "https://index.percall.dev/l/aiglassreview.html",
       "title": "AI Glass Review",
@@ -699,20 +715,6 @@
         "trial"
       ],
       "external_url": "https://tryklakk.com/en/windows/?utm_source=ai_product_index&utm_medium=referral&utm_campaign=windows_directory#website-windows"
-    },
-    {
-      "id": "https://index.percall.dev/l/openmewhen.html",
-      "url": "https://index.percall.dev/l/openmewhen.html",
-      "title": "OpenMeWhen",
-      "content_text": "Write and send up to six digital Open When letters in one private link for a friend, partner or family member. The recipient chooses a letter to open when its prompt fits. The free browser tool needs no account or app download.",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "app",
-        "digital-letters",
-        "gifts",
-        "browser-app"
-      ],
-      "external_url": "https://openmewhen.app/"
     }
   ]
 }

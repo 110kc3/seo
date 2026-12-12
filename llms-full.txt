@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 447 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 448 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (447)
+## All listings (448)
+
+### Lead Scorer MCP (lead-scorer-mcp)
+- url: https://lead-scorer.com/mcp-server
+- category: mcp · pricing: freemium · tags: marketing, sales, crm, linkedin, mcp
+- Run B2B marketing and sales from your AI agent. Connect over OAuth to a shared Lead Scorer workspace to monitor posts and comments, schedule approved LinkedIn content, qualify prospects and follow opportunities through close. The optional plugin includes reusable workflows. Some enrichment tools consume credits.
+- mcp: https://mcp.lead-scorer.com/mcp
+- listing JSON: https://index.percall.dev/listings/lead-scorer-mcp.json
+- listing page: https://index.percall.dev/l/lead-scorer-mcp.html
 
 ### AI Glass Review (aiglassreview)
 - url: https://aiglassreview.com
