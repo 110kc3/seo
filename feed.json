@@ -181,6 +181,22 @@
       "external_url": "https://mydramadb.com/"
     },
     {
+      "id": "https://index.percall.dev/l/nonogram-board-audit.html",
+      "url": "https://index.percall.dev/l/nonogram-board-audit.html",
+      "title": "Nonogram Board Audit",
+      "content_text": "Check a black-and-white nonogram or picross puzzle up to 25 by 25 cells for contradictions, forced cells and uniqueness. Try GET /example or validate the input format free with POST /preflight. GET /check and POST /audit each cost 0.05 USDC on Base via x402. The fee also applies if the result is undetermined after 4,096 line checks.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "api",
+        "nonogram",
+        "picross",
+        "puzzle",
+        "constraint-solving",
+        "x402"
+      ],
+      "external_url": "https://nonogram-board-audit.run402.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/polishsuite-launch-automation.html",
       "url": "https://index.percall.dev/l/polishsuite-launch-automation.html",
       "title": "PolishSuite by Launch Automation",
@@ -716,21 +732,6 @@
         "consumer"
       ],
       "external_url": "https://santainhouse.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/text-tool-shed.html",
-      "url": "https://index.percall.dev/l/text-tool-shed.html",
-      "title": "Text Tool Shed",
-      "content_text": "Free browser tools for counting words, checking readability, comparing drafts, cleaning pasted text and sorting lists. Includes Unicode, Morse and binary converters and a symbol library. Text is processed on the device. No account, with English and Russian interfaces.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "text",
-        "writing",
-        "productivity",
-        "browser-tools"
-      ],
-      "external_url": "https://texttoolshed.com/"
     }
   ]
 }

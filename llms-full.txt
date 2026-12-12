@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 464 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 465 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (464)
+## All listings (465)
 
 ### Bencharium (bencharium)
 - url: https://bencharium.com/
@@ -395,6 +395,15 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mydramadb.com/mcp
 - listing JSON: https://index.percall.dev/listings/mydramadb.json
 - listing page: https://index.percall.dev/l/mydramadb.html
+
+### Nonogram Board Audit (nonogram-board-audit)
+- url: https://nonogram-board-audit.run402.com/
+- category: api · pricing: paid · tags: nonogram, picross, puzzle, constraint-solving, x402
+- Check a black-and-white nonogram or picross puzzle up to 25 by 25 cells for contradictions, forced cells and uniqueness. Try GET /example or validate the input format free with POST /preflight. GET /check and POST /audit each cost 0.05 USDC on Base via x402. The fee also applies if the result is undetermined after 4,096 line checks.
+- llms_txt: https://nonogram-board-audit.run402.com/llms.txt
+- openapi: https://nonogram-board-audit.run402.com/openapi.json
+- listing JSON: https://index.percall.dev/listings/nonogram-board-audit.json
+- listing page: https://index.percall.dev/l/nonogram-board-audit.html
 
 ### PolishSuite by Launch Automation (polishsuite-launch-automation)
 - url: https://launchautomation.ai/experience/polishsuite

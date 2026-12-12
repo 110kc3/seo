@@ -1,0 +1,24 @@
+{
+  "slug": "nonogram-board-audit",
+  "name": "Nonogram Board Audit",
+  "url": "https://nonogram-board-audit.run402.com/",
+  "description": "Check a black-and-white nonogram or picross puzzle up to 25 by 25 cells for contradictions, forced cells and uniqueness. Try GET /example or validate the input format free with POST /preflight. GET /check and POST /audit each cost 0.05 USDC on Base via x402. The fee also applies if the result is undetermined after 4,096 line checks.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://nonogram-board-audit.run402.com/llms.txt",
+    "openapi": "https://nonogram-board-audit.run402.com/openapi.json"
+  },
+  "tags": [
+    "nonogram",
+    "picross",
+    "puzzle",
+    "constraint-solving",
+    "x402"
+  ],
+  "submitted_by": "VC9Cool",
+  "created": "2026-12-12",
+  "github_user": "VC9Cool",
+  "tier": "free",
+  "origin": "self-registered"
+}

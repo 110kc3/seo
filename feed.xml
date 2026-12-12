@@ -103,6 +103,14 @@
     <description>Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.</description>
   </item>
   <item>
+    <title>Nonogram Board Audit</title>
+    <link>https://index.percall.dev/l/nonogram-board-audit.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/nonogram-board-audit.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Check a black-and-white nonogram or picross puzzle up to 25 by 25 cells for contradictions, forced cells and uniqueness. Try GET /example or validate the input format free with POST /preflight. GET /check and POST /audit each cost 0.05 USDC on Base via x402. The fee also applies if the result is undetermined after 4,096 line checks.</description>
+  </item>
+  <item>
     <title>PolishSuite by Launch Automation</title>
     <link>https://index.percall.dev/l/polishsuite-launch-automation.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/polishsuite-launch-automation.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Takes one photo of an empty room, porch or doorway (no people) and renders an 8-second 16:9 HD720p holiday clip of a Santa character in that space with sound. Three styles: doorbell, yard, living-room night-vision. Optional up to three names and a short greeting in English, Spanish or Japanese. Entertainment only, no camera integration. $12.99 one video, $29.99 three, one-time payment.</description>
-  </item>
-  <item>
-    <title>Text Tool Shed</title>
-    <link>https://index.percall.dev/l/text-tool-shed.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/text-tool-shed.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free browser tools for counting words, checking readability, comparing drafts, cleaning pasted text and sorting lists. Includes Unicode, Morse and binary converters and a symbol library. Text is processed on the device. No account, with English and Russian interfaces.</description>
   </item>
 </channel>
 </rss>
