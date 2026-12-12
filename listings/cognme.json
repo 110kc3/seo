@@ -1,0 +1,24 @@
+{
+  "slug": "cognme",
+  "name": "Cognme: Pet AI & Companion Product Studio",
+  "url": "https://cognme.com/",
+  "description": "Independent consumer product studio building privacy-first pet remembrance and creative AI tools, publishing a cross-product RFC 9727 API catalog, OpenAPI 3.0.3 specifications, and structured JSON product feeds for SoulBridge and DreamPaw AI.",
+  "category": "api",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://cognme.com/llms.txt",
+    "openapi": "https://cognme.com/openapi.json"
+  },
+  "tags": [
+    "pet-ai",
+    "api-catalog",
+    "openapi",
+    "llms-txt",
+    "consumer-apps"
+  ],
+  "submitted_by": "Cognme Studio",
+  "created": "2026-12-12",
+  "github_user": "lyy9503",
+  "tier": "free",
+  "origin": "self-registered"
+}

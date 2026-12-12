@@ -66,6 +66,22 @@
       "external_url": "https://launchautomation.ai/custom/membership-platform/coachcircle"
     },
     {
+      "id": "https://index.percall.dev/l/cognme.html",
+      "url": "https://index.percall.dev/l/cognme.html",
+      "title": "Cognme: Pet AI & Companion Product Studio",
+      "content_text": "Independent consumer product studio building privacy-first pet remembrance and creative AI tools, publishing a cross-product RFC 9727 API catalog, OpenAPI 3.0.3 specifications, and structured JSON product feeds for SoulBridge and DreamPaw AI.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "api",
+        "pet-ai",
+        "api-catalog",
+        "openapi",
+        "llms-txt",
+        "consumer-apps"
+      ],
+      "external_url": "https://cognme.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/creatorcircle-launch-automation.html",
       "url": "https://index.percall.dev/l/creatorcircle-launch-automation.html",
       "title": "CreatorCircle by Launch Automation",
@@ -721,20 +737,6 @@
         "converter"
       ],
       "external_url": "https://jpegtopdf.org"
-    },
-    {
-      "id": "https://index.percall.dev/l/magi-2-ai-video-generator.html",
-      "url": "https://index.percall.dev/l/magi-2-ai-video-generator.html",
-      "title": "MAGI-2 AI Video Generator",
-      "content_text": "Independent browser AI video creation studio (not affiliated with Sand.ai) offering free daily script drafts and frame previews, with full video renders via sign-in and credits from $3.99/wk or $5.99 pack.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-video",
-        "text-to-video",
-        "video-generator"
-      ],
-      "external_url": "https://magi-2aivideo.com"
     }
   ]
 }
