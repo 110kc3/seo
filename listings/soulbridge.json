@@ -1,0 +1,24 @@
+{
+  "slug": "soulbridge",
+  "name": "SoulBridge: Pet Loss Memorial & Free Zero-Upload Web Tools",
+  "url": "https://soulbridge.cognme.com/",
+  "description": "Private pet loss memorial app on iOS and Android in 18 languages, plus three 100% free zero-upload browser tools: 3D WebGL ONNX U2-Net Rainbow Bridge stardust video maker (/pet-stardust/), 1080px HTML5 Canvas & WebAssembly HEIC memorial card maker (/pet-memorial-card/), and 60+ pet loss sympathy messages (/pet-loss-messages/), with read-only OpenAPI 3.0.3 JSON endpoints.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://soulbridge.cognme.com/llms.txt",
+    "openapi": "https://soulbridge.cognme.com/openapi.json"
+  },
+  "tags": [
+    "pet-memorial",
+    "pet-loss",
+    "webgl",
+    "heic",
+    "openapi"
+  ],
+  "submitted_by": "Cognme Studio",
+  "created": "2026-12-12",
+  "github_user": "lyy9503",
+  "tier": "free",
+  "origin": "self-registered"
+}

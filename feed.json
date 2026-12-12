@@ -256,6 +256,22 @@
       "external_url": "https://launchautomation.ai/ai-command-center/serviceops"
     },
     {
+      "id": "https://index.percall.dev/l/soulbridge.html",
+      "url": "https://index.percall.dev/l/soulbridge.html",
+      "title": "SoulBridge: Pet Loss Memorial & Free Zero-Upload Web Tools",
+      "content_text": "Private pet loss memorial app on iOS and Android in 18 languages, plus three 100% free zero-upload browser tools: 3D WebGL ONNX U2-Net Rainbow Bridge stardust video maker (/pet-stardust/), 1080px HTML5 Canvas & WebAssembly HEIC memorial card maker (/pet-memorial-card/), and 60+ pet loss sympathy messages (/pet-loss-messages/), with read-only OpenAPI 3.0.3 JSON endpoints.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app",
+        "pet-memorial",
+        "pet-loss",
+        "webgl",
+        "heic",
+        "openapi"
+      ],
+      "external_url": "https://soulbridge.cognme.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/subnano-browse.html",
       "url": "https://index.percall.dev/l/subnano-browse.html",
       "title": "Subnano Browse",
@@ -717,21 +733,6 @@
         "ai-art"
       ],
       "external_url": "https://petpicto.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/playdrop-studio.html",
-      "url": "https://index.percall.dev/l/playdrop-studio.html",
-      "title": "PlayDrop Studio",
-      "content_text": "Make and publish a browser game from a written idea. PlayDrop Studio lets creators test a playable version, revise its rules and controls, and share the game at one URL. Creators can also publish from an AI app using the PlayDrop Connector. A free account includes build credits, with paid plans available.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "game-development",
-        "browser-games",
-        "prototyping",
-        "ai-game-maker"
-      ],
-      "external_url": "https://www.playdrop.ai/create"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 467 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 468 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (467)
+## All listings (468)
 
 ### AustinsDomain (austinsdomain)
 - url: https://austinsdomain.com/
@@ -437,6 +437,15 @@ A response does not verify authentication, payment or tool behavior.
 - A custom business workspace for HVAC and service teams, covering calls, estimates, dispatch, jobs and property history. Atlas assists with record-based questions and human-reviewed actions. Paid custom scope with public sample-data demo; external connections depend on implementation.
 - listing JSON: https://index.percall.dev/listings/serviceops-launch-automation.json
 - listing page: https://index.percall.dev/l/serviceops-launch-automation.html
+
+### SoulBridge: Pet Loss Memorial & Free Zero-Upload Web Tools (soulbridge)
+- url: https://soulbridge.cognme.com/
+- category: app · pricing: freemium · tags: pet-memorial, pet-loss, webgl, heic, openapi
+- Private pet loss memorial app on iOS and Android in 18 languages, plus three 100% free zero-upload browser tools: 3D WebGL ONNX U2-Net Rainbow Bridge stardust video maker (/pet-stardust/), 1080px HTML5 Canvas & WebAssembly HEIC memorial card maker (/pet-memorial-card/), and 60+ pet loss sympathy messages (/pet-loss-messages/), with read-only OpenAPI 3.0.3 JSON endpoints.
+- llms_txt: https://soulbridge.cognme.com/llms.txt
+- openapi: https://soulbridge.cognme.com/openapi.json
+- listing JSON: https://index.percall.dev/listings/soulbridge.json
+- listing page: https://index.percall.dev/l/soulbridge.html
 
 ### Subnano Browse (subnano-browse)
 - url: https://subnano.ai/mcp
