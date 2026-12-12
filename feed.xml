@@ -15,6 +15,14 @@
     <description>Run B2B marketing and sales from your AI agent. Connect over OAuth to a shared Lead Scorer workspace to monitor posts and comments, schedule approved LinkedIn content, qualify prospects and follow opportunities through close. The optional plugin includes reusable workflows. Some enrichment tools consume credits.</description>
   </item>
   <item>
+    <title>MyDramaDB</title>
+    <link>https://index.percall.dev/l/mydramadb.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/mydramadb.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.</description>
+  </item>
+  <item>
     <title>Juno Public Guide Search</title>
     <link>https://index.percall.dev/l/juno-public-guide-search.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/juno-public-guide-search.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>For agents reconciling Base USDC payments: GET /v1/base/receipt verifies inclusion, execution and finality (0.005 USDC); GET /v1/base/payment-match checks recipient and expected amount (0.005 USDC); GET /v1/base/payment-reconciliation checks up to 10 payments (0.05 USDC/batch). Paid via x402 on Base. Catalog: https://api.deltaoperations.ca/catalog.json</description>
-  </item>
-  <item>
-    <title>GimmePage</title>
-    <link>https://index.percall.dev/l/gimmepage.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/gimmepage.html</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>GimmePage is Oddbench’s hosted API for fetching a known public web page as Markdown, HTML, plain text, or structured JSON. Optional browser rendering handles pages that need JavaScript. Access requires a bearer API key and a prepaid credit balance with a $5 minimum top-up. Submitted by Oddbench with AI assistance.</description>
   </item>
 </channel>
 </rss>

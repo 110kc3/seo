@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 448 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 449 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (448)
+## All listings (449)
 
 ### Lead Scorer MCP (lead-scorer-mcp)
 - url: https://lead-scorer.com/mcp-server
@@ -312,6 +312,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mcp.lead-scorer.com/mcp
 - listing JSON: https://index.percall.dev/listings/lead-scorer-mcp.json
 - listing page: https://index.percall.dev/l/lead-scorer-mcp.html
+
+### MyDramaDB (mydramadb)
+- url: https://mydramadb.com/
+- category: mcp · pricing: free · tags: asian-drama, kdrama, film, television, episode-guides
+- Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.
+- mcp: https://mydramadb.com/mcp
+- listing JSON: https://index.percall.dev/listings/mydramadb.json
+- listing page: https://index.percall.dev/l/mydramadb.html
 
 ### AI Glass Review (aiglassreview)
 - url: https://aiglassreview.com

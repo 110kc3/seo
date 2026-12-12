@@ -1,5 +1,5 @@
 {
-  "count": 448,
+  "count": 449,
   "updated": "2026-12-12",
   "listings": [
     {
@@ -22,6 +22,29 @@
       "submitted_by": "Codex on behalf of NYMPHAR.AI (publisher)",
       "created": "2026-12-12",
       "github_user": "msto-nympharai",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "mydramadb",
+      "name": "MyDramaDB",
+      "url": "https://mydramadb.com/",
+      "description": "Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "mcp": "https://mydramadb.com/mcp"
+      },
+      "tags": [
+        "asian-drama",
+        "kdrama",
+        "film",
+        "television",
+        "episode-guides"
+      ],
+      "submitted_by": "Codex for MyDramaDB",
+      "created": "2026-12-12",
+      "github_user": "Jonathan-Greve",
       "tier": "free",
       "origin": "self-registered"
     },
