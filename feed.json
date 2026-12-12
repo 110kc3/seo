@@ -49,6 +49,20 @@
       "external_url": "https://launchautomation.ai/ai-command-center/fundingops"
     },
     {
+      "id": "https://index.percall.dev/l/insuranceops-launch-automation.html",
+      "url": "https://index.percall.dev/l/insuranceops-launch-automation.html",
+      "title": "InsuranceOps by Launch Automation",
+      "content_text": "Operations workspace for insurance agencies covering cases, licensing, commissions and policy records. Atlas answers from agency records with source evidence; people approve messages and changes. Paid custom implementation with public demo; carrier connections and scope are agreed separately.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app",
+        "insurance-agencies",
+        "business-operations",
+        "ai-assistant"
+      ],
+      "external_url": "https://launchautomation.ai/ai-command-center/insuranceops"
+    },
+    {
       "id": "https://index.percall.dev/l/launch-os.html",
       "url": "https://index.percall.dev/l/launch-os.html",
       "title": "Launch OS by Launch Automation",
@@ -721,22 +735,6 @@
         "design"
       ],
       "external_url": "https://gifclear.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/graviola.html",
-      "url": "https://index.percall.dev/l/graviola.html",
-      "title": "Graviola",
-      "content_text": "Hosted MCP server and REST API for recruiting and sales prospecting: search profiles, organize prospects, review work contacts and run authorized outreach. Pricing: Free $0; Pro $40/workspace/month or $348/workspace/year ($29/month billed yearly); Enterprise custom annual. Nominal paid entry is below Apollo Basic ($49/seat/month billed yearly) and Juicebox Starter ($99/seat/month billed yearly); workspace and seat plans differ in scope. Compare 24 alternatives: https://graviola.dev/compare.",
-      "date_published": "2026-12-08T00:00:00Z",
-      "tags": [
-        "mcp",
-        "recruiting",
-        "sales-prospecting",
-        "people-search",
-        "mcp",
-        "rest-api"
-      ],
-      "external_url": "https://graviola.dev/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "count": 456,
+  "count": 457,
   "updated": "2026-12-12",
   "listings": [
     {
@@ -57,6 +57,24 @@
       "tags": [
         "business-operations",
         "funding-consultants",
+        "ai-assistant"
+      ],
+      "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",
+      "created": "2026-12-12",
+      "github_user": "LaunchAutomationAI",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "insuranceops-launch-automation",
+      "name": "InsuranceOps by Launch Automation",
+      "url": "https://launchautomation.ai/ai-command-center/insuranceops",
+      "description": "Operations workspace for insurance agencies covering cases, licensing, commissions and policy records. Atlas answers from agency records with source evidence; people approve messages and changes. Paid custom implementation with public demo; carrier connections and scope are agreed separately.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "insurance-agencies",
+        "business-operations",
         "ai-assistant"
       ],
       "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",
