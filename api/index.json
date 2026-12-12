@@ -1,5 +1,5 @@
 {
-  "count": 462,
+  "count": 463,
   "updated": "2026-12-12",
   "listings": [
     {
@@ -54,6 +54,24 @@
       "tags": [
         "creators",
         "membership-platform",
+        "ai-assistant"
+      ],
+      "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",
+      "created": "2026-12-12",
+      "github_user": "LaunchAutomationAI",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "dentalops-launch-automation",
+      "name": "DentalOps by Launch Automation",
+      "url": "https://launchautomation.ai/ai-command-center/dentalops",
+      "description": "A custom operations workspace and member experience for independent dental practices. Supports schedule openings, reviewed-plan follow-up and permitted recall queues. Atlas answers from records with evidence; people approve actions and clinicians decide care. Paid implementation with public sample-data demo.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "dental-practices",
+        "practice-management",
         "ai-assistant"
       ],
       "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",

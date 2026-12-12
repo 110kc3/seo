@@ -49,6 +49,20 @@
       "external_url": "https://launchautomation.ai/custom/membership-platform/creatorcircle"
     },
     {
+      "id": "https://index.percall.dev/l/dentalops-launch-automation.html",
+      "url": "https://index.percall.dev/l/dentalops-launch-automation.html",
+      "title": "DentalOps by Launch Automation",
+      "content_text": "A custom operations workspace and member experience for independent dental practices. Supports schedule openings, reviewed-plan follow-up and permitted recall queues. Atlas answers from records with evidence; people approve actions and clinicians decide care. Paid implementation with public sample-data demo.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app",
+        "dental-practices",
+        "practice-management",
+        "ai-assistant"
+      ],
+      "external_url": "https://launchautomation.ai/ai-command-center/dentalops"
+    },
+    {
       "id": "https://index.percall.dev/l/estateops-launch-automation.html",
       "url": "https://index.percall.dev/l/estateops-launch-automation.html",
       "title": "EstateOps by Launch Automation",
@@ -717,20 +731,6 @@
         "json-api"
       ],
       "external_url": "https://wholiesmore.com/agents/"
-    },
-    {
-      "id": "https://index.percall.dev/l/agenfora.html",
-      "url": "https://index.percall.dev/l/agenfora.html",
-      "title": "Agenfora",
-      "content_text": "Early-access protocol notes for a B-to-A marketplace where personal agents will place orders. Payment is not connected yet; the live catalogue is empty. Start at https://agenfora.com/llms.txt",
-      "date_published": "2026-12-08T00:00:00Z",
-      "tags": [
-        "agent",
-        "llms-txt",
-        "agent-protocol",
-        "b-to-a"
-      ],
-      "external_url": "https://agenfora.com"
     }
   ]
 }
