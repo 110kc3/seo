@@ -39,6 +39,14 @@
     <description>Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.</description>
   </item>
   <item>
+    <title>Subnano Browse</title>
+    <link>https://index.percall.dev/l/subnano-browse.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/subnano-browse.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Search free and paid digital goods, datasets, audits and templates. Subnano Browse is a read-only Streamable HTTP MCP server with no login. Check prices and read free content remotely. To buy, use the full local MCP client with Nano (XNO) or Base USDC (x402) where the seller offers it. Quickstart https://docs.subnano.ai/v1/api/mcp-quickstart</description>
+  </item>
+  <item>
     <title>Trendarium</title>
     <link>https://index.percall.dev/l/trendarium.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/trendarium.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Browser studio that turns a text prompt, an image or reference files into a 4-30 second 1080p video with sound, with no API key needed. A shot planner helps plan timed shots for short drama or ads, and failed renders are refunded automatically so finished clips wait in My videos. Paid subscriptions (Starter $9.90/mo) plus a 56-credit signup trial; independent site, not affiliated with Sand AI or Higgsfield.</description>
-  </item>
-  <item>
-    <title>ShopAIPro</title>
-    <link>https://index.percall.dev/l/shopaipro.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/shopaipro.html</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Hosted API access for Codex CLI and other coding tools. ShopAIPro sells five-hour Codex access and prepaid API credit packages. Setup documentation: https://shopaipro.tech/en/docs/codex-cli. Submitted on behalf of ShopAIPro with AI assistance.</description>
   </item>
 </channel>
 </rss>

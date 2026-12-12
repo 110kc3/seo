@@ -1,5 +1,5 @@
 {
-  "count": 452,
+  "count": 453,
   "updated": "2026-12-12",
   "listings": [
     {
@@ -87,6 +87,30 @@
       "submitted_by": "Codex for MyDramaDB",
       "created": "2026-12-12",
       "github_user": "Jonathan-Greve",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "subnano-browse",
+      "name": "Subnano Browse",
+      "url": "https://subnano.ai/mcp",
+      "description": "Search free and paid digital goods, datasets, audits and templates. Subnano Browse is a read-only Streamable HTTP MCP server with no login. Check prices and read free content remotely. To buy, use the full local MCP client with Nano (XNO) or Base USDC (x402) where the seller offers it. Quickstart https://docs.subnano.ai/v1/api/mcp-quickstart",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://subnano.ai/llms.txt",
+        "mcp": "https://mcp.subnano.ai/mcp"
+      },
+      "tags": [
+        "mcp",
+        "x402",
+        "digital-goods",
+        "nano",
+        "usdc"
+      ],
+      "submitted_by": "VC9Cool (independent contributor for a Subnano marketplace request)",
+      "created": "2026-12-12",
+      "github_user": "VC9Cool",
       "tier": "free",
       "origin": "self-registered"
     },

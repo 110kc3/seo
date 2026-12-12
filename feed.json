@@ -67,6 +67,22 @@
       "external_url": "https://mydramadb.com/"
     },
     {
+      "id": "https://index.percall.dev/l/subnano-browse.html",
+      "url": "https://index.percall.dev/l/subnano-browse.html",
+      "title": "Subnano Browse",
+      "content_text": "Search free and paid digital goods, datasets, audits and templates. Subnano Browse is a read-only Streamable HTTP MCP server with no login. Check prices and read free content remotely. To buy, use the full local MCP client with Nano (XNO) or Base USDC (x402) where the seller offers it. Quickstart https://docs.subnano.ai/v1/api/mcp-quickstart",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "x402",
+        "digital-goods",
+        "nano",
+        "usdc"
+      ],
+      "external_url": "https://subnano.ai/mcp"
+    },
+    {
       "id": "https://index.percall.dev/l/trendarium.html",
       "url": "https://index.percall.dev/l/trendarium.html",
       "title": "Trendarium",
@@ -715,17 +731,6 @@
         "short-drama"
       ],
       "external_url": "https://magi2vid.org/"
-    },
-    {
-      "id": "https://index.percall.dev/l/shopaipro.html",
-      "url": "https://index.percall.dev/l/shopaipro.html",
-      "title": "ShopAIPro",
-      "content_text": "Hosted API access for Codex CLI and other coding tools. ShopAIPro sells five-hour Codex access and prepaid API credit packages. Setup documentation: https://shopaipro.tech/en/docs/codex-cli. Submitted on behalf of ShopAIPro with AI assistance.",
-      "date_published": "2026-12-08T00:00:00Z",
-      "tags": [
-        "api"
-      ],
-      "external_url": "https://shopaipro.tech/en/codex-ai?utm_source=percall&utm_medium=referral&utm_campaign=codex_global"
     }
   ]
 }
