@@ -1,5 +1,5 @@
 {
-  "count": 454,
+  "count": 455,
   "updated": "2026-12-12",
   "listings": [
     {
@@ -20,6 +20,27 @@
       ],
       "created": "2026-12-12",
       "github_user": "00200200",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "creatorcircle-launch-automation",
+      "name": "CreatorCircle by Launch Automation",
+      "url": "https://launchautomation.ai/custom/membership-platform/creatorcircle",
+      "description": "A branded membership platform for creators, with scheduled drops, a searchable archive, fan polls, live sessions and tier benefits. Its labeled AI member guide answers from approved material, with owner approval before sending. Paid custom implementation with a fictional sample-data demo; no growth or income guarantees.",
+      "category": "app",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://launchautomation.ai/llms.txt"
+      },
+      "tags": [
+        "creators",
+        "membership-platform",
+        "ai-assistant"
+      ],
+      "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",
+      "created": "2026-12-12",
+      "github_user": "LaunchAutomationAI",
       "tier": "free",
       "origin": "self-registered"
     },
