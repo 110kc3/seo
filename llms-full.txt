@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 461 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 462 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (461)
+## All listings (462)
 
 ### Bencharium (bencharium)
 - url: https://bencharium.com/
@@ -380,6 +380,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mydramadb.com/mcp
 - listing JSON: https://index.percall.dev/listings/mydramadb.json
 - listing page: https://index.percall.dev/l/mydramadb.html
+
+### PolishSuite by Launch Automation (polishsuite-launch-automation)
+- url: https://launchautomation.ai/experience/polishsuite
+- category: app · pricing: paid · tags: nail-salons, guest-experience, browser-app
+- A browser-based guest experience app for nail salons. Guests browse polish shades, compare colors and shapes, and send shade or refreshment requests with station context to a shared front-desk workspace. Paid custom implementation with public demo. Booking or paid-service changes require separate scope.
+- listing JSON: https://index.percall.dev/listings/polishsuite-launch-automation.json
+- listing page: https://index.percall.dev/l/polishsuite-launch-automation.html
 
 ### ServiceOps by Launch Automation (serviceops-launch-automation)
 - url: https://launchautomation.ai/ai-command-center/serviceops

@@ -1,0 +1,18 @@
+{
+  "slug": "polishsuite-launch-automation",
+  "name": "PolishSuite by Launch Automation",
+  "url": "https://launchautomation.ai/experience/polishsuite",
+  "description": "A browser-based guest experience app for nail salons. Guests browse polish shades, compare colors and shapes, and send shade or refreshment requests with station context to a shared front-desk workspace. Paid custom implementation with public demo. Booking or paid-service changes require separate scope.",
+  "category": "app",
+  "pricing": "paid",
+  "tags": [
+    "nail-salons",
+    "guest-experience",
+    "browser-app"
+  ],
+  "submitted_by": "LaunchAutomationAI, submitted with Codex assistance",
+  "created": "2026-12-12",
+  "github_user": "LaunchAutomationAI",
+  "tier": "free",
+  "origin": "self-registered"
+}

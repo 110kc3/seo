@@ -151,6 +151,20 @@
       "external_url": "https://mydramadb.com/"
     },
     {
+      "id": "https://index.percall.dev/l/polishsuite-launch-automation.html",
+      "url": "https://index.percall.dev/l/polishsuite-launch-automation.html",
+      "title": "PolishSuite by Launch Automation",
+      "content_text": "A browser-based guest experience app for nail salons. Guests browse polish shades, compare colors and shapes, and send shade or refreshment requests with station context to a shared front-desk workspace. Paid custom implementation with public demo. Booking or paid-service changes require separate scope.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app",
+        "nail-salons",
+        "guest-experience",
+        "browser-app"
+      ],
+      "external_url": "https://launchautomation.ai/experience/polishsuite"
+    },
+    {
       "id": "https://index.percall.dev/l/serviceops-launch-automation.html",
       "url": "https://index.percall.dev/l/serviceops-launch-automation.html",
       "title": "ServiceOps by Launch Automation",
@@ -717,22 +731,6 @@
         "b-to-a"
       ],
       "external_url": "https://agenfora.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/airmerce-mcp.html",
-      "url": "https://index.percall.dev/l/airmerce-mcp.html",
-      "title": "Airmerce",
-      "content_text": "Find Temu products, check eBay fees and margins, and prepare listing drafts in Claude or ChatGPT. Airmerce connects to your seller account through OAuth and previews changes before you approve them. Included on Pro and Ultra.",
-      "date_published": "2026-12-08T00:00:00Z",
-      "tags": [
-        "mcp",
-        "ebay",
-        "ecommerce",
-        "dropshipping",
-        "inventory",
-        "repricing"
-      ],
-      "external_url": "https://www.airmerce.software/ai-assistant/"
     }
   ]
 }

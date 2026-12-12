@@ -87,6 +87,14 @@
     <description>Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.</description>
   </item>
   <item>
+    <title>PolishSuite by Launch Automation</title>
+    <link>https://index.percall.dev/l/polishsuite-launch-automation.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/polishsuite-launch-automation.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A browser-based guest experience app for nail salons. Guests browse polish shades, compare colors and shapes, and send shade or refreshment requests with station context to a shared front-desk workspace. Paid custom implementation with public demo. Booking or paid-service changes require separate scope.</description>
+  </item>
+  <item>
     <title>ServiceOps by Launch Automation</title>
     <link>https://index.percall.dev/l/serviceops-launch-automation.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/serviceops-launch-automation.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     <category>agent</category>
     <description>Early-access protocol notes for a B-to-A marketplace where personal agents will place orders. Payment is not connected yet; the live catalogue is empty. Start at https://agenfora.com/llms.txt</description>
-  </item>
-  <item>
-    <title>Airmerce</title>
-    <link>https://index.percall.dev/l/airmerce-mcp.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/airmerce-mcp.html</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Find Temu products, check eBay fees and margins, and prepare listing drafts in Claude or ChatGPT. Airmerce connects to your seller account through OAuth and previews changes before you approve them. Included on Pro and Ultra.</description>
   </item>
 </channel>
 </rss>
