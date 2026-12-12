@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 472 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 473 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (472)
+## All listings (473)
 
 ### AustinsDomain (austinsdomain)
 - url: https://austinsdomain.com/
@@ -457,6 +457,13 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://nonogram-line-check.run402.com/openapi.json
 - listing JSON: https://index.percall.dev/listings/nonogram-line-check.json
 - listing page: https://index.percall.dev/l/nonogram-line-check.html
+
+### Nordic VPN AI Limit Reset Tracker (nordic-ai-limit-reset-tracker)
+- url: https://nordic-devs.com/blog/en-ai-limit-reset/
+- category: app · pricing: free · tags: ai-usage-limits, claude, codex, antigravity
+- Nordic VPN publishes this free tracker for usage-limit resets and changes in Claude, Codex, and Antigravity. It links to dated sources and provides the event history as CSV and JSON.
+- listing JSON: https://index.percall.dev/listings/nordic-ai-limit-reset-tracker.json
+- listing page: https://index.percall.dev/l/nordic-ai-limit-reset-tracker.html
 
 ### PolishSuite by Launch Automation (polishsuite-launch-automation)
 - url: https://launchautomation.ai/experience/polishsuite

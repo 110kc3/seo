@@ -159,6 +159,14 @@
     <description>Count every way to fill a single nonogram or picross row or column of 1 to 120 cells. Get forced cells, one valid completion and exact per-cell counts as decimal strings. Try GET /example free. For your own clues and known cells, GET /line costs 0.10 USDC on Base via x402, including valid inputs with no solution. An unsigned request shows the quote.</description>
   </item>
   <item>
+    <title>Nordic VPN AI Limit Reset Tracker</title>
+    <link>https://index.percall.dev/l/nordic-ai-limit-reset-tracker.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/nordic-ai-limit-reset-tracker.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Nordic VPN publishes this free tracker for usage-limit resets and changes in Claude, Codex, and Antigravity. It links to dated sources and provides the event history as CSV and JSON.</description>
+  </item>
+  <item>
     <title>PolishSuite by Launch Automation</title>
     <link>https://index.percall.dev/l/polishsuite-launch-automation.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/polishsuite-launch-automation.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Word Relay is a free daily browser word ladder by HitGames. Change one letter at a time and form a valid English word after every move. Play the shared daily puzzle, use practice or the archive, or try a 60-second Sprint. No account or download is needed.</description>
-  </item>
-  <item>
-    <title>Image to Image AI</title>
-    <link>https://index.percall.dev/l/image-to-image-ai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/image-to-image-ai.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free online AI image-to-image transformer for prompt-guided restyling, style transfer, background swaps, and high-resolution photo editing in the browser.</description>
   </item>
 </channel>
 </rss>

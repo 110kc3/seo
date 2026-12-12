@@ -287,6 +287,21 @@
       "external_url": "https://nonogram-line-check.run402.com/"
     },
     {
+      "id": "https://index.percall.dev/l/nordic-ai-limit-reset-tracker.html",
+      "url": "https://index.percall.dev/l/nordic-ai-limit-reset-tracker.html",
+      "title": "Nordic VPN AI Limit Reset Tracker",
+      "content_text": "Nordic VPN publishes this free tracker for usage-limit resets and changes in Claude, Codex, and Antigravity. It links to dated sources and provides the event history as CSV and JSON.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-usage-limits",
+        "claude",
+        "codex",
+        "antigravity"
+      ],
+      "external_url": "https://nordic-devs.com/blog/en-ai-limit-reset/"
+    },
+    {
       "id": "https://index.percall.dev/l/polishsuite-launch-automation.html",
       "url": "https://index.percall.dev/l/polishsuite-launch-automation.html",
       "title": "PolishSuite by Launch Automation",
@@ -720,20 +735,6 @@
         "daily"
       ],
       "external_url": "https://hitgames.io/games/word-relay/"
-    },
-    {
-      "id": "https://index.percall.dev/l/image-to-image-ai.html",
-      "url": "https://index.percall.dev/l/image-to-image-ai.html",
-      "title": "Image to Image AI",
-      "content_text": "Free online AI image-to-image transformer for prompt-guided restyling, style transfer, background swaps, and high-resolution photo editing in the browser.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-image",
-        "image-to-image",
-        "style-transfer"
-      ],
-      "external_url": "https://imagetoimageai.run"
     }
   ]
 }

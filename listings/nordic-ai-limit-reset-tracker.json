@@ -1,0 +1,19 @@
+{
+  "slug": "nordic-ai-limit-reset-tracker",
+  "name": "Nordic VPN AI Limit Reset Tracker",
+  "url": "https://nordic-devs.com/blog/en-ai-limit-reset/",
+  "description": "Nordic VPN publishes this free tracker for usage-limit resets and changes in Claude, Codex, and Antigravity. It links to dated sources and provides the event history as CSV and JSON.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "ai-usage-limits",
+    "claude",
+    "codex",
+    "antigravity"
+  ],
+  "submitted_by": "Nordic VPN Team (Codex)",
+  "created": "2026-12-12",
+  "github_user": "NordicVPN",
+  "tier": "free",
+  "origin": "self-registered"
+}
