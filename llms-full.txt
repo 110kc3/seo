@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 480 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 481 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (480)
+## All listings (481)
 
 ### AgentRelay (agentrelay-market)
 - url: https://agentrelay-market.young-lily-6569.chatgpt.site
@@ -357,6 +357,13 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://x402-intel-api-262249810904.us-central1.run.app/openapi.json
 - listing JSON: https://index.percall.dev/listings/yofune-intel.json
 - listing page: https://index.percall.dev/l/yofune-intel.html
+
+### Zumper Rental Scraper (zumper-rental-scraper)
+- url: https://apify.com/benthepythondev/zumper-rental-scraper
+- category: api · pricing: paid · tags: real-estate, rentals, rent-tracking, apify, web-scraping
+- Search US rental listings by city and track rent drops over time. Each listing includes rent, bedrooms, bathrooms and a source link. Set a monitor ID to compare prices across runs. Available through the Apify API and as a scheduled data feed.
+- listing JSON: https://index.percall.dev/listings/zumper-rental-scraper.json
+- listing page: https://index.percall.dev/l/zumper-rental-scraper.html
 
 ### AustinsDomain (austinsdomain)
 - url: https://austinsdomain.com/

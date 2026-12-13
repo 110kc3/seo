@@ -101,6 +101,22 @@
       "external_url": "https://x402-intel-api-262249810904.us-central1.run.app"
     },
     {
+      "id": "https://index.percall.dev/l/zumper-rental-scraper.html",
+      "url": "https://index.percall.dev/l/zumper-rental-scraper.html",
+      "title": "Zumper Rental Scraper",
+      "content_text": "Search US rental listings by city and track rent drops over time. Each listing includes rent, bedrooms, bathrooms and a source link. Set a monitor ID to compare prices across runs. Available through the Apify API and as a scheduled data feed.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "real-estate",
+        "rentals",
+        "rent-tracking",
+        "apify",
+        "web-scraping"
+      ],
+      "external_url": "https://apify.com/benthepythondev/zumper-rental-scraper"
+    },
+    {
       "id": "https://index.percall.dev/l/austinsdomain.html",
       "url": "https://index.percall.dev/l/austinsdomain.html",
       "title": "AustinsDomain",
@@ -731,17 +747,6 @@
         "stock-screener"
       ],
       "external_url": "https://tickerstat.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/aishorto.html",
-      "url": "https://index.percall.dev/l/aishorto.html",
-      "title": "AIshorto",
-      "content_text": "Browser AI video editor that turns long recordings into short clips: it transcribes the audio, scores the strongest moments, and generates hooks and captions. Upload MP4, MOV or WEBM, or link a supported direct file, storage or Twitch/Kick video; a single public YouTube video is supported with permission confirmation. Free account with 100 credits, Starter $19/mo for 2,000 monthly credits. English and Spanish. No automatic publishing to social networks.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://aishorto.com/"
     }
   ]
 }

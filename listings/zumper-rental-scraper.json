@@ -1,0 +1,19 @@
+{
+  "slug": "zumper-rental-scraper",
+  "name": "Zumper Rental Scraper",
+  "url": "https://apify.com/benthepythondev/zumper-rental-scraper",
+  "description": "Search US rental listings by city and track rent drops over time. Each listing includes rent, bedrooms, bathrooms and a source link. Set a monitor ID to compare prices across runs. Available through the Apify API and as a scheduled data feed.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "real-estate",
+    "rentals",
+    "rent-tracking",
+    "apify",
+    "web-scraping"
+  ],
+  "created": "2026-12-13",
+  "github_user": "benthepythondev00",
+  "tier": "free",
+  "origin": "self-registered"
+}
