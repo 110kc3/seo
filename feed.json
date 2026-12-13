@@ -37,6 +37,21 @@
       "external_url": "https://apify.com/benthepythondev/bestbuy-scraper"
     },
     {
+      "id": "https://index.percall.dev/l/cars-com-scraper.html",
+      "url": "https://index.percall.dev/l/cars-com-scraper.html",
+      "title": "Cars.com Vehicle Listings Scraper",
+      "content_text": "Find new and used cars by make and model. Compare mileage, prices and dealer ratings alongside vehicle specifications and available title history.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "automotive",
+        "vehicles",
+        "car-prices",
+        "apify"
+      ],
+      "external_url": "https://apify.com/benthepythondev/cars-com-scraper"
+    },
+    {
       "id": "https://index.percall.dev/l/djovan-ai-gateway.html",
       "url": "https://index.percall.dev/l/djovan-ai-gateway.html",
       "title": "DJOVAN AI Gateway",
@@ -736,21 +751,6 @@
         "ios"
       ],
       "external_url": "https://getparle.app/app/"
-    },
-    {
-      "id": "https://index.percall.dev/l/doc-tool-shed.html",
-      "url": "https://index.percall.dev/l/doc-tool-shed.html",
-      "title": "Doc Tool Shed",
-      "content_text": "Free browser templates for invoices, receipts, quotes, agreements, resumes and letters. Fill in a form, preview your document, and download editable Word or PDF. The English and Russian tools work without an account.",
-      "date_published": "2026-12-10T00:00:00Z",
-      "tags": [
-        "app",
-        "documents",
-        "invoicing",
-        "pdf",
-        "productivity"
-      ],
-      "external_url": "https://doctoolshed.com/"
     }
   ]
 }

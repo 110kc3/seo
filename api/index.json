@@ -1,5 +1,5 @@
 {
-  "count": 487,
+  "count": 488,
   "updated": "2026-12-13",
   "listings": [
     {
@@ -38,6 +38,24 @@
         "retail",
         "price-tracking",
         "electronics",
+        "apify"
+      ],
+      "created": "2026-12-13",
+      "github_user": "benthepythondev00",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "cars-com-scraper",
+      "name": "Cars.com Vehicle Listings Scraper",
+      "url": "https://apify.com/benthepythondev/cars-com-scraper",
+      "description": "Find new and used cars by make and model. Compare mileage, prices and dealer ratings alongside vehicle specifications and available title history.",
+      "category": "api",
+      "pricing": "paid",
+      "tags": [
+        "automotive",
+        "vehicles",
+        "car-prices",
         "apify"
       ],
       "created": "2026-12-13",

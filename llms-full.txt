@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 487 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 488 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (487)
+## All listings (488)
 
 ### AgentRelay (agentrelay-market)
 - url: https://agentrelay-market.young-lily-6569.chatgpt.site
@@ -321,6 +321,13 @@ A response does not verify authentication, payment or tool behavior.
 - Track Best Buy prices by keyword, category or product URL. Compare new and open-box offers by SKU and schedule checks for price drops.
 - listing JSON: https://index.percall.dev/listings/bestbuy-scraper.json
 - listing page: https://index.percall.dev/l/bestbuy-scraper.html
+
+### Cars.com Vehicle Listings Scraper (cars-com-scraper)
+- url: https://apify.com/benthepythondev/cars-com-scraper
+- category: api · pricing: paid · tags: automotive, vehicles, car-prices, apify
+- Find new and used cars by make and model. Compare mileage, prices and dealer ratings alongside vehicle specifications and available title history.
+- listing JSON: https://index.percall.dev/listings/cars-com-scraper.json
+- listing page: https://index.percall.dev/l/cars-com-scraper.html
 
 ### DJOVAN AI Gateway (djovan-ai-gateway)
 - url: https://djovan-ai-gateway.djovanart.workers.dev/
