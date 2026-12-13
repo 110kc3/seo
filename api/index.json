@@ -1,5 +1,5 @@
 {
-  "count": 488,
+  "count": 489,
   "updated": "2026-12-13",
   "listings": [
     {
@@ -198,6 +198,24 @@
         "web-development",
         "analytics",
         "domain-data",
+        "apify"
+      ],
+      "created": "2026-12-13",
+      "github_user": "benthepythondev00",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "tiktok-trending-videos-scraper",
+      "name": "TikTok Trending Videos Scraper",
+      "url": "https://apify.com/benthepythondev/tiktok-trending-videos-scraper",
+      "description": "Explore trending TikTok videos by country and category. Compare engagement rates and identify which sounds and hashtags recur across videos.",
+      "category": "api",
+      "pricing": "paid",
+      "tags": [
+        "tiktok",
+        "trends",
+        "video",
         "apify"
       ],
       "created": "2026-12-13",

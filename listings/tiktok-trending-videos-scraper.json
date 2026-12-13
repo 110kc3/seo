@@ -1,0 +1,18 @@
+{
+  "slug": "tiktok-trending-videos-scraper",
+  "name": "TikTok Trending Videos Scraper",
+  "url": "https://apify.com/benthepythondev/tiktok-trending-videos-scraper",
+  "description": "Explore trending TikTok videos by country and category. Compare engagement rates and identify which sounds and hashtags recur across videos.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "tiktok",
+    "trends",
+    "video",
+    "apify"
+  ],
+  "created": "2026-12-13",
+  "github_user": "benthepythondev00",
+  "tier": "free",
+  "origin": "self-registered"
+}

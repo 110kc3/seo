@@ -160,6 +160,21 @@
       "external_url": "https://apify.com/benthepythondev/tech-stack-detector"
     },
     {
+      "id": "https://index.percall.dev/l/tiktok-trending-videos-scraper.html",
+      "url": "https://index.percall.dev/l/tiktok-trending-videos-scraper.html",
+      "title": "TikTok Trending Videos Scraper",
+      "content_text": "Explore trending TikTok videos by country and category. Compare engagement rates and identify which sounds and hashtags recur across videos.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "tiktok",
+        "trends",
+        "video",
+        "apify"
+      ],
+      "external_url": "https://apify.com/benthepythondev/tiktok-trending-videos-scraper"
+    },
+    {
       "id": "https://index.percall.dev/l/tripadvisor-reviews-scraper.html",
       "url": "https://index.percall.dev/l/tripadvisor-reviews-scraper.html",
       "title": "Tripadvisor Reviews Scraper",
@@ -735,22 +750,6 @@
         "local-mcp"
       ],
       "external_url": "https://app.celery.trade/agents/"
-    },
-    {
-      "id": "https://index.percall.dev/l/parle-french-pronunciation.html",
-      "url": "https://index.percall.dev/l/parle-french-pronunciation.html",
-      "title": "Parle Français: Learn French",
-      "content_text": "Guided A0–A2 French pronunciation and speaking practice for iPhone, iPad and compatible Apple silicon Macs. App Store version 1.11.3 lists Mac support on M1 or later with macOS 14 or later. Watch subtitled scenes, replay a line or record a reply. Four First Contact missions and 35 sound references are free. Optional Premium opens all 128 missions. Try a free lesson in your browser from the official site.",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "app",
-        "french",
-        "pronunciation",
-        "language-learning",
-        "education",
-        "ios"
-      ],
-      "external_url": "https://getparle.app/app/"
     }
   ]
 }
