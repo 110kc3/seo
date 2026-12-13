@@ -23,6 +23,14 @@
     <description>Find Japanese stock earnings PDFs by ticker or company name. Check sales, operating income or parent net income with page citations and year-over-year changes. Compare EDINET filings, check BOJ rates, JGB yields, GDP, CPI and bank dates. Free MCP coverage checks and unsigned quotes. Approved x402 purchases use USDC on Base. 日本株の決算資料、半期報告書、売上高・営業利益・純利益の前年同期比を原典付きで取得。</description>
   </item>
   <item>
+    <title>Reconcile Desk CSV Audit</title>
+    <link>https://index.percall.dev/l/reconcile-desk-csv-audit.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/reconcile-desk-csv-audit.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Compare two non-sensitive CSV exports by invoice ID to find missing payments, duplicate keys, and amount or date mismatches. Get JSON and CSV reports. Try a free synthetic example. Each successful audit costs 0.01 USDC on Base through x402.</description>
+  </item>
+  <item>
     <title>Yofune Intel</title>
     <link>https://index.percall.dev/l/yofune-intel.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/yofune-intel.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A free entertainment quiz by HitGames. Choose how to respond to 10 or 20 original anime-style scenes and see which of eight character archetypes best matches your choices.</description>
-  </item>
-  <item>
-    <title>Pancake Moji Simulator</title>
-    <link>https://index.percall.dev/l/hitgames-pancake-moji.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-pancake-moji.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free drawing toy by HitGames. Choose chocolate, strawberry or maple syrup and draw freely on a pancake with touch, a mouse or a keyboard. Save your work as a PNG.</description>
   </item>
 </channel>
 </rss>

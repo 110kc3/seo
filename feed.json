@@ -38,6 +38,22 @@
       "external_url": "https://x402-boj-macro-snapshot.vercel.app/"
     },
     {
+      "id": "https://index.percall.dev/l/reconcile-desk-csv-audit.html",
+      "url": "https://index.percall.dev/l/reconcile-desk-csv-audit.html",
+      "title": "Reconcile Desk CSV Audit",
+      "content_text": "Compare two non-sensitive CSV exports by invoice ID to find missing payments, duplicate keys, and amount or date mismatches. Get JSON and CSV reports. Try a free synthetic example. Each successful audit costs 0.01 USDC on Base through x402.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "csv",
+        "invoice-matching",
+        "data-quality",
+        "x402",
+        "usdc"
+      ],
+      "external_url": "https://reconcile-desk-api.young-lily-6569.chatgpt.site"
+    },
+    {
       "id": "https://index.percall.dev/l/yofune-intel.html",
       "url": "https://index.percall.dev/l/yofune-intel.html",
       "title": "Yofune Intel",
@@ -724,21 +740,6 @@
         "web-app"
       ],
       "external_url": "https://hitgames.io/games/anime-affection-types/"
-    },
-    {
-      "id": "https://index.percall.dev/l/hitgames-pancake-moji.html",
-      "url": "https://index.percall.dev/l/hitgames-pancake-moji.html",
-      "title": "Pancake Moji Simulator",
-      "content_text": "A free drawing toy by HitGames. Choose chocolate, strawberry or maple syrup and draw freely on a pancake with touch, a mouse or a keyboard. Save your work as a PNG.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "drawing",
-        "creative",
-        "browser-game",
-        "png"
-      ],
-      "external_url": "https://hitgames.io/games/pancake-moji-simulator/"
     }
   ]
 }

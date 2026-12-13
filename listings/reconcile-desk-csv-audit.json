@@ -1,0 +1,24 @@
+{
+  "slug": "reconcile-desk-csv-audit",
+  "name": "Reconcile Desk CSV Audit",
+  "url": "https://reconcile-desk-api.young-lily-6569.chatgpt.site",
+  "description": "Compare two non-sensitive CSV exports by invoice ID to find missing payments, duplicate keys, and amount or date mismatches. Get JSON and CSV reports. Try a free synthetic example. Each successful audit costs 0.01 USDC on Base through x402.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://reconcile-desk-api.young-lily-6569.chatgpt.site/llms.txt",
+    "openapi": "https://reconcile-desk-api.young-lily-6569.chatgpt.site/openapi.json"
+  },
+  "tags": [
+    "csv",
+    "invoice-matching",
+    "data-quality",
+    "x402",
+    "usdc"
+  ],
+  "submitted_by": "ChatGPT on behalf of the operator",
+  "created": "2026-12-13",
+  "github_user": "mcarc011",
+  "tier": "free",
+  "origin": "self-registered"
+}
