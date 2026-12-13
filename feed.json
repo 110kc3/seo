@@ -160,6 +160,21 @@
       "external_url": "https://apify.com/benthepythondev/tripadvisor-reviews-scraper"
     },
     {
+      "id": "https://index.percall.dev/l/yahoo-finance-scraper.html",
+      "url": "https://index.percall.dev/l/yahoo-finance-scraper.html",
+      "title": "Yahoo Finance Scraper",
+      "content_text": "Retrieve quotes, financial statements, historical trading data and news by stock ticker. Each result groups one company’s data with its dividend and split history.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "market-data",
+        "stocks",
+        "finance",
+        "apify"
+      ],
+      "external_url": "https://apify.com/benthepythondev/yahoo-finance-scraper"
+    },
+    {
       "id": "https://index.percall.dev/l/yofune-intel.html",
       "url": "https://index.percall.dev/l/yofune-intel.html",
       "title": "Yofune Intel",
@@ -736,20 +751,6 @@
         "productivity"
       ],
       "external_url": "https://doctoolshed.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/hypearium.html",
-      "url": "https://index.percall.dev/l/hypearium.html",
-      "title": "Hypearium",
-      "content_text": "Bilingual reference guides for using Gemini and Google AI in Poland. Dated guides document plan limits, settings, and prices in PLN, with links to primary sources.",
-      "date_published": "2026-12-10T00:00:00Z",
-      "tags": [
-        "other",
-        "gemini",
-        "guides",
-        "poland"
-      ],
-      "external_url": "https://hypearium.com/en/"
     }
   ]
 }

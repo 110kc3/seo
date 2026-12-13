@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 486 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 487 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (486)
+## All listings (487)
 
 ### AgentRelay (agentrelay-market)
 - url: https://agentrelay-market.young-lily-6569.chatgpt.site
@@ -383,6 +383,13 @@ A response does not verify authentication, payment or tool behavior.
 - Collect reviews for a hotel, restaurant, attraction or airline from its Tripadvisor URL. Filter by date, language or rating and export the review text, subratings and owner replies.
 - listing JSON: https://index.percall.dev/listings/tripadvisor-reviews-scraper.json
 - listing page: https://index.percall.dev/l/tripadvisor-reviews-scraper.html
+
+### Yahoo Finance Scraper (yahoo-finance-scraper)
+- url: https://apify.com/benthepythondev/yahoo-finance-scraper
+- category: api · pricing: paid · tags: market-data, stocks, finance, apify
+- Retrieve quotes, financial statements, historical trading data and news by stock ticker. Each result groups one company’s data with its dividend and split history.
+- listing JSON: https://index.percall.dev/listings/yahoo-finance-scraper.json
+- listing page: https://index.percall.dev/l/yahoo-finance-scraper.html
 
 ### Yofune Intel (yofune-intel)
 - url: https://x402-intel-api-262249810904.us-central1.run.app

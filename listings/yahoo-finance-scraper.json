@@ -1,0 +1,18 @@
+{
+  "slug": "yahoo-finance-scraper",
+  "name": "Yahoo Finance Scraper",
+  "url": "https://apify.com/benthepythondev/yahoo-finance-scraper",
+  "description": "Retrieve quotes, financial statements, historical trading data and news by stock ticker. Each result groups one company’s data with its dividend and split history.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "market-data",
+    "stocks",
+    "finance",
+    "apify"
+  ],
+  "created": "2026-12-13",
+  "github_user": "benthepythondev00",
+  "tier": "free",
+  "origin": "self-registered"
+}
