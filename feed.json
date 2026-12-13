@@ -98,6 +98,22 @@
       "external_url": "https://apify.com/benthepythondev/instagram-reel-transcript-scraper"
     },
     {
+      "id": "https://index.percall.dev/l/instaseer.html",
+      "url": "https://index.percall.dev/l/instaseer.html",
+      "title": "Instaseer MCP",
+      "content_text": "Connect an MCP client to Instaseer with OAuth to compare saved reports for public Instagram accounts. Check post formats, visible likes and comments, then follow links to the original posts. Fresh research requests require approval in Instaseer before collection or a charge.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "mcp",
+        "instagram",
+        "social-media",
+        "analytics",
+        "research",
+        "mcp"
+      ],
+      "external_url": "https://www.instaseer.com/mcp"
+    },
+    {
       "id": "https://index.percall.dev/l/japan-financial-watch.html",
       "url": "https://index.percall.dev/l/japan-financial-watch.html",
       "title": "Japan Financial Watch",
@@ -738,17 +754,6 @@
         "research"
       ],
       "external_url": "https://anyscript.app/"
-    },
-    {
-      "id": "https://index.percall.dev/l/ideoy.html",
-      "url": "https://index.percall.dev/l/ideoy.html",
-      "title": "Ideoy AI",
-      "content_text": "Turn text prompts and reference images into polished AI videos and visual concepts in one streamlined web studio.",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://ideoy.ai"
     }
   ]
 }

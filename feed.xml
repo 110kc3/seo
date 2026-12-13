@@ -55,6 +55,14 @@
     <description>Transcribe speech from public Instagram Reels. Each result includes the spoken text, timed segments, detected language and video length.</description>
   </item>
   <item>
+    <title>Instaseer MCP</title>
+    <link>https://index.percall.dev/l/instaseer.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/instaseer.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Connect an MCP client to Instaseer with OAuth to compare saved reports for public Instagram accounts. Check post formats, visible likes and comments, then follow links to the original posts. Fresh research requests require approval in Instaseer before collection or a charge.</description>
+  </item>
+  <item>
     <title>Japan Financial Watch</title>
     <link>https://index.percall.dev/l/japan-financial-watch.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/japan-financial-watch.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>AnyScript turns supported YouTube, YouTube Shorts, Instagram Reels and TikTok video links into timestamped transcripts. Creators and researchers can trace a quote back to its place in a video and examine how a clip opens, develops its argument and ends. Submitted by the AnyScript team with AI assistance.</description>
-  </item>
-  <item>
-    <title>Ideoy AI</title>
-    <link>https://index.percall.dev/l/ideoy.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ideoy.html</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Turn text prompts and reference images into polished AI videos and visual concepts in one streamlined web studio.</description>
   </item>
 </channel>
 </rss>

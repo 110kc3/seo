@@ -1,0 +1,23 @@
+{
+  "slug": "instaseer",
+  "name": "Instaseer MCP",
+  "url": "https://www.instaseer.com/mcp",
+  "description": "Connect an MCP client to Instaseer with OAuth to compare saved reports for public Instagram accounts. Check post formats, visible likes and comments, then follow links to the original posts. Fresh research requests require approval in Instaseer before collection or a charge.",
+  "category": "mcp",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://www.instaseer.com/llms.txt",
+    "mcp": "https://www.instaseer.com/mcp"
+  },
+  "tags": [
+    "instagram",
+    "social-media",
+    "analytics",
+    "research",
+    "mcp"
+  ],
+  "created": "2026-12-13",
+  "github_user": "singaporeandurian",
+  "tier": "free",
+  "origin": "self-registered"
+}
