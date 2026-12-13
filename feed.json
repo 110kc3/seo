@@ -85,6 +85,21 @@
       "external_url": "https://reconcile-desk-api.young-lily-6569.chatgpt.site"
     },
     {
+      "id": "https://index.percall.dev/l/tripadvisor-reviews-scraper.html",
+      "url": "https://index.percall.dev/l/tripadvisor-reviews-scraper.html",
+      "title": "Tripadvisor Reviews Scraper",
+      "content_text": "Collect reviews for a hotel, restaurant, attraction or airline from its Tripadvisor URL. Filter by date, language or rating and export the review text, subratings and owner replies.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "travel",
+        "reviews",
+        "hospitality",
+        "apify"
+      ],
+      "external_url": "https://apify.com/benthepythondev/tripadvisor-reviews-scraper"
+    },
+    {
       "id": "https://index.percall.dev/l/yofune-intel.html",
       "url": "https://index.percall.dev/l/yofune-intel.html",
       "title": "Yofune Intel",
@@ -733,20 +748,6 @@
         "estimates"
       ],
       "external_url": "https://revzilo.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/tickerstat.html",
-      "url": "https://index.percall.dev/l/tickerstat.html",
-      "title": "TickerStat",
-      "content_text": "TickerStat is a free stock research web app with historical financial statements, valuation charts, a global stock screener, and a portfolio tracker. Selected company pages include editor-reviewed AI-generated overviews alongside financial data drawn from company filings.",
-      "date_published": "2026-12-10T00:00:00Z",
-      "tags": [
-        "app",
-        "finance",
-        "stock-research",
-        "stock-screener"
-      ],
-      "external_url": "https://tickerstat.com/"
     }
   ]
 }

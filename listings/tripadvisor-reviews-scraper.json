@@ -1,0 +1,18 @@
+{
+  "slug": "tripadvisor-reviews-scraper",
+  "name": "Tripadvisor Reviews Scraper",
+  "url": "https://apify.com/benthepythondev/tripadvisor-reviews-scraper",
+  "description": "Collect reviews for a hotel, restaurant, attraction or airline from its Tripadvisor URL. Filter by date, language or rating and export the review text, subratings and owner replies.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "travel",
+    "reviews",
+    "hospitality",
+    "apify"
+  ],
+  "created": "2026-12-13",
+  "github_user": "benthepythondev00",
+  "tier": "free",
+  "origin": "self-registered"
+}

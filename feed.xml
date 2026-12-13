@@ -47,6 +47,14 @@
     <description>Compare two non-sensitive CSV exports by invoice ID to find missing payments, duplicate keys, and amount or date mismatches. Get JSON and CSV reports. Try a free synthetic example. Each successful audit costs 0.01 USDC on Base through x402.</description>
   </item>
   <item>
+    <title>Tripadvisor Reviews Scraper</title>
+    <link>https://index.percall.dev/l/tripadvisor-reviews-scraper.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/tripadvisor-reviews-scraper.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Collect reviews for a hotel, restaurant, attraction or airline from its Tripadvisor URL. Filter by date, language or rating and export the review text, subratings and owner replies.</description>
+  </item>
+  <item>
     <title>Yofune Intel</title>
     <link>https://index.percall.dev/l/yofune-intel.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/yofune-intel.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Invoicing for freelancers and small service businesses. USD 0 Free includes unlimited customers/invoices, estimates, branded PDFs, a customer portal and recurring templates. A free account is required. Plus $9.99/mo; Pro $17.99/mo. Online payments need verified Stripe, initially U.S./USD: Free standard cards 3.0% + $0.60; managed recurring adds 0.7%. Offline payment records have no Revzilo fee. Not full accounting.</description>
-  </item>
-  <item>
-    <title>TickerStat</title>
-    <link>https://index.percall.dev/l/tickerstat.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/tickerstat.html</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>TickerStat is a free stock research web app with historical financial statements, valuation charts, a global stock screener, and a portfolio tracker. Selected company pages include editor-reviewed AI-generated overviews alongside financial data drawn from company filings.</description>
   </item>
 </channel>
 </rss>

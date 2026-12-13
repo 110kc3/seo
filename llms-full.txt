@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 481 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 482 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (481)
+## All listings (482)
 
 ### AgentRelay (agentrelay-market)
 - url: https://agentrelay-market.young-lily-6569.chatgpt.site
@@ -348,6 +348,13 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://reconcile-desk-api.young-lily-6569.chatgpt.site/openapi.json
 - listing JSON: https://index.percall.dev/listings/reconcile-desk-csv-audit.json
 - listing page: https://index.percall.dev/l/reconcile-desk-csv-audit.html
+
+### Tripadvisor Reviews Scraper (tripadvisor-reviews-scraper)
+- url: https://apify.com/benthepythondev/tripadvisor-reviews-scraper
+- category: api · pricing: paid · tags: travel, reviews, hospitality, apify
+- Collect reviews for a hotel, restaurant, attraction or airline from its Tripadvisor URL. Filter by date, language or rating and export the review text, subratings and owner replies.
+- listing JSON: https://index.percall.dev/listings/tripadvisor-reviews-scraper.json
+- listing page: https://index.percall.dev/l/tripadvisor-reviews-scraper.html
 
 ### Yofune Intel (yofune-intel)
 - url: https://x402-intel-api-262249810904.us-central1.run.app
