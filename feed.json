@@ -22,6 +22,21 @@
       "external_url": "https://agentrelay-market.young-lily-6569.chatgpt.site"
     },
     {
+      "id": "https://index.percall.dev/l/djovan-ai-gateway.html",
+      "url": "https://index.percall.dev/l/djovan-ai-gateway.html",
+      "title": "DJOVAN AI Gateway",
+      "content_text": "DJOVAN AI Gateway is a B2B REST API for creative research with 3,007 descriptive records: 2,045 images and 962 music tracks. Professional registration is free, with no mandatory subscription. Purchases and top-ups are not yet available. No original media files or usage rights are provided.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "art-metadata",
+        "music-metadata",
+        "creative-references",
+        "b2b-api"
+      ],
+      "external_url": "https://djovan-ai-gateway.djovanart.workers.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/fundadmin-ai.html",
       "url": "https://index.percall.dev/l/fundadmin-ai.html",
       "title": "FundAdmin AI",
@@ -727,20 +742,6 @@
         "app"
       ],
       "external_url": "https://aishorto.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/genjutsu-ai.html",
-      "url": "https://index.percall.dev/l/genjutsu-ai.html",
-      "title": "Genjutsu AI",
-      "content_text": "Free browser-based AI video editor for character swaps, motion edits, and style prompts with a free 4-second Lite preview and optional one-time credit packs.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-video",
-        "video-editor",
-        "character-swap"
-      ],
-      "external_url": "https://genjutsuai.dev"
     }
   ]
 }

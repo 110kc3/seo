@@ -1,5 +1,5 @@
 {
-  "count": 479,
+  "count": 480,
   "updated": "2026-12-13",
   "listings": [
     {
@@ -24,6 +24,24 @@
       "submitted_by": "ChatGPT on behalf of the operator",
       "created": "2026-12-13",
       "github_user": "mcarc011",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "djovan-ai-gateway",
+      "name": "DJOVAN AI Gateway",
+      "url": "https://djovan-ai-gateway.djovanart.workers.dev/",
+      "description": "DJOVAN AI Gateway is a B2B REST API for creative research with 3,007 descriptive records: 2,045 images and 962 music tracks. Professional registration is free, with no mandatory subscription. Purchases and top-ups are not yet available. No original media files or usage rights are provided.",
+      "category": "api",
+      "pricing": "paid",
+      "tags": [
+        "art-metadata",
+        "music-metadata",
+        "creative-references",
+        "b2b-api"
+      ],
+      "created": "2026-12-13",
+      "github_user": "Djovan69",
       "tier": "free",
       "origin": "self-registered"
     },
