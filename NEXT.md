@@ -17,6 +17,16 @@ unpublished. The test now reads the homepage template; successful deploys close 
 registration issues once their page returns 200; liveness reports are posted closed and
 supersede older ones. Contributor PR #428 proposed the same test fix.
 
+### 2026-12-13 — score GitHub Action (owner-selected)
+
+The owner selected one new product item on 13 December: a free GitHub Action that
+grades a deployed URL with `GET /api/score` and can fail below a threshold
+(`action/`, `docs/github-action.md`). This is an explicit exception for that item
+only; the commercial-evidence gate otherwise stays in force. Other ideas from the
+same review are recorded privately in the vault, not queued here.
+Owner decision outstanding: a Marketplace listing needs a separate public
+repository with a root `action.yml` and no workflow files.
+
 ### 2026-12-10 — README registry growth chart
 
 The README now carries a generated "Registry growth" table (self-registered,

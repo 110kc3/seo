@@ -44,6 +44,18 @@ The workflow validates it, checks for duplicate slugs and URLs, confirms the URL
 responds, and publishes the listing. The original submitter can replace it through
 the [update workflow](https://github.com/110kc3/seo/issues/new?template=update.yml).
 
+## Score your site in CI
+
+The [agent-readability GitHub Action](docs/github-action.md) grades a deployed
+URL with the free score and can fail a workflow below a threshold:
+
+```yaml
+- uses: 110kc3/seo/action@main
+  with:
+    url: https://your-site.example
+    min-score: 55
+```
+
 ## Quick Start
 
 Requires Node.js 22 or newer. Generated files are committed and deterministic:

@@ -1,0 +1,40 @@
+name: Agent-readability score
+description: Grade a deployed site's agent-readability checklist with the free AI Product Index score and fail below a threshold.
+author: 110kc3
+branding:
+  icon: check-circle
+  color: blue
+inputs:
+  url:
+    description: Absolute http(s) URL of the deployed page to score, such as a production or preview deployment.
+    required: true
+  min-score:
+    description: Fail the step when the score is below this value (0-100). 0 never fails on the score.
+    required: false
+    default: "0"
+  check-set:
+    description: Checklist to score against, v2 (20 checks) or v1 (the original 13).
+    required: false
+    default: v2
+  fail-on-service-error:
+    description: Fail the step when the scoring service is rate limited or unavailable. By default those cases only warn.
+    required: false
+    default: "false"
+  api-base:
+    description: Base URL of the scoring service.
+    required: false
+    default: https://index.percall.dev
+outputs:
+  score:
+    description: Numeric score out of 100.
+  letter:
+    description: Letter grade A-F.
+  passed:
+    description: Number of passing checks.
+  total-checks:
+    description: Number of scored checks.
+  score-url:
+    description: The free score API request that produced the result, returning JSON.
+runs:
+  using: node24
+  main: main.mjs
