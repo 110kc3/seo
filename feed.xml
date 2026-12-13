@@ -111,6 +111,14 @@
     <description>Collect reviews for a hotel, restaurant, attraction or airline from its Tripadvisor URL. Filter by date, language or rating and export the review text, subratings and owner replies.</description>
   </item>
   <item>
+    <title>TronixRent</title>
+    <link>https://index.percall.dev/l/tronixrent.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/tronixrent.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Read-only TRON resource estimates for wallet assistants and payout tools. GET https://tronix.rent/v1/dashboard needs no key. In result.economics.transfers, check ready and compare rentAmountTrx with burnAmountTrx for the same energyAmount and bandwidthAmount. These are scenario estimates, not a guarantee for a particular address. Reading them is free and creates no order. Renting resources is a separate paid action.</description>
+  </item>
+  <item>
     <title>Yahoo Finance Scraper</title>
     <link>https://index.percall.dev/l/yahoo-finance-scraper.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/yahoo-finance-scraper.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Turn text prompts and reference images into polished AI videos and visual concepts in one streamlined web studio.</description>
-  </item>
-  <item>
-    <title>ToolWorthy</title>
-    <link>https://index.percall.dev/l/toolworthy.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/toolworthy.html</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Independent AI tools buying desk auditing source-verified pricing tiers, hidden billing limits, release histories, daily AI signals, and side-by-side comparisons (including $0 open-source &amp; BYOK alternatives) across 1,500+ AI tools — free, no login wall, zero pay-to-rank.</description>
   </item>
 </channel>
 </rss>

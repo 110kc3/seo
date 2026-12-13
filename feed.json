@@ -205,6 +205,22 @@
       "external_url": "https://apify.com/benthepythondev/tripadvisor-reviews-scraper"
     },
     {
+      "id": "https://index.percall.dev/l/tronixrent.html",
+      "url": "https://index.percall.dev/l/tronixrent.html",
+      "title": "TronixRent",
+      "content_text": "Read-only TRON resource estimates for wallet assistants and payout tools. GET https://tronix.rent/v1/dashboard needs no key. In result.economics.transfers, check ready and compare rentAmountTrx with burnAmountTrx for the same energyAmount and bandwidthAmount. These are scenario estimates, not a guarantee for a particular address. Reading them is free and creates no order. Renting resources is a separate paid action.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "tron",
+        "usdt",
+        "trc20",
+        "fees",
+        "energy"
+      ],
+      "external_url": "https://tronix.rent/tron-energy-api"
+    },
+    {
       "id": "https://index.percall.dev/l/yahoo-finance-scraper.html",
       "url": "https://index.percall.dev/l/yahoo-finance-scraper.html",
       "title": "Yahoo Finance Scraper",
@@ -733,22 +749,6 @@
         "app"
       ],
       "external_url": "https://ideoy.ai"
-    },
-    {
-      "id": "https://index.percall.dev/l/toolworthy.html",
-      "url": "https://index.percall.dev/l/toolworthy.html",
-      "title": "ToolWorthy",
-      "content_text": "Independent AI tools buying desk auditing source-verified pricing tiers, hidden billing limits, release histories, daily AI signals, and side-by-side comparisons (including $0 open-source & BYOK alternatives) across 1,500+ AI tools — free, no login wall, zero pay-to-rank.",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-tools",
-        "pricing",
-        "software-comparison",
-        "benchmarks",
-        "directory"
-      ],
-      "external_url": "https://www.toolworthy.ai"
     }
   ]
 }

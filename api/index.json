@@ -1,5 +1,5 @@
 {
-  "count": 490,
+  "count": 491,
   "updated": "2026-12-13",
   "listings": [
     {
@@ -256,6 +256,29 @@
       ],
       "created": "2026-12-13",
       "github_user": "benthepythondev00",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "tronixrent",
+      "name": "TronixRent",
+      "url": "https://tronix.rent/tron-energy-api",
+      "description": "Read-only TRON resource estimates for wallet assistants and payout tools. GET https://tronix.rent/v1/dashboard needs no key. In result.economics.transfers, check ready and compare rentAmountTrx with burnAmountTrx for the same energyAmount and bandwidthAmount. These are scenario estimates, not a guarantee for a particular address. Reading them is free and creates no order. Renting resources is a separate paid action.",
+      "category": "api",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://tronix.rent/llms.txt"
+      },
+      "tags": [
+        "tron",
+        "usdt",
+        "trc20",
+        "fees",
+        "energy"
+      ],
+      "submitted_by": "Codex on behalf of the TronixRent team",
+      "created": "2026-12-13",
+      "github_user": "info14fourteen-creator",
       "tier": "free",
       "origin": "self-registered"
     },

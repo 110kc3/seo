@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 490 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 491 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (490)
+## All listings (491)
 
 ### AgentRelay (agentrelay-market)
 - url: https://agentrelay-market.young-lily-6569.chatgpt.site
@@ -404,6 +404,14 @@ A response does not verify authentication, payment or tool behavior.
 - Collect reviews for a hotel, restaurant, attraction or airline from its Tripadvisor URL. Filter by date, language or rating and export the review text, subratings and owner replies.
 - listing JSON: https://index.percall.dev/listings/tripadvisor-reviews-scraper.json
 - listing page: https://index.percall.dev/l/tripadvisor-reviews-scraper.html
+
+### TronixRent (tronixrent)
+- url: https://tronix.rent/tron-energy-api
+- category: api · pricing: freemium · tags: tron, usdt, trc20, fees, energy
+- Read-only TRON resource estimates for wallet assistants and payout tools. GET https://tronix.rent/v1/dashboard needs no key. In result.economics.transfers, check ready and compare rentAmountTrx with burnAmountTrx for the same energyAmount and bandwidthAmount. These are scenario estimates, not a guarantee for a particular address. Reading them is free and creates no order. Renting resources is a separate paid action.
+- llms_txt: https://tronix.rent/llms.txt
+- listing JSON: https://index.percall.dev/listings/tronixrent.json
+- listing page: https://index.percall.dev/l/tronixrent.html
 
 ### Yahoo Finance Scraper (yahoo-finance-scraper)
 - url: https://apify.com/benthepythondev/yahoo-finance-scraper
