@@ -100,6 +100,21 @@
       "external_url": "https://reconcile-desk-api.young-lily-6569.chatgpt.site"
     },
     {
+      "id": "https://index.percall.dev/l/reddit-scraper.html",
+      "url": "https://index.percall.dev/l/reddit-scraper.html",
+      "title": "Reddit Discussion Scraper",
+      "content_text": "Collect public Reddit discussions from a subreddit, a post URL or a search. Export comment threads as nested JSON or a spreadsheet with a row for each reply.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "reddit",
+        "discussions",
+        "research",
+        "apify"
+      ],
+      "external_url": "https://apify.com/benthepythondev/reddit-scraper"
+    },
+    {
       "id": "https://index.percall.dev/l/remote-jobs-aggregator.html",
       "url": "https://index.percall.dev/l/remote-jobs-aggregator.html",
       "title": "Remote Jobs Aggregator",
@@ -735,20 +750,6 @@
         "poland"
       ],
       "external_url": "https://hypearium.com/en/"
-    },
-    {
-      "id": "https://index.percall.dev/l/launcharium.html",
-      "url": "https://index.percall.dev/l/launcharium.html",
-      "title": "Launcharium",
-      "content_text": "Free bilingual catalogue of AI product releases. Each entry checks release dates, Polish availability and local prices against dated primary sources.",
-      "date_published": "2026-12-10T00:00:00Z",
-      "tags": [
-        "other",
-        "ai-releases",
-        "catalogue",
-        "poland"
-      ],
-      "external_url": "https://launcharium.com/en/"
     }
   ]
 }

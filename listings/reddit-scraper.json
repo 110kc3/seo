@@ -1,0 +1,18 @@
+{
+  "slug": "reddit-scraper",
+  "name": "Reddit Discussion Scraper",
+  "url": "https://apify.com/benthepythondev/reddit-scraper",
+  "description": "Collect public Reddit discussions from a subreddit, a post URL or a search. Export comment threads as nested JSON or a spreadsheet with a row for each reply.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "reddit",
+    "discussions",
+    "research",
+    "apify"
+  ],
+  "created": "2026-12-13",
+  "github_user": "benthepythondev00",
+  "tier": "free",
+  "origin": "self-registered"
+}
