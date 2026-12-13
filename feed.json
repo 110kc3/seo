@@ -100,6 +100,21 @@
       "external_url": "https://reconcile-desk-api.young-lily-6569.chatgpt.site"
     },
     {
+      "id": "https://index.percall.dev/l/remote-jobs-aggregator.html",
+      "url": "https://index.percall.dev/l/remote-jobs-aggregator.html",
+      "title": "Remote Jobs Aggregator",
+      "content_text": "Find remote roles across seven job boards. Filter by applicant country, read the employer’s location requirements and export new jobs without duplicates.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "jobs",
+        "hiring",
+        "remote-work",
+        "apify"
+      ],
+      "external_url": "https://apify.com/benthepythondev/remote-jobs-aggregator"
+    },
+    {
       "id": "https://index.percall.dev/l/tech-stack-detector.html",
       "url": "https://index.percall.dev/l/tech-stack-detector.html",
       "title": "Tech Stack Detector",
@@ -734,21 +749,6 @@
         "poland"
       ],
       "external_url": "https://launcharium.com/en/"
-    },
-    {
-      "id": "https://index.percall.dev/l/mac-ninja.html",
-      "url": "https://index.percall.dev/l/mac-ninja.html",
-      "title": "Mac Ninja",
-      "content_text": "Native macOS menu-bar app with configurable AI assistants for files, web tasks and scheduled routines, plus 26 contextual skills and Mac performance tools. It puts idle tabs to sleep and lowers the priority of busy background apps. The core supports macOS 10.15+ and Ninja Bots requires macOS 12+. US$9.99 once for up to three Macs, with a seven-day no-card trial. Connect your own AI plan, API key or local model.",
-      "date_published": "2026-12-10T00:00:00Z",
-      "tags": [
-        "app",
-        "macos",
-        "productivity",
-        "ai-assistants",
-        "automation"
-      ],
-      "external_url": "https://macninjaa.com/"
     }
   ]
 }

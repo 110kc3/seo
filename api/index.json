@@ -1,5 +1,5 @@
 {
-  "count": 484,
+  "count": 485,
   "updated": "2026-12-13",
   "listings": [
     {
@@ -130,6 +130,24 @@
       "submitted_by": "ChatGPT on behalf of the operator",
       "created": "2026-12-13",
       "github_user": "mcarc011",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "remote-jobs-aggregator",
+      "name": "Remote Jobs Aggregator",
+      "url": "https://apify.com/benthepythondev/remote-jobs-aggregator",
+      "description": "Find remote roles across seven job boards. Filter by applicant country, read the employer’s location requirements and export new jobs without duplicates.",
+      "category": "api",
+      "pricing": "paid",
+      "tags": [
+        "jobs",
+        "hiring",
+        "remote-work",
+        "apify"
+      ],
+      "created": "2026-12-13",
+      "github_user": "benthepythondev00",
       "tier": "free",
       "origin": "self-registered"
     },
