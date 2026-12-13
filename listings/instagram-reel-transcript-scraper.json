@@ -1,0 +1,18 @@
+{
+  "slug": "instagram-reel-transcript-scraper",
+  "name": "Instagram Reel Transcripts",
+  "url": "https://apify.com/benthepythondev/instagram-reel-transcript-scraper",
+  "description": "Transcribe speech from public Instagram Reels. Each result includes the spoken text, timed segments, detected language and video length.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "transcription",
+    "instagram",
+    "speech-to-text",
+    "apify"
+  ],
+  "created": "2026-12-13",
+  "github_user": "benthepythondev00",
+  "tier": "free",
+  "origin": "self-registered"
+}

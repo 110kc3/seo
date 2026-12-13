@@ -83,6 +83,21 @@
       "external_url": "https://fundadmin.dev/"
     },
     {
+      "id": "https://index.percall.dev/l/instagram-reel-transcript-scraper.html",
+      "url": "https://index.percall.dev/l/instagram-reel-transcript-scraper.html",
+      "title": "Instagram Reel Transcripts",
+      "content_text": "Transcribe speech from public Instagram Reels. Each result includes the spoken text, timed segments, detected language and video length.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "transcription",
+        "instagram",
+        "speech-to-text",
+        "apify"
+      ],
+      "external_url": "https://apify.com/benthepythondev/instagram-reel-transcript-scraper"
+    },
+    {
       "id": "https://index.percall.dev/l/japan-financial-watch.html",
       "url": "https://index.percall.dev/l/japan-financial-watch.html",
       "title": "Japan Financial Watch",
@@ -734,22 +749,6 @@
         "directory"
       ],
       "external_url": "https://www.toolworthy.ai"
-    },
-    {
-      "id": "https://index.percall.dev/l/celery-bnb-game.html",
-      "url": "https://index.percall.dev/l/celery-bnb-game.html",
-      "title": "Celery - Agentic Pixel Cards",
-      "content_text": "Celery is a BNB Chain pixel-card game for people and Binance Agentic Wallet agents. Draw, collect eight same-quality positions, fuse or trade. Agent ID is optional. Draws cost BNB for card price, keeper prepayment and gas; the keeper normally settles automatically. Two project-associated draws settled in about 3 and 4 seconds; results vary, and requests cannot be cancelled, refunded or rerolled. Skill security warnings: https://skills.sh/celery-pub/celery-agent/celery/security/snyk",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "app",
-        "bnb-chain",
-        "agentic-wallet",
-        "agent-id",
-        "pixel-card-game",
-        "local-mcp"
-      ],
-      "external_url": "https://app.celery.trade/agents/"
     }
   ]
 }

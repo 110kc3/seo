@@ -47,6 +47,14 @@
     <description>Open-source AI skills for fund accountants to check capital calls, reconcile investor statements and trace obligations in partnership agreements. Findings are drafts for human review. AI host charges may apply.</description>
   </item>
   <item>
+    <title>Instagram Reel Transcripts</title>
+    <link>https://index.percall.dev/l/instagram-reel-transcript-scraper.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/instagram-reel-transcript-scraper.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Transcribe speech from public Instagram Reels. Each result includes the spoken text, timed segments, detected language and video length.</description>
+  </item>
+  <item>
     <title>Japan Financial Watch</title>
     <link>https://index.percall.dev/l/japan-financial-watch.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/japan-financial-watch.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Independent AI tools buying desk auditing source-verified pricing tiers, hidden billing limits, release histories, daily AI signals, and side-by-side comparisons (including $0 open-source &amp; BYOK alternatives) across 1,500+ AI tools — free, no login wall, zero pay-to-rank.</description>
-  </item>
-  <item>
-    <title>Celery - Agentic Pixel Cards</title>
-    <link>https://index.percall.dev/l/celery-bnb-game.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/celery-bnb-game.html</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Celery is a BNB Chain pixel-card game for people and Binance Agentic Wallet agents. Draw, collect eight same-quality positions, fuse or trade. Agent ID is optional. Draws cost BNB for card price, keeper prepayment and gas; the keeper normally settles automatically. Two project-associated draws settled in about 3 and 4 seconds; results vary, and requests cannot be cancelled, refunded or rerolled. Skill security warnings: https://skills.sh/celery-pub/celery-agent/celery/security/snyk</description>
   </item>
 </channel>
 </rss>
