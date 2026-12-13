@@ -38,6 +38,22 @@
       "external_url": "https://x402-boj-macro-snapshot.vercel.app/"
     },
     {
+      "id": "https://index.percall.dev/l/yofune-intel.html",
+      "url": "https://index.percall.dev/l/yofune-intel.html",
+      "title": "Yofune Intel",
+      "content_text": "Get a regional forecast in Japanese and recent earthquakes across Japan for 0.03 USDC, or look up arXiv papers with BibTeX and available GitHub links for 0.04 USDC. The API also covers Japan macro data, patent search and dependency reports. Try fixed-input samples for free, then pay per call via x402 on Base. No API key required.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "x402",
+        "japan",
+        "weather",
+        "arxiv",
+        "base"
+      ],
+      "external_url": "https://x402-intel-api-262249810904.us-central1.run.app"
+    },
+    {
       "id": "https://index.percall.dev/l/austinsdomain.html",
       "url": "https://index.percall.dev/l/austinsdomain.html",
       "title": "AustinsDomain",
@@ -723,21 +739,6 @@
         "png"
       ],
       "external_url": "https://hitgames.io/games/pancake-moji-simulator/"
-    },
-    {
-      "id": "https://index.percall.dev/l/hitgames-signal-survey.html",
-      "url": "https://index.percall.dev/l/hitgames-signal-survey.html",
-      "title": "Signal Survey",
-      "content_text": "A free daily browser trivia game by HitGames. Type one answer per question over six prompts, choosing a track that rewards familiar answers, unusual answers or date-based answers. Also includes an archive and untimed practice.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "trivia",
-        "daily",
-        "browser-game",
-        "quiz"
-      ],
-      "external_url": "https://hitgames.io/games/signal-survey/"
     }
   ]
 }

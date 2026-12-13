@@ -1,5 +1,5 @@
 {
-  "count": 476,
+  "count": 477,
   "updated": "2026-12-13",
   "listings": [
     {
@@ -45,6 +45,29 @@
       ],
       "created": "2026-12-13",
       "github_user": "andoseiryu-atlassupport",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "yofune-intel",
+      "name": "Yofune Intel",
+      "url": "https://x402-intel-api-262249810904.us-central1.run.app",
+      "description": "Get a regional forecast in Japanese and recent earthquakes across Japan for 0.03 USDC, or look up arXiv papers with BibTeX and available GitHub links for 0.04 USDC. The API also covers Japan macro data, patent search and dependency reports. Try fixed-input samples for free, then pay per call via x402 on Base. No API key required.",
+      "category": "api",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://x402-intel-api-262249810904.us-central1.run.app/llms.txt",
+        "openapi": "https://x402-intel-api-262249810904.us-central1.run.app/openapi.json"
+      },
+      "tags": [
+        "x402",
+        "japan",
+        "weather",
+        "arxiv",
+        "base"
+      ],
+      "created": "2026-12-13",
+      "github_user": "oppo2357",
       "tier": "free",
       "origin": "self-registered"
     },
