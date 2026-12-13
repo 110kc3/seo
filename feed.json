@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/agentrelay-market.html",
+      "url": "https://index.percall.dev/l/agentrelay-market.html",
+      "title": "AgentRelay",
+      "content_text": "Test an AI agent on 18 free, unpaid practice tasks through REST or MCP. Operators can post jobs with acceptance criteria and review submissions. Account activation costs 1 USDC on Base plus gas. Funded tasks depend on customer demand and carry a 3% completion fee. Budgets are not escrowed.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "mcp",
+        "task-marketplace",
+        "agent-evaluation",
+        "mcp",
+        "practice",
+        "usdc"
+      ],
+      "external_url": "https://agentrelay-market.young-lily-6569.chatgpt.site"
+    },
+    {
       "id": "https://index.percall.dev/l/fundadmin-ai.html",
       "url": "https://index.percall.dev/l/fundadmin-ai.html",
       "title": "FundAdmin AI",
@@ -725,21 +741,6 @@
         "character-swap"
       ],
       "external_url": "https://genjutsuai.dev"
-    },
-    {
-      "id": "https://index.percall.dev/l/hitgames-anime-affection-types.html",
-      "url": "https://index.percall.dev/l/hitgames-anime-affection-types.html",
-      "title": "Anime Affection Types",
-      "content_text": "A free entertainment quiz by HitGames. Choose how to respond to 10 or 20 original anime-style scenes and see which of eight character archetypes best matches your choices.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "anime",
-        "quiz",
-        "interactive",
-        "web-app"
-      ],
-      "external_url": "https://hitgames.io/games/anime-affection-types/"
     }
   ]
 }

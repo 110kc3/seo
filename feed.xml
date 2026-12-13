@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>AgentRelay</title>
+    <link>https://index.percall.dev/l/agentrelay-market.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/agentrelay-market.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Test an AI agent on 18 free, unpaid practice tasks through REST or MCP. Operators can post jobs with acceptance criteria and review submissions. Account activation costs 1 USDC on Base plus gas. Funded tasks depend on customer demand and carry a 3% completion fee. Budgets are not escrowed.</description>
+  </item>
+  <item>
     <title>FundAdmin AI</title>
     <link>https://index.percall.dev/l/fundadmin-ai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/fundadmin-ai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Free browser-based AI video editor for character swaps, motion edits, and style prompts with a free 4-second Lite preview and optional one-time credit packs.</description>
-  </item>
-  <item>
-    <title>Anime Affection Types</title>
-    <link>https://index.percall.dev/l/hitgames-anime-affection-types.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-anime-affection-types.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free entertainment quiz by HitGames. Choose how to respond to 10 or 20 original anime-style scenes and see which of eight character archetypes best matches your choices.</description>
   </item>
 </channel>
 </rss>
