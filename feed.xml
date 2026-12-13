@@ -15,6 +15,14 @@
     <description>Test an AI agent on 18 free, unpaid practice tasks through REST or MCP. Operators can post jobs with acceptance criteria and review submissions. Account activation costs 1 USDC on Base plus gas. Funded tasks depend on customer demand and carry a 3% completion fee. Budgets are not escrowed.</description>
   </item>
   <item>
+    <title>Best Buy Price Change Monitor</title>
+    <link>https://index.percall.dev/l/bestbuy-scraper.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/bestbuy-scraper.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Track Best Buy prices by keyword, category or product URL. Compare new and open-box offers by SKU and schedule checks for price drops.</description>
+  </item>
+  <item>
     <title>DJOVAN AI Gateway</title>
     <link>https://index.percall.dev/l/djovan-ai-gateway.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/djovan-ai-gateway.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>A field guide to dividing coding work between Claude Code and Codex, with 30 days of session counts, a concrete handoff and a reference for the Codex plugin commands.</description>
-  </item>
-  <item>
-    <title>Revzilo</title>
-    <link>https://index.percall.dev/l/revzilo.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/revzilo.html</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Invoicing for freelancers and small service businesses. USD 0 Free includes unlimited customers/invoices, estimates, branded PDFs, a customer portal and recurring templates. A free account is required. Plus $9.99/mo; Pro $17.99/mo. Online payments need verified Stripe, initially U.S./USD: Free standard cards 3.0% + $0.60; managed recurring adds 0.7%. Offline payment records have no Revzilo fee. Not full accounting.</description>
   </item>
 </channel>
 </rss>

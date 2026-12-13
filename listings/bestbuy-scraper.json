@@ -1,0 +1,18 @@
+{
+  "slug": "bestbuy-scraper",
+  "name": "Best Buy Price Change Monitor",
+  "url": "https://apify.com/benthepythondev/bestbuy-scraper",
+  "description": "Track Best Buy prices by keyword, category or product URL. Compare new and open-box offers by SKU and schedule checks for price drops.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "retail",
+    "price-tracking",
+    "electronics",
+    "apify"
+  ],
+  "created": "2026-12-13",
+  "github_user": "benthepythondev00",
+  "tier": "free",
+  "origin": "self-registered"
+}
