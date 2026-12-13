@@ -1,0 +1,24 @@
+{
+  "slug": "japan-financial-watch",
+  "name": "Japan Financial Watch",
+  "url": "https://x402-boj-macro-snapshot.vercel.app/",
+  "description": "Find Japanese stock earnings PDFs by ticker or company name. Check sales, operating income or parent net income with page citations and year-over-year changes. Compare EDINET filings, check BOJ rates, JGB yields, GDP, CPI and bank dates. Free MCP coverage checks and unsigned quotes. Approved x402 purchases use USDC on Base. 日本株の決算資料、半期報告書、売上高・営業利益・純利益の前年同期比を原典付きで取得。",
+  "category": "api",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://x402-boj-macro-snapshot.vercel.app/llms.txt",
+    "openapi": "https://x402-boj-macro-snapshot.vercel.app/openapi.json",
+    "mcp": "https://x402-boj-macro-snapshot.vercel.app/mcp"
+  },
+  "tags": [
+    "japan",
+    "earnings",
+    "edinet",
+    "x402",
+    "mcp"
+  ],
+  "created": "2026-12-13",
+  "github_user": "andoseiryu-atlassupport",
+  "tier": "free",
+  "origin": "self-registered"
+}

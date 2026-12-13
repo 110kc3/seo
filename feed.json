@@ -22,6 +22,22 @@
       "external_url": "https://fundadmin.dev/"
     },
     {
+      "id": "https://index.percall.dev/l/japan-financial-watch.html",
+      "url": "https://index.percall.dev/l/japan-financial-watch.html",
+      "title": "Japan Financial Watch",
+      "content_text": "Find Japanese stock earnings PDFs by ticker or company name. Check sales, operating income or parent net income with page citations and year-over-year changes. Compare EDINET filings, check BOJ rates, JGB yields, GDP, CPI and bank dates. Free MCP coverage checks and unsigned quotes. Approved x402 purchases use USDC on Base. 日本株の決算資料、半期報告書、売上高・営業利益・純利益の前年同期比を原典付きで取得。",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "japan",
+        "earnings",
+        "edinet",
+        "x402",
+        "mcp"
+      ],
+      "external_url": "https://x402-boj-macro-snapshot.vercel.app/"
+    },
+    {
       "id": "https://index.percall.dev/l/austinsdomain.html",
       "url": "https://index.percall.dev/l/austinsdomain.html",
       "title": "AustinsDomain",
@@ -722,21 +738,6 @@
         "quiz"
       ],
       "external_url": "https://hitgames.io/games/signal-survey/"
-    },
-    {
-      "id": "https://index.percall.dev/l/hitgames-trench-signal.html",
-      "url": "https://index.percall.dev/l/hitgames-trench-signal.html",
-      "title": "Trench Signal",
-      "content_text": "A free daily rare-answer trivia game from HitGames. Name a valid English answer for each prompt. Less obvious valid answers score more. Play the shared Daily Dive or try practice without an account or download.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "trivia",
-        "word-game",
-        "daily",
-        "browser-game"
-      ],
-      "external_url": "https://hitgames.io/games/trench-signal/"
     }
   ]
 }

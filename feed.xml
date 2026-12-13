@@ -15,6 +15,14 @@
     <description>Open-source AI skills for fund accountants to check capital calls, reconcile investor statements and trace obligations in partnership agreements. Findings are drafts for human review. AI host charges may apply.</description>
   </item>
   <item>
+    <title>Japan Financial Watch</title>
+    <link>https://index.percall.dev/l/japan-financial-watch.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/japan-financial-watch.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Find Japanese stock earnings PDFs by ticker or company name. Check sales, operating income or parent net income with page citations and year-over-year changes. Compare EDINET filings, check BOJ rates, JGB yields, GDP, CPI and bank dates. Free MCP coverage checks and unsigned quotes. Approved x402 purchases use USDC on Base. 日本株の決算資料、半期報告書、売上高・営業利益・純利益の前年同期比を原典付きで取得。</description>
+  </item>
+  <item>
     <title>AustinsDomain</title>
     <link>https://index.percall.dev/l/austinsdomain.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/austinsdomain.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A free daily browser trivia game by HitGames. Type one answer per question over six prompts, choosing a track that rewards familiar answers, unusual answers or date-based answers. Also includes an archive and untimed practice.</description>
-  </item>
-  <item>
-    <title>Trench Signal</title>
-    <link>https://index.percall.dev/l/hitgames-trench-signal.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-trench-signal.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free daily rare-answer trivia game from HitGames. Name a valid English answer for each prompt. Less obvious valid answers score more. Play the shared Daily Dive or try practice without an account or download.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 475 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 476 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (475)
+## All listings (476)
 
 ### FundAdmin AI (fundadmin-ai)
 - url: https://fundadmin.dev/
@@ -312,6 +312,16 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://fundadmin.dev/llms.txt
 - listing JSON: https://index.percall.dev/listings/fundadmin-ai.json
 - listing page: https://index.percall.dev/l/fundadmin-ai.html
+
+### Japan Financial Watch (japan-financial-watch)
+- url: https://x402-boj-macro-snapshot.vercel.app/
+- category: api · pricing: freemium · tags: japan, earnings, edinet, x402, mcp
+- Find Japanese stock earnings PDFs by ticker or company name. Check sales, operating income or parent net income with page citations and year-over-year changes. Compare EDINET filings, check BOJ rates, JGB yields, GDP, CPI and bank dates. Free MCP coverage checks and unsigned quotes. Approved x402 purchases use USDC on Base. 日本株の決算資料、半期報告書、売上高・営業利益・純利益の前年同期比を原典付きで取得。
+- llms_txt: https://x402-boj-macro-snapshot.vercel.app/llms.txt
+- openapi: https://x402-boj-macro-snapshot.vercel.app/openapi.json
+- mcp: https://x402-boj-macro-snapshot.vercel.app/mcp
+- listing JSON: https://index.percall.dev/listings/japan-financial-watch.json
+- listing page: https://index.percall.dev/l/japan-financial-watch.html
 
 ### AustinsDomain (austinsdomain)
 - url: https://austinsdomain.com/
