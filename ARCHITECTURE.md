@@ -191,13 +191,14 @@ cache prefix is versioned separately from check sets to discard older projection
 
 ### Score GitHub Action — 2026-12-13
 
-`action/` is a dependency-free JavaScript Action (`node24`) that calls the free
-`GET /api/score` and turns the result into step outputs, a step summary and an
-optional score threshold. It calls the live endpoint instead of running
-`worker/audit.js`, because the audit depends on Cloudflare's `HTMLRewriter` and
-the published grade must stay the single source. Service-side failures (rate
-limit, network, 5xx) warn by default; target and input failures fail the step.
-`action/` is excluded from the asset upload. Details: `docs/github-action.md`.
+The [agent-readability GitHub Action](https://github.com/110kc3/agent-readability-action)
+lives in its own repository so it can be listed on GitHub Marketplace, which only
+lists an `action.yml` at a repository root. It is a client of the free
+`GET /api/score` and identifies itself with the User-Agent
+`agent-readability-score-action`. It does not run `worker/audit.js`, which depends on
+Cloudflare's `HTMLRewriter`; the published grade stays the single source. Changes to
+the score response shape (`ok`, `score`, `letter`, `passed`, `total_checks`, `checks`,
+`code`) must stay compatible with that client.
 
 ### Scheduled registry scoring — 2026-10-03
 

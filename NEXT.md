@@ -20,12 +20,15 @@ supersede older ones. Contributor PR #428 proposed the same test fix.
 ### 2026-12-13 — score GitHub Action (owner-selected)
 
 The owner selected one new product item on 13 December: a free GitHub Action that
-grades a deployed URL with `GET /api/score` and can fail below a threshold
-(`action/`, `docs/github-action.md`). This is an explicit exception for that item
-only; the commercial-evidence gate otherwise stays in force. Other ideas from the
-same review are recorded privately in the vault, not queued here.
-Owner decision outstanding: a Marketplace listing needs a separate public
-repository with a root `action.yml` and no workflow files.
+grades a deployed URL with `GET /api/score` and can fail below a threshold. It first
+shipped here as `action/` (`3c3a209`) and moved the same day to
+[110kc3/agent-readability-action](https://github.com/110kc3/agent-readability-action)
+(release `v1.0.0`, tag `v1`), because Marketplace lists only a root `action.yml`. This
+is an explicit exception for that item only; the commercial-evidence gate otherwise
+stays in force. Other ideas from the same review are recorded privately in the vault.
+Owner action outstanding: publish the `v1.0.0` release to Marketplace (accept the
+Marketplace Developer Agreement, edit the release, tick "Publish this Action to the
+GitHub Marketplace", pick a category; needs 2FA).
 
 ### 2026-12-10 — README registry growth chart
 

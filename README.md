@@ -46,11 +46,11 @@ the [update workflow](https://github.com/110kc3/seo/issues/new?template=update.y
 
 ## Score your site in CI
 
-The [agent-readability GitHub Action](docs/github-action.md) grades a deployed
-URL with the free score and can fail a workflow below a threshold:
+The [agent-readability GitHub Action](https://github.com/110kc3/agent-readability-action)
+grades a deployed URL with the free score and can fail a workflow below a threshold:
 
 ```yaml
-- uses: 110kc3/seo/action@main
+- uses: 110kc3/agent-readability-action@v1
   with:
     url: https://your-site.example
     min-score: 55
