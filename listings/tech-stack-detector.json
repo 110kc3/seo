@@ -1,0 +1,18 @@
+{
+  "slug": "tech-stack-detector",
+  "name": "Tech Stack Detector",
+  "url": "https://apify.com/benthepythondev/tech-stack-detector",
+  "description": "Check a list of websites for content management systems, analytics tools, payment providers and CDNs. DNS records help identify the email services connected to each domain.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "web-development",
+    "analytics",
+    "domain-data",
+    "apify"
+  ],
+  "created": "2026-12-13",
+  "github_user": "benthepythondev00",
+  "tier": "free",
+  "origin": "self-registered"
+}

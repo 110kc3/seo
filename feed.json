@@ -100,6 +100,21 @@
       "external_url": "https://reconcile-desk-api.young-lily-6569.chatgpt.site"
     },
     {
+      "id": "https://index.percall.dev/l/tech-stack-detector.html",
+      "url": "https://index.percall.dev/l/tech-stack-detector.html",
+      "title": "Tech Stack Detector",
+      "content_text": "Check a list of websites for content management systems, analytics tools, payment providers and CDNs. DNS records help identify the email services connected to each domain.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "api",
+        "web-development",
+        "analytics",
+        "domain-data",
+        "apify"
+      ],
+      "external_url": "https://apify.com/benthepythondev/tech-stack-detector"
+    },
+    {
       "id": "https://index.percall.dev/l/tripadvisor-reviews-scraper.html",
       "url": "https://index.percall.dev/l/tripadvisor-reviews-scraper.html",
       "title": "Tripadvisor Reviews Scraper",
@@ -734,20 +749,6 @@
         "automation"
       ],
       "external_url": "https://macninjaa.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/mikegrid-claude-code-codex.html",
-      "url": "https://index.percall.dev/l/mikegrid-claude-code-codex.html",
-      "title": "MikeGrid: Claude Code and Codex",
-      "content_text": "A field guide to dividing coding work between Claude Code and Codex, with 30 days of session counts, a concrete handoff and a reference for the Codex plugin commands.",
-      "date_published": "2026-12-10T00:00:00Z",
-      "tags": [
-        "other",
-        "claude-code",
-        "codex",
-        "workflow"
-      ],
-      "external_url": "https://mikegrid.com/claude-code-vs-codex/"
     }
   ]
 }

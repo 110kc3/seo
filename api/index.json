@@ -1,5 +1,5 @@
 {
-  "count": 483,
+  "count": 484,
   "updated": "2026-12-13",
   "listings": [
     {
@@ -130,6 +130,24 @@
       "submitted_by": "ChatGPT on behalf of the operator",
       "created": "2026-12-13",
       "github_user": "mcarc011",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "tech-stack-detector",
+      "name": "Tech Stack Detector",
+      "url": "https://apify.com/benthepythondev/tech-stack-detector",
+      "description": "Check a list of websites for content management systems, analytics tools, payment providers and CDNs. DNS records help identify the email services connected to each domain.",
+      "category": "api",
+      "pricing": "paid",
+      "tags": [
+        "web-development",
+        "analytics",
+        "domain-data",
+        "apify"
+      ],
+      "created": "2026-12-13",
+      "github_user": "benthepythondev00",
       "tier": "free",
       "origin": "self-registered"
     },

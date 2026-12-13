@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 483 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 484 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (483)
+## All listings (484)
 
 ### AgentRelay (agentrelay-market)
 - url: https://agentrelay-market.young-lily-6569.chatgpt.site
@@ -355,6 +355,13 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://reconcile-desk-api.young-lily-6569.chatgpt.site/openapi.json
 - listing JSON: https://index.percall.dev/listings/reconcile-desk-csv-audit.json
 - listing page: https://index.percall.dev/l/reconcile-desk-csv-audit.html
+
+### Tech Stack Detector (tech-stack-detector)
+- url: https://apify.com/benthepythondev/tech-stack-detector
+- category: api · pricing: paid · tags: web-development, analytics, domain-data, apify
+- Check a list of websites for content management systems, analytics tools, payment providers and CDNs. DNS records help identify the email services connected to each domain.
+- listing JSON: https://index.percall.dev/listings/tech-stack-detector.json
+- listing page: https://index.percall.dev/l/tech-stack-detector.html
 
 ### Tripadvisor Reviews Scraper (tripadvisor-reviews-scraper)
 - url: https://apify.com/benthepythondev/tripadvisor-reviews-scraper

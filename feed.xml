@@ -55,6 +55,14 @@
     <description>Compare two non-sensitive CSV exports by invoice ID to find missing payments, duplicate keys, and amount or date mismatches. Get JSON and CSV reports. Try a free synthetic example. Each successful audit costs 0.01 USDC on Base through x402.</description>
   </item>
   <item>
+    <title>Tech Stack Detector</title>
+    <link>https://index.percall.dev/l/tech-stack-detector.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/tech-stack-detector.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Check a list of websites for content management systems, analytics tools, payment providers and CDNs. DNS records help identify the email services connected to each domain.</description>
+  </item>
+  <item>
     <title>Tripadvisor Reviews Scraper</title>
     <link>https://index.percall.dev/l/tripadvisor-reviews-scraper.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/tripadvisor-reviews-scraper.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Native macOS menu-bar app with configurable AI assistants for files, web tasks and scheduled routines, plus 26 contextual skills and Mac performance tools. It puts idle tabs to sleep and lowers the priority of busy background apps. The core supports macOS 10.15+ and Ninja Bots requires macOS 12+. US$9.99 once for up to three Macs, with a seven-day no-card trial. Connect your own AI plan, API key or local model.</description>
-  </item>
-  <item>
-    <title>MikeGrid: Claude Code and Codex</title>
-    <link>https://index.percall.dev/l/mikegrid-claude-code-codex.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/mikegrid-claude-code-codex.html</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>A field guide to dividing coding work between Claude Code and Codex, with 30 days of session counts, a concrete handoff and a reference for the Codex plugin commands.</description>
   </item>
 </channel>
 </rss>
