@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/fundadmin-ai.html",
+      "url": "https://index.percall.dev/l/fundadmin-ai.html",
+      "title": "FundAdmin AI",
+      "content_text": "Open-source AI skills for fund accountants to check capital calls, reconcile investor statements and trace obligations in partnership agreements. Findings are drafts for human review. AI host charges may apply.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "other",
+        "fund-administration",
+        "fund-accounting",
+        "private-equity",
+        "agent-skills",
+        "document-review"
+      ],
+      "external_url": "https://fundadmin.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/austinsdomain.html",
       "url": "https://index.percall.dev/l/austinsdomain.html",
       "title": "AustinsDomain",
@@ -721,21 +737,6 @@
         "browser-game"
       ],
       "external_url": "https://hitgames.io/games/trench-signal/"
-    },
-    {
-      "id": "https://index.percall.dev/l/hitgames-virtue-compass.html",
-      "url": "https://index.percall.dev/l/hitgames-virtue-compass.html",
-      "title": "Virtue Compass",
-      "content_text": "A free interactive self-reflection quiz by HitGames. Respond to 14 or 28 everyday scenarios and see your strongest tendencies across seven classical virtues, along with a small habit to try.",
-      "date_published": "2026-12-09T00:00:00Z",
-      "tags": [
-        "app",
-        "quiz",
-        "self-reflection",
-        "learning",
-        "web-app"
-      ],
-      "external_url": "https://hitgames.io/games/virtue-compass/"
     }
   ]
 }

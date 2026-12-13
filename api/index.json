@@ -1,7 +1,29 @@
 {
-  "count": 474,
-  "updated": "2026-12-12",
+  "count": 475,
+  "updated": "2026-12-13",
   "listings": [
+    {
+      "slug": "fundadmin-ai",
+      "name": "FundAdmin AI",
+      "url": "https://fundadmin.dev/",
+      "description": "Open-source AI skills for fund accountants to check capital calls, reconcile investor statements and trace obligations in partnership agreements. Findings are drafts for human review. AI host charges may apply.",
+      "category": "other",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://fundadmin.dev/llms.txt"
+      },
+      "tags": [
+        "fund-administration",
+        "fund-accounting",
+        "private-equity",
+        "agent-skills",
+        "document-review"
+      ],
+      "created": "2026-12-13",
+      "github_user": "davendra",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "austinsdomain",
       "name": "AustinsDomain",

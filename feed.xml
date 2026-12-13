@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>FundAdmin AI</title>
+    <link>https://index.percall.dev/l/fundadmin-ai.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/fundadmin-ai.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>Open-source AI skills for fund accountants to check capital calls, reconcile investor statements and trace obligations in partnership agreements. Findings are drafts for human review. AI host charges may apply.</description>
+  </item>
+  <item>
     <title>AustinsDomain</title>
     <link>https://index.percall.dev/l/austinsdomain.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/austinsdomain.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A free daily rare-answer trivia game from HitGames. Name a valid English answer for each prompt. Less obvious valid answers score more. Play the shared Daily Dive or try practice without an account or download.</description>
-  </item>
-  <item>
-    <title>Virtue Compass</title>
-    <link>https://index.percall.dev/l/hitgames-virtue-compass.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-virtue-compass.html</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free interactive self-reflection quiz by HitGames. Respond to 14 or 28 everyday scenarios and see your strongest tendencies across seven classical virtues, along with a small habit to try.</description>
   </item>
 </channel>
 </rss>

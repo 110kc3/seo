@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 474 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 475 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (474)
+## All listings (475)
+
+### FundAdmin AI (fundadmin-ai)
+- url: https://fundadmin.dev/
+- category: other · pricing: free · tags: fund-administration, fund-accounting, private-equity, agent-skills, document-review
+- Open-source AI skills for fund accountants to check capital calls, reconcile investor statements and trace obligations in partnership agreements. Findings are drafts for human review. AI host charges may apply.
+- llms_txt: https://fundadmin.dev/llms.txt
+- listing JSON: https://index.percall.dev/listings/fundadmin-ai.json
+- listing page: https://index.percall.dev/l/fundadmin-ai.html
 
 ### AustinsDomain (austinsdomain)
 - url: https://austinsdomain.com/
