@@ -54,6 +54,22 @@
       "external_url": "https://promptayesha.net/"
     },
     {
+      "id": "https://index.percall.dev/l/vamiguard.html",
+      "url": "https://index.percall.dev/l/vamiguard.html",
+      "title": "VamiGuard",
+      "content_text": "VamiGuard is an open-source Chrome and Edge extension that checks AI prompts locally for personal data and credentials. Users can review matches, replace them with placeholders before sending a prompt and restore the original values locally in replies. The Community extension is free. Paid plans add central management.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-privacy",
+        "browser-extension",
+        "data-protection",
+        "prompt-redaction",
+        "open-source"
+      ],
+      "external_url": "https://vamiguard.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/vamithreat.html",
       "url": "https://index.percall.dev/l/vamithreat.html",
       "title": "VamiThreat",
@@ -749,22 +765,6 @@
         "openapi"
       ],
       "external_url": "https://soulbridge.cognme.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/subnano-browse.html",
-      "url": "https://index.percall.dev/l/subnano-browse.html",
-      "title": "Subnano Browse",
-      "content_text": "Search free and paid digital goods, datasets, audits and templates. Subnano Browse is a read-only Streamable HTTP MCP server with no login. Check prices and read free content remotely. To buy, use the full local MCP client with Nano (XNO) or Base USDC (x402) where the seller offers it. Quickstart https://docs.subnano.ai/v1/api/mcp-quickstart",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "x402",
-        "digital-goods",
-        "nano",
-        "usdc"
-      ],
-      "external_url": "https://subnano.ai/mcp"
     }
   ]
 }

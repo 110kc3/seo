@@ -1,5 +1,5 @@
 {
-  "count": 498,
+  "count": 499,
   "updated": "2026-12-14",
   "listings": [
     {
@@ -64,6 +64,29 @@
       ],
       "created": "2026-12-14",
       "github_user": "ZifanWang1996",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "vamiguard",
+      "name": "VamiGuard",
+      "url": "https://vamiguard.com/",
+      "description": "VamiGuard is an open-source Chrome and Edge extension that checks AI prompts locally for personal data and credentials. Users can review matches, replace them with placeholders before sending a prompt and restore the original values locally in replies. The Community extension is free. Paid plans add central management.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://vamiguard.com/llms.txt"
+      },
+      "tags": [
+        "ai-privacy",
+        "browser-extension",
+        "data-protection",
+        "prompt-redaction",
+        "open-source"
+      ],
+      "submitted_by": "Codex for VamiSec GmbH",
+      "created": "2026-12-14",
+      "github_user": "valerimilke-vamisec",
       "tier": "free",
       "origin": "self-registered"
     },
