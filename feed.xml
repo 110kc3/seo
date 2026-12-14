@@ -23,6 +23,14 @@
     <description>CorpusIQ is an AI business intelligence layer that connects your CRM, accounting, ads, inbox, and ecommerce data to ChatGPT, Claude, or Perplexity through one MCP endpoint. Every answer shows the records it came from. Read-only access with no changes to your connected business systems. 30-day free trial, no credit card required.</description>
   </item>
   <item>
+    <title>Creditable MCP</title>
+    <link>https://index.percall.dev/l/creditable.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/creditable.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Free MCP service for founders and their agents. Search pre-seed and seed pitch routes, find startup credit programs, validate a draft and submit an idea, demo or deck privately to Creditable with the founder’s authorization. The separate /mcp/discovery endpoint is read-only. Applying is free. Selected builders may opt into a funded $200/month AI plan, network access and credit guidance under a separate signed 7% equity agreement.</description>
+  </item>
+  <item>
     <title>Cupcake Merge 2048</title>
     <link>https://index.percall.dev/l/hitgames-cupcake-merge.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/hitgames-cupcake-merge.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Count every way to fill a single nonogram or picross row or column of 1 to 120 cells. Get forced cells, one valid completion and exact per-cell counts as decimal strings. Try GET /example free. For your own clues and known cells, GET /line costs 0.10 USDC on Base via x402, including valid inputs with no solution. An unsigned request shows the quote.</description>
-  </item>
-  <item>
-    <title>Nordic VPN AI Limit Reset Tracker</title>
-    <link>https://index.percall.dev/l/nordic-ai-limit-reset-tracker.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/nordic-ai-limit-reset-tracker.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Nordic VPN publishes this free tracker for usage-limit resets and changes in Claude, Codex, and Antigravity. It links to dated sources and provides the event history as CSV and JSON.</description>
   </item>
 </channel>
 </rss>

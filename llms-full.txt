@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 502 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 503 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (502)
+## All listings (503)
 
 ### BuildRoost (buildroost)
 - url: https://buildroost.com
@@ -320,6 +320,16 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mcp2.corpusiq.io/mcp
 - listing JSON: https://index.percall.dev/listings/corpusiq.json
 - listing page: https://index.percall.dev/l/corpusiq.html
+
+### Creditable MCP (creditable)
+- url: https://creditable.vc/agents
+- category: mcp · pricing: free · tags: startup-credits, pre-seed, founder-funding, pitch-decks, venture-capital
+- Free MCP service for founders and their agents. Search pre-seed and seed pitch routes, find startup credit programs, validate a draft and submit an idea, demo or deck privately to Creditable with the founder’s authorization. The separate /mcp/discovery endpoint is read-only. Applying is free. Selected builders may opt into a funded $200/month AI plan, network access and credit guidance under a separate signed 7% equity agreement.
+- llms_txt: https://creditable.vc/llms.txt
+- openapi: https://creditable.vc/openapi.json
+- mcp: https://creditable.vc/mcp
+- listing JSON: https://index.percall.dev/listings/creditable.json
+- listing page: https://index.percall.dev/l/creditable.html
 
 ### Cupcake Merge 2048 (hitgames-cupcake-merge)
 - url: https://hitgames.io/games/cupcake-merge/

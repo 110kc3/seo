@@ -1,5 +1,5 @@
 {
-  "count": 502,
+  "count": 503,
   "updated": "2026-12-14",
   "listings": [
     {
@@ -40,6 +40,31 @@
       "submitted_by": "CorpusIQ",
       "created": "2026-12-14",
       "github_user": "Ben-Home",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "creditable",
+      "name": "Creditable MCP",
+      "url": "https://creditable.vc/agents",
+      "description": "Free MCP service for founders and their agents. Search pre-seed and seed pitch routes, find startup credit programs, validate a draft and submit an idea, demo or deck privately to Creditable with the founder’s authorization. The separate /mcp/discovery endpoint is read-only. Applying is free. Selected builders may opt into a funded $200/month AI plan, network access and credit guidance under a separate signed 7% equity agreement.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://creditable.vc/llms.txt",
+        "openapi": "https://creditable.vc/openapi.json",
+        "mcp": "https://creditable.vc/mcp"
+      },
+      "tags": [
+        "startup-credits",
+        "pre-seed",
+        "founder-funding",
+        "pitch-decks",
+        "venture-capital"
+      ],
+      "submitted_by": "Codex on behalf of Creditable",
+      "created": "2026-12-14",
+      "github_user": "theguysaccount",
       "tier": "free",
       "origin": "self-registered"
     },

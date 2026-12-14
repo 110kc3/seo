@@ -36,6 +36,22 @@
       "external_url": "https://www.corpusiq.io"
     },
     {
+      "id": "https://index.percall.dev/l/creditable.html",
+      "url": "https://index.percall.dev/l/creditable.html",
+      "title": "Creditable MCP",
+      "content_text": "Free MCP service for founders and their agents. Search pre-seed and seed pitch routes, find startup credit programs, validate a draft and submit an idea, demo or deck privately to Creditable with the founder’s authorization. The separate /mcp/discovery endpoint is read-only. Applying is free. Selected builders may opt into a funded $200/month AI plan, network access and credit guidance under a separate signed 7% equity agreement.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "mcp",
+        "startup-credits",
+        "pre-seed",
+        "founder-funding",
+        "pitch-decks",
+        "venture-capital"
+      ],
+      "external_url": "https://creditable.vc/agents"
+    },
+    {
       "id": "https://index.percall.dev/l/hitgames-cupcake-merge.html",
       "url": "https://index.percall.dev/l/hitgames-cupcake-merge.html",
       "title": "Cupcake Merge 2048",
@@ -751,21 +767,6 @@
         "x402"
       ],
       "external_url": "https://nonogram-line-check.run402.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/nordic-ai-limit-reset-tracker.html",
-      "url": "https://index.percall.dev/l/nordic-ai-limit-reset-tracker.html",
-      "title": "Nordic VPN AI Limit Reset Tracker",
-      "content_text": "Nordic VPN publishes this free tracker for usage-limit resets and changes in Claude, Codex, and Antigravity. It links to dated sources and provides the event history as CSV and JSON.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-usage-limits",
-        "claude",
-        "codex",
-        "antigravity"
-      ],
-      "external_url": "https://nordic-devs.com/blog/en-ai-limit-reset/"
     }
   ]
 }
