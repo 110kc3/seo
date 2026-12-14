@@ -31,6 +31,14 @@
     <description>A library of editable AI photo prompts with reference images and example results for couple portraits, background replacement and outfit edits. Users copy the prompts to an external image editor. Browser tools compare before and after images, highlight pixel differences and blend a prepared face patch locally.</description>
   </item>
   <item>
+    <title>VamiThreat</title>
+    <link>https://index.percall.dev/l/vamithreat.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/vamithreat.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>VamiThreat helps development and security teams review software designs. It uses AI to turn descriptions, documents and diagrams into editable data flow diagrams with trust boundaries. Teams can model threats using STRIDE for software and MAESTRO for AI agents, then export findings and mitigations as PDF, Excel or CSV. Pricing is available on request.</description>
+  </item>
+  <item>
     <title>AI Argue: Debate Battle Game</title>
     <link>https://index.percall.dev/l/ai-argue-pickersoft.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/ai-argue-pickersoft.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>Free frontend style playbooks for developers who work with coding agents. Compare before-and-after layouts built from the same brief, copy CSS and Tailwind v4 design tokens, and download style rules for Claude Code, Cursor, or Codex.</description>
-  </item>
-  <item>
-    <title>Juno Public Guide Search</title>
-    <link>https://index.percall.dev/l/juno-public-guide-search.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/juno-public-guide-search.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.</description>
   </item>
 </channel>
 </rss>

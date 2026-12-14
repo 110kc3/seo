@@ -1,0 +1,22 @@
+{
+  "slug": "vamithreat",
+  "name": "VamiThreat",
+  "url": "https://vamithreat.com/",
+  "description": "VamiThreat helps development and security teams review software designs. It uses AI to turn descriptions, documents and diagrams into editable data flow diagrams with trust boundaries. Teams can model threats using STRIDE for software and MAESTRO for AI agents, then export findings and mitigations as PDF, Excel or CSV. Pricing is available on request.",
+  "category": "app",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://vamithreat.com/llms.txt"
+  },
+  "tags": [
+    "threat-modeling",
+    "application-security",
+    "stride",
+    "maestro",
+    "ai-security"
+  ],
+  "created": "2026-12-14",
+  "github_user": "valerimilke-vamisec",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -54,6 +54,22 @@
       "external_url": "https://promptayesha.net/"
     },
     {
+      "id": "https://index.percall.dev/l/vamithreat.html",
+      "url": "https://index.percall.dev/l/vamithreat.html",
+      "title": "VamiThreat",
+      "content_text": "VamiThreat helps development and security teams review software designs. It uses AI to turn descriptions, documents and diagrams into editable data flow diagrams with trust boundaries. Teams can model threats using STRIDE for software and MAESTRO for AI agents, then export findings and mitigations as PDF, Excel or CSV. Pricing is available on request.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "app",
+        "threat-modeling",
+        "application-security",
+        "stride",
+        "maestro",
+        "ai-security"
+      ],
+      "external_url": "https://vamithreat.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/ai-argue-pickersoft.html",
       "url": "https://index.percall.dev/l/ai-argue-pickersoft.html",
       "title": "AI Argue: Debate Battle Game",
@@ -748,21 +764,6 @@
         "tailwind-css"
       ],
       "external_url": "https://uiskills.design/playbooks"
-    },
-    {
-      "id": "https://index.percall.dev/l/juno-public-guide-search.html",
-      "url": "https://index.percall.dev/l/juno-public-guide-search.html",
-      "title": "Juno Public Guide Search",
-      "content_text": "Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "api",
-        "wedding-planning",
-        "planning-studios",
-        "public-search",
-        "resources"
-      ],
-      "external_url": "https://planwithjuno.app/planners/resources"
     }
   ]
 }
