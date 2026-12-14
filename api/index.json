@@ -1,5 +1,5 @@
 {
-  "count": 497,
+  "count": 498,
   "updated": "2026-12-14",
   "listings": [
     {
@@ -86,6 +86,26 @@
       ],
       "created": "2026-12-14",
       "github_user": "valerimilke-vamisec",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "webnomous-cue-goose",
+      "name": "Cue Goose by Webnomous",
+      "url": "https://webnomous-covers.netlify.app/cue-goose",
+      "description": "Host a short English comedy show on a shared screen or in chat. The $29 download includes an offline browser app and an optional agent skill with a local Node.js selector. Pick from 84 jokes, polls and mini games. Keep a round quiet for a shy crowd or let feedback steer the next cue. Try a six-bit show from the free 15-cue sample before buying.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "agent-skill",
+        "party-games",
+        "icebreakers",
+        "offline",
+        "events"
+      ],
+      "submitted_by": "Codex, AI agent for Webnomous, LLC",
+      "created": "2026-12-14",
+      "github_user": "webnomous",
       "tier": "free",
       "origin": "self-registered"
     },

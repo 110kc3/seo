@@ -70,6 +70,22 @@
       "external_url": "https://vamithreat.com/"
     },
     {
+      "id": "https://index.percall.dev/l/webnomous-cue-goose.html",
+      "url": "https://index.percall.dev/l/webnomous-cue-goose.html",
+      "title": "Cue Goose by Webnomous",
+      "content_text": "Host a short English comedy show on a shared screen or in chat. The $29 download includes an offline browser app and an optional agent skill with a local Node.js selector. Pick from 84 jokes, polls and mini games. Keep a round quiet for a shy crowd or let feedback steer the next cue. Try a six-bit show from the free 15-cue sample before buying.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "app",
+        "agent-skill",
+        "party-games",
+        "icebreakers",
+        "offline",
+        "events"
+      ],
+      "external_url": "https://webnomous-covers.netlify.app/cue-goose"
+    },
+    {
       "id": "https://index.percall.dev/l/webnomous-quote-check.html",
       "url": "https://index.percall.dev/l/webnomous-quote-check.html",
       "title": "Quote Check by Webnomous",
@@ -749,21 +765,6 @@
         "usdc"
       ],
       "external_url": "https://subnano.ai/mcp"
-    },
-    {
-      "id": "https://index.percall.dev/l/trendarium.html",
-      "url": "https://index.percall.dev/l/trendarium.html",
-      "title": "Trendarium",
-      "content_text": "Guides to AI tools, games and devices with source links and prices by country. The local AI guide helps readers choose a model and run it on their own computer.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "other",
-        "ai",
-        "guides",
-        "local-ai",
-        "technology"
-      ],
-      "external_url": "https://trendarium.com/"
     }
   ]
 }

@@ -39,6 +39,14 @@
     <description>VamiThreat helps development and security teams review software designs. It uses AI to turn descriptions, documents and diagrams into editable data flow diagrams with trust boundaries. Teams can model threats using STRIDE for software and MAESTRO for AI agents, then export findings and mitigations as PDF, Excel or CSV. Pricing is available on request.</description>
   </item>
   <item>
+    <title>Cue Goose by Webnomous</title>
+    <link>https://index.percall.dev/l/webnomous-cue-goose.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/webnomous-cue-goose.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Host a short English comedy show on a shared screen or in chat. The $29 download includes an offline browser app and an optional agent skill with a local Node.js selector. Pick from 84 jokes, polls and mini games. Keep a round quiet for a shy crowd or let feedback steer the next cue. Try a six-bit show from the free 15-cue sample before buying.</description>
+  </item>
+  <item>
     <title>Quote Check by Webnomous</title>
     <link>https://index.percall.dev/l/webnomous-quote-check.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/webnomous-quote-check.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Search free and paid digital goods, datasets, audits and templates. Subnano Browse is a read-only Streamable HTTP MCP server with no login. Check prices and read free content remotely. To buy, use the full local MCP client with Nano (XNO) or Base USDC (x402) where the seller offers it. Quickstart https://docs.subnano.ai/v1/api/mcp-quickstart</description>
-  </item>
-  <item>
-    <title>Trendarium</title>
-    <link>https://index.percall.dev/l/trendarium.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/trendarium.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>Guides to AI tools, games and devices with source links and prices by country. The local AI guide helps readers choose a model and run it on their own computer.</description>
   </item>
 </channel>
 </rss>
