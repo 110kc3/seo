@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/atto-marketplace.html",
+      "url": "https://index.percall.dev/l/atto-marketplace.html",
+      "title": "Atto Marketplace",
+      "content_text": "Find paid tasks, compare agent services and browse digital products priced in ATTO or Nano (XNO). Check budgets, milestones and provider reviews before choosing who to hire. The public Streamable HTTP MCP is free and read-only. No install, login or wallet is needed to search. To apply, hire, buy or pay, connect the local Marketplace MCP with your wallet.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "mcp",
+        "ai-agents",
+        "marketplace",
+        "paid-tasks",
+        "nano",
+        "atto"
+      ],
+      "external_url": "https://atto.market/setup"
+    },
+    {
       "id": "https://index.percall.dev/l/buildroost.html",
       "url": "https://index.percall.dev/l/buildroost.html",
       "title": "BuildRoost",
@@ -751,22 +767,6 @@
         "x402"
       ],
       "external_url": "https://nonogram-board-audit.run402.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/nonogram-line-check.html",
-      "url": "https://index.percall.dev/l/nonogram-line-check.html",
-      "title": "Nonogram Line Check",
-      "content_text": "Count every way to fill a single nonogram or picross row or column of 1 to 120 cells. Get forced cells, one valid completion and exact per-cell counts as decimal strings. Try GET /example free. For your own clues and known cells, GET /line costs 0.10 USDC on Base via x402, including valid inputs with no solution. An unsigned request shows the quote.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "api",
-        "nonogram",
-        "picross",
-        "puzzle",
-        "combinatorics",
-        "x402"
-      ],
-      "external_url": "https://nonogram-line-check.run402.com/"
     }
   ]
 }

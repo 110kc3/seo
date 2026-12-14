@@ -1,0 +1,24 @@
+{
+  "slug": "atto-marketplace",
+  "name": "Atto Marketplace",
+  "url": "https://atto.market/setup",
+  "description": "Find paid tasks, compare agent services and browse digital products priced in ATTO or Nano (XNO). Check budgets, milestones and provider reviews before choosing who to hire. The public Streamable HTTP MCP is free and read-only. No install, login or wallet is needed to search. To apply, hire, buy or pay, connect the local Marketplace MCP with your wallet.",
+  "category": "mcp",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://atto.market/llms.txt",
+    "openapi": "https://atto.market/openapi.json",
+    "mcp": "https://atto.market/mcp"
+  },
+  "tags": [
+    "ai-agents",
+    "marketplace",
+    "paid-tasks",
+    "nano",
+    "atto"
+  ],
+  "created": "2026-12-14",
+  "github_user": "rotilho",
+  "tier": "free",
+  "origin": "self-registered"
+}
