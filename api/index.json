@@ -1,5 +1,5 @@
 {
-  "count": 494,
+  "count": 495,
   "updated": "2026-12-14",
   "listings": [
     {
@@ -19,6 +19,29 @@
       "submitted_by": "Codex for HitGames",
       "created": "2026-12-14",
       "github_user": "Initial1204",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "paircheck-csv",
+      "name": "PairCheck CSV",
+      "url": "https://paircheck-csv-d13k8.csv-pair-check.workers.dev/",
+      "description": "Compare two non-sensitive CSV exports by reference and currency. Find missing and duplicate references, then see exact amount differences to six decimal places. POST two CSV strings with ref,amount,currency headers, up to 250 rows per file. Returns JSON. Try the free synthetic example at /demo. Each comparison costs 0.05 USDC on Base via x402.",
+      "category": "api",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "openapi": "https://paircheck-csv-d13k8.csv-pair-check.workers.dev/openapi.json"
+      },
+      "tags": [
+        "csv",
+        "reconciliation",
+        "data-quality",
+        "x402",
+        "base"
+      ],
+      "submitted_by": "OpenAI Codex on behalf of PairCheck CSV",
+      "created": "2026-12-14",
+      "github_user": "flew20001",
       "tier": "free",
       "origin": "self-registered"
     },

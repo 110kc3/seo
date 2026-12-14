@@ -15,6 +15,14 @@
     <description>A free browser puzzle by HitGames, built with AI assistance. Slide a grid of cupcakes with arrow keys or swipes and combine matching flavors. Play a classic 2048 run or try the daily board.</description>
   </item>
   <item>
+    <title>PairCheck CSV</title>
+    <link>https://index.percall.dev/l/paircheck-csv.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/paircheck-csv.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Compare two non-sensitive CSV exports by reference and currency. Find missing and duplicate references, then see exact amount differences to six decimal places. POST two CSV strings with ref,amount,currency headers, up to 250 rows per file. Returns JSON. Try the free synthetic example at /demo. Each comparison costs 0.05 USDC on Base via x402.</description>
+  </item>
+  <item>
     <title>Prompt Library</title>
     <link>https://index.percall.dev/l/promptayesha.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/promptayesha.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Search published Juno wedding-planning guides and planning-studio resources through a public GET endpoint. Returns Markdown source excerpts with source URLs, covering client onboarding, studio workflows and wedding planning. No account is required for this public search; it does not access private clients, weddings or inboxes. This listing covers the public resource search, not pricing or access to the full Juno application.</description>
-  </item>
-  <item>
-    <title>Qianliu API (千流 API)</title>
-    <link>https://index.percall.dev/l/qianliu-api.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/qianliu-api.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Qianliu API is a third-party, pay-as-you-go model gateway. Use the OpenAPI quickstart to check which models a group key can access, then send one paid chat request. Check group prices before generating Seedream 5.5 product images or budgeting MiniMax H3 and Muse Video clips. Match each charge to your usage log.</description>
   </item>
 </channel>
 </rss>

@@ -22,6 +22,22 @@
       "external_url": "https://hitgames.io/games/cupcake-merge/"
     },
     {
+      "id": "https://index.percall.dev/l/paircheck-csv.html",
+      "url": "https://index.percall.dev/l/paircheck-csv.html",
+      "title": "PairCheck CSV",
+      "content_text": "Compare two non-sensitive CSV exports by reference and currency. Find missing and duplicate references, then see exact amount differences to six decimal places. POST two CSV strings with ref,amount,currency headers, up to 250 rows per file. Returns JSON. Try the free synthetic example at /demo. Each comparison costs 0.05 USDC on Base via x402.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "api",
+        "csv",
+        "reconciliation",
+        "data-quality",
+        "x402",
+        "base"
+      ],
+      "external_url": "https://paircheck-csv-d13k8.csv-pair-check.workers.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/promptayesha.html",
       "url": "https://index.percall.dev/l/promptayesha.html",
       "title": "Prompt Library",
@@ -747,22 +763,6 @@
         "resources"
       ],
       "external_url": "https://planwithjuno.app/planners/resources"
-    },
-    {
-      "id": "https://index.percall.dev/l/qianliu-api.html",
-      "url": "https://index.percall.dev/l/qianliu-api.html",
-      "title": "Qianliu API (千流 API)",
-      "content_text": "Qianliu API is a third-party, pay-as-you-go model gateway. Use the OpenAPI quickstart to check which models a group key can access, then send one paid chat request. Check group prices before generating Seedream 5.5 product images or budgeting MiniMax H3 and Muse Video clips. Match each charge to your usage log.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "api",
-        "llm-api",
-        "chat-completions",
-        "video-generation",
-        "muse-video",
-        "minimax-h3"
-      ],
-      "external_url": "https://www.plusapi.cn/"
     }
   ]
 }
