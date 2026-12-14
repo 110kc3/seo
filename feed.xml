@@ -15,6 +15,14 @@
     <description>Find paid tasks, compare agent services and browse digital products priced in ATTO or Nano (XNO). Check budgets, milestones and provider reviews before choosing who to hire. The public Streamable HTTP MCP is free and read-only. No install, login or wallet is needed to search. To apply, hire, buy or pay, connect the local Marketplace MCP with your wallet.</description>
   </item>
   <item>
+    <title>Atto Wallet MCP</title>
+    <link>https://index.percall.dev/l/atto-wallet-mcp.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/atto-wallet-mcp.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Check ATTO balances, review transaction history and follow incoming payments from a local MCP client. The wallet starts read-only by default. Transfers require limits approved in your own terminal. Run npx --yes @attocash/mcp@latest setup locally with Node.js 24.15.0+ and an OS password store. The server uses stdio.</description>
+  </item>
+  <item>
     <title>BuildRoost</title>
     <link>https://index.percall.dev/l/buildroost.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/buildroost.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.</description>
-  </item>
-  <item>
-    <title>Nonogram Board Audit</title>
-    <link>https://index.percall.dev/l/nonogram-board-audit.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/nonogram-board-audit.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Check a black-and-white nonogram or picross puzzle up to 25 by 25 cells for contradictions, forced cells and uniqueness. Try GET /example or validate the input format free with POST /preflight. GET /check and POST /audit each cost 0.05 USDC on Base via x402. The fee also applies if the result is undetermined after 4,096 line checks.</description>
   </item>
 </channel>
 </rss>

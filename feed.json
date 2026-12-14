@@ -22,6 +22,22 @@
       "external_url": "https://atto.market/setup"
     },
     {
+      "id": "https://index.percall.dev/l/atto-wallet-mcp.html",
+      "url": "https://index.percall.dev/l/atto-wallet-mcp.html",
+      "title": "Atto Wallet MCP",
+      "content_text": "Check ATTO balances, review transaction history and follow incoming payments from a local MCP client. The wallet starts read-only by default. Transfers require limits approved in your own terminal. Run npx --yes @attocash/mcp@latest setup locally with Node.js 24.15.0+ and an OS password store. The server uses stdio.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "mcp",
+        "atto",
+        "wallet",
+        "payments",
+        "stdio",
+        "local"
+      ],
+      "external_url": "https://github.com/attocash/integrations/tree/main/atto-mcp"
+    },
+    {
       "id": "https://index.percall.dev/l/buildroost.html",
       "url": "https://index.percall.dev/l/buildroost.html",
       "title": "BuildRoost",
@@ -751,22 +767,6 @@
         "episode-guides"
       ],
       "external_url": "https://mydramadb.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/nonogram-board-audit.html",
-      "url": "https://index.percall.dev/l/nonogram-board-audit.html",
-      "title": "Nonogram Board Audit",
-      "content_text": "Check a black-and-white nonogram or picross puzzle up to 25 by 25 cells for contradictions, forced cells and uniqueness. Try GET /example or validate the input format free with POST /preflight. GET /check and POST /audit each cost 0.05 USDC on Base via x402. The fee also applies if the result is undetermined after 4,096 line checks.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "api",
-        "nonogram",
-        "picross",
-        "puzzle",
-        "constraint-solving",
-        "x402"
-      ],
-      "external_url": "https://nonogram-board-audit.run402.com/"
     }
   ]
 }

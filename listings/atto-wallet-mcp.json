@@ -1,0 +1,22 @@
+{
+  "slug": "atto-wallet-mcp",
+  "name": "Atto Wallet MCP",
+  "url": "https://github.com/attocash/integrations/tree/main/atto-mcp",
+  "description": "Check ATTO balances, review transaction history and follow incoming payments from a local MCP client. The wallet starts read-only by default. Transfers require limits approved in your own terminal. Run npx --yes @attocash/mcp@latest setup locally with Node.js 24.15.0+ and an OS password store. The server uses stdio.",
+  "category": "mcp",
+  "pricing": "free",
+  "machine_endpoints": {
+    "mcp": "https://github.com/attocash/integrations/blob/main/docs/mcp-reference.md"
+  },
+  "tags": [
+    "atto",
+    "wallet",
+    "payments",
+    "stdio",
+    "local"
+  ],
+  "created": "2026-12-14",
+  "github_user": "rotilho",
+  "tier": "free",
+  "origin": "self-registered"
+}
