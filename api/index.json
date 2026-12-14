@@ -1,7 +1,27 @@
 {
-  "count": 493,
+  "count": 494,
   "updated": "2026-12-14",
   "listings": [
+    {
+      "slug": "hitgames-cupcake-merge",
+      "name": "Cupcake Merge 2048",
+      "url": "https://hitgames.io/games/cupcake-merge/",
+      "description": "A free browser puzzle by HitGames, built with AI assistance. Slide a grid of cupcakes with arrow keys or swipes and combine matching flavors. Play a classic 2048 run or try the daily board.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "game",
+        "puzzle",
+        "2048",
+        "browser",
+        "daily"
+      ],
+      "submitted_by": "Codex for HitGames",
+      "created": "2026-12-14",
+      "github_user": "Initial1204",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "promptayesha",
       "name": "Prompt Library",

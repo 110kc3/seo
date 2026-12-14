@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Cupcake Merge 2048</title>
+    <link>https://index.percall.dev/l/hitgames-cupcake-merge.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-cupcake-merge.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A free browser puzzle by HitGames, built with AI assistance. Slide a grid of cupcakes with arrow keys or swipes and combine matching flavors. Play a classic 2048 run or try the daily board.</description>
+  </item>
+  <item>
     <title>Prompt Library</title>
     <link>https://index.percall.dev/l/promptayesha.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/promptayesha.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Qianliu API is a third-party, pay-as-you-go model gateway. Use the OpenAPI quickstart to check which models a group key can access, then send one paid chat request. Check group prices before generating Seedream 5.5 product images or budgeting MiniMax H3 and Muse Video clips. Match each charge to your usage log.</description>
-  </item>
-  <item>
-    <title>AI Glass Review</title>
-    <link>https://index.percall.dev/l/aiglassreview.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/aiglassreview.html</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>Compare AI smart glasses side by side across camera quality, battery life, audio, weight, and real-world assistant features.</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/hitgames-cupcake-merge.html",
+      "url": "https://index.percall.dev/l/hitgames-cupcake-merge.html",
+      "title": "Cupcake Merge 2048",
+      "content_text": "A free browser puzzle by HitGames, built with AI assistance. Slide a grid of cupcakes with arrow keys or swipes and combine matching flavors. Play a classic 2048 run or try the daily board.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "app",
+        "game",
+        "puzzle",
+        "2048",
+        "browser",
+        "daily"
+      ],
+      "external_url": "https://hitgames.io/games/cupcake-merge/"
+    },
+    {
       "id": "https://index.percall.dev/l/promptayesha.html",
       "url": "https://index.percall.dev/l/promptayesha.html",
       "title": "Prompt Library",
@@ -747,17 +763,6 @@
         "minimax-h3"
       ],
       "external_url": "https://www.plusapi.cn/"
-    },
-    {
-      "id": "https://index.percall.dev/l/aiglassreview.html",
-      "url": "https://index.percall.dev/l/aiglassreview.html",
-      "title": "AI Glass Review",
-      "content_text": "Compare AI smart glasses side by side across camera quality, battery life, audio, weight, and real-world assistant features.",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "other"
-      ],
-      "external_url": "https://aiglassreview.com"
     }
   ]
 }
