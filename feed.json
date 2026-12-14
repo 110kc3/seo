@@ -70,6 +70,22 @@
       "external_url": "https://vamithreat.com/"
     },
     {
+      "id": "https://index.percall.dev/l/webnomous-quote-check.html",
+      "url": "https://index.percall.dev/l/webnomous-quote-check.html",
+      "title": "Quote Check by Webnomous",
+      "content_text": "Check how much you can discount a service quote before it misses a gross margin target. The free browser calculator and downloadable agent skill compare the client price, deposit and gross profit. The Node.js script reads JSON and checks amounts to the cent before rounding the margin. Use it offline to keep client costs local. The page also links to Covers Studio, a paid builder for client-facing calculators.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "app",
+        "agent-skill",
+        "pricing",
+        "quotes",
+        "calculator",
+        "offline"
+      ],
+      "external_url": "https://webnomous-covers.netlify.app/quote-check"
+    },
+    {
       "id": "https://index.percall.dev/l/ai-argue-pickersoft.html",
       "url": "https://index.percall.dev/l/ai-argue-pickersoft.html",
       "title": "AI Argue: Debate Battle Game",
@@ -748,22 +764,6 @@
         "technology"
       ],
       "external_url": "https://trendarium.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/ui-skills-playbooks.html",
-      "url": "https://index.percall.dev/l/ui-skills-playbooks.html",
-      "title": "UI Skills Playbooks",
-      "content_text": "Free frontend style playbooks for developers who work with coding agents. Compare before-and-after layouts built from the same brief, copy CSS and Tailwind v4 design tokens, and download style rules for Claude Code, Cursor, or Codex.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "other",
-        "frontend",
-        "web-design",
-        "coding-agents",
-        "design-tokens",
-        "tailwind-css"
-      ],
-      "external_url": "https://uiskills.design/playbooks"
     }
   ]
 }

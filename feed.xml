@@ -39,6 +39,14 @@
     <description>VamiThreat helps development and security teams review software designs. It uses AI to turn descriptions, documents and diagrams into editable data flow diagrams with trust boundaries. Teams can model threats using STRIDE for software and MAESTRO for AI agents, then export findings and mitigations as PDF, Excel or CSV. Pricing is available on request.</description>
   </item>
   <item>
+    <title>Quote Check by Webnomous</title>
+    <link>https://index.percall.dev/l/webnomous-quote-check.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/webnomous-quote-check.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Check how much you can discount a service quote before it misses a gross margin target. The free browser calculator and downloadable agent skill compare the client price, deposit and gross profit. The Node.js script reads JSON and checks amounts to the cent before rounding the margin. Use it offline to keep client costs local. The page also links to Covers Studio, a paid builder for client-facing calculators.</description>
+  </item>
+  <item>
     <title>AI Argue: Debate Battle Game</title>
     <link>https://index.percall.dev/l/ai-argue-pickersoft.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/ai-argue-pickersoft.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>Guides to AI tools, games and devices with source links and prices by country. The local AI guide helps readers choose a model and run it on their own computer.</description>
-  </item>
-  <item>
-    <title>UI Skills Playbooks</title>
-    <link>https://index.percall.dev/l/ui-skills-playbooks.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ui-skills-playbooks.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>Free frontend style playbooks for developers who work with coding agents. Compare before-and-after layouts built from the same brief, copy CSS and Tailwind v4 design tokens, and download style rules for Claude Code, Cursor, or Codex.</description>
   </item>
 </channel>
 </rss>

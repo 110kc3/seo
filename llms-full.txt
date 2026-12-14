@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 496 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 497 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (496)
+## All listings (497)
 
 ### Cupcake Merge 2048 (hitgames-cupcake-merge)
 - url: https://hitgames.io/games/cupcake-merge/
@@ -335,6 +335,13 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://vamithreat.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/vamithreat.json
 - listing page: https://index.percall.dev/l/vamithreat.html
+
+### Quote Check by Webnomous (webnomous-quote-check)
+- url: https://webnomous-covers.netlify.app/quote-check
+- category: app · pricing: free · tags: agent-skill, pricing, quotes, calculator, offline
+- Check how much you can discount a service quote before it misses a gross margin target. The free browser calculator and downloadable agent skill compare the client price, deposit and gross profit. The Node.js script reads JSON and checks amounts to the cent before rounding the margin. Use it offline to keep client costs local. The page also links to Covers Studio, a paid builder for client-facing calculators.
+- listing JSON: https://index.percall.dev/listings/webnomous-quote-check.json
+- listing page: https://index.percall.dev/l/webnomous-quote-check.html
 
 ### AgentRelay (agentrelay-market)
 - url: https://agentrelay-market.young-lily-6569.chatgpt.site
