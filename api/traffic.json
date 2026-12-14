@@ -250,6 +250,19 @@
       "llms_txt": 2439,
       "audit_hits": 26,
       "x402_info": 99
+    },
+    {
+      "date": "2026-12-14",
+      "window": "30d",
+      "total_requests": 236776,
+      "agent_share": 0.0373,
+      "ai_crawler": 8443,
+      "browser": 108839,
+      "script": 6228,
+      "free_scores": 1923,
+      "llms_txt": 2641,
+      "audit_hits": 30,
+      "x402_info": 100
     }
   ]
 }

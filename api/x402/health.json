@@ -1,21 +1,21 @@
 {
   "$comment": "Liveness of a rotating sample of the x402 catalog. Alive means the host answered at all — 402 and 401 are correct answers here, so only transport failures and 5xx count against an endpoint. Entries are flagged after 2 consecutive misses and never hidden from search.",
   "source": "Coinbase CDP x402 Bazaar",
-  "probed_at": "2026-12-07",
+  "probed_at": "2026-12-14",
   "catalog_size": 46921,
-  "cursor": 20,
+  "cursor": 21,
   "slice": 600,
   "stride": 78,
   "runs_per_full_pass": 78,
   "window": {
     "probed": 600,
-    "ok": 598,
-    "unreachable": 2,
+    "ok": 591,
+    "unreachable": 9,
     "untestable": 0
   },
-  "answered_share": 0.9967,
+  "answered_share": 0.985,
   "confirmed_unreachable": 1,
-  "tracked_unreachable": 23,
+  "tracked_unreachable": 32,
   "unreachable": [
     {
       "url": "https://polynews.news/api/v1/feed",
@@ -177,6 +177,69 @@
       "misses": 1,
       "since": "2026-12-07",
       "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://api.brazilayer.com/v1/cnpj/situacao/:cnpj",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://carry.genexxis.com/convert",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://coinsbridge.online/v1/chain/receipt",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://coinsbridge.online/v1/email/auth",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://coinsbridge.online/v1/security/dockerfile-check",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://coinsbridge.online/v1/util/openapi-lint",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://health-evidence-x402.onrender.com/health-evidence",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://syntalium.com/m2m/regime",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://x402-seller-m8nx.onrender.com/extract-links",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
     }
   ]
 }

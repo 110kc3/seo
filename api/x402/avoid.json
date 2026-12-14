@@ -1,7 +1,7 @@
 {
   "$comment": "Endpoints that failed a liveness probe. Evidence, not proof: the probe is a rotating weekly sample taken from one network path, so an entry may be firewalling us specifically or may have been down for an hour. Nothing is removed from the catalog on the strength of it — search still returns these, flagged. Operators: to be corrected or removed, open an issue on the repo; no justification needed.",
   "source": "Coinbase CDP x402 Bazaar",
-  "probed_at": "2026-12-07",
+  "probed_at": "2026-12-14",
   "catalog_size": 46921,
   "confidence": {
     "confirmed": "failed at least two consecutive probes",
@@ -12,8 +12,8 @@
   "free": true,
   "counts": {
     "confirmed": 1,
-    "suspected": 22,
-    "tracked": 23
+    "suspected": 31,
+    "tracked": 32
   },
   "endpoints": [
     {
@@ -178,6 +178,69 @@
       "misses": 1,
       "since": "2026-12-07",
       "last_checked": "2026-12-07"
+    },
+    {
+      "url": "https://api.brazilayer.com/v1/cnpj/situacao/:cnpj",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://carry.genexxis.com/convert",
+      "reason": "ENOTFOUND",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://coinsbridge.online/v1/chain/receipt",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://coinsbridge.online/v1/email/auth",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://coinsbridge.online/v1/security/dockerfile-check",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://coinsbridge.online/v1/util/openapi-lint",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://health-evidence-x402.onrender.com/health-evidence",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://syntalium.com/m2m/regime",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://x402-seller-m8nx.onrender.com/extract-links",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-14",
+      "last_checked": "2026-12-14"
     }
   ]
 }
