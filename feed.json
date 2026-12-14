@@ -6,6 +6,20 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/buildroost.html",
+      "url": "https://index.percall.dev/l/buildroost.html",
+      "title": "BuildRoost",
+      "content_text": "BuildRoost is web-based job operations software for U.S. roofing and service contractors. It connects roof measurements, estimates, crew schedules and invoices to the same job, with AI-assisted technical help.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "app",
+        "contractor-crm",
+        "roofing",
+        "field-service"
+      ],
+      "external_url": "https://buildroost.com"
+    },
+    {
       "id": "https://index.percall.dev/l/hitgames-cupcake-merge.html",
       "url": "https://index.percall.dev/l/hitgames-cupcake-merge.html",
       "title": "Cupcake Merge 2048",
@@ -750,20 +764,6 @@
         "browser-app"
       ],
       "external_url": "https://launchautomation.ai/experience/polishsuite"
-    },
-    {
-      "id": "https://index.percall.dev/l/serviceops-launch-automation.html",
-      "url": "https://index.percall.dev/l/serviceops-launch-automation.html",
-      "title": "ServiceOps by Launch Automation",
-      "content_text": "A custom business workspace for HVAC and service teams, covering calls, estimates, dispatch, jobs and property history. Atlas assists with record-based questions and human-reviewed actions. Paid custom scope with public sample-data demo; external connections depend on implementation.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "hvac",
-        "field-service",
-        "ai-assistant"
-      ],
-      "external_url": "https://launchautomation.ai/ai-command-center/serviceops"
     }
   ]
 }

@@ -1,7 +1,24 @@
 {
-  "count": 500,
+  "count": 501,
   "updated": "2026-12-14",
   "listings": [
+    {
+      "slug": "buildroost",
+      "name": "BuildRoost",
+      "url": "https://buildroost.com",
+      "description": "BuildRoost is web-based job operations software for U.S. roofing and service contractors. It connects roof measurements, estimates, crew schedules and invoices to the same job, with AI-assisted technical help.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "contractor-crm",
+        "roofing",
+        "field-service"
+      ],
+      "created": "2026-12-14",
+      "github_user": "ahmethann",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "hitgames-cupcake-merge",
       "name": "Cupcake Merge 2048",

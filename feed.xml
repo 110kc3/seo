@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>BuildRoost</title>
+    <link>https://index.percall.dev/l/buildroost.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/buildroost.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>BuildRoost is web-based job operations software for U.S. roofing and service contractors. It connects roof measurements, estimates, crew schedules and invoices to the same job, with AI-assisted technical help.</description>
+  </item>
+  <item>
     <title>Cupcake Merge 2048</title>
     <link>https://index.percall.dev/l/hitgames-cupcake-merge.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/hitgames-cupcake-merge.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A browser-based guest experience app for nail salons. Guests browse polish shades, compare colors and shapes, and send shade or refreshment requests with station context to a shared front-desk workspace. Paid custom implementation with public demo. Booking or paid-service changes require separate scope.</description>
-  </item>
-  <item>
-    <title>ServiceOps by Launch Automation</title>
-    <link>https://index.percall.dev/l/serviceops-launch-automation.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/serviceops-launch-automation.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A custom business workspace for HVAC and service teams, covering calls, estimates, dispatch, jobs and property history. Atlas assists with record-based questions and human-reviewed actions. Paid custom scope with public sample-data demo; external connections depend on implementation.</description>
   </item>
 </channel>
 </rss>

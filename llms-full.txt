@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 500 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 501 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (500)
+## All listings (501)
+
+### BuildRoost (buildroost)
+- url: https://buildroost.com
+- category: app · pricing: freemium · tags: contractor-crm, roofing, field-service
+- BuildRoost is web-based job operations software for U.S. roofing and service contractors. It connects roof measurements, estimates, crew schedules and invoices to the same job, with AI-assisted technical help.
+- listing JSON: https://index.percall.dev/listings/buildroost.json
+- listing page: https://index.percall.dev/l/buildroost.html
 
 ### Cupcake Merge 2048 (hitgames-cupcake-merge)
 - url: https://hitgames.io/games/cupcake-merge/
