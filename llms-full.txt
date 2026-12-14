@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 501 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 502 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (501)
+## All listings (502)
 
 ### BuildRoost (buildroost)
 - url: https://buildroost.com
@@ -311,6 +311,15 @@ A response does not verify authentication, payment or tool behavior.
 - BuildRoost is web-based job operations software for U.S. roofing and service contractors. It connects roof measurements, estimates, crew schedules and invoices to the same job, with AI-assisted technical help.
 - listing JSON: https://index.percall.dev/listings/buildroost.json
 - listing page: https://index.percall.dev/l/buildroost.html
+
+### CorpusIQ (corpusiq)
+- url: https://www.corpusiq.io
+- category: mcp · pricing: freemium · tags: mcp, business-intelligence, analytics, connectors, crm
+- CorpusIQ is an AI business intelligence layer that connects your CRM, accounting, ads, inbox, and ecommerce data to ChatGPT, Claude, or Perplexity through one MCP endpoint. Every answer shows the records it came from. Read-only access with no changes to your connected business systems. 30-day free trial, no credit card required.
+- llms_txt: https://www.corpusiq.io/llms.txt
+- mcp: https://mcp2.corpusiq.io/mcp
+- listing JSON: https://index.percall.dev/listings/corpusiq.json
+- listing page: https://index.percall.dev/l/corpusiq.html
 
 ### Cupcake Merge 2048 (hitgames-cupcake-merge)
 - url: https://hitgames.io/games/cupcake-merge/

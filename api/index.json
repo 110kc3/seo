@@ -1,5 +1,5 @@
 {
-  "count": 501,
+  "count": 502,
   "updated": "2026-12-14",
   "listings": [
     {
@@ -16,6 +16,30 @@
       ],
       "created": "2026-12-14",
       "github_user": "ahmethann",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "corpusiq",
+      "name": "CorpusIQ",
+      "url": "https://www.corpusiq.io",
+      "description": "CorpusIQ is an AI business intelligence layer that connects your CRM, accounting, ads, inbox, and ecommerce data to ChatGPT, Claude, or Perplexity through one MCP endpoint. Every answer shows the records it came from. Read-only access with no changes to your connected business systems. 30-day free trial, no credit card required.",
+      "category": "mcp",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://www.corpusiq.io/llms.txt",
+        "mcp": "https://mcp2.corpusiq.io/mcp"
+      },
+      "tags": [
+        "mcp",
+        "business-intelligence",
+        "analytics",
+        "connectors",
+        "crm"
+      ],
+      "submitted_by": "CorpusIQ",
+      "created": "2026-12-14",
+      "github_user": "Ben-Home",
       "tier": "free",
       "origin": "self-registered"
     },
