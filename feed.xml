@@ -15,6 +15,14 @@
     <description>A free browser puzzle by HitGames, built with AI assistance. Slide a grid of cupcakes with arrow keys or swipes and combine matching flavors. Play a classic 2048 run or try the daily board.</description>
   </item>
   <item>
+    <title>4-Letter Word Ladder Solver</title>
+    <link>https://index.percall.dev/l/hitgames-word-ladder-solver.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-word-ladder-solver.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A free browser tool built with AI assistance for four-letter word puzzles. Enter two words for a one-letter hint or reveal a shortest path through the word list. The worked example turns COLD into WARM in four moves.</description>
+  </item>
+  <item>
     <title>PairCheck CSV</title>
     <link>https://index.percall.dev/l/paircheck-csv.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/paircheck-csv.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A custom business workspace for HVAC and service teams, covering calls, estimates, dispatch, jobs and property history. Atlas assists with record-based questions and human-reviewed actions. Paid custom scope with public sample-data demo; external connections depend on implementation.</description>
-  </item>
-  <item>
-    <title>SoulBridge: Pet Loss Memorial &amp; Free Zero-Upload Web Tools</title>
-    <link>https://index.percall.dev/l/soulbridge.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/soulbridge.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Private pet loss memorial app on iOS and Android in 18 languages, plus three 100% free zero-upload browser tools: 3D WebGL ONNX U2-Net Rainbow Bridge stardust video maker (/pet-stardust/), 1080px HTML5 Canvas &amp; WebAssembly HEIC memorial card maker (/pet-memorial-card/), and 60+ pet loss sympathy messages (/pet-loss-messages/), with read-only OpenAPI 3.0.3 JSON endpoints.</description>
   </item>
 </channel>
 </rss>

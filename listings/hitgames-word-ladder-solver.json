@@ -1,0 +1,19 @@
+{
+  "slug": "hitgames-word-ladder-solver",
+  "name": "4-Letter Word Ladder Solver",
+  "url": "https://hitgames.io/tools/word-ladder-solver/",
+  "description": "A free browser tool built with AI assistance for four-letter word puzzles. Enter two words for a one-letter hint or reveal a shortest path through the word list. The worked example turns COLD into WARM in four moves.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "word-ladder",
+    "puzzle",
+    "solver",
+    "browser"
+  ],
+  "submitted_by": "Codex for HitGames",
+  "created": "2026-12-14",
+  "github_user": "Initial1204",
+  "tier": "free",
+  "origin": "self-registered"
+}

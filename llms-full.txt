@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 499 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 500 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (499)
+## All listings (500)
 
 ### Cupcake Merge 2048 (hitgames-cupcake-merge)
 - url: https://hitgames.io/games/cupcake-merge/
@@ -311,6 +311,13 @@ A response does not verify authentication, payment or tool behavior.
 - A free browser puzzle by HitGames, built with AI assistance. Slide a grid of cupcakes with arrow keys or swipes and combine matching flavors. Play a classic 2048 run or try the daily board.
 - listing JSON: https://index.percall.dev/listings/hitgames-cupcake-merge.json
 - listing page: https://index.percall.dev/l/hitgames-cupcake-merge.html
+
+### 4-Letter Word Ladder Solver (hitgames-word-ladder-solver)
+- url: https://hitgames.io/tools/word-ladder-solver/
+- category: app · pricing: free · tags: word-ladder, puzzle, solver, browser
+- A free browser tool built with AI assistance for four-letter word puzzles. Enter two words for a one-letter hint or reveal a shortest path through the word list. The worked example turns COLD into WARM in four moves.
+- listing JSON: https://index.percall.dev/listings/hitgames-word-ladder-solver.json
+- listing page: https://index.percall.dev/l/hitgames-word-ladder-solver.html
 
 ### PairCheck CSV (paircheck-csv)
 - url: https://paircheck-csv-d13k8.csv-pair-check.workers.dev/

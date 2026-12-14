@@ -22,6 +22,21 @@
       "external_url": "https://hitgames.io/games/cupcake-merge/"
     },
     {
+      "id": "https://index.percall.dev/l/hitgames-word-ladder-solver.html",
+      "url": "https://index.percall.dev/l/hitgames-word-ladder-solver.html",
+      "title": "4-Letter Word Ladder Solver",
+      "content_text": "A free browser tool built with AI assistance for four-letter word puzzles. Enter two words for a one-letter hint or reveal a shortest path through the word list. The worked example turns COLD into WARM in four moves.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "app",
+        "word-ladder",
+        "puzzle",
+        "solver",
+        "browser"
+      ],
+      "external_url": "https://hitgames.io/tools/word-ladder-solver/"
+    },
+    {
       "id": "https://index.percall.dev/l/paircheck-csv.html",
       "url": "https://index.percall.dev/l/paircheck-csv.html",
       "title": "PairCheck CSV",
@@ -749,22 +764,6 @@
         "ai-assistant"
       ],
       "external_url": "https://launchautomation.ai/ai-command-center/serviceops"
-    },
-    {
-      "id": "https://index.percall.dev/l/soulbridge.html",
-      "url": "https://index.percall.dev/l/soulbridge.html",
-      "title": "SoulBridge: Pet Loss Memorial & Free Zero-Upload Web Tools",
-      "content_text": "Private pet loss memorial app on iOS and Android in 18 languages, plus three 100% free zero-upload browser tools: 3D WebGL ONNX U2-Net Rainbow Bridge stardust video maker (/pet-stardust/), 1080px HTML5 Canvas & WebAssembly HEIC memorial card maker (/pet-memorial-card/), and 60+ pet loss sympathy messages (/pet-loss-messages/), with read-only OpenAPI 3.0.3 JSON endpoints.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "pet-memorial",
-        "pet-loss",
-        "webgl",
-        "heic",
-        "openapi"
-      ],
-      "external_url": "https://soulbridge.cognme.com/"
     }
   ]
 }
