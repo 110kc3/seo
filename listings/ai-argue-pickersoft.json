@@ -2,7 +2,7 @@
   "slug": "ai-argue-pickersoft",
   "name": "AI Argue: Debate Battle Game",
   "url": "https://www.pickersoft.com/en/apps/arguepicker/",
-  "description": "Debate six AI opponents in 12-turn battles with AI scoring. Three free battles daily, no ads or login; optional PRO subscription unlocks unlimited battles. Dialogue is fictional, not factual advice. AI processing uses servers and needs internet. Android: https://play.google.com/store/apps/details?id=com.picker.arguepicker . iOS: https://apps.apple.com/app/id6798248940 . Submitted for developer PickerSoft with AI assistance.",
+  "description": "Debate one of 8 AI opponents in up to 12 turns. The app offers 1 free battle daily plus up to 2 more with optional rewarded ads. Auto-renewing PRO unlocks every opponent and unlimited ad-free battles, with no free trial. PickerSoft servers process messages for replies, scores and coaching. Fictional dialogue, not factual advice. Android: https://play.google.com/store/apps/details?id=com.picker.arguepicker . iOS: https://apps.apple.com/app/id6798248940",
   "category": "app",
   "pricing": "freemium",
   "tags": [
@@ -15,5 +15,6 @@
   "created": "2026-12-06",
   "github_user": "nineclok",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2026-12-14"
 }
