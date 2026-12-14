@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Prompt Library</title>
+    <link>https://index.percall.dev/l/promptayesha.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/promptayesha.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A library of editable AI photo prompts with reference images and example results for couple portraits, background replacement and outfit edits. Users copy the prompts to an external image editor. Browser tools compare before and after images, highlight pixel differences and blend a prepared face patch locally.</description>
+  </item>
+  <item>
     <title>AI Argue: Debate Battle Game</title>
     <link>https://index.percall.dev/l/ai-argue-pickersoft.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/ai-argue-pickersoft.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>Compare AI smart glasses side by side across camera quality, battery life, audio, weight, and real-world assistant features.</description>
-  </item>
-  <item>
-    <title>AI Video Directory</title>
-    <link>https://index.percall.dev/l/aivideodirectory.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/aivideodirectory.html</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Discover, filter, and compare text-to-video, avatar, dubbing, and AI video editing tools by pricing and use case.</description>
   </item>
 </channel>
 </rss>

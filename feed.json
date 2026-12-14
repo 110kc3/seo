@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/promptayesha.html",
+      "url": "https://index.percall.dev/l/promptayesha.html",
+      "title": "Prompt Library",
+      "content_text": "A library of editable AI photo prompts with reference images and example results for couple portraits, background replacement and outfit edits. Users copy the prompts to an external image editor. Browser tools compare before and after images, highlight pixel differences and blend a prepared face patch locally.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "app",
+        "photo-editing",
+        "image-comparison",
+        "prompt-library",
+        "portrait",
+        "browser-tools"
+      ],
+      "external_url": "https://promptayesha.net/"
+    },
+    {
       "id": "https://index.percall.dev/l/ai-argue-pickersoft.html",
       "url": "https://index.percall.dev/l/ai-argue-pickersoft.html",
       "title": "AI Argue: Debate Battle Game",
@@ -742,17 +758,6 @@
         "other"
       ],
       "external_url": "https://aiglassreview.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/aivideodirectory.html",
-      "url": "https://index.percall.dev/l/aivideodirectory.html",
-      "title": "AI Video Directory",
-      "content_text": "Discover, filter, and compare text-to-video, avatar, dubbing, and AI video editing tools by pricing and use case.",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://aivideodirectory.com"
     }
   ]
 }

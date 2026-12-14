@@ -1,7 +1,29 @@
 {
-  "count": 492,
+  "count": 493,
   "updated": "2026-12-14",
   "listings": [
+    {
+      "slug": "promptayesha",
+      "name": "Prompt Library",
+      "url": "https://promptayesha.net/",
+      "description": "A library of editable AI photo prompts with reference images and example results for couple portraits, background replacement and outfit edits. Users copy the prompts to an external image editor. Browser tools compare before and after images, highlight pixel differences and blend a prepared face patch locally.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://promptayesha.net/llms.txt"
+      },
+      "tags": [
+        "photo-editing",
+        "image-comparison",
+        "prompt-library",
+        "portrait",
+        "browser-tools"
+      ],
+      "created": "2026-12-14",
+      "github_user": "ZifanWang1996",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "agentrelay-market",
       "name": "AgentRelay",
