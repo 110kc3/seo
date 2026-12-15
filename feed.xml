@@ -31,6 +31,14 @@
     <description>Compare GPU rental costs by workload and download weekly price history, find hourly weather windows, analyze x402 API demand, or read and monitor public HTML pages. HTTP and MCP tools with free data samples and per-call x402 v2 payments in USDC on Base. No API account. GPU estimates are dated, not live capacity.</description>
   </item>
   <item>
+    <title>Lora Pro</title>
+    <link>https://index.percall.dev/l/lora-pro.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/lora-pro.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Remix an AI photo or video template using your own images. Combine photos in one scene or turn a still into a clip by describing the motion. Starter credits are available after linking Telegram or MAX, with paid credits for further generations.</description>
+  </item>
+  <item>
     <title>SellAnyBiz</title>
     <link>https://index.percall.dev/l/sellanybiz.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/sellanybiz.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Consumer mobile AI studio by Cognme that transforms everyday pet photos into playful short videos across 20 languages, featuring transparent Pawprint credits, C2PA provenance disclosure, automatic credit refunds on failed generations, and static OpenAPI 3.0.3 &amp; RFC 9727 catalog endpoints.</description>
-  </item>
-  <item>
-    <title>EstateOps by Launch Automation</title>
-    <link>https://index.percall.dev/l/estateops-launch-automation.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/estateops-launch-automation.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A custom operations workspace for residential real estate brokerages. Brings households, listings, offers, closing coordination and agent assignments together. Atlas helps answer record-based questions; people approve consequential actions. Paid custom scope with a public demonstration.</description>
   </item>
 </channel>
 </rss>

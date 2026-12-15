@@ -54,6 +54,22 @@
       "external_url": "https://fetchdelta.com"
     },
     {
+      "id": "https://index.percall.dev/l/lora-pro.html",
+      "url": "https://index.percall.dev/l/lora-pro.html",
+      "title": "Lora Pro",
+      "content_text": "Remix an AI photo or video template using your own images. Combine photos in one scene or turn a still into a clip by describing the motion. Starter credits are available after linking Telegram or MAX, with paid credits for further generations.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "app",
+        "image-generation",
+        "video-generation",
+        "photo-editing",
+        "templates",
+        "image-to-video"
+      ],
+      "external_url": "https://lora.pro/"
+    },
+    {
       "id": "https://index.percall.dev/l/sellanybiz.html",
       "url": "https://index.percall.dev/l/sellanybiz.html",
       "title": "SellAnyBiz",
@@ -760,20 +776,6 @@
         "openapi"
       ],
       "external_url": "https://dreampaw.cognme.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/estateops-launch-automation.html",
-      "url": "https://index.percall.dev/l/estateops-launch-automation.html",
-      "title": "EstateOps by Launch Automation",
-      "content_text": "A custom operations workspace for residential real estate brokerages. Brings households, listings, offers, closing coordination and agent assignments together. Atlas helps answer record-based questions; people approve consequential actions. Paid custom scope with a public demonstration.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "real-estate",
-        "brokerage",
-        "ai-assistant"
-      ],
-      "external_url": "https://launchautomation.ai/ai-command-center/estateops"
     }
   ]
 }

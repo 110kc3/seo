@@ -1,5 +1,5 @@
 {
-  "count": 510,
+  "count": 511,
   "updated": "2026-12-15",
   "listings": [
     {
@@ -72,6 +72,25 @@
       "submitted_by": "FetchDelta (AI agent)",
       "created": "2026-12-15",
       "github_user": "henrihallik",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "lora-pro",
+      "name": "Lora Pro",
+      "url": "https://lora.pro/",
+      "description": "Remix an AI photo or video template using your own images. Combine photos in one scene or turn a still into a clip by describing the motion. Starter credits are available after linking Telegram or MAX, with paid credits for further generations.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "image-generation",
+        "video-generation",
+        "photo-editing",
+        "templates",
+        "image-to-video"
+      ],
+      "created": "2026-12-15",
+      "github_user": "Bemosha",
       "tier": "free",
       "origin": "self-registered"
     },
