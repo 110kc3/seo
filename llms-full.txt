@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 512 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 513 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (512)
+## All listings (513)
 
 ### Agent Guild x402 Payment Recovery (agent-guild-x402-payment-recovery)
 - url: https://agent-guild-5d5r.onrender.com/.well-known/mcp/payment-recovery-server-card.json
@@ -348,6 +348,13 @@ A response does not verify authentication, payment or tool behavior.
 - Remix an AI photo or video template using your own images. Combine photos in one scene or turn a still into a clip by describing the motion. Starter credits are available after linking Telegram or MAX, with paid credits for further generations.
 - listing JSON: https://index.percall.dev/listings/lora-pro.json
 - listing page: https://index.percall.dev/l/lora-pro.html
+
+### Moltskin Browser (moltskin-browser)
+- url: https://github.com/yushui2022/Moltskin-Browser
+- category: app · pricing: free · tags: chromium, browser-automation, testing, mcp, playwright
+- MIT-licensed Chromium desktop browser for checking a web app as different signed-in users. Each profile keeps its own local cookies and site storage. Coding agents can inspect pages and capture screenshots using a CLI or local stdio MCP server. Playwright can attach over CDP. The optional built-in assistant uses a model endpoint you configure.
+- listing JSON: https://index.percall.dev/listings/moltskin-browser.json
+- listing page: https://index.percall.dev/l/moltskin-browser.html
 
 ### SellAnyBiz (sellanybiz)
 - url: https://sellanybiz.com/

@@ -47,6 +47,14 @@
     <description>Remix an AI photo or video template using your own images. Combine photos in one scene or turn a still into a clip by describing the motion. Starter credits are available after linking Telegram or MAX, with paid credits for further generations.</description>
   </item>
   <item>
+    <title>Moltskin Browser</title>
+    <link>https://index.percall.dev/l/moltskin-browser.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/moltskin-browser.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>MIT-licensed Chromium desktop browser for checking a web app as different signed-in users. Each profile keeps its own local cookies and site storage. Coding agents can inspect pages and capture screenshots using a CLI or local stdio MCP server. Playwright can attach over CDP. The optional built-in assistant uses a model endpoint you configure.</description>
+  </item>
+  <item>
     <title>SellAnyBiz</title>
     <link>https://index.percall.dev/l/sellanybiz.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/sellanybiz.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A branded membership platform for creators, with scheduled drops, a searchable archive, fan polls, live sessions and tier benefits. Its labeled AI member guide answers from approved material, with owner approval before sending. Paid custom implementation with a fictional sample-data demo; no growth or income guarantees.</description>
-  </item>
-  <item>
-    <title>DentalOps by Launch Automation</title>
-    <link>https://index.percall.dev/l/dentalops-launch-automation.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/dentalops-launch-automation.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A custom operations workspace and member experience for independent dental practices. Supports schedule openings, reviewed-plan follow-up and permitted recall queues. Atlas answers from records with evidence; people approve actions and clinicians decide care. Paid implementation with public sample-data demo.</description>
   </item>
 </channel>
 </rss>

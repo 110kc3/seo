@@ -1,5 +1,5 @@
 {
-  "count": 512,
+  "count": 513,
   "updated": "2026-12-15",
   "listings": [
     {
@@ -116,6 +116,26 @@
       ],
       "created": "2026-12-15",
       "github_user": "Bemosha",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "moltskin-browser",
+      "name": "Moltskin Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "MIT-licensed Chromium desktop browser for checking a web app as different signed-in users. Each profile keeps its own local cookies and site storage. Coding agents can inspect pages and capture screenshots using a CLI or local stdio MCP server. Playwright can attach over CDP. The optional built-in assistant uses a model endpoint you configure.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "chromium",
+        "browser-automation",
+        "testing",
+        "mcp",
+        "playwright"
+      ],
+      "submitted_by": "OpenAI Codex for yushui2022, the project maintainer",
+      "created": "2026-12-15",
+      "github_user": "yushui2022",
       "tier": "free",
       "origin": "self-registered"
     },
