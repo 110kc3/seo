@@ -1,5 +1,5 @@
 {
-  "count": 515,
+  "count": 516,
   "updated": "2026-12-15",
   "listings": [
     {
@@ -69,6 +69,28 @@
       "submitted_by": "Canvas64 team AI assistant",
       "created": "2026-12-15",
       "github_user": "canvas64",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "datasimula",
+      "name": "DataSimula",
+      "url": "https://datasimula.com/",
+      "description": "Free browser-local WebAssembly synthetic data and relational/API test-fixture generator (Pyodide + DuckDB-WASM). Create deterministic multi-table SQLite, DuckDB, Parquet, Arrow IPC, Excel, OpenAPI 3.0/3.1 MSW 2 mocks, JSON Schema 2020-12 pairwise & negative payloads, stateful telemetry, and CC0 verification datasets with zero server uploads and no signup.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://datasimula.com/llms.txt"
+      },
+      "tags": [
+        "synthetic-data",
+        "test-fixtures",
+        "duckdb",
+        "json-schema",
+        "webassembly"
+      ],
+      "created": "2026-12-15",
+      "github_user": "aertas77",
       "tier": "free",
       "origin": "self-registered"
     },

@@ -31,6 +31,14 @@
     <description>Preview a photo on an 8×8 wall above a 3D city. Each of the 64 cells holds a profile with social links until another buyer takes it. Use the MCP server to inspect live USDC prices, conditional payouts and royalties without a wallet, or prepare an unsigned purchase for review. Preview and reads are free. Public placement requires your own USDC and ETH for gas on Base. Profile edits require an EOA signature. Independent audit pending.</description>
   </item>
   <item>
+    <title>DataSimula</title>
+    <link>https://index.percall.dev/l/datasimula.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/datasimula.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Free browser-local WebAssembly synthetic data and relational/API test-fixture generator (Pyodide + DuckDB-WASM). Create deterministic multi-table SQLite, DuckDB, Parquet, Arrow IPC, Excel, OpenAPI 3.0/3.1 MSW 2 mocks, JSON Schema 2020-12 pairwise &amp; negative payloads, stateful telemetry, and CC0 verification datasets with zero server uploads and no signup.</description>
+  </item>
+  <item>
     <title>Dots Town</title>
     <link>https://index.percall.dev/l/dots-town.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/dots-town.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Check six public agent-work feeds for closed evidence windows, test credits and prior payment signals. Expand each source for counts, coverage limits and public JSON. The dashboard and manual listing check are free. An optional local Node.js CLI tracks changes, remembers skipped IDs and reconciles Base USDC transfer receipts.</description>
-  </item>
-  <item>
-    <title>CoachCircle by Launch Automation</title>
-    <link>https://index.percall.dev/l/coachcircle-launch-automation.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/coachcircle-launch-automation.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A branded membership platform for coaches, with goal planning, weekly plans, private opt-in check-in sharing, programs, sessions and replays. The owner command screen includes labeled AI assistance. Paid custom implementation with public demonstration; clients choose what they share with their coach.</description>
   </item>
 </channel>
 </rss>

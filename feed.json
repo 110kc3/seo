@@ -54,6 +54,22 @@
       "external_url": "https://canvas64.com/?via=percall_dec15&utm_source=percall_dec15"
     },
     {
+      "id": "https://index.percall.dev/l/datasimula.html",
+      "url": "https://index.percall.dev/l/datasimula.html",
+      "title": "DataSimula",
+      "content_text": "Free browser-local WebAssembly synthetic data and relational/API test-fixture generator (Pyodide + DuckDB-WASM). Create deterministic multi-table SQLite, DuckDB, Parquet, Arrow IPC, Excel, OpenAPI 3.0/3.1 MSW 2 mocks, JSON Schema 2020-12 pairwise & negative payloads, stateful telemetry, and CC0 verification datasets with zero server uploads and no signup.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "app",
+        "synthetic-data",
+        "test-fixtures",
+        "duckdb",
+        "json-schema",
+        "webassembly"
+      ],
+      "external_url": "https://datasimula.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/dots-town.html",
       "url": "https://index.percall.dev/l/dots-town.html",
       "title": "Dots Town",
@@ -766,20 +782,6 @@
         "open-data"
       ],
       "external_url": "https://claim-window.silver-pika-6542.chatgpt.site/"
-    },
-    {
-      "id": "https://index.percall.dev/l/coachcircle-launch-automation.html",
-      "url": "https://index.percall.dev/l/coachcircle-launch-automation.html",
-      "title": "CoachCircle by Launch Automation",
-      "content_text": "A branded membership platform for coaches, with goal planning, weekly plans, private opt-in check-in sharing, programs, sessions and replays. The owner command screen includes labeled AI assistance. Paid custom implementation with public demonstration; clients choose what they share with their coach.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "coaches",
-        "membership-platform",
-        "ai-assistant"
-      ],
-      "external_url": "https://launchautomation.ai/custom/membership-platform/coachcircle"
     }
   ]
 }
