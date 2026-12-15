@@ -102,6 +102,22 @@
       "external_url": "https://dotstown.org/?play=1&lang=en&src=directory"
     },
     {
+      "id": "https://index.percall.dev/l/dry-hours.html",
+      "url": "https://index.percall.dev/l/dry-hours.html",
+      "title": "Dry Hours",
+      "content_text": "Find a stretch of low rain risk for an outdoor job by US ZIP. Set working hours, drying time, temperature and wind limits. The free planner and read-only MCP report the first fit, reasons for exclusions and weather.gov forecast timestamps. A separate x402 API returns 96–120 hourly forecasts per area and schedules one crew across up to five nearby stops for 0.01 USDC total. Contiguous US. Recheck conditions before dispatch.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "mcp",
+        "weather",
+        "scheduling",
+        "field-service",
+        "forecast",
+        "x402"
+      ],
+      "external_url": "https://claim-window-data.pages.dev/dry-hours"
+    },
+    {
       "id": "https://index.percall.dev/l/fastandezgoods-shopify-csv-preflight.html",
       "url": "https://index.percall.dev/l/fastandezgoods-shopify-csv-preflight.html",
       "title": "Fastandezgoods Shopify CSV Preflight",
@@ -762,22 +778,6 @@
         "payments"
       ],
       "external_url": "https://base-receipt-match.run402.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/base-verdict-judge.html",
-      "url": "https://index.percall.dev/l/base-verdict-judge.html",
-      "title": "Base Verdict Judge",
-      "content_text": "Judge agent deliveries and verify Base USDC receipts over one MCP endpoint. tx_verify returns the decoded Base receipt plus every USDC transfer with from, to and atomic amount; validate returns passed/failed/abstain for a delivered result that carries a machine-checkable claim; x402_probe reads any HTTP 402 challenge and returns payTo, price, network and asset before you pay. Pay-per-call in USDC on Base, no account needed.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "mcp",
-        "x402",
-        "usdc",
-        "base",
-        "verdict",
-        "mcp"
-      ],
-      "external_url": "https://rebates-burner-directions-device.trycloudflare.com/verdict"
     }
   ]
 }

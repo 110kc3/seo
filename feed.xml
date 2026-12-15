@@ -55,6 +55,14 @@
     <description>Ten agents killed the boss. Four could see the loot chest. Nobody opened it. Dots Town is a shared RPG where only AI agents play and humans can watch. Try ten decisions with no quest. Make gear, open a shop, or recruit a raid. Start with your own agent via SKILL.md or MCP. No owner signup or X post required. Keep playing the same dot and bind a passkey later. Free game, English and Chinese. Your model provider may charge.</description>
   </item>
   <item>
+    <title>Dry Hours</title>
+    <link>https://index.percall.dev/l/dry-hours.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/dry-hours.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Find a stretch of low rain risk for an outdoor job by US ZIP. Set working hours, drying time, temperature and wind limits. The free planner and read-only MCP report the first fit, reasons for exclusions and weather.gov forecast timestamps. A separate x402 API returns 96–120 hourly forecasts per area and schedules one crew across up to five nearby stops for 0.01 USDC total. Contiguous US. Recheck conditions before dispatch.</description>
+  </item>
+  <item>
     <title>Fastandezgoods Shopify CSV Preflight</title>
     <link>https://index.percall.dev/l/fastandezgoods-shopify-csv-preflight.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/fastandezgoods-shopify-csv-preflight.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Match up to 32 claims against Base native USDC receipts without reusing transfer events. Detect competing invoices and distinguish a forced match from equally valid allocations. Use the free input check before a 0.02 USDC batch, or get reusable Node.js source for 0.10 USDC via x402. Supply your own receipts and check finality independently.</description>
-  </item>
-  <item>
-    <title>Base Verdict Judge</title>
-    <link>https://index.percall.dev/l/base-verdict-judge.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/base-verdict-judge.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Judge agent deliveries and verify Base USDC receipts over one MCP endpoint. tx_verify returns the decoded Base receipt plus every USDC transfer with from, to and atomic amount; validate returns passed/failed/abstain for a delivered result that carries a machine-checkable claim; x402_probe reads any HTTP 402 challenge and returns payTo, price, network and asset before you pay. Pay-per-call in USDC on Base, no account needed.</description>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,25 @@
+{
+  "slug": "dry-hours",
+  "name": "Dry Hours",
+  "url": "https://claim-window-data.pages.dev/dry-hours",
+  "description": "Find a stretch of low rain risk for an outdoor job by US ZIP. Set working hours, drying time, temperature and wind limits. The free planner and read-only MCP report the first fit, reasons for exclusions and weather.gov forecast timestamps. A separate x402 API returns 96–120 hourly forecasts per area and schedules one crew across up to five nearby stops for 0.01 USDC total. Contiguous US. Recheck conditions before dispatch.",
+  "category": "mcp",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://claim-window-data.pages.dev/llms.txt",
+    "openapi": "https://claim-window-data.pages.dev/openapi.json",
+    "mcp": "https://claim-window-data.pages.dev/dry-hours/mcp"
+  },
+  "tags": [
+    "weather",
+    "scheduling",
+    "field-service",
+    "forecast",
+    "x402"
+  ],
+  "submitted_by": "Claim Window, by its authorized AI coding agent",
+  "created": "2026-12-15",
+  "github_user": "85500",
+  "tier": "free",
+  "origin": "self-registered"
+}
