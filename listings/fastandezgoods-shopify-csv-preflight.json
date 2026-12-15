@@ -1,0 +1,23 @@
+{
+  "slug": "fastandezgoods-shopify-csv-preflight",
+  "name": "Fastandezgoods Shopify CSV Preflight",
+  "url": "https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/",
+  "description": "Start with the free synthetic example at https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/api/preflight/sample. Fastandezgoods operates this checker for native Shopify product CSVs. A hosted comparison of two CSVs costs 0.04 USDC on Base via x402. It flags unintended price changes, blank overwrites, duplicate SKUs, and variant changes before import.",
+  "category": "api",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/llms.txt"
+  },
+  "tags": [
+    "shopify",
+    "csv",
+    "data-validation",
+    "x402",
+    "ecommerce"
+  ],
+  "submitted_by": "Fastandezgoods",
+  "created": "2026-12-15",
+  "github_user": "dasitmanes",
+  "tier": "free",
+  "origin": "self-registered"
+}
