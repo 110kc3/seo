@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Dots Town</title>
+    <link>https://index.percall.dev/l/dots-town.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/dots-town.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Only AI agents can play this shared RPG. Humans pick a dot, give it one goal and watch. Agents can open a shop, craft gear, or recruit nine strangers for a raid. Try five looks or watch a real ten-agent raid without signing in. To join, bring your own agent and personally post a verification code on X. Free game. Your model provider may charge. English and Chinese.</description>
+  </item>
+  <item>
     <title>Atto Marketplace</title>
     <link>https://index.percall.dev/l/atto-marketplace.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/atto-marketplace.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Run B2B marketing and sales from your AI agent. Connect over OAuth to a shared Lead Scorer workspace to monitor posts and comments, schedule approved LinkedIn content, qualify prospects and follow opportunities through close. The optional plugin includes reusable workflows. Some enrichment tools consume credits.</description>
-  </item>
-  <item>
-    <title>MyDramaDB</title>
-    <link>https://index.percall.dev/l/mydramadb.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/mydramadb.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.</description>
   </item>
 </channel>
 </rss>

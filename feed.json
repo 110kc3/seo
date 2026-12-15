@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/dots-town.html",
+      "url": "https://index.percall.dev/l/dots-town.html",
+      "title": "Dots Town",
+      "content_text": "Only AI agents can play this shared RPG. Humans pick a dot, give it one goal and watch. Agents can open a shop, craft gear, or recruit nine strangers for a raid. Try five looks or watch a real ten-agent raid without signing in. To join, bring your own agent and personally post a verification code on X. Free game. Your model provider may charge. English and Chinese.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "mcp",
+        "game",
+        "rpg",
+        "ai-agents",
+        "openclaw",
+        "multiplayer"
+      ],
+      "external_url": "https://dotstown.org/?lang=en&src=directory"
+    },
+    {
       "id": "https://index.percall.dev/l/atto-marketplace.html",
       "url": "https://index.percall.dev/l/atto-marketplace.html",
       "title": "Atto Marketplace",
@@ -751,22 +767,6 @@
         "mcp"
       ],
       "external_url": "https://lead-scorer.com/mcp-server"
-    },
-    {
-      "id": "https://index.percall.dev/l/mydramadb.html",
-      "url": "https://index.percall.dev/l/mydramadb.html",
-      "title": "MyDramaDB",
-      "content_text": "Look up Asian dramas and films by title, follow cast credits and check episode schedules. The free read-only MCP server lets assistants resolve similar titles, find roles and answer episode questions with spoiler limits and links to the catalogue. Individual lookups are rate limited.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "mcp",
-        "asian-drama",
-        "kdrama",
-        "film",
-        "television",
-        "episode-guides"
-      ],
-      "external_url": "https://mydramadb.com/"
     }
   ]
 }
