@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 508 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 509 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (508)
+## All listings (509)
 
 ### Dots Town (dots-town)
 - url: https://dotstown.org/?play=1&lang=en&src=directory
@@ -335,6 +335,13 @@ A response does not verify authentication, payment or tool behavior.
 - VamiReverse by VamiSec GmbH helps security teams assess suspicious files. Its AI-assisted reports link findings to evidence and show what the analysis did not cover.
 - listing JSON: https://index.percall.dev/listings/vamireverse.json
 - listing page: https://index.percall.dev/l/vamireverse.html
+
+### Yituo AI (易拓 AI) (yituo-ai)
+- url: https://www.yituohub.si/
+- category: api · pricing: paid · tags: api-gateway, llm, developer-tools, codex, claude-code
+- Yituo AI is a pay-as-you-go API gateway for developers. It supports coding tools such as Codex and Claude Code. The Chinese web console includes a chat playground, API key management and usage reports.
+- listing JSON: https://index.percall.dev/listings/yituo-ai.json
+- listing page: https://index.percall.dev/l/yituo-ai.html
 
 ### Atto Marketplace (atto-marketplace)
 - url: https://atto.market/setup

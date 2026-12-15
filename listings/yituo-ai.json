@@ -1,0 +1,19 @@
+{
+  "slug": "yituo-ai",
+  "name": "Yituo AI (易拓 AI)",
+  "url": "https://www.yituohub.si/",
+  "description": "Yituo AI is a pay-as-you-go API gateway for developers. It supports coding tools such as Codex and Claude Code. The Chinese web console includes a chat playground, API key management and usage reports.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "api-gateway",
+    "llm",
+    "developer-tools",
+    "codex",
+    "claude-code"
+  ],
+  "created": "2026-12-15",
+  "github_user": "yan9651688",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -65,6 +65,22 @@
       "external_url": "https://vamireverse.com/"
     },
     {
+      "id": "https://index.percall.dev/l/yituo-ai.html",
+      "url": "https://index.percall.dev/l/yituo-ai.html",
+      "title": "Yituo AI (易拓 AI)",
+      "content_text": "Yituo AI is a pay-as-you-go API gateway for developers. It supports coding tools such as Codex and Claude Code. The Chinese web console includes a chat playground, API key management and usage reports.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "api",
+        "api-gateway",
+        "llm",
+        "developer-tools",
+        "codex",
+        "claude-code"
+      ],
+      "external_url": "https://www.yituohub.si/"
+    },
+    {
       "id": "https://index.percall.dev/l/ai-beauty-pickersoft.html",
       "url": "https://index.percall.dev/l/ai-beauty-pickersoft.html",
       "title": "AI Beauty by PickerSoft",
@@ -756,20 +772,6 @@
         "ai-assistant"
       ],
       "external_url": "https://launchautomation.ai/ai-command-center/fitnessops"
-    },
-    {
-      "id": "https://index.percall.dev/l/fundingops-launch-automation.html",
-      "url": "https://index.percall.dev/l/fundingops-launch-automation.html",
-      "title": "FundingOps by Launch Automation",
-      "content_text": "A custom branded operations workspace for funding consultants and credit restoration teams. Tracks readiness, dispute rounds and applications. Atlas answers from records with linked evidence; people approve changes and messages. Paid custom scope with a public sample-data demo. Lenders make lending decisions.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "business-operations",
-        "funding-consultants",
-        "ai-assistant"
-      ],
-      "external_url": "https://launchautomation.ai/ai-command-center/fundingops"
     }
   ]
 }
