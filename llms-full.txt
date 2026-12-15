@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 509 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 510 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (509)
+## All listings (510)
 
 ### Dots Town (dots-town)
 - url: https://dotstown.org/?play=1&lang=en&src=directory
@@ -321,6 +321,16 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/llms.txt
 - listing JSON: https://index.percall.dev/listings/fastandezgoods-shopify-csv-preflight.json
 - listing page: https://index.percall.dev/l/fastandezgoods-shopify-csv-preflight.html
+
+### FetchDelta (fetchdelta)
+- url: https://fetchdelta.com
+- category: api · pricing: freemium · tags: gpu-prices, x402, mcp, weather, web-monitoring
+- Compare GPU rental costs by workload and download weekly price history, find hourly weather windows, analyze x402 API demand, or read and monitor public HTML pages. HTTP and MCP tools with free data samples and per-call x402 v2 payments in USDC on Base. No API account. GPU estimates are dated, not live capacity.
+- llms_txt: https://fetchdelta.com/llms.txt
+- openapi: https://fetchdelta.com/openapi.json
+- mcp: https://fetchdelta.com/mcp
+- listing JSON: https://index.percall.dev/listings/fetchdelta.json
+- listing page: https://index.percall.dev/l/fetchdelta.html
 
 ### SellAnyBiz (sellanybiz)
 - url: https://sellanybiz.com/

@@ -38,6 +38,22 @@
       "external_url": "https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/"
     },
     {
+      "id": "https://index.percall.dev/l/fetchdelta.html",
+      "url": "https://index.percall.dev/l/fetchdelta.html",
+      "title": "FetchDelta",
+      "content_text": "Compare GPU rental costs by workload and download weekly price history, find hourly weather windows, analyze x402 API demand, or read and monitor public HTML pages. HTTP and MCP tools with free data samples and per-call x402 v2 payments in USDC on Base. No API account. GPU estimates are dated, not live capacity.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "api",
+        "gpu-prices",
+        "x402",
+        "mcp",
+        "weather",
+        "web-monitoring"
+      ],
+      "external_url": "https://fetchdelta.com"
+    },
+    {
       "id": "https://index.percall.dev/l/sellanybiz.html",
       "url": "https://index.percall.dev/l/sellanybiz.html",
       "title": "SellAnyBiz",
@@ -758,20 +774,6 @@
         "ai-assistant"
       ],
       "external_url": "https://launchautomation.ai/ai-command-center/estateops"
-    },
-    {
-      "id": "https://index.percall.dev/l/fitnessops-launch-automation.html",
-      "url": "https://index.percall.dev/l/fitnessops-launch-automation.html",
-      "title": "FitnessOps by Launch Automation",
-      "content_text": "A custom workspace and member experience for gyms, studios and training clubs. Tracks trials, attendance, class capacity, renewals and member requests. Atlas answers from records with evidence and human approval for actions. Paid custom implementation with public demo; coaches remain responsible for coaching.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "fitness-clubs",
-        "membership-management",
-        "ai-assistant"
-      ],
-      "external_url": "https://launchautomation.ai/ai-command-center/fitnessops"
     }
   ]
 }

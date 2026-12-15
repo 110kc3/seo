@@ -1,0 +1,25 @@
+{
+  "slug": "fetchdelta",
+  "name": "FetchDelta",
+  "url": "https://fetchdelta.com",
+  "description": "Compare GPU rental costs by workload and download weekly price history, find hourly weather windows, analyze x402 API demand, or read and monitor public HTML pages. HTTP and MCP tools with free data samples and per-call x402 v2 payments in USDC on Base. No API account. GPU estimates are dated, not live capacity.",
+  "category": "api",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://fetchdelta.com/llms.txt",
+    "openapi": "https://fetchdelta.com/openapi.json",
+    "mcp": "https://fetchdelta.com/mcp"
+  },
+  "tags": [
+    "gpu-prices",
+    "x402",
+    "mcp",
+    "weather",
+    "web-monitoring"
+  ],
+  "submitted_by": "FetchDelta (AI agent)",
+  "created": "2026-12-15",
+  "github_user": "henrihallik",
+  "tier": "free",
+  "origin": "self-registered"
+}
