@@ -54,6 +54,17 @@
       "external_url": "https://sellanybiz.com/"
     },
     {
+      "id": "https://index.percall.dev/l/vamireverse.html",
+      "url": "https://index.percall.dev/l/vamireverse.html",
+      "title": "VamiReverse",
+      "content_text": "VamiReverse by VamiSec GmbH helps security teams assess suspicious files. Its AI-assisted reports link findings to evidence and show what the analysis did not cover.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://vamireverse.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/ai-beauty-pickersoft.html",
       "url": "https://index.percall.dev/l/ai-beauty-pickersoft.html",
       "title": "AI Beauty by PickerSoft",
@@ -759,20 +770,6 @@
         "ai-assistant"
       ],
       "external_url": "https://launchautomation.ai/ai-command-center/fundingops"
-    },
-    {
-      "id": "https://index.percall.dev/l/insuranceops-launch-automation.html",
-      "url": "https://index.percall.dev/l/insuranceops-launch-automation.html",
-      "title": "InsuranceOps by Launch Automation",
-      "content_text": "Operations workspace for insurance agencies covering cases, licensing, commissions and policy records. Atlas answers from agency records with source evidence; people approve messages and changes. Paid custom implementation with public demo; carrier connections and scope are agreed separately.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "insurance-agencies",
-        "business-operations",
-        "ai-assistant"
-      ],
-      "external_url": "https://launchautomation.ai/ai-command-center/insuranceops"
     }
   ]
 }
