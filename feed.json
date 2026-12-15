@@ -22,6 +22,22 @@
       "external_url": "https://agent-guild-5d5r.onrender.com/.well-known/mcp/payment-recovery-server-card.json"
     },
     {
+      "id": "https://index.percall.dev/l/cancelyoursaas.html",
+      "url": "https://index.percall.dev/l/cancelyoursaas.html",
+      "title": "CancelYourSaaS",
+      "content_text": "Six free MIT-licensed MCP servers for AI agents: Hookcut (long videos to captioned vertical shorts), Slidecut (photo slideshows), Publishr (SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot), SEO MCP (Search Console, GA4, IndexNow, AI visibility), AI Detector (flags AI-sounding copy) and X MCP (X posts and replies).",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "video",
+        "seo",
+        "publishing",
+        "social-media"
+      ],
+      "external_url": "https://cancelyoursaas.com"
+    },
+    {
       "id": "https://index.percall.dev/l/dots-town.html",
       "url": "https://index.percall.dev/l/dots-town.html",
       "title": "Dots Town",
@@ -764,20 +780,6 @@
         "consumer-apps"
       ],
       "external_url": "https://cognme.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/creatorcircle-launch-automation.html",
-      "url": "https://index.percall.dev/l/creatorcircle-launch-automation.html",
-      "title": "CreatorCircle by Launch Automation",
-      "content_text": "A branded membership platform for creators, with scheduled drops, a searchable archive, fan polls, live sessions and tier benefits. Its labeled AI member guide answers from approved material, with owner approval before sending. Paid custom implementation with a fictional sample-data demo; no growth or income guarantees.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "creators",
-        "membership-platform",
-        "ai-assistant"
-      ],
-      "external_url": "https://launchautomation.ai/custom/membership-platform/creatorcircle"
     }
   ]
 }

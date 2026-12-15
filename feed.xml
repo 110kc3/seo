@@ -15,6 +15,14 @@
     <description>After a paid API timeout, lost response, lost task ID or HTTP 202, check for a duplicate payment or missing delivery before retrying. An agent swarm can compare 1–32 x402 attempts with guild_x402_reconcile over MCP or POST /payment-recovery/reconcile. Use batch-local numbers and states only. Keep payment data, addresses, URLs and secrets private. Free, no account or wallet. Advisory only. No transfer, retry or refund is performed.</description>
   </item>
   <item>
+    <title>CancelYourSaaS</title>
+    <link>https://index.percall.dev/l/cancelyoursaas.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/cancelyoursaas.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Six free MIT-licensed MCP servers for AI agents: Hookcut (long videos to captioned vertical shorts), Slidecut (photo slideshows), Publishr (SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot), SEO MCP (Search Console, GA4, IndexNow, AI visibility), AI Detector (flags AI-sounding copy) and X MCP (X posts and replies).</description>
+  </item>
+  <item>
     <title>Dots Town</title>
     <link>https://index.percall.dev/l/dots-town.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/dots-town.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Independent consumer product studio building privacy-first pet remembrance and creative AI tools, publishing a cross-product RFC 9727 API catalog, OpenAPI 3.0.3 specifications, and structured JSON product feeds for SoulBridge and DreamPaw AI.</description>
-  </item>
-  <item>
-    <title>CreatorCircle by Launch Automation</title>
-    <link>https://index.percall.dev/l/creatorcircle-launch-automation.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/creatorcircle-launch-automation.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A branded membership platform for creators, with scheduled drops, a searchable archive, fan polls, live sessions and tier benefits. Its labeled AI member guide answers from approved material, with owner approval before sending. Paid custom implementation with a fictional sample-data demo; no growth or income guarantees.</description>
   </item>
 </channel>
 </rss>
