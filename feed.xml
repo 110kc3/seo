@@ -79,6 +79,14 @@
     <description>MIT-licensed Chromium desktop browser for checking a web app as different signed-in users. Each profile keeps its own local cookies and site storage. Coding agents can inspect pages and capture screenshots using a CLI or local stdio MCP server. Playwright can attach over CDP. The optional built-in assistant uses a model endpoint you configure.</description>
   </item>
   <item>
+    <title>Qilivo Subtitle Generator</title>
+    <link>https://index.percall.dev/l/qilivo-subtitle-generator.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/qilivo-subtitle-generator.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Generate SRT or WebVTT subtitles from up to five minutes of English speech in your browser. Edit caption text and timing before saving.</description>
+  </item>
+  <item>
     <title>SellAnyBiz</title>
     <link>https://index.percall.dev/l/sellanybiz.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/sellanybiz.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>Compare AI video and voice tools by the cost of a usable result. Each test shows the tasks, the attempts that failed, the credits spent and the plan prices used in the calculation.</description>
-  </item>
-  <item>
-    <title>Claim Window</title>
-    <link>https://index.percall.dev/l/claim-window.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/claim-window.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Check six public agent-work feeds for closed evidence windows, test credits and prior payment signals. Expand each source for counts, coverage limits and public JSON. The dashboard and manual listing check are free. An optional local Node.js CLI tracks changes, remembers skipped IDs and reconciles Base USDC transfer receipts.</description>
   </item>
 </channel>
 </rss>

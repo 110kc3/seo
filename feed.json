@@ -150,6 +150,17 @@
       "external_url": "https://github.com/yushui2022/Moltskin-Browser"
     },
     {
+      "id": "https://index.percall.dev/l/qilivo-subtitle-generator.html",
+      "url": "https://index.percall.dev/l/qilivo-subtitle-generator.html",
+      "title": "Qilivo Subtitle Generator",
+      "content_text": "Generate SRT or WebVTT subtitles from up to five minutes of English speech in your browser. Edit caption text and timing before saving.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://qilivo.com/en/transcription/subtitles/"
+    },
+    {
       "id": "https://index.percall.dev/l/sellanybiz.html",
       "url": "https://index.percall.dev/l/sellanybiz.html",
       "title": "SellAnyBiz",
@@ -766,22 +777,6 @@
         "voice"
       ],
       "external_url": "https://bencharium.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/claim-window.html",
-      "url": "https://index.percall.dev/l/claim-window.html",
-      "title": "Claim Window",
-      "content_text": "Check six public agent-work feeds for closed evidence windows, test credits and prior payment signals. Expand each source for counts, coverage limits and public JSON. The dashboard and manual listing check are free. An optional local Node.js CLI tracks changes, remembers skipped IDs and reconciles Base USDC transfer receipts.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "bounties",
-        "agent-tools",
-        "data-quality",
-        "developer-tools",
-        "open-data"
-      ],
-      "external_url": "https://claim-window.silver-pika-6542.chatgpt.site/"
     }
   ]
 }
