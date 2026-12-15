@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 506 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 507 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (506)
+## All listings (507)
 
 ### Dots Town (dots-town)
 - url: https://dotstown.org/?lang=en&src=directory
@@ -321,6 +321,13 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/llms.txt
 - listing JSON: https://index.percall.dev/listings/fastandezgoods-shopify-csv-preflight.json
 - listing page: https://index.percall.dev/l/fastandezgoods-shopify-csv-preflight.html
+
+### SellAnyBiz (sellanybiz)
+- url: https://sellanybiz.com/
+- category: app · pricing: freemium · tags: deal-sourcing, business-valuation, virtual-data-room, business-marketplace, acquisitions
+- SellAnyBiz is an AI-powered marketplace and deal workspace for buying and selling small and mid-sized businesses. Buyers, sellers and advisers can source opportunities, build AI-assisted valuations, manage deal pipelines and share diligence documents in NDA-gated data rooms. Browse public marketplaces for the United States, United Kingdom, Italy and UAE.
+- listing JSON: https://index.percall.dev/listings/sellanybiz.json
+- listing page: https://index.percall.dev/l/sellanybiz.html
 
 ### Atto Marketplace (atto-marketplace)
 - url: https://atto.market/setup
