@@ -23,6 +23,14 @@
     <description>Six free MIT-licensed MCP servers for AI agents: Hookcut (long videos to captioned vertical shorts), Slidecut (photo slideshows), Publishr (SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot), SEO MCP (Search Console, GA4, IndexNow, AI visibility), AI Detector (flags AI-sounding copy) and X MCP (X posts and replies).</description>
   </item>
   <item>
+    <title>Canvas64</title>
+    <link>https://index.percall.dev/l/canvas64.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/canvas64.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Preview a photo on an 8×8 wall above a 3D city. Each of the 64 cells holds a profile with social links until another buyer takes it. Use the MCP server to inspect live USDC prices, conditional payouts and royalties without a wallet, or prepare an unsigned purchase for review. Preview and reads are free. Public placement requires your own USDC and ETH for gas on Base. Profile edits require an EOA signature. Independent audit pending.</description>
+  </item>
+  <item>
     <title>Dots Town</title>
     <link>https://index.percall.dev/l/dots-town.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/dots-town.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A branded membership platform for coaches, with goal planning, weekly plans, private opt-in check-in sharing, programs, sessions and replays. The owner command screen includes labeled AI assistance. Paid custom implementation with public demonstration; clients choose what they share with their coach.</description>
-  </item>
-  <item>
-    <title>Cognme: Pet AI &amp; Companion Product Studio</title>
-    <link>https://index.percall.dev/l/cognme.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/cognme.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Independent consumer product studio building privacy-first pet remembrance and creative AI tools, publishing a cross-product RFC 9727 API catalog, OpenAPI 3.0.3 specifications, and structured JSON product feeds for SoulBridge and DreamPaw AI.</description>
   </item>
 </channel>
 </rss>

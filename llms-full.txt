@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 514 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 515 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (514)
+## All listings (515)
 
 ### Agent Guild x402 Payment Recovery (agent-guild-x402-payment-recovery)
 - url: https://agent-guild-5d5r.onrender.com/.well-known/mcp/payment-recovery-server-card.json
@@ -321,6 +321,16 @@ A response does not verify authentication, payment or tool behavior.
 - Six free MIT-licensed MCP servers for AI agents: Hookcut (long videos to captioned vertical shorts), Slidecut (photo slideshows), Publishr (SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot), SEO MCP (Search Console, GA4, IndexNow, AI visibility), AI Detector (flags AI-sounding copy) and X MCP (X posts and replies).
 - listing JSON: https://index.percall.dev/listings/cancelyoursaas.json
 - listing page: https://index.percall.dev/l/cancelyoursaas.html
+
+### Canvas64 (canvas64)
+- url: https://canvas64.com/?via=percall_dec15&utm_source=percall_dec15
+- category: mcp · pricing: paid · tags: creator-tools, social-profiles, base, usdc, 3d
+- Preview a photo on an 8×8 wall above a 3D city. Each of the 64 cells holds a profile with social links until another buyer takes it. Use the MCP server to inspect live USDC prices, conditional payouts and royalties without a wallet, or prepare an unsigned purchase for review. Preview and reads are free. Public placement requires your own USDC and ETH for gas on Base. Profile edits require an EOA signature. Independent audit pending.
+- llms_txt: https://canvas64.com/llms.txt
+- openapi: https://canvas64.com/openapi.json
+- mcp: https://canvas64.com/api/mcp
+- listing JSON: https://index.percall.dev/listings/canvas64.json
+- listing page: https://index.percall.dev/l/canvas64.html
 
 ### Dots Town (dots-town)
 - url: https://dotstown.org/?play=1&lang=en&src=directory

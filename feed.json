@@ -38,6 +38,22 @@
       "external_url": "https://cancelyoursaas.com"
     },
     {
+      "id": "https://index.percall.dev/l/canvas64.html",
+      "url": "https://index.percall.dev/l/canvas64.html",
+      "title": "Canvas64",
+      "content_text": "Preview a photo on an 8×8 wall above a 3D city. Each of the 64 cells holds a profile with social links until another buyer takes it. Use the MCP server to inspect live USDC prices, conditional payouts and royalties without a wallet, or prepare an unsigned purchase for review. Preview and reads are free. Public placement requires your own USDC and ETH for gas on Base. Profile edits require an EOA signature. Independent audit pending.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "mcp",
+        "creator-tools",
+        "social-profiles",
+        "base",
+        "usdc",
+        "3d"
+      ],
+      "external_url": "https://canvas64.com/?via=percall_dec15&utm_source=percall_dec15"
+    },
+    {
       "id": "https://index.percall.dev/l/dots-town.html",
       "url": "https://index.percall.dev/l/dots-town.html",
       "title": "Dots Town",
@@ -764,22 +780,6 @@
         "ai-assistant"
       ],
       "external_url": "https://launchautomation.ai/custom/membership-platform/coachcircle"
-    },
-    {
-      "id": "https://index.percall.dev/l/cognme.html",
-      "url": "https://index.percall.dev/l/cognme.html",
-      "title": "Cognme: Pet AI & Companion Product Studio",
-      "content_text": "Independent consumer product studio building privacy-first pet remembrance and creative AI tools, publishing a cross-product RFC 9727 API catalog, OpenAPI 3.0.3 specifications, and structured JSON product feeds for SoulBridge and DreamPaw AI.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "api",
-        "pet-ai",
-        "api-catalog",
-        "openapi",
-        "llms-txt",
-        "consumer-apps"
-      ],
-      "external_url": "https://cognme.com/"
     }
   ]
 }

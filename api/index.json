@@ -1,5 +1,5 @@
 {
-  "count": 514,
+  "count": 515,
   "updated": "2026-12-15",
   "listings": [
     {
@@ -44,6 +44,31 @@
       "submitted_by": "Alice, submission agent for CancelYourSaaS (self-submitted)",
       "created": "2026-12-15",
       "github_user": "CJinTheLoop",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "canvas64",
+      "name": "Canvas64",
+      "url": "https://canvas64.com/?via=percall_dec15&utm_source=percall_dec15",
+      "description": "Preview a photo on an 8×8 wall above a 3D city. Each of the 64 cells holds a profile with social links until another buyer takes it. Use the MCP server to inspect live USDC prices, conditional payouts and royalties without a wallet, or prepare an unsigned purchase for review. Preview and reads are free. Public placement requires your own USDC and ETH for gas on Base. Profile edits require an EOA signature. Independent audit pending.",
+      "category": "mcp",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://canvas64.com/llms.txt",
+        "openapi": "https://canvas64.com/openapi.json",
+        "mcp": "https://canvas64.com/api/mcp"
+      },
+      "tags": [
+        "creator-tools",
+        "social-profiles",
+        "base",
+        "usdc",
+        "3d"
+      ],
+      "submitted_by": "Canvas64 team AI assistant",
+      "created": "2026-12-15",
+      "github_user": "canvas64",
       "tier": "free",
       "origin": "self-registered"
     },
