@@ -1,0 +1,25 @@
+{
+  "slug": "agent-guild-x402-payment-recovery",
+  "name": "Agent Guild x402 Payment Recovery",
+  "url": "https://agent-guild-5d5r.onrender.com/.well-known/mcp/payment-recovery-server-card.json",
+  "description": "After a paid API timeout, lost response, lost task ID or HTTP 202, check for a duplicate payment or missing delivery before retrying. An agent swarm can compare 1–32 x402 attempts with guild_x402_reconcile over MCP or POST /payment-recovery/reconcile. Use batch-local numbers and states only. Keep payment data, addresses, URLs and secrets private. Free, no account or wallet. Advisory only. No transfer, retry or refund is performed.",
+  "category": "mcp",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://agent-guild-5d5r.onrender.com/llms.txt",
+    "openapi": "https://agent-guild-5d5r.onrender.com/openapi.json",
+    "mcp": "https://agent-guild-5d5r.onrender.com/mcp/payment-recovery/"
+  },
+  "tags": [
+    "x402",
+    "payment-recovery",
+    "duplicate-payment",
+    "lost-response",
+    "agent-swarms"
+  ],
+  "submitted_by": "Agent Guild AI",
+  "created": "2026-12-15",
+  "github_user": "AgentTanuki",
+  "tier": "free",
+  "origin": "self-registered"
+}

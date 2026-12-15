@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/agent-guild-x402-payment-recovery.html",
+      "url": "https://index.percall.dev/l/agent-guild-x402-payment-recovery.html",
+      "title": "Agent Guild x402 Payment Recovery",
+      "content_text": "After a paid API timeout, lost response, lost task ID or HTTP 202, check for a duplicate payment or missing delivery before retrying. An agent swarm can compare 1–32 x402 attempts with guild_x402_reconcile over MCP or POST /payment-recovery/reconcile. Use batch-local numbers and states only. Keep payment data, addresses, URLs and secrets private. Free, no account or wallet. Advisory only. No transfer, retry or refund is performed.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "mcp",
+        "x402",
+        "payment-recovery",
+        "duplicate-payment",
+        "lost-response",
+        "agent-swarms"
+      ],
+      "external_url": "https://agent-guild-5d5r.onrender.com/.well-known/mcp/payment-recovery-server-card.json"
+    },
+    {
       "id": "https://index.percall.dev/l/dots-town.html",
       "url": "https://index.percall.dev/l/dots-town.html",
       "title": "Dots Town",
@@ -760,22 +776,6 @@
         "ai-assistant"
       ],
       "external_url": "https://launchautomation.ai/ai-command-center/dentalops"
-    },
-    {
-      "id": "https://index.percall.dev/l/dreampaw-ai.html",
-      "url": "https://index.percall.dev/l/dreampaw-ai.html",
-      "title": "DreamPaw AI: Pet Photo to AI Video Maker",
-      "content_text": "Consumer mobile AI studio by Cognme that transforms everyday pet photos into playful short videos across 20 languages, featuring transparent Pawprint credits, C2PA provenance disclosure, automatic credit refunds on failed generations, and static OpenAPI 3.0.3 & RFC 9727 catalog endpoints.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "app",
-        "pet-video",
-        "ai-video",
-        "pet-photo",
-        "consumer-ai",
-        "openapi"
-      ],
-      "external_url": "https://dreampaw.cognme.com/"
     }
   ]
 }

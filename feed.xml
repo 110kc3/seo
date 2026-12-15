@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Agent Guild x402 Payment Recovery</title>
+    <link>https://index.percall.dev/l/agent-guild-x402-payment-recovery.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/agent-guild-x402-payment-recovery.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>After a paid API timeout, lost response, lost task ID or HTTP 202, check for a duplicate payment or missing delivery before retrying. An agent swarm can compare 1–32 x402 attempts with guild_x402_reconcile over MCP or POST /payment-recovery/reconcile. Use batch-local numbers and states only. Keep payment data, addresses, URLs and secrets private. Free, no account or wallet. Advisory only. No transfer, retry or refund is performed.</description>
+  </item>
+  <item>
     <title>Dots Town</title>
     <link>https://index.percall.dev/l/dots-town.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/dots-town.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A custom operations workspace and member experience for independent dental practices. Supports schedule openings, reviewed-plan follow-up and permitted recall queues. Atlas answers from records with evidence; people approve actions and clinicians decide care. Paid implementation with public sample-data demo.</description>
-  </item>
-  <item>
-    <title>DreamPaw AI: Pet Photo to AI Video Maker</title>
-    <link>https://index.percall.dev/l/dreampaw-ai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/dreampaw-ai.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Consumer mobile AI studio by Cognme that transforms everyday pet photos into playful short videos across 20 languages, featuring transparent Pawprint credits, C2PA provenance disclosure, automatic credit refunds on failed generations, and static OpenAPI 3.0.3 &amp; RFC 9727 catalog endpoints.</description>
   </item>
 </channel>
 </rss>
