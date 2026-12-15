@@ -22,6 +22,22 @@
       "external_url": "https://agent-guild-5d5r.onrender.com/.well-known/mcp/payment-recovery-server-card.json"
     },
     {
+      "id": "https://index.percall.dev/l/asyncly.html",
+      "url": "https://index.percall.dev/l/asyncly.html",
+      "title": "Asyncly",
+      "content_text": "Asyncly is a desktop workspace for running Claude Code and Codex side by side. Review each task’s changes before adding them to your project. With Git worktrees configured, each task can work in its own copy of the code. Asyncly Free covers one person on one computer. Bring your own AI accounts. Provider charges and limits still apply.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "app",
+        "claude-code",
+        "codex",
+        "git-worktrees",
+        "code-review",
+        "developer-tools"
+      ],
+      "external_url": "https://asyncly.ai/agents/"
+    },
+    {
       "id": "https://index.percall.dev/l/cancelyoursaas.html",
       "url": "https://index.percall.dev/l/cancelyoursaas.html",
       "title": "CancelYourSaaS",
@@ -762,21 +778,6 @@
         "mcp"
       ],
       "external_url": "https://rebates-burner-directions-device.trycloudflare.com/verdict"
-    },
-    {
-      "id": "https://index.percall.dev/l/bencharium.html",
-      "url": "https://index.percall.dev/l/bencharium.html",
-      "title": "Bencharium",
-      "content_text": "Compare AI video and voice tools by the cost of a usable result. Each test shows the tasks, the attempts that failed, the credits spent and the plan prices used in the calculation.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "other",
-        "ai",
-        "benchmarks",
-        "video",
-        "voice"
-      ],
-      "external_url": "https://bencharium.com/"
     }
   ]
 }

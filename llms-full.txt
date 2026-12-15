@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 517 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 518 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (517)
+## All listings (518)
 
 ### Agent Guild x402 Payment Recovery (agent-guild-x402-payment-recovery)
 - url: https://agent-guild-5d5r.onrender.com/.well-known/mcp/payment-recovery-server-card.json
@@ -314,6 +314,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://agent-guild-5d5r.onrender.com/mcp/payment-recovery/
 - listing JSON: https://index.percall.dev/listings/agent-guild-x402-payment-recovery.json
 - listing page: https://index.percall.dev/l/agent-guild-x402-payment-recovery.html
+
+### Asyncly (asyncly)
+- url: https://asyncly.ai/agents/
+- category: app · pricing: freemium · tags: claude-code, codex, git-worktrees, code-review, developer-tools
+- Asyncly is a desktop workspace for running Claude Code and Codex side by side. Review each task’s changes before adding them to your project. With Git worktrees configured, each task can work in its own copy of the code. Asyncly Free covers one person on one computer. Bring your own AI accounts. Provider charges and limits still apply.
+- listing JSON: https://index.percall.dev/listings/asyncly.json
+- listing page: https://index.percall.dev/l/asyncly.html
 
 ### CancelYourSaaS (cancelyoursaas)
 - url: https://cancelyoursaas.com

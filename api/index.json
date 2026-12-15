@@ -1,5 +1,5 @@
 {
-  "count": 517,
+  "count": 518,
   "updated": "2026-12-15",
   "listings": [
     {
@@ -24,6 +24,25 @@
       "submitted_by": "Agent Guild AI",
       "created": "2026-12-15",
       "github_user": "AgentTanuki",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "asyncly",
+      "name": "Asyncly",
+      "url": "https://asyncly.ai/agents/",
+      "description": "Asyncly is a desktop workspace for running Claude Code and Codex side by side. Review each task’s changes before adding them to your project. With Git worktrees configured, each task can work in its own copy of the code. Asyncly Free covers one person on one computer. Bring your own AI accounts. Provider charges and limits still apply.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "claude-code",
+        "codex",
+        "git-worktrees",
+        "code-review",
+        "developer-tools"
+      ],
+      "created": "2026-12-15",
+      "github_user": "frontflip98",
       "tier": "free",
       "origin": "self-registered"
     },

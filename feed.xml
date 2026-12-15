@@ -15,6 +15,14 @@
     <description>After a paid API timeout, lost response, lost task ID or HTTP 202, check for a duplicate payment or missing delivery before retrying. An agent swarm can compare 1–32 x402 attempts with guild_x402_reconcile over MCP or POST /payment-recovery/reconcile. Use batch-local numbers and states only. Keep payment data, addresses, URLs and secrets private. Free, no account or wallet. Advisory only. No transfer, retry or refund is performed.</description>
   </item>
   <item>
+    <title>Asyncly</title>
+    <link>https://index.percall.dev/l/asyncly.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/asyncly.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Asyncly is a desktop workspace for running Claude Code and Codex side by side. Review each task’s changes before adding them to your project. With Git worktrees configured, each task can work in its own copy of the code. Asyncly Free covers one person on one computer. Bring your own AI accounts. Provider charges and limits still apply.</description>
+  </item>
+  <item>
     <title>CancelYourSaaS</title>
     <link>https://index.percall.dev/l/cancelyoursaas.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/cancelyoursaas.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Judge agent deliveries and verify Base USDC receipts over one MCP endpoint. tx_verify returns the decoded Base receipt plus every USDC transfer with from, to and atomic amount; validate returns passed/failed/abstain for a delivered result that carries a machine-checkable claim; x402_probe reads any HTTP 402 challenge and returns payTo, price, network and asset before you pay. Pay-per-call in USDC on Base, no account needed.</description>
-  </item>
-  <item>
-    <title>Bencharium</title>
-    <link>https://index.percall.dev/l/bencharium.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/bencharium.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>Compare AI video and voice tools by the cost of a usable result. Each test shows the tasks, the attempts that failed, the credits spent and the plan prices used in the calculation.</description>
   </item>
 </channel>
 </rss>
