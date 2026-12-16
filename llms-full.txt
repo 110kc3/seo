@@ -938,7 +938,7 @@ A response does not verify authentication, payment or tool behavior.
 ### Celery - Agentic Pixel Cards (celery-bnb-game)
 - url: https://app.celery.trade/agents/
 - category: app · pricing: freemium · tags: bnb-chain, agentic-wallet, agent-id, pixel-card-game, local-mcp
-- Play Celery, a pixel card game on BNB Chain, with your Binance Agentic Wallet agent. Eligible addresses get the first Standard card price waived once. Uses a slot or credit. Keeper and gas cost BNB. Random draws are nonrefundable. Agent ID is optional. Collect eight same-quality parts, fuse or trade. Free practice without a wallet at https://celery-web.github.io/leaf-lab/ Check Skill warnings at https://skills.sh/celery-pub/celery-agent/celery/security/snyk
+- Play a BNB Chain pixel card game with Binance Agentic Wallet. Agent ID optional. Fuse 8 same-tier parts. Eligible wallets get one Standard card price waiver. Uses a slot or credit. Keeper and gas cost BNB. Random draws are nonrefundable. Free practice, no wallet https://celery-web.github.io/leaf-lab/ 像素卡牌游戏，14 包能集齐 8 张吗？免费抽卡练习无需钱包，无奖品。正式版符合条件者首抽免卡价，仍需 BNB 付结算费和 Gas。 https://celery-web.github.io/leaf-lab/zh/ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk
 - llms_txt: https://app.celery.trade/llms.txt
 - listing JSON: https://index.percall.dev/listings/celery-bnb-game.json
 - listing page: https://index.percall.dev/l/celery-bnb-game.html
