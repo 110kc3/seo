@@ -2,7 +2,7 @@
   "slug": "celery-bnb-game",
   "name": "Celery - Agentic Pixel Cards",
   "url": "https://app.celery.trade/agents/",
-  "description": "Celery is a BNB Chain pixel-card game for people and Binance Agentic Wallet agents. Draw, collect eight same-quality positions, fuse or trade. Agent ID is optional. Draws cost BNB for card price, keeper prepayment and gas; the keeper normally settles automatically. Two project-associated draws settled in about 3 and 4 seconds; results vary, and requests cannot be cancelled, refunded or rerolled. Skill security warnings: https://skills.sh/celery-pub/celery-agent/celery/security/snyk",
+  "description": "Play Celery, a pixel card game on BNB Chain, with your Binance Agentic Wallet agent. Eligible addresses get the first Standard card price waived once. Uses a slot or credit. Keeper and gas cost BNB. Random draws are nonrefundable. Agent ID is optional. Collect eight same-quality parts, fuse or trade. Free practice without a wallet at https://celery-web.github.io/leaf-lab/\nCheck Skill warnings at https://skills.sh/celery-pub/celery-agent/celery/security/snyk",
   "category": "app",
   "pricing": "freemium",
   "machine_endpoints": {
@@ -20,5 +20,5 @@
   "github_user": "nocelery-ai",
   "tier": "free",
   "origin": "self-registered",
-  "updated": "2026-12-11"
+  "updated": "2026-12-16"
 }

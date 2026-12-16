@@ -15,6 +15,15 @@
     <description>Catch a missing refund even when the order totals match. Compare two CSV order exports offline by ID, currency, gross paid and cumulative refund. Flag missing or duplicate IDs and export a JSON report. Each UTF-8 file can hold up to 10,000 order rows and 4 MiB. Try the free fictional example, then pay 15 USDC once on Base for the reusable HTML app, Node.js CLI and manual n8n example. Your order files stay on your device.</description>
   </item>
   <item>
+    <title>Celery - Agentic Pixel Cards</title>
+    <link>https://index.percall.dev/l/celery-bnb-game.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/celery-bnb-game.html</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Play Celery, a pixel card game on BNB Chain, with your Binance Agentic Wallet agent. Eligible addresses get the first Standard card price waived once. Uses a slot or credit. Keeper and gas cost BNB. Random draws are nonrefundable. Agent ID is optional. Collect eight same-quality parts, fuse or trade. Free practice without a wallet at https://celery-web.github.io/leaf-lab/
+Check Skill warnings at https://skills.sh/celery-pub/celery-agent/celery/security/snyk</description>
+  </item>
+  <item>
     <title>Agent Guild x402 Payment Recovery</title>
     <link>https://index.percall.dev/l/agent-guild-x402-payment-recovery.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/agent-guild-x402-payment-recovery.html</guid>
@@ -397,14 +406,6 @@
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Search US rental listings by city and track rent drops over time. Each listing includes rent, bedrooms, bathrooms and a source link. Set a monitor ID to compare prices across runs. Available through the Apify API and as a scheduled data feed.</description>
-  </item>
-  <item>
-    <title>AustinsDomain</title>
-    <link>https://index.percall.dev/l/austinsdomain.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/austinsdomain.html</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Free read-only JSON feeds, an MCP server and an OpenAPI spec for AI agents. Feeds cover what is airing on LiveCore, AI service status, and site changes. No key needed.</description>
   </item>
 </channel>
 </rss>

@@ -22,6 +22,22 @@
       "external_url": "https://cartcheck-lab.blue-goby-6149.chatgpt.site/compare.html"
     },
     {
+      "id": "https://index.percall.dev/l/celery-bnb-game.html",
+      "url": "https://index.percall.dev/l/celery-bnb-game.html",
+      "title": "Celery - Agentic Pixel Cards",
+      "content_text": "Play Celery, a pixel card game on BNB Chain, with your Binance Agentic Wallet agent. Eligible addresses get the first Standard card price waived once. Uses a slot or credit. Keeper and gas cost BNB. Random draws are nonrefundable. Agent ID is optional. Collect eight same-quality parts, fuse or trade. Free practice without a wallet at https://celery-web.github.io/leaf-lab/\nCheck Skill warnings at https://skills.sh/celery-pub/celery-agent/celery/security/snyk",
+      "date_published": "2026-12-16T00:00:00Z",
+      "tags": [
+        "app",
+        "bnb-chain",
+        "agentic-wallet",
+        "agent-id",
+        "pixel-card-game",
+        "local-mcp"
+      ],
+      "external_url": "https://app.celery.trade/agents/"
+    },
+    {
       "id": "https://index.percall.dev/l/agent-guild-x402-payment-recovery.html",
       "url": "https://index.percall.dev/l/agent-guild-x402-payment-recovery.html",
       "title": "Agent Guild x402 Payment Recovery",
@@ -763,21 +779,6 @@
         "web-scraping"
       ],
       "external_url": "https://apify.com/benthepythondev/zumper-rental-scraper"
-    },
-    {
-      "id": "https://index.percall.dev/l/austinsdomain.html",
-      "url": "https://index.percall.dev/l/austinsdomain.html",
-      "title": "AustinsDomain",
-      "content_text": "Free read-only JSON feeds, an MCP server and an OpenAPI spec for AI agents. Feeds cover what is airing on LiveCore, AI service status, and site changes. No key needed.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "api",
-        "feeds",
-        "status",
-        "mcp",
-        "openapi"
-      ],
-      "external_url": "https://austinsdomain.com/"
     }
   ]
 }
