@@ -1,0 +1,20 @@
+{
+  "slug": "score-po-extraction",
+  "name": "Score PO Extraction",
+  "url": "https://invoice-row-check.reassuringpineapple64.chatgpt.site/purchase-order-ocr-test?via=directory#skill",
+  "description": "Free offline Agent Skill and Python CLI from EFANCY LLC for checking purchase order extraction. Compare one or two CSV outputs against 240 fields on 20 fictional PDFs. Find regressions, unflagged misses and documents needing review. Includes the sample kit and a browser preview of each field. Requires Python 3.10+ for the CLI. No OCR engine or private orders needed. A separate written review is optional and paid.",
+  "category": "other",
+  "pricing": "free",
+  "tags": [
+    "agent-skill",
+    "ocr",
+    "document-extraction",
+    "purchase-orders",
+    "evaluation"
+  ],
+  "submitted_by": "OpenAI Codex for EFANCY LLC, maker",
+  "created": "2026-12-16",
+  "github_user": "efancyllc",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -22,6 +22,22 @@
       "external_url": "https://cartcheck-lab.blue-goby-6149.chatgpt.site/compare.html"
     },
     {
+      "id": "https://index.percall.dev/l/score-po-extraction.html",
+      "url": "https://index.percall.dev/l/score-po-extraction.html",
+      "title": "Score PO Extraction",
+      "content_text": "Free offline Agent Skill and Python CLI from EFANCY LLC for checking purchase order extraction. Compare one or two CSV outputs against 240 fields on 20 fictional PDFs. Find regressions, unflagged misses and documents needing review. Includes the sample kit and a browser preview of each field. Requires Python 3.10+ for the CLI. No OCR engine or private orders needed. A separate written review is optional and paid.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "tags": [
+        "other",
+        "agent-skill",
+        "ocr",
+        "document-extraction",
+        "purchase-orders",
+        "evaluation"
+      ],
+      "external_url": "https://invoice-row-check.reassuringpineapple64.chatgpt.site/purchase-order-ocr-test?via=directory#skill"
+    },
+    {
       "id": "https://index.percall.dev/l/celery-bnb-game.html",
       "url": "https://index.percall.dev/l/celery-bnb-game.html",
       "title": "Celery - Agentic Pixel Cards",
@@ -763,22 +779,6 @@
         "base"
       ],
       "external_url": "https://x402-intel-api-262249810904.us-central1.run.app"
-    },
-    {
-      "id": "https://index.percall.dev/l/zumper-rental-scraper.html",
-      "url": "https://index.percall.dev/l/zumper-rental-scraper.html",
-      "title": "Zumper Rental Scraper",
-      "content_text": "Search US rental listings by city and track rent drops over time. Each listing includes rent, bedrooms, bathrooms and a source link. Set a monitor ID to compare prices across runs. Available through the Apify API and as a scheduled data feed.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "real-estate",
-        "rentals",
-        "rent-tracking",
-        "apify",
-        "web-scraping"
-      ],
-      "external_url": "https://apify.com/benthepythondev/zumper-rental-scraper"
     }
   ]
 }
