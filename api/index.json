@@ -1,7 +1,26 @@
 {
-  "count": 519,
-  "updated": "2026-12-15",
+  "count": 520,
+  "updated": "2026-12-16",
   "listings": [
+    {
+      "slug": "order-delta",
+      "name": "Order Delta",
+      "url": "https://cartcheck-lab.blue-goby-6149.chatgpt.site/compare.html",
+      "description": "Catch a missing refund even when the order totals match. Compare two CSV order exports offline by ID, currency, gross paid and cumulative refund. Flag missing or duplicate IDs and export a JSON report. Each UTF-8 file can hold up to 10,000 order rows and 4 MiB. Try the free fictional example, then pay 15 USDC once on Base for the reusable HTML app, Node.js CLI and manual n8n example. Your order files stay on your device.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "csv",
+        "reconciliation",
+        "ecommerce",
+        "n8n",
+        "x402"
+      ],
+      "created": "2026-12-16",
+      "github_user": "Eeeeye",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "agent-guild-x402-payment-recovery",
       "name": "Agent Guild x402 Payment Recovery",

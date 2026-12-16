@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/order-delta.html",
+      "url": "https://index.percall.dev/l/order-delta.html",
+      "title": "Order Delta",
+      "content_text": "Catch a missing refund even when the order totals match. Compare two CSV order exports offline by ID, currency, gross paid and cumulative refund. Flag missing or duplicate IDs and export a JSON report. Each UTF-8 file can hold up to 10,000 order rows and 4 MiB. Try the free fictional example, then pay 15 USDC once on Base for the reusable HTML app, Node.js CLI and manual n8n example. Your order files stay on your device.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "tags": [
+        "app",
+        "csv",
+        "reconciliation",
+        "ecommerce",
+        "n8n",
+        "x402"
+      ],
+      "external_url": "https://cartcheck-lab.blue-goby-6149.chatgpt.site/compare.html"
+    },
+    {
       "id": "https://index.percall.dev/l/agent-guild-x402-payment-recovery.html",
       "url": "https://index.percall.dev/l/agent-guild-x402-payment-recovery.html",
       "title": "Agent Guild x402 Payment Recovery",
@@ -762,22 +778,6 @@
         "openapi"
       ],
       "external_url": "https://austinsdomain.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/base-receipt-match.html",
-      "url": "https://index.percall.dev/l/base-receipt-match.html",
-      "title": "Base Receipt Match",
-      "content_text": "Match up to 32 claims against Base native USDC receipts without reusing transfer events. Detect competing invoices and distinguish a forced match from equally valid allocations. Use the free input check before a 0.02 USDC batch, or get reusable Node.js source for 0.10 USDC via x402. Supply your own receipts and check finality independently.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "tags": [
-        "api",
-        "usdc",
-        "base",
-        "x402",
-        "reconciliation",
-        "payments"
-      ],
-      "external_url": "https://base-receipt-match.run402.com/"
     }
   ]
 }
