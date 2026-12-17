@@ -1,0 +1,21 @@
+{
+  "slug": "valuedge-stock-analysis",
+  "name": "ValuEdge Stock Analysis",
+  "url": "https://valuedge.app/connect",
+  "description": "Research stock fundamentals and estimated fair value in an MCP-compatible assistant. Compare AAPL and MSFT and review the assumptions behind each estimate. Ticker lookup is available without signing in; valuation, fundamentals and comparisons require ValuEdge OAuth and use your account allowance. No brokerage trade execution.",
+  "category": "mcp",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "mcp": "https://valuedge.app/mcp/stock-analysis"
+  },
+  "tags": [
+    "finance",
+    "stock-analysis",
+    "stock-valuation",
+    "equity-research"
+  ],
+  "created": "2026-12-17",
+  "github_user": "valuedge-app",
+  "tier": "free",
+  "origin": "self-registered"
+}

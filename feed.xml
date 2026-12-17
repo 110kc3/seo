@@ -39,6 +39,14 @@
     <description>Independent browser tool for turning text prompts into images. Choose an aspect ratio or use presets for transparent PNG stickers and 16:9 banners. The limited free daily preview is watermarked. Optional one-time credits are used for successful renders in 2K Studio. Not affiliated with Google.</description>
   </item>
   <item>
+    <title>ValuEdge Stock Analysis</title>
+    <link>https://index.percall.dev/l/valuedge-stock-analysis.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/valuedge-stock-analysis.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Research stock fundamentals and estimated fair value in an MCP-compatible assistant. Compare AAPL and MSFT and review the assumptions behind each estimate. Ticker lookup is available without signing in; valuation, fundamentals and comparisons require ValuEdge OAuth and use your account allowance. No brokerage trade execution.</description>
+  </item>
+  <item>
     <title>VamiAppSec</title>
     <link>https://index.percall.dev/l/vamiappsec.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/vamiappsec.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Find remote roles across seven job boards. Filter by applicant country, read the employer’s location requirements and export new jobs without duplicates.</description>
-  </item>
-  <item>
-    <title>Tech Stack Detector</title>
-    <link>https://index.percall.dev/l/tech-stack-detector.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/tech-stack-detector.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Check a list of websites for content management systems, analytics tools, payment providers and CDNs. DNS records help identify the email services connected to each domain.</description>
   </item>
 </channel>
 </rss>

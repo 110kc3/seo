@@ -60,6 +60,21 @@
       "external_url": "https://nanobanana3generator.app/"
     },
     {
+      "id": "https://index.percall.dev/l/valuedge-stock-analysis.html",
+      "url": "https://index.percall.dev/l/valuedge-stock-analysis.html",
+      "title": "ValuEdge Stock Analysis",
+      "content_text": "Research stock fundamentals and estimated fair value in an MCP-compatible assistant. Compare AAPL and MSFT and review the assumptions behind each estimate. Ticker lookup is available without signing in; valuation, fundamentals and comparisons require ValuEdge OAuth and use your account allowance. No brokerage trade execution.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "mcp",
+        "finance",
+        "stock-analysis",
+        "stock-valuation",
+        "equity-research"
+      ],
+      "external_url": "https://valuedge.app/connect"
+    },
+    {
       "id": "https://index.percall.dev/l/vamiappsec.html",
       "url": "https://index.percall.dev/l/vamiappsec.html",
       "title": "VamiAppSec",
@@ -757,21 +772,6 @@
         "apify"
       ],
       "external_url": "https://apify.com/benthepythondev/remote-jobs-aggregator"
-    },
-    {
-      "id": "https://index.percall.dev/l/tech-stack-detector.html",
-      "url": "https://index.percall.dev/l/tech-stack-detector.html",
-      "title": "Tech Stack Detector",
-      "content_text": "Check a list of websites for content management systems, analytics tools, payment providers and CDNs. DNS records help identify the email services connected to each domain.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "web-development",
-        "analytics",
-        "domain-data",
-        "apify"
-      ],
-      "external_url": "https://apify.com/benthepythondev/tech-stack-detector"
     }
   ]
 }
