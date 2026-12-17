@@ -31,6 +31,14 @@
     <description>Independent browser tool for turning text prompts into images. Choose an aspect ratio or use presets for transparent PNG stickers and 16:9 banners. The limited free daily preview is watermarked. Optional one-time credits are used for successful renders in 2K Studio. Not affiliated with Google.</description>
   </item>
   <item>
+    <title>VamiAppSec</title>
+    <link>https://index.percall.dev/l/vamiappsec.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/vamiappsec.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>VamiAppSec by VamiSec GmbH brings AI-assisted code review, software composition analysis and dynamic application testing into CI/CD. Teams can keep a CycloneDX or SPDX inventory for each release and trace new vulnerability notices to components in shipped software. Available as SaaS hosted in Germany or on a customer-managed Kubernetes cluster.</description>
+  </item>
+  <item>
     <title>Order Delta</title>
     <link>https://index.percall.dev/l/order-delta.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/order-delta.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Explore trending TikTok videos by country and category. Compare engagement rates and identify which sounds and hashtags recur across videos.</description>
-  </item>
-  <item>
-    <title>Tripadvisor Reviews Scraper</title>
-    <link>https://index.percall.dev/l/tripadvisor-reviews-scraper.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/tripadvisor-reviews-scraper.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Collect reviews for a hotel, restaurant, attraction or airline from its Tripadvisor URL. Filter by date, language or rating and export the review text, subratings and owner replies.</description>
   </item>
 </channel>
 </rss>

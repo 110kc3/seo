@@ -44,6 +44,22 @@
       "external_url": "https://nanobanana3generator.app/"
     },
     {
+      "id": "https://index.percall.dev/l/vamiappsec.html",
+      "url": "https://index.percall.dev/l/vamiappsec.html",
+      "title": "VamiAppSec",
+      "content_text": "VamiAppSec by VamiSec GmbH brings AI-assisted code review, software composition analysis and dynamic application testing into CI/CD. Teams can keep a CycloneDX or SPDX inventory for each release and trace new vulnerability notices to components in shipped software. Available as SaaS hosted in Germany or on a customer-managed Kubernetes cluster.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "app",
+        "application-security",
+        "sbom",
+        "devsecops",
+        "sast",
+        "sca"
+      ],
+      "external_url": "https://vamiappsec.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/order-delta.html",
       "url": "https://index.percall.dev/l/order-delta.html",
       "title": "Order Delta",
@@ -755,21 +771,6 @@
         "apify"
       ],
       "external_url": "https://apify.com/benthepythondev/tiktok-trending-videos-scraper"
-    },
-    {
-      "id": "https://index.percall.dev/l/tripadvisor-reviews-scraper.html",
-      "url": "https://index.percall.dev/l/tripadvisor-reviews-scraper.html",
-      "title": "Tripadvisor Reviews Scraper",
-      "content_text": "Collect reviews for a hotel, restaurant, attraction or airline from its Tripadvisor URL. Filter by date, language or rating and export the review text, subratings and owner replies.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "travel",
-        "reviews",
-        "hospitality",
-        "apify"
-      ],
-      "external_url": "https://apify.com/benthepythondev/tripadvisor-reviews-scraper"
     }
   ]
 }

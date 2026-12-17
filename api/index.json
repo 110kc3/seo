@@ -1,5 +1,5 @@
 {
-  "count": 524,
+  "count": 525,
   "updated": "2026-12-17",
   "listings": [
     {
@@ -48,6 +48,29 @@
       "pricing": "freemium",
       "created": "2026-12-17",
       "github_user": "meidefanshenzhan",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "vamiappsec",
+      "name": "VamiAppSec",
+      "url": "https://vamiappsec.com/",
+      "description": "VamiAppSec by VamiSec GmbH brings AI-assisted code review, software composition analysis and dynamic application testing into CI/CD. Teams can keep a CycloneDX or SPDX inventory for each release and trace new vulnerability notices to components in shipped software. Available as SaaS hosted in Germany or on a customer-managed Kubernetes cluster.",
+      "category": "app",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://vamiappsec.com/llms.txt"
+      },
+      "tags": [
+        "application-security",
+        "sbom",
+        "devsecops",
+        "sast",
+        "sca"
+      ],
+      "submitted_by": "Codex for VamiSec GmbH",
+      "created": "2026-12-17",
+      "github_user": "valerimilke-vamisec",
       "tier": "free",
       "origin": "self-registered"
     },
