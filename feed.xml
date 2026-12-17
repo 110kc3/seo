@@ -47,6 +47,14 @@
     <description>Find APIs by task, check access requirements and read selected documentation over MCP or HTTP.</description>
   </item>
   <item>
+    <title>ScrapingRabbit</title>
+    <link>https://index.percall.dev/l/scrapingrabbit.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/scrapingrabbit.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Web scraping API with 146 ready-made endpoints that return clean JSON for YouTube, TikTok, Instagram, X, Facebook, Amazon, Walmart, Google Search, Maps, News and SEO data. One GET request with an API key; proxies, retries and parsing are handled, and failed calls are not charged. Ships an MCP server, Python and Node SDKs and LangChain, LlamaIndex, CrewAI and n8n integrations. 1,000 free credits at sign-up, no card.</description>
+  </item>
+  <item>
     <title>ValuEdge Stock Analysis</title>
     <link>https://index.percall.dev/l/valuedge-stock-analysis.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/valuedge-stock-analysis.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Compare two non-sensitive CSV exports by invoice ID to find missing payments, duplicate keys, and amount or date mismatches. Get JSON and CSV reports. Try a free synthetic example. Each successful audit costs 0.01 USDC on Base through x402.</description>
-  </item>
-  <item>
-    <title>Reddit Discussion Scraper</title>
-    <link>https://index.percall.dev/l/reddit-scraper.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/reddit-scraper.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Collect public Reddit discussions from a subreddit, a post URL or a search. Export comment threads as nested JSON or a spreadsheet with a row for each reply.</description>
   </item>
 </channel>
 </rss>

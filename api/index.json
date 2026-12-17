@@ -1,5 +1,5 @@
 {
-  "count": 528,
+  "count": 529,
   "updated": "2026-12-17",
   "listings": [
     {
@@ -94,6 +94,29 @@
       ],
       "created": "2026-12-17",
       "github_user": "asyabodrova-droid",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "scrapingrabbit",
+      "name": "ScrapingRabbit",
+      "url": "https://scrapingrabbit.com/apis",
+      "description": "Web scraping API with 146 ready-made endpoints that return clean JSON for YouTube, TikTok, Instagram, X, Facebook, Amazon, Walmart, Google Search, Maps, News and SEO data. One GET request with an API key; proxies, retries and parsing are handled, and failed calls are not charged. Ships an MCP server, Python and Node SDKs and LangChain, LlamaIndex, CrewAI and n8n integrations. 1,000 free credits at sign-up, no card.",
+      "category": "api",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://scrapingrabbit.com/llms.txt",
+        "openapi": "https://scrapingrabbit.com/openapi.json"
+      },
+      "tags": [
+        "web-scraping",
+        "social-media",
+        "serp",
+        "ecommerce",
+        "mcp"
+      ],
+      "created": "2026-12-17",
+      "github_user": "pushkarsingh32",
       "tier": "free",
       "origin": "self-registered"
     },
