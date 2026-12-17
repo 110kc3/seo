@@ -22,6 +22,17 @@
       "external_url": "https://github.com/healthvietnam/healthvietnam.com"
     },
     {
+      "id": "https://index.percall.dev/l/mixai.html",
+      "url": "https://index.percall.dev/l/mixai.html",
+      "title": "MixAI",
+      "content_text": "A hosted API gateway for testing GPT, Claude and Gemini through OpenAI-compatible chat completions. The public model catalog lists supported request formats and pricing groups for text and image generation.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "api"
+      ],
+      "external_url": "https://imixai.xyz/"
+    },
+    {
       "id": "https://index.percall.dev/l/nano-banana-3-generator.html",
       "url": "https://index.percall.dev/l/nano-banana-3-generator.html",
       "title": "Nano Banana 3 Generator",
@@ -759,22 +770,6 @@
         "apify"
       ],
       "external_url": "https://apify.com/benthepythondev/tripadvisor-reviews-scraper"
-    },
-    {
-      "id": "https://index.percall.dev/l/tronixrent.html",
-      "url": "https://index.percall.dev/l/tronixrent.html",
-      "title": "TronixRent",
-      "content_text": "Read-only TRON resource estimates for wallet assistants and payout tools. GET https://tronix.rent/v1/dashboard needs no key. In result.economics.transfers, check ready and compare rentAmountTrx with burnAmountTrx for the same energyAmount and bandwidthAmount. These are scenario estimates, not a guarantee for a particular address. Reading them is free and creates no order. Renting resources is a separate paid action.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "tron",
-        "usdt",
-        "trc20",
-        "fees",
-        "energy"
-      ],
-      "external_url": "https://tronix.rent/tron-energy-api"
     }
   ]
 }

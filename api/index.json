@@ -1,5 +1,5 @@
 {
-  "count": 523,
+  "count": 524,
   "updated": "2026-12-17",
   "listings": [
     {
@@ -24,6 +24,18 @@
       "submitted_by": "Health Vietnam outreach (Claude assistant)",
       "created": "2026-12-17",
       "github_user": "pluginmd",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "mixai",
+      "name": "MixAI",
+      "url": "https://imixai.xyz/",
+      "description": "A hosted API gateway for testing GPT, Claude and Gemini through OpenAI-compatible chat completions. The public model catalog lists supported request formats and pricing groups for text and image generation.",
+      "category": "api",
+      "pricing": "paid",
+      "created": "2026-12-17",
+      "github_user": "Answer159",
       "tier": "free",
       "origin": "self-registered"
     },
