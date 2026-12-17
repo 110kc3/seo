@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/baljugalpi-order-recheck.html",
+      "url": "https://index.percall.dev/l/baljugalpi-order-recheck.html",
+      "title": "Order Recheck by Baljugalpi",
+      "content_text": "Compare an already-sent order CSV with the latest export offline. Flag repeated lines, changed quantities and cancellations, then export an Excel review and drafts by supplier. Basic runs in desktop Chrome. Standard adds a Node.js CLI, SKILL.md and a separate Korean workbook tool. Free worked ZIP, paid one-shop licenses via Toku or x402 on Base.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "app",
+        "csv",
+        "excel",
+        "ecommerce",
+        "offline",
+        "x402"
+      ],
+      "external_url": "https://baljugalpi.spacev-7383.chatgpt.site/order-recheck"
+    },
+    {
       "id": "https://index.percall.dev/l/health-vietnam.html",
       "url": "https://index.percall.dev/l/health-vietnam.html",
       "title": "Health Vietnam",
@@ -756,22 +772,6 @@
         "mcp"
       ],
       "external_url": "https://www.instaseer.com/mcp"
-    },
-    {
-      "id": "https://index.percall.dev/l/japan-financial-watch.html",
-      "url": "https://index.percall.dev/l/japan-financial-watch.html",
-      "title": "Japan Financial Watch",
-      "content_text": "Find Japanese stock earnings PDFs by ticker or company name. Check sales, operating income or parent net income with page citations and year-over-year changes. Compare EDINET filings, check BOJ rates, JGB yields, GDP, CPI and bank dates. Free MCP coverage checks and unsigned quotes. Approved x402 purchases use USDC on Base. 日本株の決算資料、半期報告書、売上高・営業利益・純利益の前年同期比を原典付きで取得。",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "japan",
-        "earnings",
-        "edinet",
-        "x402",
-        "mcp"
-      ],
-      "external_url": "https://x402-boj-macro-snapshot.vercel.app/"
     }
   ]
 }
