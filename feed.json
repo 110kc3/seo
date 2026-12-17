@@ -22,6 +22,22 @@
       "external_url": "https://github.com/healthvietnam/healthvietnam.com"
     },
     {
+      "id": "https://index.percall.dev/l/instockfetch.html",
+      "url": "https://index.percall.dev/l/instockfetch.html",
+      "title": "InStockFetch",
+      "content_text": "Read-only Target US retail data for developers and AI agents. Search products, check local stock by ZIP code, and retrieve prices, reviews and store information through a REST API or hosted Streamable HTTP MCP server. An InStockFetch API key is required. New accounts receive a one-time trial allowance.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "mcp",
+        "target",
+        "retail-data",
+        "inventory",
+        "ecommerce",
+        "rest-api"
+      ],
+      "external_url": "https://instockfetch.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/mixai.html",
       "url": "https://index.percall.dev/l/mixai.html",
       "title": "MixAI",
@@ -756,21 +772,6 @@
         "apify"
       ],
       "external_url": "https://apify.com/benthepythondev/tech-stack-detector"
-    },
-    {
-      "id": "https://index.percall.dev/l/tiktok-trending-videos-scraper.html",
-      "url": "https://index.percall.dev/l/tiktok-trending-videos-scraper.html",
-      "title": "TikTok Trending Videos Scraper",
-      "content_text": "Explore trending TikTok videos by country and category. Compare engagement rates and identify which sounds and hashtags recur across videos.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "tiktok",
-        "trends",
-        "video",
-        "apify"
-      ],
-      "external_url": "https://apify.com/benthepythondev/tiktok-trending-videos-scraper"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 525 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 526 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (525)
+## All listings (526)
 
 ### Health Vietnam (health-vietnam)
 - url: https://github.com/healthvietnam/healthvietnam.com
@@ -314,6 +314,15 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://healthvietnam.com/mcp
 - listing JSON: https://index.percall.dev/listings/health-vietnam.json
 - listing page: https://index.percall.dev/l/health-vietnam.html
+
+### InStockFetch (instockfetch)
+- url: https://instockfetch.com/
+- category: mcp · pricing: paid · tags: target, retail-data, inventory, ecommerce, rest-api
+- Read-only Target US retail data for developers and AI agents. Search products, check local stock by ZIP code, and retrieve prices, reviews and store information through a REST API or hosted Streamable HTTP MCP server. An InStockFetch API key is required. New accounts receive a one-time trial allowance.
+- openapi: https://instockfetch.com/api/v1/openapi.json
+- mcp: https://instockfetch.com/api/mcp
+- listing JSON: https://index.percall.dev/listings/instockfetch.json
+- listing page: https://index.percall.dev/l/instockfetch.html
 
 ### MixAI (mixai)
 - url: https://imixai.xyz/

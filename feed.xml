@@ -15,6 +15,14 @@
     <description>Free, zero-auth Streamable HTTP MCP server (6 read-only tools), 5 installable clinical/nutrition Agent Skills (SKILL.md), and 41 open medical calculators calibrated for Southeast Asian populations across 8 live languages (15-language directory), licensed under CC BY 4.0.</description>
   </item>
   <item>
+    <title>InStockFetch</title>
+    <link>https://index.percall.dev/l/instockfetch.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/instockfetch.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Read-only Target US retail data for developers and AI agents. Search products, check local stock by ZIP code, and retrieve prices, reviews and store information through a REST API or hosted Streamable HTTP MCP server. An InStockFetch API key is required. New accounts receive a one-time trial allowance.</description>
+  </item>
+  <item>
     <title>MixAI</title>
     <link>https://index.percall.dev/l/mixai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/mixai.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Check a list of websites for content management systems, analytics tools, payment providers and CDNs. DNS records help identify the email services connected to each domain.</description>
-  </item>
-  <item>
-    <title>TikTok Trending Videos Scraper</title>
-    <link>https://index.percall.dev/l/tiktok-trending-videos-scraper.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/tiktok-trending-videos-scraper.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Explore trending TikTok videos by country and category. Compare engagement rates and identify which sounds and hashtags recur across videos.</description>
   </item>
 </channel>
 </rss>

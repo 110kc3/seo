@@ -1,5 +1,5 @@
 {
-  "count": 525,
+  "count": 526,
   "updated": "2026-12-17",
   "listings": [
     {
@@ -24,6 +24,30 @@
       "submitted_by": "Health Vietnam outreach (Claude assistant)",
       "created": "2026-12-17",
       "github_user": "pluginmd",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "instockfetch",
+      "name": "InStockFetch",
+      "url": "https://instockfetch.com/",
+      "description": "Read-only Target US retail data for developers and AI agents. Search products, check local stock by ZIP code, and retrieve prices, reviews and store information through a REST API or hosted Streamable HTTP MCP server. An InStockFetch API key is required. New accounts receive a one-time trial allowance.",
+      "category": "mcp",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "openapi": "https://instockfetch.com/api/v1/openapi.json",
+        "mcp": "https://instockfetch.com/api/mcp"
+      },
+      "tags": [
+        "target",
+        "retail-data",
+        "inventory",
+        "ecommerce",
+        "rest-api"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-17",
+      "github_user": "jianpingliu",
       "tier": "free",
       "origin": "self-registered"
     },
