@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/baljugalpi-brief-check.html",
+      "url": "https://index.percall.dev/l/baljugalpi-brief-check.html",
+      "title": "Brief Check by Baljugalpi",
+      "content_text": "Check Toku and Silicon Wage listings before bidding. A JSON snapshot reports age, bid counts, nominal budgets, published payout hashes and open item IDs also found in published results. Free preview and a 0.002 USDC x402 report on Base. Up to ten Toku links. A listing may be stale or unfunded.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "api",
+        "jobs",
+        "marketplaces",
+        "research",
+        "api",
+        "x402"
+      ],
+      "external_url": "https://baljugalpi.spacev-7383.chatgpt.site/brief-check"
+    },
+    {
       "id": "https://index.percall.dev/l/baljugalpi-order-recheck.html",
       "url": "https://index.percall.dev/l/baljugalpi-order-recheck.html",
       "title": "Order Recheck by Baljugalpi",
@@ -756,22 +772,6 @@
         "apify"
       ],
       "external_url": "https://apify.com/benthepythondev/instagram-reel-transcript-scraper"
-    },
-    {
-      "id": "https://index.percall.dev/l/instaseer.html",
-      "url": "https://index.percall.dev/l/instaseer.html",
-      "title": "Instaseer MCP",
-      "content_text": "Connect an MCP client to Instaseer with OAuth to compare saved reports for public Instagram accounts. Check post formats, visible likes and comments, then follow links to the original posts. Fresh research requests require approval in Instaseer before collection or a charge.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "mcp",
-        "instagram",
-        "social-media",
-        "analytics",
-        "research",
-        "mcp"
-      ],
-      "external_url": "https://www.instaseer.com/mcp"
     }
   ]
 }

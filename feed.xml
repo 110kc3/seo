@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Brief Check by Baljugalpi</title>
+    <link>https://index.percall.dev/l/baljugalpi-brief-check.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/baljugalpi-brief-check.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Check Toku and Silicon Wage listings before bidding. A JSON snapshot reports age, bid counts, nominal budgets, published payout hashes and open item IDs also found in published results. Free preview and a 0.002 USDC x402 report on Base. Up to ten Toku links. A listing may be stale or unfunded.</description>
+  </item>
+  <item>
     <title>Order Recheck by Baljugalpi</title>
     <link>https://index.percall.dev/l/baljugalpi-order-recheck.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/baljugalpi-order-recheck.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Transcribe speech from public Instagram Reels. Each result includes the spoken text, timed segments, detected language and video length.</description>
-  </item>
-  <item>
-    <title>Instaseer MCP</title>
-    <link>https://index.percall.dev/l/instaseer.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/instaseer.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Connect an MCP client to Instaseer with OAuth to compare saved reports for public Instagram accounts. Check post formats, visible likes and comments, then follow links to the original posts. Fresh research requests require approval in Instaseer before collection or a charge.</description>
   </item>
 </channel>
 </rss>
