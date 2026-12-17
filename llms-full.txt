@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 527 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 528 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (527)
+## All listings (528)
 
 ### Health Vietnam (health-vietnam)
 - url: https://github.com/healthvietnam/healthvietnam.com
@@ -337,6 +337,16 @@ A response does not verify authentication, payment or tool behavior.
 - Independent browser tool for turning text prompts into images. Choose an aspect ratio or use presets for transparent PNG stickers and 16:9 banners. The limited free daily preview is watermarked. Optional one-time credits are used for successful renders in 2K Studio. Not affiliated with Google.
 - listing JSON: https://index.percall.dev/listings/nano-banana-3-generator.json
 - listing page: https://index.percall.dev/l/nano-banana-3-generator.html
+
+### OLKOT (olkot)
+- url: https://olkot.com/
+- category: mcp · pricing: free · tags: api-discovery, mcp, developer-tools
+- Find APIs by task, check access requirements and read selected documentation over MCP or HTTP.
+- llms_txt: https://olkot.com/llms.txt
+- openapi: https://olkot.com/openapi.json
+- mcp: https://olkot.com/mcp
+- listing JSON: https://index.percall.dev/listings/olkot.json
+- listing page: https://index.percall.dev/l/olkot.html
 
 ### ValuEdge Stock Analysis (valuedge-stock-analysis)
 - url: https://valuedge.app/connect

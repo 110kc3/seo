@@ -1,5 +1,5 @@
 {
-  "count": 527,
+  "count": 528,
   "updated": "2026-12-17",
   "listings": [
     {
@@ -72,6 +72,28 @@
       "pricing": "freemium",
       "created": "2026-12-17",
       "github_user": "meidefanshenzhan",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "olkot",
+      "name": "OLKOT",
+      "url": "https://olkot.com/",
+      "description": "Find APIs by task, check access requirements and read selected documentation over MCP or HTTP.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://olkot.com/llms.txt",
+        "openapi": "https://olkot.com/openapi.json",
+        "mcp": "https://olkot.com/mcp"
+      },
+      "tags": [
+        "api-discovery",
+        "mcp",
+        "developer-tools"
+      ],
+      "created": "2026-12-17",
+      "github_user": "asyabodrova-droid",
       "tier": "free",
       "origin": "self-registered"
     },

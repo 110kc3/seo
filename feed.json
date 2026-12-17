@@ -60,6 +60,20 @@
       "external_url": "https://nanobanana3generator.app/"
     },
     {
+      "id": "https://index.percall.dev/l/olkot.html",
+      "url": "https://index.percall.dev/l/olkot.html",
+      "title": "OLKOT",
+      "content_text": "Find APIs by task, check access requirements and read selected documentation over MCP or HTTP.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "mcp",
+        "api-discovery",
+        "mcp",
+        "developer-tools"
+      ],
+      "external_url": "https://olkot.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/valuedge-stock-analysis.html",
       "url": "https://index.percall.dev/l/valuedge-stock-analysis.html",
       "title": "ValuEdge Stock Analysis",
@@ -757,21 +771,6 @@
         "apify"
       ],
       "external_url": "https://apify.com/benthepythondev/reddit-scraper"
-    },
-    {
-      "id": "https://index.percall.dev/l/remote-jobs-aggregator.html",
-      "url": "https://index.percall.dev/l/remote-jobs-aggregator.html",
-      "title": "Remote Jobs Aggregator",
-      "content_text": "Find remote roles across seven job boards. Filter by applicant country, read the employer’s location requirements and export new jobs without duplicates.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "jobs",
-        "hiring",
-        "remote-work",
-        "apify"
-      ],
-      "external_url": "https://apify.com/benthepythondev/remote-jobs-aggregator"
     }
   ]
 }
