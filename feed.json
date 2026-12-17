@@ -90,6 +90,22 @@
       "external_url": "https://scrapingrabbit.com/apis"
     },
     {
+      "id": "https://index.percall.dev/l/scrapingrabbit-mcp.html",
+      "url": "https://index.percall.dev/l/scrapingrabbit-mcp.html",
+      "title": "ScrapingRabbit MCP",
+      "content_text": "MCP server that gives AI assistants ready-made tools for YouTube, TikTok, Instagram, Amazon, Google Search and Maps data through the ScrapingRabbit API. Install with npx scrapingrabbit-mcp; listed in the official MCP registry. Works with Claude, Cursor and other MCP clients. 1,000 free API credits at sign-up, no card.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "web-scraping",
+        "youtube",
+        "social-media",
+        "serp"
+      ],
+      "external_url": "https://github.com/scrapingrabbit/scrapingrabbit-mcp"
+    },
+    {
       "id": "https://index.percall.dev/l/valuedge-stock-analysis.html",
       "url": "https://index.percall.dev/l/valuedge-stock-analysis.html",
       "title": "ValuEdge Stock Analysis",
@@ -756,22 +772,6 @@
         "mcp"
       ],
       "external_url": "https://x402-boj-macro-snapshot.vercel.app/"
-    },
-    {
-      "id": "https://index.percall.dev/l/reconcile-desk-csv-audit.html",
-      "url": "https://index.percall.dev/l/reconcile-desk-csv-audit.html",
-      "title": "Reconcile Desk CSV Audit",
-      "content_text": "Compare two non-sensitive CSV exports by invoice ID to find missing payments, duplicate keys, and amount or date mismatches. Get JSON and CSV reports. Try a free synthetic example. Each successful audit costs 0.01 USDC on Base through x402.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "csv",
-        "invoice-matching",
-        "data-quality",
-        "x402",
-        "usdc"
-      ],
-      "external_url": "https://reconcile-desk-api.young-lily-6569.chatgpt.site"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "count": 529,
+  "count": 530,
   "updated": "2026-12-17",
   "listings": [
     {
@@ -114,6 +114,29 @@
         "serp",
         "ecommerce",
         "mcp"
+      ],
+      "created": "2026-12-17",
+      "github_user": "pushkarsingh32",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "scrapingrabbit-mcp",
+      "name": "ScrapingRabbit MCP",
+      "url": "https://github.com/scrapingrabbit/scrapingrabbit-mcp",
+      "description": "MCP server that gives AI assistants ready-made tools for YouTube, TikTok, Instagram, Amazon, Google Search and Maps data through the ScrapingRabbit API. Install with npx scrapingrabbit-mcp; listed in the official MCP registry. Works with Claude, Cursor and other MCP clients. 1,000 free API credits at sign-up, no card.",
+      "category": "mcp",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://scrapingrabbit.com/llms.txt",
+        "openapi": "https://scrapingrabbit.com/openapi.json"
+      },
+      "tags": [
+        "mcp",
+        "web-scraping",
+        "youtube",
+        "social-media",
+        "serp"
       ],
       "created": "2026-12-17",
       "github_user": "pushkarsingh32",
