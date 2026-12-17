@@ -1,5 +1,5 @@
 {
-  "count": 522,
+  "count": 523,
   "updated": "2026-12-17",
   "listings": [
     {
@@ -24,6 +24,18 @@
       "submitted_by": "Health Vietnam outreach (Claude assistant)",
       "created": "2026-12-17",
       "github_user": "pluginmd",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "nano-banana-3-generator",
+      "name": "Nano Banana 3 Generator",
+      "url": "https://nanobanana3generator.app/",
+      "description": "Independent browser tool for turning text prompts into images. Choose an aspect ratio or use presets for transparent PNG stickers and 16:9 banners. The limited free daily preview is watermarked. Optional one-time credits are used for successful renders in 2K Studio. Not affiliated with Google.",
+      "category": "app",
+      "pricing": "freemium",
+      "created": "2026-12-17",
+      "github_user": "meidefanshenzhan",
       "tier": "free",
       "origin": "self-registered"
     },

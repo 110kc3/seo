@@ -22,6 +22,17 @@
       "external_url": "https://github.com/healthvietnam/healthvietnam.com"
     },
     {
+      "id": "https://index.percall.dev/l/nano-banana-3-generator.html",
+      "url": "https://index.percall.dev/l/nano-banana-3-generator.html",
+      "title": "Nano Banana 3 Generator",
+      "content_text": "Independent browser tool for turning text prompts into images. Choose an aspect ratio or use presets for transparent PNG stickers and 16:9 banners. The limited free daily preview is watermarked. Optional one-time credits are used for successful renders in 2K Studio. Not affiliated with Google.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://nanobanana3generator.app/"
+    },
+    {
       "id": "https://index.percall.dev/l/order-delta.html",
       "url": "https://index.percall.dev/l/order-delta.html",
       "title": "Order Delta",
@@ -764,21 +775,6 @@
         "energy"
       ],
       "external_url": "https://tronix.rent/tron-energy-api"
-    },
-    {
-      "id": "https://index.percall.dev/l/yahoo-finance-scraper.html",
-      "url": "https://index.percall.dev/l/yahoo-finance-scraper.html",
-      "title": "Yahoo Finance Scraper",
-      "content_text": "Retrieve quotes, financial statements, historical trading data and news by stock ticker. Each result groups one company’s data with its dividend and split history.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "market-data",
-        "stocks",
-        "finance",
-        "apify"
-      ],
-      "external_url": "https://apify.com/benthepythondev/yahoo-finance-scraper"
     }
   ]
 }

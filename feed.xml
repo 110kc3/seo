@@ -15,6 +15,14 @@
     <description>Free, zero-auth Streamable HTTP MCP server (6 read-only tools), 5 installable clinical/nutrition Agent Skills (SKILL.md), and 41 open medical calculators calibrated for Southeast Asian populations across 8 live languages (15-language directory), licensed under CC BY 4.0.</description>
   </item>
   <item>
+    <title>Nano Banana 3 Generator</title>
+    <link>https://index.percall.dev/l/nano-banana-3-generator.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/nano-banana-3-generator.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Independent browser tool for turning text prompts into images. Choose an aspect ratio or use presets for transparent PNG stickers and 16:9 banners. The limited free daily preview is watermarked. Optional one-time credits are used for successful renders in 2K Studio. Not affiliated with Google.</description>
+  </item>
+  <item>
     <title>Order Delta</title>
     <link>https://index.percall.dev/l/order-delta.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/order-delta.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Read-only TRON resource estimates for wallet assistants and payout tools. GET https://tronix.rent/v1/dashboard needs no key. In result.economics.transfers, check ready and compare rentAmountTrx with burnAmountTrx for the same energyAmount and bandwidthAmount. These are scenario estimates, not a guarantee for a particular address. Reading them is free and creates no order. Renting resources is a separate paid action.</description>
-  </item>
-  <item>
-    <title>Yahoo Finance Scraper</title>
-    <link>https://index.percall.dev/l/yahoo-finance-scraper.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/yahoo-finance-scraper.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Retrieve quotes, financial statements, historical trading data and news by stock ticker. Each result groups one company’s data with its dividend and split history.</description>
   </item>
 </channel>
 </rss>
