@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 521 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 522 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,17 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (521)
+## All listings (522)
+
+### Health Vietnam (health-vietnam)
+- url: https://github.com/healthvietnam/healthvietnam.com
+- category: mcp · pricing: free · tags: mcp, healthcare, clinical-calculators, agent-skills, multilingual
+- Free, zero-auth Streamable HTTP MCP server (6 read-only tools), 5 installable clinical/nutrition Agent Skills (SKILL.md), and 41 open medical calculators calibrated for Southeast Asian populations across 8 live languages (15-language directory), licensed under CC BY 4.0.
+- llms_txt: https://healthvietnam.com/llms.txt
+- openapi: https://healthvietnam.com/openapi.json
+- mcp: https://healthvietnam.com/mcp
+- listing JSON: https://index.percall.dev/listings/health-vietnam.json
+- listing page: https://index.percall.dev/l/health-vietnam.html
 
 ### Order Delta (order-delta)
 - url: https://cartcheck-lab.blue-goby-6149.chatgpt.site/compare.html

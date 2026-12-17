@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Health Vietnam</title>
+    <link>https://index.percall.dev/l/health-vietnam.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/health-vietnam.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Free, zero-auth Streamable HTTP MCP server (6 read-only tools), 5 installable clinical/nutrition Agent Skills (SKILL.md), and 41 open medical calculators calibrated for Southeast Asian populations across 8 live languages (15-language directory), licensed under CC BY 4.0.</description>
+  </item>
+  <item>
     <title>Order Delta</title>
     <link>https://index.percall.dev/l/order-delta.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/order-delta.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Retrieve quotes, financial statements, historical trading data and news by stock ticker. Each result groups one company’s data with its dividend and split history.</description>
-  </item>
-  <item>
-    <title>Yofune Intel</title>
-    <link>https://index.percall.dev/l/yofune-intel.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/yofune-intel.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Get a regional forecast in Japanese and recent earthquakes across Japan for 0.03 USDC, or look up arXiv papers with BibTeX and available GitHub links for 0.04 USDC. The API also covers Japan macro data, patent search and dependency reports. Try fixed-input samples for free, then pay per call via x402 on Base. No API key required.</description>
   </item>
 </channel>
 </rss>

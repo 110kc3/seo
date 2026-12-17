@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/health-vietnam.html",
+      "url": "https://index.percall.dev/l/health-vietnam.html",
+      "title": "Health Vietnam",
+      "content_text": "Free, zero-auth Streamable HTTP MCP server (6 read-only tools), 5 installable clinical/nutrition Agent Skills (SKILL.md), and 41 open medical calculators calibrated for Southeast Asian populations across 8 live languages (15-language directory), licensed under CC BY 4.0.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "healthcare",
+        "clinical-calculators",
+        "agent-skills",
+        "multilingual"
+      ],
+      "external_url": "https://github.com/healthvietnam/healthvietnam.com"
+    },
+    {
       "id": "https://index.percall.dev/l/order-delta.html",
       "url": "https://index.percall.dev/l/order-delta.html",
       "title": "Order Delta",
@@ -763,22 +779,6 @@
         "apify"
       ],
       "external_url": "https://apify.com/benthepythondev/yahoo-finance-scraper"
-    },
-    {
-      "id": "https://index.percall.dev/l/yofune-intel.html",
-      "url": "https://index.percall.dev/l/yofune-intel.html",
-      "title": "Yofune Intel",
-      "content_text": "Get a regional forecast in Japanese and recent earthquakes across Japan for 0.03 USDC, or look up arXiv papers with BibTeX and available GitHub links for 0.04 USDC. The API also covers Japan macro data, patent search and dependency reports. Try fixed-input samples for free, then pay per call via x402 on Base. No API key required.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "x402",
-        "japan",
-        "weather",
-        "arxiv",
-        "base"
-      ],
-      "external_url": "https://x402-intel-api-262249810904.us-central1.run.app"
     }
   ]
 }

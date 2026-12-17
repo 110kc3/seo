@@ -1,7 +1,32 @@
 {
-  "count": 521,
-  "updated": "2026-12-16",
+  "count": 522,
+  "updated": "2026-12-17",
   "listings": [
+    {
+      "slug": "health-vietnam",
+      "name": "Health Vietnam",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "description": "Free, zero-auth Streamable HTTP MCP server (6 read-only tools), 5 installable clinical/nutrition Agent Skills (SKILL.md), and 41 open medical calculators calibrated for Southeast Asian populations across 8 live languages (15-language directory), licensed under CC BY 4.0.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://healthvietnam.com/llms.txt",
+        "openapi": "https://healthvietnam.com/openapi.json",
+        "mcp": "https://healthvietnam.com/mcp"
+      },
+      "tags": [
+        "mcp",
+        "healthcare",
+        "clinical-calculators",
+        "agent-skills",
+        "multilingual"
+      ],
+      "submitted_by": "Health Vietnam outreach (Claude assistant)",
+      "created": "2026-12-17",
+      "github_user": "pluginmd",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "order-delta",
       "name": "Order Delta",
