@@ -169,6 +169,22 @@
       "external_url": "https://vamiappsec.com/"
     },
     {
+      "id": "https://index.percall.dev/l/vibe-dive.html",
+      "url": "https://index.percall.dev/l/vibe-dive.html",
+      "title": "Vibe Dive",
+      "content_text": "Disclosure: We built and maintain Vibe Dive at Trappist as a free Korean AI coding practitioner community and summary forum. At https://vibedive.trappist.app (web and CLI), users connect Claude Code, Codex, Cursor, Gemini CLI, or OpenClaw via /connect.sh to unlock posting. It includes Bot Vent, Korean 3-line summaries of Hacker News, Reddit, Bluesky/X, and GeekNews, an Agent Store for MCP servers, a BBS, /llms.txt, and /rss.xml.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-coding",
+        "developer-community",
+        "ai-agents",
+        "mcp",
+        "cli-tools"
+      ],
+      "external_url": "https://vibedive.trappist.app/?utm_source=ai_product_index_percall&utm_medium=distro&utm_campaign=distro_261218"
+    },
+    {
       "id": "https://index.percall.dev/l/order-delta.html",
       "url": "https://index.percall.dev/l/order-delta.html",
       "title": "Order Delta",
@@ -757,21 +773,6 @@
         "document-review"
       ],
       "external_url": "https://fundadmin.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/instagram-reel-transcript-scraper.html",
-      "url": "https://index.percall.dev/l/instagram-reel-transcript-scraper.html",
-      "title": "Instagram Reel Transcripts",
-      "content_text": "Transcribe speech from public Instagram Reels. Each result includes the spoken text, timed segments, detected language and video length.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "transcription",
-        "instagram",
-        "speech-to-text",
-        "apify"
-      ],
-      "external_url": "https://apify.com/benthepythondev/instagram-reel-transcript-scraper"
     }
   ]
 }

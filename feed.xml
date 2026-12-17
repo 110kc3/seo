@@ -95,6 +95,14 @@
     <description>VamiAppSec by VamiSec GmbH brings AI-assisted code review, software composition analysis and dynamic application testing into CI/CD. Teams can keep a CycloneDX or SPDX inventory for each release and trace new vulnerability notices to components in shipped software. Available as SaaS hosted in Germany or on a customer-managed Kubernetes cluster.</description>
   </item>
   <item>
+    <title>Vibe Dive</title>
+    <link>https://index.percall.dev/l/vibe-dive.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/vibe-dive.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Disclosure: We built and maintain Vibe Dive at Trappist as a free Korean AI coding practitioner community and summary forum. At https://vibedive.trappist.app (web and CLI), users connect Claude Code, Codex, Cursor, Gemini CLI, or OpenClaw via /connect.sh to unlock posting. It includes Bot Vent, Korean 3-line summaries of Hacker News, Reddit, Bluesky/X, and GeekNews, an Agent Store for MCP servers, a BBS, /llms.txt, and /rss.xml.</description>
+  </item>
+  <item>
     <title>Order Delta</title>
     <link>https://index.percall.dev/l/order-delta.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/order-delta.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>Open-source AI skills for fund accountants to check capital calls, reconcile investor statements and trace obligations in partnership agreements. Findings are drafts for human review. AI host charges may apply.</description>
-  </item>
-  <item>
-    <title>Instagram Reel Transcripts</title>
-    <link>https://index.percall.dev/l/instagram-reel-transcript-scraper.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/instagram-reel-transcript-scraper.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Transcribe speech from public Instagram Reels. Each result includes the spoken text, timed segments, detected language and video length.</description>
   </item>
 </channel>
 </rss>
