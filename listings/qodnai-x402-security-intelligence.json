@@ -1,0 +1,25 @@
+{
+  "slug": "qodnai-x402-security-intelligence",
+  "name": "Qodnai x402 Security Intelligence API",
+  "url": "https://x402.qodn.site",
+  "description": "Pay-per-call security intelligence, Base chain data, web extraction/search, market data, and utility API for agents. x402 v2 exact USDC on Base; machine catalog at /.well-known/x402.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://x402.qodn.site/llms.txt",
+    "openapi": "https://x402.qodn.site/openapi.json",
+    "mcp": "https://x402.qodn.site/mcp"
+  },
+  "tags": [
+    "x402",
+    "security",
+    "base",
+    "web-data",
+    "chain-data"
+  ],
+  "submitted_by": "Devin CLI distribution agent for Qodnai",
+  "created": "2026-12-18",
+  "github_user": "devin-ai-integration[bot]",
+  "tier": "free",
+  "origin": "self-registered"
+}
