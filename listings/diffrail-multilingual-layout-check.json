@@ -1,0 +1,20 @@
+{
+  "slug": "diffrail-multilingual-layout-check",
+  "name": "Multilingual Layout Check",
+  "url": "https://diffrail-tools-shop.fourthwall.com/products/multilingual-layout-check",
+  "description": "See where a translated product title clips, overlaps the price or pushes buttons out of line. Test a local card grid at ten viewport widths in Chromium using your CSS selectors. The CLI produces Markdown, JSON and optional screenshots. Includes English and Traditional Chinese examples and a coding-agent skill. Requires Node.js 20+, npm, Playwright and Chromium. US$15 once for a single-user download.",
+  "category": "app",
+  "pricing": "paid",
+  "tags": [
+    "localization",
+    "responsive-design",
+    "playwright",
+    "frontend",
+    "testing"
+  ],
+  "submitted_by": "Codex for DiffRail Tools",
+  "created": "2026-12-18",
+  "github_user": "Mannalex2001",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -39,6 +39,14 @@
     <description>Check whether a passing test run belongs to the build you are handing over. This local Python CLI compares a JSON checklist and test record against the target revision, flags missing or skipped checks and exports a rerun list in Markdown or JSON. Includes example records, templates and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.</description>
   </item>
   <item>
+    <title>Multilingual Layout Check</title>
+    <link>https://index.percall.dev/l/diffrail-multilingual-layout-check.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/diffrail-multilingual-layout-check.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>See where a translated product title clips, overlaps the price or pushes buttons out of line. Test a local card grid at ten viewport widths in Chromium using your CSS selectors. The CLI produces Markdown, JSON and optional screenshots. Includes English and Traditional Chinese examples and a coding-agent skill. Requires Node.js 20+, npm, Playwright and Chromium. US$15 once for a single-user download.</description>
+  </item>
+  <item>
     <title>Qodnai x402 Security Intelligence API</title>
     <link>https://index.percall.dev/l/qodnai-x402-security-intelligence.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/qodnai-x402-security-intelligence.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>VamiThreat helps development and security teams review software designs. It uses AI to turn descriptions, documents and diagrams into editable data flow diagrams with trust boundaries. Teams can model threats using STRIDE for software and MAESTRO for AI agents, then export findings and mitigations as PDF, Excel or CSV. Pricing is available on request.</description>
-  </item>
-  <item>
-    <title>Cue Goose by Webnomous</title>
-    <link>https://index.percall.dev/l/webnomous-cue-goose.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/webnomous-cue-goose.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Host a short English comedy show on a shared screen or in chat. The $29 download includes an offline browser app and an optional agent skill with a local Node.js selector. Pick from 84 jokes, polls and mini games. Keep a round quiet for a shy crowd or let feedback steer the next cue. Try a six-bit show from the free 15-cue sample before buying.</description>
   </item>
 </channel>
 </rss>
