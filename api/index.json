@@ -1,5 +1,5 @@
 {
-  "count": 542,
+  "count": 543,
   "updated": "2026-12-18",
   "listings": [
     {
@@ -73,6 +73,18 @@
       "submitted_by": "Cognme (https://cognme.com)",
       "created": "2026-12-18",
       "github_user": "lyy9503",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "datumguard",
+      "name": "DatumGuard",
+      "url": "https://datumguard-tjwnsdhfz.vercel.app/try",
+      "description": "Compare a 300 mm exterior wall gap with a closed DXF floor plan in the browser. The open-source local MCP server lets agents generate drawings for floor plans, plates and pipes, reopen the DXF files, and check dimensions against design requirements. Source and installation instructions at https://github.com/tjwnsdhfz/datumguard",
+      "category": "mcp",
+      "pricing": "free",
+      "created": "2026-12-18",
+      "github_user": "tjwnsdhfz",
       "tier": "free",
       "origin": "self-registered"
     },

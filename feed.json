@@ -54,6 +54,17 @@
       "external_url": "https://lyy9503.github.io/cognme-pet-ai-mcp/"
     },
     {
+      "id": "https://index.percall.dev/l/datumguard.html",
+      "url": "https://index.percall.dev/l/datumguard.html",
+      "title": "DatumGuard",
+      "content_text": "Compare a 300 mm exterior wall gap with a closed DXF floor plan in the browser. The open-source local MCP server lets agents generate drawings for floor plans, plates and pipes, reopen the DXF files, and check dimensions against design requirements. Source and installation instructions at https://github.com/tjwnsdhfz/datumguard",
+      "date_published": "2026-12-18T00:00:00Z",
+      "tags": [
+        "mcp"
+      ],
+      "external_url": "https://datumguard-tjwnsdhfz.vercel.app/try"
+    },
+    {
       "id": "https://index.percall.dev/l/diffrail-agent-handoff-check.html",
       "url": "https://index.percall.dev/l/diffrail-agent-handoff-check.html",
       "title": "Agent Handoff Check",
@@ -761,22 +772,6 @@
         "browser-tools"
       ],
       "external_url": "https://promptayesha.net/"
-    },
-    {
-      "id": "https://index.percall.dev/l/vamiguard.html",
-      "url": "https://index.percall.dev/l/vamiguard.html",
-      "title": "VamiGuard",
-      "content_text": "VamiGuard is an open-source Chrome and Edge extension that checks AI prompts locally for personal data and credentials. Users can review matches, replace them with placeholders before sending a prompt and restore the original values locally in replies. The Community extension is free. Paid plans add central management.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-privacy",
-        "browser-extension",
-        "data-protection",
-        "prompt-redaction",
-        "open-source"
-      ],
-      "external_url": "https://vamiguard.com/"
     }
   ]
 }

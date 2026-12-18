@@ -31,6 +31,14 @@
     <description>Zero-dependency, zero-auth Streamable HTTP and stdio MCP server by Cognme providing Dr. Alice Villalobos 70-point HHHHHMM Pet Quality-of-Life calculator, 112+ 9-language pet loss sympathy messages, 20-language 3-photo AI pet video prompt builder, and verified 2026 pet memorial &amp; AI video benchmarks.</description>
   </item>
   <item>
+    <title>DatumGuard</title>
+    <link>https://index.percall.dev/l/datumguard.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/datumguard.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Compare a 300 mm exterior wall gap with a closed DXF floor plan in the browser. The open-source local MCP server lets agents generate drawings for floor plans, plates and pipes, reopen the DXF files, and check dimensions against design requirements. Source and installation instructions at https://github.com/tjwnsdhfz/datumguard</description>
+  </item>
+  <item>
     <title>Agent Handoff Check</title>
     <link>https://index.percall.dev/l/diffrail-agent-handoff-check.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/diffrail-agent-handoff-check.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A library of editable AI photo prompts with reference images and example results for couple portraits, background replacement and outfit edits. Users copy the prompts to an external image editor. Browser tools compare before and after images, highlight pixel differences and blend a prepared face patch locally.</description>
-  </item>
-  <item>
-    <title>VamiGuard</title>
-    <link>https://index.percall.dev/l/vamiguard.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/vamiguard.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>VamiGuard is an open-source Chrome and Edge extension that checks AI prompts locally for personal data and credentials. Users can review matches, replace them with placeholders before sending a prompt and restore the original values locally in replies. The Community extension is free. Paid plans add central management.</description>
   </item>
 </channel>
 </rss>
