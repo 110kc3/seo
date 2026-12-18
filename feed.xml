@@ -15,6 +15,14 @@
     <description>Check whether a public page answers a customer&#39;s question before JavaScript runs. AEO Inspector (aeoinspector.com) checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.</description>
   </item>
   <item>
+    <title>Angel Mail</title>
+    <link>https://index.percall.dev/l/angel-mail.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/angel-mail.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>An MCP server and open-source Gmail client for searching linked inboxes, reviewing suggested inbox changes, drafting replies and scheduling follow-up reminders. The hosted endpoint requires a paid account with OAuth or an owner-issued token. Self-hosting is free with Docker or Node.js and a Google OAuth client. Source at https://github.com/PirateKing44/Angel-Mail.</description>
+  </item>
+  <item>
     <title>Release Review by Baljugalpi</title>
     <link>https://index.percall.dev/l/baljugalpi-release-review.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/baljugalpi-release-review.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A free browser tool built with AI assistance for four-letter word puzzles. Enter two words for a one-letter hint or reveal a shortest path through the word list. The worked example turns COLD into WARM in four moves.</description>
-  </item>
-  <item>
-    <title>PairCheck CSV</title>
-    <link>https://index.percall.dev/l/paircheck-csv.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/paircheck-csv.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Compare two non-sensitive CSV exports by reference and currency. Find missing and duplicate references, then see exact amount differences to six decimal places. POST two CSV strings with ref,amount,currency headers, up to 250 rows per file. Returns JSON. Try the free synthetic example at /demo. Each comparison costs 0.05 USDC on Base via x402.</description>
   </item>
 </channel>
 </rss>

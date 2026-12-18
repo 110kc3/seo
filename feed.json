@@ -22,6 +22,22 @@
       "external_url": "https://aeoinspector.com/"
     },
     {
+      "id": "https://index.percall.dev/l/angel-mail.html",
+      "url": "https://index.percall.dev/l/angel-mail.html",
+      "title": "Angel Mail",
+      "content_text": "An MCP server and open-source Gmail client for searching linked inboxes, reviewing suggested inbox changes, drafting replies and scheduling follow-up reminders. The hosted endpoint requires a paid account with OAuth or an owner-issued token. Self-hosting is free with Docker or Node.js and a Google OAuth client. Source at https://github.com/PirateKing44/Angel-Mail.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "tags": [
+        "mcp",
+        "gmail",
+        "email",
+        "mcp",
+        "open-source",
+        "self-hosted"
+      ],
+      "external_url": "https://angelmail.io"
+    },
+    {
       "id": "https://index.percall.dev/l/baljugalpi-release-review.html",
       "url": "https://index.percall.dev/l/baljugalpi-release-review.html",
       "title": "Release Review by Baljugalpi",
@@ -756,22 +772,6 @@
         "browser"
       ],
       "external_url": "https://hitgames.io/tools/word-ladder-solver/"
-    },
-    {
-      "id": "https://index.percall.dev/l/paircheck-csv.html",
-      "url": "https://index.percall.dev/l/paircheck-csv.html",
-      "title": "PairCheck CSV",
-      "content_text": "Compare two non-sensitive CSV exports by reference and currency. Find missing and duplicate references, then see exact amount differences to six decimal places. POST two CSV strings with ref,amount,currency headers, up to 250 rows per file. Returns JSON. Try the free synthetic example at /demo. Each comparison costs 0.05 USDC on Base via x402.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "api",
-        "csv",
-        "reconciliation",
-        "data-quality",
-        "x402",
-        "base"
-      ],
-      "external_url": "https://paircheck-csv-d13k8.csv-pair-check.workers.dev/"
     }
   ]
 }

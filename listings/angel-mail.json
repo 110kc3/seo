@@ -1,0 +1,23 @@
+{
+  "slug": "angel-mail",
+  "name": "Angel Mail",
+  "url": "https://angelmail.io",
+  "description": "An MCP server and open-source Gmail client for searching linked inboxes, reviewing suggested inbox changes, drafting replies and scheduling follow-up reminders. The hosted endpoint requires a paid account with OAuth or an owner-issued token. Self-hosting is free with Docker or Node.js and a Google OAuth client. Source at https://github.com/PirateKing44/Angel-Mail.",
+  "category": "mcp",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://angelmail.io/llms.txt",
+    "mcp": "https://app.angelmail.io/mcp"
+  },
+  "tags": [
+    "gmail",
+    "email",
+    "mcp",
+    "open-source",
+    "self-hosted"
+  ],
+  "created": "2026-12-18",
+  "github_user": "PirateKing44",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 543 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 544 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (543)
+## All listings (544)
 
 ### AEO Inspector (aeo-inspector)
 - url: https://aeoinspector.com/
@@ -319,6 +319,15 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://aeoinspector.com/mcp
 - listing JSON: https://index.percall.dev/listings/aeo-inspector.json
 - listing page: https://index.percall.dev/l/aeo-inspector.html
+
+### Angel Mail (angel-mail)
+- url: https://angelmail.io
+- category: mcp · pricing: paid · tags: gmail, email, mcp, open-source, self-hosted
+- An MCP server and open-source Gmail client for searching linked inboxes, reviewing suggested inbox changes, drafting replies and scheduling follow-up reminders. The hosted endpoint requires a paid account with OAuth or an owner-issued token. Self-hosting is free with Docker or Node.js and a Google OAuth client. Source at https://github.com/PirateKing44/Angel-Mail.
+- llms_txt: https://angelmail.io/llms.txt
+- mcp: https://app.angelmail.io/mcp
+- listing JSON: https://index.percall.dev/listings/angel-mail.json
+- listing page: https://index.percall.dev/l/angel-mail.html
 
 ### Release Review by Baljugalpi (baljugalpi-release-review)
 - url: https://baljugalpi.spacev-7383.chatgpt.site/release-review
