@@ -1,5 +1,5 @@
 {
-  "count": 535,
+  "count": 536,
   "updated": "2026-12-18",
   "listings": [
     {
@@ -26,6 +26,31 @@
       "tier": "free",
       "origin": "self-registered",
       "updated": "2026-12-18"
+    },
+    {
+      "slug": "cognme-pet-ai-mcp",
+      "name": "Cognme Pet AI & Memorial MCP Server",
+      "url": "https://lyy9503.github.io/cognme-pet-ai-mcp/",
+      "description": "Zero-dependency, zero-auth Streamable HTTP and stdio MCP server by Cognme providing Dr. Alice Villalobos 70-point HHHHHMM Pet Quality-of-Life calculator, 112+ 9-language pet loss sympathy messages, 20-language 3-photo AI pet video prompt builder, and verified 2026 pet memorial & AI video benchmarks.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://lyy9503.github.io/cognme-pet-ai-mcp/llms.txt",
+        "openapi": "https://cognme.com/openapi.json",
+        "mcp": "https://soulbridge.cognme.com/mcp"
+      },
+      "tags": [
+        "mcp-server",
+        "pet-care",
+        "pet-memorial",
+        "ai-video",
+        "free"
+      ],
+      "submitted_by": "Cognme (https://cognme.com)",
+      "created": "2026-12-18",
+      "github_user": "lyy9503",
+      "tier": "free",
+      "origin": "self-registered"
     },
     {
       "slug": "shuffle",

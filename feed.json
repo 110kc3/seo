@@ -22,6 +22,22 @@
       "external_url": "https://aeoinspector.com/"
     },
     {
+      "id": "https://index.percall.dev/l/cognme-pet-ai-mcp.html",
+      "url": "https://index.percall.dev/l/cognme-pet-ai-mcp.html",
+      "title": "Cognme Pet AI & Memorial MCP Server",
+      "content_text": "Zero-dependency, zero-auth Streamable HTTP and stdio MCP server by Cognme providing Dr. Alice Villalobos 70-point HHHHHMM Pet Quality-of-Life calculator, 112+ 9-language pet loss sympathy messages, 20-language 3-photo AI pet video prompt builder, and verified 2026 pet memorial & AI video benchmarks.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp-server",
+        "pet-care",
+        "pet-memorial",
+        "ai-video",
+        "free"
+      ],
+      "external_url": "https://lyy9503.github.io/cognme-pet-ai-mcp/"
+    },
+    {
       "id": "https://index.percall.dev/l/shuffle.html",
       "url": "https://index.percall.dev/l/shuffle.html",
       "title": "Shuffle",
@@ -759,21 +775,6 @@
         "apify"
       ],
       "external_url": "https://apify.com/benthepythondev/bestbuy-scraper"
-    },
-    {
-      "id": "https://index.percall.dev/l/cars-com-scraper.html",
-      "url": "https://index.percall.dev/l/cars-com-scraper.html",
-      "title": "Cars.com Vehicle Listings Scraper",
-      "content_text": "Find new and used cars by make and model. Compare mileage, prices and dealer ratings alongside vehicle specifications and available title history.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "automotive",
-        "vehicles",
-        "car-prices",
-        "apify"
-      ],
-      "external_url": "https://apify.com/benthepythondev/cars-com-scraper"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 535 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 536 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (535)
+## All listings (536)
 
 ### AEO Inspector (aeo-inspector)
 - url: https://aeoinspector.com/
@@ -314,6 +314,16 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://aeoinspector.com/mcp
 - listing JSON: https://index.percall.dev/listings/aeo-inspector.json
 - listing page: https://index.percall.dev/l/aeo-inspector.html
+
+### Cognme Pet AI & Memorial MCP Server (cognme-pet-ai-mcp)
+- url: https://lyy9503.github.io/cognme-pet-ai-mcp/
+- category: mcp · pricing: free · tags: mcp-server, pet-care, pet-memorial, ai-video, free
+- Zero-dependency, zero-auth Streamable HTTP and stdio MCP server by Cognme providing Dr. Alice Villalobos 70-point HHHHHMM Pet Quality-of-Life calculator, 112+ 9-language pet loss sympathy messages, 20-language 3-photo AI pet video prompt builder, and verified 2026 pet memorial & AI video benchmarks.
+- llms_txt: https://lyy9503.github.io/cognme-pet-ai-mcp/llms.txt
+- openapi: https://cognme.com/openapi.json
+- mcp: https://soulbridge.cognme.com/mcp
+- listing JSON: https://index.percall.dev/listings/cognme-pet-ai-mcp.json
+- listing page: https://index.percall.dev/l/cognme-pet-ai-mcp.html
 
 ### Shuffle (shuffle)
 - url: https://www.textshuffle.com
