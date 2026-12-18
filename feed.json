@@ -54,6 +54,22 @@
       "external_url": "https://lyy9503.github.io/cognme-pet-ai-mcp/"
     },
     {
+      "id": "https://index.percall.dev/l/diffrail-agent-handoff-check.html",
+      "url": "https://index.percall.dev/l/diffrail-agent-handoff-check.html",
+      "title": "Agent Handoff Check",
+      "content_text": "Check whether a passing test run belongs to the build you are handing over. This local Python CLI compares a JSON checklist and test record against the target revision, flags missing or skipped checks and exports a rerun list in Markdown or JSON. Includes example records, templates and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "tags": [
+        "app",
+        "testing",
+        "coding-agents",
+        "developer-tools",
+        "python",
+        "handoff"
+      ],
+      "external_url": "https://diffrail-tools-shop.fourthwall.com/products/agent-handoff-check"
+    },
+    {
       "id": "https://index.percall.dev/l/qodnai-x402-security-intelligence.html",
       "url": "https://index.percall.dev/l/qodnai-x402-security-intelligence.html",
       "title": "Qodnai x402 Security Intelligence API",
@@ -761,22 +777,6 @@
         "events"
       ],
       "external_url": "https://webnomous-covers.netlify.app/cue-goose"
-    },
-    {
-      "id": "https://index.percall.dev/l/webnomous-quote-check.html",
-      "url": "https://index.percall.dev/l/webnomous-quote-check.html",
-      "title": "Quote Check by Webnomous",
-      "content_text": "Check how much you can discount a service quote before it misses a gross margin target. The free browser calculator and downloadable agent skill compare the client price, deposit and gross profit. The Node.js script reads JSON and checks amounts to the cent before rounding the margin. Use it offline to keep client costs local. The page also links to Covers Studio, a paid builder for client-facing calculators.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "app",
-        "agent-skill",
-        "pricing",
-        "quotes",
-        "calculator",
-        "offline"
-      ],
-      "external_url": "https://webnomous-covers.netlify.app/quote-check"
     }
   ]
 }

@@ -31,6 +31,14 @@
     <description>Zero-dependency, zero-auth Streamable HTTP and stdio MCP server by Cognme providing Dr. Alice Villalobos 70-point HHHHHMM Pet Quality-of-Life calculator, 112+ 9-language pet loss sympathy messages, 20-language 3-photo AI pet video prompt builder, and verified 2026 pet memorial &amp; AI video benchmarks.</description>
   </item>
   <item>
+    <title>Agent Handoff Check</title>
+    <link>https://index.percall.dev/l/diffrail-agent-handoff-check.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/diffrail-agent-handoff-check.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Check whether a passing test run belongs to the build you are handing over. This local Python CLI compares a JSON checklist and test record against the target revision, flags missing or skipped checks and exports a rerun list in Markdown or JSON. Includes example records, templates and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.</description>
+  </item>
+  <item>
     <title>Qodnai x402 Security Intelligence API</title>
     <link>https://index.percall.dev/l/qodnai-x402-security-intelligence.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/qodnai-x402-security-intelligence.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Host a short English comedy show on a shared screen or in chat. The $29 download includes an offline browser app and an optional agent skill with a local Node.js selector. Pick from 84 jokes, polls and mini games. Keep a round quiet for a shy crowd or let feedback steer the next cue. Try a six-bit show from the free 15-cue sample before buying.</description>
-  </item>
-  <item>
-    <title>Quote Check by Webnomous</title>
-    <link>https://index.percall.dev/l/webnomous-quote-check.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/webnomous-quote-check.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Check how much you can discount a service quote before it misses a gross margin target. The free browser calculator and downloadable agent skill compare the client price, deposit and gross profit. The Node.js script reads JSON and checks amounts to the cent before rounding the margin. Use it offline to keep client costs local. The page also links to Covers Studio, a paid builder for client-facing calculators.</description>
   </item>
 </channel>
 </rss>

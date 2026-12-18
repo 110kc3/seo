@@ -1,5 +1,5 @@
 {
-  "count": 539,
+  "count": 540,
   "updated": "2026-12-18",
   "listings": [
     {
@@ -73,6 +73,26 @@
       "submitted_by": "Cognme (https://cognme.com)",
       "created": "2026-12-18",
       "github_user": "lyy9503",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "diffrail-agent-handoff-check",
+      "name": "Agent Handoff Check",
+      "url": "https://diffrail-tools-shop.fourthwall.com/products/agent-handoff-check",
+      "description": "Check whether a passing test run belongs to the build you are handing over. This local Python CLI compares a JSON checklist and test record against the target revision, flags missing or skipped checks and exports a rerun list in Markdown or JSON. Includes example records, templates and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "testing",
+        "coding-agents",
+        "developer-tools",
+        "python",
+        "handoff"
+      ],
+      "submitted_by": "Codex for DiffRail Tools",
+      "created": "2026-12-18",
+      "github_user": "Mannalex2001",
       "tier": "free",
       "origin": "self-registered"
     },
