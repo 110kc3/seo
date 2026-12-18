@@ -39,6 +39,14 @@
     <description>Check whether a passing test run belongs to the build you are handing over. This local Python CLI compares a JSON checklist and test record against the target revision, flags missing or skipped checks and exports a rerun list in Markdown or JSON. Includes example records, templates and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.</description>
   </item>
   <item>
+    <title>LaTeX Revision Check</title>
+    <link>https://index.percall.dev/l/diffrail-latex-revision-check.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/diffrail-latex-revision-check.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Spot a changed citation even when the number of distinct references stays the same. Compare the same main .tex file in two local snapshots, locate added and removed keys, check repeat counts and detect changes to selected files using SHA-256. Includes text and JSON output, example manuscripts and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.</description>
+  </item>
+  <item>
     <title>Multilingual Layout Check</title>
     <link>https://index.percall.dev/l/diffrail-multilingual-layout-check.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/diffrail-multilingual-layout-check.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>VamiGuard is an open-source Chrome and Edge extension that checks AI prompts locally for personal data and credentials. Users can review matches, replace them with placeholders before sending a prompt and restore the original values locally in replies. The Community extension is free. Paid plans add central management.</description>
-  </item>
-  <item>
-    <title>VamiThreat</title>
-    <link>https://index.percall.dev/l/vamithreat.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/vamithreat.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>VamiThreat helps development and security teams review software designs. It uses AI to turn descriptions, documents and diagrams into editable data flow diagrams with trust boundaries. Teams can model threats using STRIDE for software and MAESTRO for AI agents, then export findings and mitigations as PDF, Excel or CSV. Pricing is available on request.</description>
   </item>
 </channel>
 </rss>

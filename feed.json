@@ -70,6 +70,22 @@
       "external_url": "https://diffrail-tools-shop.fourthwall.com/products/agent-handoff-check"
     },
     {
+      "id": "https://index.percall.dev/l/diffrail-latex-revision-check.html",
+      "url": "https://index.percall.dev/l/diffrail-latex-revision-check.html",
+      "title": "LaTeX Revision Check",
+      "content_text": "Spot a changed citation even when the number of distinct references stays the same. Compare the same main .tex file in two local snapshots, locate added and removed keys, check repeat counts and detect changes to selected files using SHA-256. Includes text and JSON output, example manuscripts and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "tags": [
+        "app",
+        "latex",
+        "citations",
+        "research",
+        "python",
+        "writing"
+      ],
+      "external_url": "https://diffrail-tools-shop.fourthwall.com/products/latex-revision-check"
+    },
+    {
       "id": "https://index.percall.dev/l/diffrail-multilingual-layout-check.html",
       "url": "https://index.percall.dev/l/diffrail-multilingual-layout-check.html",
       "title": "Multilingual Layout Check",
@@ -761,22 +777,6 @@
         "open-source"
       ],
       "external_url": "https://vamiguard.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/vamithreat.html",
-      "url": "https://index.percall.dev/l/vamithreat.html",
-      "title": "VamiThreat",
-      "content_text": "VamiThreat helps development and security teams review software designs. It uses AI to turn descriptions, documents and diagrams into editable data flow diagrams with trust boundaries. Teams can model threats using STRIDE for software and MAESTRO for AI agents, then export findings and mitigations as PDF, Excel or CSV. Pricing is available on request.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "app",
-        "threat-modeling",
-        "application-security",
-        "stride",
-        "maestro",
-        "ai-security"
-      ],
-      "external_url": "https://vamithreat.com/"
     }
   ]
 }

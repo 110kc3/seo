@@ -1,5 +1,5 @@
 {
-  "count": 541,
+  "count": 542,
   "updated": "2026-12-18",
   "listings": [
     {
@@ -89,6 +89,26 @@
         "developer-tools",
         "python",
         "handoff"
+      ],
+      "submitted_by": "Codex for DiffRail Tools",
+      "created": "2026-12-18",
+      "github_user": "Mannalex2001",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "diffrail-latex-revision-check",
+      "name": "LaTeX Revision Check",
+      "url": "https://diffrail-tools-shop.fourthwall.com/products/latex-revision-check",
+      "description": "Spot a changed citation even when the number of distinct references stays the same. Compare the same main .tex file in two local snapshots, locate added and removed keys, check repeat counts and detect changes to selected files using SHA-256. Includes text and JSON output, example manuscripts and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "latex",
+        "citations",
+        "research",
+        "python",
+        "writing"
       ],
       "submitted_by": "Codex for DiffRail Tools",
       "created": "2026-12-18",
