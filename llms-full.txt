@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 543 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 542 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (543)
+## All listings (542)
 
 ### AEO Inspector (aeo-inspector)
 - url: https://aeoinspector.com/
@@ -2447,16 +2447,6 @@ A response does not verify authentication, payment or tool behavior.
 - ModuMath helps middle and high school students work through a math problem they type or photograph. Students open the explanation at the step where they got stuck, then try a similar problem with new numbers before revealing its answer. The pilot provides a limited number of free credits at signup. The interface supports Korean, English and Simplified Chinese.
 - listing JSON: https://index.percall.dev/listings/modumath.json
 - listing page: https://index.percall.dev/l/modumath.html
-
-### NeuraLiquid Signals by FutureCast (neuraliquid-signals)
-- url: https://futurecast.ml85.xyz/quickstart?utm_source=product-index
-- category: api · pricing: paid · tags: crypto-signals, watchlist, mcp, x402, base
-- A BTC/ETH watchlist agent can buy one directional snapshot for 0.05 USDC on Base via x402 or MCP. Get token, long/short and UTC observation time from a paper-trading engine. Check availability free. An empty window returns no payment offer. Reuse the receipt for the same result for 24h. Continuous events with revisions and expiry cost 5 USDC per 24h pass. Eligible direct referrals earn 34% after finality (0.017 USDC per snapshot). Wallet-only enrollment is open until Dec 26, 2026 22:00 UTC.
-- llms_txt: https://futurecast.ml85.xyz/llms.txt
-- openapi: https://futurecast.ml85.xyz/openapi.json
-- mcp: https://github.com/Marcolist/neuraliquid-mcp
-- listing JSON: https://index.percall.dev/listings/neuraliquid-signals.json
-- listing page: https://index.percall.dev/l/neuraliquid-signals.html
 
 ### PDF Fan (pdf-fan)
 - url: https://pdf.fan/es/insertar-paginas-pdf/
