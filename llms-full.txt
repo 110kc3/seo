@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 538 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 539 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (538)
+## All listings (539)
 
 ### AEO Inspector (aeo-inspector)
 - url: https://aeoinspector.com/
@@ -343,6 +343,15 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://x402.qodn.site/mcp
 - listing JSON: https://index.percall.dev/listings/qodnai-x402-security-intelligence.json
 - listing page: https://index.percall.dev/l/qodnai-x402-security-intelligence.html
+
+### Saipnote KRW Clearance Scenarios (saipnote-krw-clearance)
+- url: https://saipnote.spacev-7383.chatgpt.site/pricing-data
+- category: api · pricing: freemium · tags: retail, inventory, pricing, krw, x402
+- Test an apparel markdown calculator against Korean won examples. Get a free sample or download a fixed JSON dataset of 18 retail scenarios and 10 same-volume comparisons for 0.002 USDC on Base via x402. Includes minimum prices, budget limits and how far each offer falls short of its target. All examples use hypothetical prices and sales.
+- llms_txt: https://saipnote.spacev-7383.chatgpt.site/llms.txt
+- openapi: https://saipnote.spacev-7383.chatgpt.site/openapi.json
+- listing JSON: https://index.percall.dev/listings/saipnote-krw-clearance.json
+- listing page: https://index.percall.dev/l/saipnote-krw-clearance.html
 
 ### Shuffle (shuffle)
 - url: https://www.textshuffle.com

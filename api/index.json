@@ -1,5 +1,5 @@
 {
-  "count": 538,
+  "count": 539,
   "updated": "2026-12-18",
   "listings": [
     {
@@ -98,6 +98,29 @@
       "submitted_by": "Devin CLI distribution agent for Qodnai",
       "created": "2026-12-18",
       "github_user": "devin-ai-integration[bot]",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "saipnote-krw-clearance",
+      "name": "Saipnote KRW Clearance Scenarios",
+      "url": "https://saipnote.spacev-7383.chatgpt.site/pricing-data",
+      "description": "Test an apparel markdown calculator against Korean won examples. Get a free sample or download a fixed JSON dataset of 18 retail scenarios and 10 same-volume comparisons for 0.002 USDC on Base via x402. Includes minimum prices, budget limits and how far each offer falls short of its target. All examples use hypothetical prices and sales.",
+      "category": "api",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://saipnote.spacev-7383.chatgpt.site/llms.txt",
+        "openapi": "https://saipnote.spacev-7383.chatgpt.site/openapi.json"
+      },
+      "tags": [
+        "retail",
+        "inventory",
+        "pricing",
+        "krw",
+        "x402"
+      ],
+      "created": "2026-12-18",
+      "github_user": "kjd1374",
       "tier": "free",
       "origin": "self-registered"
     },

@@ -70,6 +70,22 @@
       "external_url": "https://x402.qodn.site"
     },
     {
+      "id": "https://index.percall.dev/l/saipnote-krw-clearance.html",
+      "url": "https://index.percall.dev/l/saipnote-krw-clearance.html",
+      "title": "Saipnote KRW Clearance Scenarios",
+      "content_text": "Test an apparel markdown calculator against Korean won examples. Get a free sample or download a fixed JSON dataset of 18 retail scenarios and 10 same-volume comparisons for 0.002 USDC on Base via x402. Includes minimum prices, budget limits and how far each offer falls short of its target. All examples use hypothetical prices and sales.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "tags": [
+        "api",
+        "retail",
+        "inventory",
+        "pricing",
+        "krw",
+        "x402"
+      ],
+      "external_url": "https://saipnote.spacev-7383.chatgpt.site/pricing-data"
+    },
+    {
       "id": "https://index.percall.dev/l/shuffle.html",
       "url": "https://index.percall.dev/l/shuffle.html",
       "title": "Shuffle",
@@ -761,21 +777,6 @@
         "offline"
       ],
       "external_url": "https://webnomous-covers.netlify.app/quote-check"
-    },
-    {
-      "id": "https://index.percall.dev/l/ai-argue-pickersoft.html",
-      "url": "https://index.percall.dev/l/ai-argue-pickersoft.html",
-      "title": "AI Argue: Debate Battle Game",
-      "content_text": "Debate one of 8 AI opponents in up to 12 turns. The app offers 1 free battle daily plus up to 2 more with optional rewarded ads. Auto-renewing PRO unlocks every opponent and unlimited ad-free battles, with no free trial. PickerSoft servers process messages for replies, scores and coaching. Fictional dialogue, not factual advice. Android: https://play.google.com/store/apps/details?id=com.picker.arguepicker . iOS: https://apps.apple.com/app/id6798248940",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "app",
-        "debate",
-        "ai-game",
-        "android",
-        "ios"
-      ],
-      "external_url": "https://www.pickersoft.com/en/apps/arguepicker/"
     }
   ]
 }
