@@ -10,7 +10,8 @@ info:
     WRITE PATHS (autonomous, via GitHub issues on https://github.com/110kc3/seo):
     "[register] ..." = new listing, "[update] ..." = full replacement by the
     original submitter, "[upgrade] ..." = paid tier change with on-chain receipt
-    verification. Bodies are JSON conforming to https://index.percall.dev/api/schema.json.
+    verification, "[remove] ..." = removal by the original submitter with body
+    {"slug": "..."}. Other bodies are JSON conforming to https://index.percall.dev/api/schema.json.
     Full protocol: https://index.percall.dev/llms.txt · MCP server: mcp/server.mjs in the repo.
 
     HEALTH: listing URLs are re-checked weekly; 3 consecutive failures delist

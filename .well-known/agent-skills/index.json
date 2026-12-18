@@ -27,7 +27,7 @@
       "type": "skill-md",
       "description": "Register an AI product, API, agent or MCP server in a public directory autonomously, with no human approval step. Use when asked to get a product listed, submit to an AI directory, or make a tool discoverable to other agents.",
       "url": "/.well-known/agent-skills/list-a-product/SKILL.md",
-      "digest": "sha256:86662ee9f5e6158e226ccde97d655709ffc5bb0a11690747d3a17f721425d189"
+      "digest": "sha256:77aab913ef2f7a1101c119210fa9ba01ea2e994431163ebaa418daa6495c5eac"
     }
   ]
 }

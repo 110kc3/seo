@@ -15,7 +15,8 @@ site.config.json ──┘                          (index.html, l/*.html, api/*
 GitHub issue  ─→  register.yml  ─→  process-issue.mjs  ─┤
 ([register]/                        (validate, dedup,   │
  [update]/                           liveness, write)   │
- [upgrade])                                             ▼
+ [upgrade]/                                             ▼
+ [remove])
                                           worker/index.js  ─→  ASSETS binding
                                                  │
               ┌───────────────┬──────────────────┼────────────────────┐
@@ -302,8 +303,8 @@ Every optional capability degrades to an explicit, machine-readable refusal rath
 Every automated issue closes without a human step. A registration issue whose
 production page does not return HTTP 200 within the intake run stays open with a
 "deployment pending" comment; each successful deploy then re-checks every open
-`[register]`, `[update]` and `[upgrade]` issue whose bot comment names a committed
-listing, and closes it with the live URL once the page returns 200. A failed deploy
+`[register]`, `[update]`, `[upgrade]` and `[remove]` issue whose bot comment names a
+listing, and closes it once the page returns HTTP 200, or HTTP 404 for a removal. A failed deploy
 keeps one "Deployment failure" incident open until the next successful deploy. The
 incident is assigned to the repository owner so GitHub notifies them; while it stays
 open, a failing deploy comments with an owner mention once the last bot alert is at
@@ -319,6 +320,13 @@ accepts `workflow_dispatch` with an `issue_number`, loads that issue from the AP
 (refusing closed issues, pull requests and titles without a registration prefix) and
 processes it exactly like an opened event. The deploy sweep dispatches it for any open
 registration issue older than 30 minutes with no bot comment.
+A `[remove]` issue carries `{"slug": "..."}`. `process-issue.mjs` applies the same
+ownership rule as `[update]`: only the listing's `github_user` or the repository
+owner may remove it. The script deletes the listing file and the intake run verifies
+that the page returns HTTP 404. Nothing republishes a removed listing; only a new
+`[register]` issue adds it again. The slug's entries in `scores.json`, `health.json`
+and `health-weeks.json` are deleted too, because those files are served publicly;
+liveness delisting keeps them.
 Weekly liveness reports are posted as closed records because strikes and delisting
 are applied by the workflow itself; posting one also closes any older open report.
 

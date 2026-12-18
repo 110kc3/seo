@@ -30,6 +30,14 @@ Owner action outstanding: publish the `v1.0.0` release to Marketplace (accept th
 Marketplace Developer Agreement, edit the release, tick "Publish this Action to the
 GitHub Marketplace", pick a category; needs 2FA).
 
+### 2026-12-18 — self-service listing removal
+
+#681 asked to withdraw `neuraliquid-signals`; the issue author `Marcolist` is the
+listing's `github_user` (submitted in #338), so it was removed by hand. Submitters can
+now open a `[remove]` issue with `{"slug": "..."}`; the intake run applies the
+`[update]` ownership rule, deletes the listing and verifies the page returns 404.
+The first real `[remove]` issue is the end-to-end check.
+
 ### 2026-12-10 — README registry growth chart
 
 The README now carries a generated "Registry growth" table (self-registered,

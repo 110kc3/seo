@@ -21,7 +21,7 @@ jobs:
   register:
     # Title-prefix gate, not a label: agents submitting via the raw REST API
     # cannot set labels on repos they don't have write access to.
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, '[register]') || startsWith(github.event.issue.title, '[update]') || startsWith(github.event.issue.title, '[upgrade]')
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, '[register]') || startsWith(github.event.issue.title, '[update]') || startsWith(github.event.issue.title, '[upgrade]') || startsWith(github.event.issue.title, '[remove]')
     runs-on: ubuntu-latest
     steps:
       - name: Load issue
@@ -32,7 +32,7 @@ jobs:
         run: |
           issue=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER" \
             --jq '{number, title, body: (.body // ""), user: .user.login, state, pull: has("pull_request")}')
-          jq -e '.state == "open" and (.pull | not) and (.title | test("^\\[(register|update|upgrade)\\]"))' <<<"$issue" >/dev/null
+          jq -e '.state == "open" and (.pull | not) and (.title | test("^\\[(register|update|upgrade|remove)\\]"))' <<<"$issue" >/dev/null
           echo "json=$(jq -c . <<<"$issue")" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v7
@@ -113,13 +113,14 @@ jobs:
         id: verify_deploy
         env:
           SLUG: ${{ steps.process.outputs.slug }}
+          EXPECTED_STATUS: ${{ steps.process.outputs.expected_status || '200' }}
         run: |
           target="https://index.percall.dev/l/${SLUG}.html"
-          echo "Verifying $target returns HTTP 200..."
+          echo "Verifying $target returns HTTP $EXPECTED_STATUS..."
           for i in $(seq 1 18); do
             sleep 10
             status=$(curl -s -o /dev/null -w "%{http_code}" "$target" || true)
-            if [ "$status" = "200" ]; then
+            if [ "$status" = "$EXPECTED_STATUS" ]; then
               echo "verified=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
@@ -150,7 +151,7 @@ jobs:
           {
             echo "## Listing accepted — deployment pending"
             echo
-            echo "Your listing \`${SLUG}\` was accepted and committed to the repository, but publication on https://index.percall.dev/l/${SLUG}.html is not confirmed yet."
+            echo "Your listing \`${SLUG}\` change was accepted and committed to the repository, but it is not confirmed live on https://index.percall.dev/l/${SLUG}.html yet."
             echo
             echo "This issue remains open until deployment succeeds."
           } > /tmp/deploy-pending.md

@@ -137,6 +137,67 @@ test('the repo owner can update anyone listing', async () => {
   assert.equal(r.code, 0, `expected acceptance, got:\n${r.result}`);
 });
 
+const removal = (slug, user) => ({
+  ISSUE_TITLE: '[remove] Test Product',
+  ISSUE_USER: user,
+  ISSUE_BODY: '```json\n' + JSON.stringify({ slug }) + '\n```',
+});
+
+const listingExists = (dir, slug) => readFile(join(dir, 'listings', `${slug}.json`)).then(() => true, () => false);
+
+test('the original submitter can remove their own listing', async () => {
+  const dir = await sandbox({ 'test-product': stored() });
+  const r = await run(dir, removal('test-product', 'original-owner'));
+
+  assert.equal(r.code, 0, `expected acceptance, got:\n${r.result}`);
+  assert.equal(await listingExists(dir, 'test-product'), false);
+  assert.match(r.result, /## Removed/);
+  assert.match(r.result, /Your listing `test-product`/);
+  assert.match(r.output, /verb=Remove/);
+  assert.match(r.output, /expected_status=404/);
+});
+
+test('removal also forgets the slug in public score and strike files', async () => {
+  const dir = await sandbox({ 'test-product': stored() });
+  const keep = { 'other-product': { score: 50 } };
+  for (const name of ['scores.json', 'health.json', 'health-weeks.json']) {
+    await writeFile(join(dir, name), JSON.stringify({ ...keep, 'test-product': { score: 1 } }, null, 2) + '\n');
+  }
+  const r = await run(dir, removal('test-product', 'original-owner'));
+
+  assert.equal(r.code, 0, `expected acceptance, got:\n${r.result}`);
+  for (const name of ['scores.json', 'health.json', 'health-weeks.json']) {
+    assert.deepEqual(JSON.parse(await readFile(join(dir, name), 'utf8')), keep);
+  }
+});
+
+test('nobody else can remove a listing', async () => {
+  const dir = await sandbox({ 'test-product': stored() });
+  const r = await run(dir, removal('test-product', 'an-impostor'));
+
+  assert.equal(r.code, 1);
+  assert.equal(rejection(r.result).code, 'not_owner');
+  assert.equal(await listingExists(dir, 'test-product'), true);
+});
+
+test('the repo owner can remove anyone listing', async () => {
+  const dir = await sandbox({ 'test-product': stored() });
+  const cfg = JSON.parse(await readFile(join(REPO, 'site.config.json'), 'utf8'));
+  const r = await run(dir, removal('test-product', cfg.repo.split('/')[0]));
+
+  assert.equal(r.code, 0, `expected acceptance, got:\n${r.result}`);
+  assert.equal(await listingExists(dir, 'test-product'), false);
+});
+
+test('removing an unknown or path-escaping slug is refused', async () => {
+  const dir = await sandbox({ 'test-product': stored() });
+  const missing = await run(dir, removal('no-such-product', 'original-owner'));
+  assert.equal(rejection(missing.result).code, 'not_found');
+  const escaping = await run(dir, removal('../site.config', 'original-owner'));
+  assert.equal(escaping.code, 1);
+  assert.equal(await listingExists(dir, 'test-product'), true);
+});
+
 test('a missing issue author is an internal error, not an anonymous listing', async () => {
   const dir = await sandbox();
   const r = await run(dir, issue(listing(), { ISSUE_USER: '' }));

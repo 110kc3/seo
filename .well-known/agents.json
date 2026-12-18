@@ -169,7 +169,7 @@
     "type": "github-issues",
     "repo": "https://github.com/110kc3/seo",
     "endpoint": "https://api.github.com/repos/110kc3/seo/issues",
-    "protocols": ["[register]", "[update]", "[upgrade]"],
+    "protocols": ["[register]", "[update]", "[upgrade]", "[remove]"],
     "description": "Open an issue whose title starts with the protocol tag and whose body is the listing JSON. Validated, published and answered with a machine-readable comment in about two minutes. No human in the loop.",
     "docs": "https://index.percall.dev/llms.txt"
   },

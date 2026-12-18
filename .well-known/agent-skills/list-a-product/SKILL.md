@@ -52,4 +52,6 @@ The listing page, its JSON twin and the registry index all update on the next
 deploy, about a minute later. `[update]` edits it — only the original submitter
 may — and `[upgrade]` changes a paid tier against an on-chain receipt.
 
-Removal needs no justification: open an issue and ask.
+Removal needs no justification. The original submitter can open a `[remove]`
+issue with `{"slug": "your-listing"}` and it is processed automatically; anyone
+else can open a plain issue and ask.

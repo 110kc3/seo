@@ -1,0 +1,14 @@
+name: Remove a listing
+description: Remove a listing you originally submitted. Processed automatically; no justification needed.
+title: "[remove] "
+body:
+  - type: textarea
+    id: listing
+    attributes:
+      label: Listing to remove
+      description: "JSON with the slug of a listing submitted by your GitHub account, for example {\"slug\": \"your-listing\"}. Listings added by someone else: open a plain issue instead."
+      render: json
+      value: |
+        {"slug": ""}
+    validations:
+      required: true

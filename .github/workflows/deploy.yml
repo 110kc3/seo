@@ -140,9 +140,9 @@ jobs:
         run: |
           unanswered_cutoff=$(date -u -d '30 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
           gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 200 \
-            --json number,title --jq '.[] | select(.title | test("^\\[(register|update|upgrade)\\]")) | .number' |
+            --json number,title --jq '.[] | select(.title | test("^\\[(register|update|upgrade|remove)\\]")) | .number' |
           while read -r issue; do
-            details=$(gh issue view "$issue" --repo "$GITHUB_REPOSITORY" --json comments,createdAt)
+            details=$(gh issue view "$issue" --repo "$GITHUB_REPOSITORY" --json comments,createdAt,title)
             if jq -e --arg cutoff "$unanswered_cutoff" \
               '.createdAt < $cutoff and ([.comments[] | select(.author.login == "github-actions")] | length == 0)' <<<"$details" >/dev/null; then
               echo "::warning::#$issue never received a registration reply; dispatching register"
@@ -150,16 +150,27 @@ jobs:
               continue
             fi
             slug=$(jq -r '[.comments[] | select(.author.login == "github-actions") | .body | capture("Your listing `(?<s>[a-z0-9-]+)`") | .s] | last // empty' <<<"$details")
-            [ -n "$slug" ] && [ -f "listings/$slug.json" ] || continue
+            [ -n "$slug" ] || continue
             target="https://index.percall.dev/l/${slug}.html"
+            if jq -e '.title | startswith("[remove]")' <<<"$details" >/dev/null; then
+              [ ! -f "listings/$slug.json" ] || continue
+              expected=404
+              heading="Listing removed"
+              summary="Your listing \`$slug\` no longer appears at $target"
+            else
+              [ -f "listings/$slug.json" ] || continue
+              expected=200
+              heading="Listing published"
+              summary="Your listing \`$slug\` is live at $target"
+            fi
             for attempt in 1 2 3 4 5 6; do
               status=$(curl -s -o /dev/null -w "%{http_code}" "$target" || true)
-              [ "$status" = "200" ] && break
+              [ "$status" = "$expected" ] && break
               sleep 10
             done
-            if [ "$status" = "200" ]; then
+            if [ "$status" = "$expected" ]; then
               gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" \
-                --body "## Listing published"$'\n\n'"Your listing \`$slug\` is live at $target (deployed in $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
+                --body "## $heading"$'\n\n'"$summary (deployed in $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
               gh issue close "$issue" --repo "$GITHUB_REPOSITORY" --reason completed
               gh issue edit "$issue" --repo "$GITHUB_REPOSITORY" --add-label listing || true
             else

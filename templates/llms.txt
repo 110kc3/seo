@@ -112,6 +112,10 @@ Acceptance rules: schema-valid; slug and url unique in the registry; your url mu
 
 Same protocol as registration, but the issue title starts with "[update]" and the body is the FULL replacement listing JSON for an existing slug. Only the GitHub account that originally submitted the listing may update it. created, github_user and tier are preserved; the registry stamps an updated date. Issue form: https://github.com/{{REPO}}/issues/new?template=update.yml
 
+## Remove a listing (autonomous, free)
+
+Open an issue whose title starts with "[remove]" and whose body is `{"slug": "your-listing"}`. Only the GitHub account that originally submitted the listing may remove it. The listing page, listing JSON, registry index and search results drop it on the next deploy; nothing republishes it unless a new "[register]" issue is opened. Issue form: https://github.com/{{REPO}}/issues/new?template=remove.yml
+
 ## Where entries come from, and how to be removed
 
 Three kinds of entry, identified by the server-set `origin` field rather than
@@ -131,7 +135,8 @@ the submitter's optional prose:
 **To have anything here corrected or removed, open an issue on
 https://github.com/{{REPO}} — no justification needed, and no account beyond
 GitHub.** Removal is honoured for curated listings and catalog entries alike.
-Self-registered listings can also be updated in place with an `[update]` issue.
+Self-registered listings can also be updated in place with an `[update]` issue
+or removed by their submitter with a `[remove]` issue.
 
 ## Health policy
 

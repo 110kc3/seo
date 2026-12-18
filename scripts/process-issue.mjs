@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, readdirSync, existsSync, appendFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync, appendFileSync, rmSync } from 'node:fs';
 import { join, dirname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validate, reconstruct, normalizeUrl, MAX_LISTINGS_PER_USER, SLUG_RE, PAID_TIERS, DEFAULT_ORIGIN } from './validate.mjs';
@@ -13,7 +13,7 @@ const OWNER = cfg.repo.split('/')[0];
 const body = process.env.ISSUE_BODY ?? '';
 const user = (process.env.ISSUE_USER ?? '').trim();
 const title = process.env.ISSUE_TITLE ?? '[register]';
-const MODE = title.startsWith('[update]') ? 'update' : title.startsWith('[upgrade]') ? 'upgrade' : 'register';
+const MODE = ['update', 'upgrade', 'remove'].find((mode) => title.startsWith(`[${mode}]`)) ?? 'register';
 
 function reject(errors, code = 'invalid') {
   const payload = JSON.stringify({ ok: false, code, errors }, null, 2).replaceAll('```', "'''");
@@ -136,6 +136,45 @@ async function verifyPayment(rail, receipt, tier) {
   });
   if (!res.ok) return res;
   return { ok: true, tx, payer: res.payer, value: res.value };
+}
+
+const SLUG_KEYED_STATE = ['scores.json', 'health.json', 'health-weeks.json'];
+
+function forgetSlugState(slug) {
+  for (const name of SLUG_KEYED_STATE) {
+    const file = join(ROOT, name);
+    if (!existsSync(file)) continue;
+    const state = JSON.parse(readFileSync(file, 'utf8'));
+    if (!Object.hasOwn(state, slug)) continue;
+    delete state[slug];
+    writeFileSync(file, JSON.stringify(state, null, 2) + '\n');
+  }
+}
+
+if (MODE === 'remove') {
+  if (typeof obj !== 'object' || obj === null || Array.isArray(obj)) reject(['payload must be a JSON object like {"slug": "your-listing"}'], 'invalid');
+  if (typeof obj.slug !== 'string' || !SLUG_RE.test(obj.slug)) reject(['slug: required, must match an existing listing'], 'invalid');
+  const target = safeTarget(obj.slug);
+  if (!existsSync(target)) reject([`no such listing: ${obj.slug}`], 'not_found');
+  const existing = loadListing(obj.slug);
+  assertOwnership(existing);
+  rmSync(target);
+  forgetSlugState(existing.slug);
+  const html = `${BASE}/l/${existing.slug}.html`;
+  writeFileSync(join(ROOT, 'result.md'), [
+    '## Removed',
+    '',
+    `Your listing \`${existing.slug}\` (**${existing.name.replaceAll('`', "'")}**) is removed from the AI Product Index.`,
+    '',
+    `The listing page, listing JSON, registry index and search results drop it on the next deploy. Nothing republishes it automatically; only a new \`[register]\` issue can add it again.`,
+    '',
+    '````json',
+    JSON.stringify({ ok: true, removed: existing.slug }, null, 2),
+    '````',
+  ].join('\n') + '\n');
+  output({ slug: existing.slug, verb: 'Remove', url: html, expected_status: '404' });
+  console.log(`removed: ${existing.slug}`);
+  process.exit(0);
 }
 
 if (MODE === 'upgrade') {
