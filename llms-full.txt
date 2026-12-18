@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 534 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 535 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,17 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (534)
+## All listings (535)
+
+### AEO Inspector (aeo-inspector)
+- url: https://aeoinspector.com/
+- category: app · pricing: freemium · tags: aeo, technical-seo, ai-search, agencies, mcp
+- Check whether a public page answers a customer's question before JavaScript runs. AEO Inspector checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.
+- llms_txt: https://aeoinspector.com/llms.txt
+- openapi: https://aeoinspector.com/openapi.json
+- mcp: https://aeoinspector.com/mcp
+- listing JSON: https://index.percall.dev/listings/aeo-inspector.json
+- listing page: https://index.percall.dev/l/aeo-inspector.html
 
 ### Shuffle (shuffle)
 - url: https://www.textshuffle.com

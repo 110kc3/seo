@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>AEO Inspector</title>
+    <link>https://index.percall.dev/l/aeo-inspector.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/aeo-inspector.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Check whether a public page answers a customer&#39;s question before JavaScript runs. AEO Inspector checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.</description>
+  </item>
+  <item>
     <title>Shuffle</title>
     <link>https://index.percall.dev/l/shuffle.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/shuffle.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Find new and used cars by make and model. Compare mileage, prices and dealer ratings alongside vehicle specifications and available title history.</description>
-  </item>
-  <item>
-    <title>DJOVAN AI Gateway</title>
-    <link>https://index.percall.dev/l/djovan-ai-gateway.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/djovan-ai-gateway.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>DJOVAN AI Gateway is a B2B REST API for creative research with 3,007 descriptive records: 2,045 images and 962 music tracks. Professional registration is free, with no mandatory subscription. Purchases and top-ups are not yet available. No original media files or usage rights are provided.</description>
   </item>
 </channel>
 </rss>
