@@ -308,7 +308,7 @@ A response does not verify authentication, payment or tool behavior.
 ### AEO Inspector (aeo-inspector)
 - url: https://aeoinspector.com/
 - category: app · pricing: freemium · tags: aeo, technical-seo, ai-search, agencies, mcp
-- Check whether a public page answers a customer's question before JavaScript runs. AEO Inspector checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.
+- Check whether a public page answers a customer's question before JavaScript runs. AEO Inspector (aeoinspector.com) checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.
 - llms_txt: https://aeoinspector.com/llms.txt
 - openapi: https://aeoinspector.com/openapi.json
 - mcp: https://aeoinspector.com/mcp

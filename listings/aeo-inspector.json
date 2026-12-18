@@ -2,7 +2,7 @@
   "slug": "aeo-inspector",
   "name": "AEO Inspector",
   "url": "https://aeoinspector.com/",
-  "description": "Check whether a public page answers a customer's question before JavaScript runs. AEO Inspector checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.",
+  "description": "Check whether a public page answers a customer's question before JavaScript runs. AEO Inspector (aeoinspector.com) checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.",
   "category": "app",
   "pricing": "freemium",
   "machine_endpoints": {
@@ -20,5 +20,6 @@
   "created": "2026-12-18",
   "github_user": "dario933",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2026-12-18"
 }
