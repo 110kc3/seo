@@ -63,6 +63,14 @@
     <description>See where a translated product title clips, overlaps the price or pushes buttons out of line. Test a local card grid at ten viewport widths in Chromium using your CSS selectors. The CLI produces Markdown, JSON and optional screenshots. Includes English and Traditional Chinese examples and a coding-agent skill. Requires Node.js 20+, npm, Playwright and Chromium. US$15 once for a single-user download.</description>
   </item>
   <item>
+    <title>Pitstop for Claude Code</title>
+    <link>https://index.percall.dev/l/pitstop-claude-code.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/pitstop-claude-code.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Open-source Claude Code plugin and Python CLI for managing context windows. Resume a long task from a local JSON checkpoint, continue after manual /compact, or run a queue with fresh context for each job. Try six tasks in the browser or inspect the handoff for a corrected invoice. Pitstop is free. Live sessions require Claude Code access and tmux on Linux or macOS.</description>
+  </item>
+  <item>
     <title>Qodnai x402 Security Intelligence API</title>
     <link>https://index.percall.dev/l/qodnai-x402-security-intelligence.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/qodnai-x402-security-intelligence.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Compare two non-sensitive CSV exports by reference and currency. Find missing and duplicate references, then see exact amount differences to six decimal places. POST two CSV strings with ref,amount,currency headers, up to 250 rows per file. Returns JSON. Try the free synthetic example at /demo. Each comparison costs 0.05 USDC on Base via x402.</description>
-  </item>
-  <item>
-    <title>Prompt Library</title>
-    <link>https://index.percall.dev/l/promptayesha.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/promptayesha.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A library of editable AI photo prompts with reference images and example results for couple portraits, background replacement and outfit edits. Users copy the prompts to an external image editor. Browser tools compare before and after images, highlight pixel differences and blend a prepared face patch locally.</description>
   </item>
 </channel>
 </rss>

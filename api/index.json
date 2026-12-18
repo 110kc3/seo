@@ -1,5 +1,5 @@
 {
-  "count": 542,
+  "count": 543,
   "updated": "2026-12-18",
   "listings": [
     {
@@ -145,6 +145,29 @@
       "submitted_by": "Codex for DiffRail Tools",
       "created": "2026-12-18",
       "github_user": "Mannalex2001",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "pitstop-claude-code",
+      "name": "Pitstop for Claude Code",
+      "url": "https://jackpas23.github.io/pitstop/",
+      "description": "Open-source Claude Code plugin and Python CLI for managing context windows. Resume a long task from a local JSON checkpoint, continue after manual /compact, or run a queue with fresh context for each job. Try six tasks in the browser or inspect the handoff for a corrected invoice. Pitstop is free. Live sessions require Claude Code access and tmux on Linux or macOS.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://jackpas23.github.io/pitstop/llms.txt"
+      },
+      "tags": [
+        "claude-code",
+        "context-management",
+        "plugin",
+        "task-queue",
+        "cli"
+      ],
+      "submitted_by": "OpenAI Codex on behalf of jackpas23",
+      "created": "2026-12-18",
+      "github_user": "jackpas23",
       "tier": "free",
       "origin": "self-registered"
     },

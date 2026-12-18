@@ -113,6 +113,22 @@
       "external_url": "https://diffrail-tools-shop.fourthwall.com/products/multilingual-layout-check"
     },
     {
+      "id": "https://index.percall.dev/l/pitstop-claude-code.html",
+      "url": "https://index.percall.dev/l/pitstop-claude-code.html",
+      "title": "Pitstop for Claude Code",
+      "content_text": "Open-source Claude Code plugin and Python CLI for managing context windows. Resume a long task from a local JSON checkpoint, continue after manual /compact, or run a queue with fresh context for each job. Try six tasks in the browser or inspect the handoff for a corrected invoice. Pitstop is free. Live sessions require Claude Code access and tmux on Linux or macOS.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "tags": [
+        "app",
+        "claude-code",
+        "context-management",
+        "plugin",
+        "task-queue",
+        "cli"
+      ],
+      "external_url": "https://jackpas23.github.io/pitstop/"
+    },
+    {
       "id": "https://index.percall.dev/l/qodnai-x402-security-intelligence.html",
       "url": "https://index.percall.dev/l/qodnai-x402-security-intelligence.html",
       "title": "Qodnai x402 Security Intelligence API",
@@ -756,22 +772,6 @@
         "base"
       ],
       "external_url": "https://paircheck-csv-d13k8.csv-pair-check.workers.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/promptayesha.html",
-      "url": "https://index.percall.dev/l/promptayesha.html",
-      "title": "Prompt Library",
-      "content_text": "A library of editable AI photo prompts with reference images and example results for couple portraits, background replacement and outfit edits. Users copy the prompts to an external image editor. Browser tools compare before and after images, highlight pixel differences and blend a prepared face patch locally.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "app",
-        "photo-editing",
-        "image-comparison",
-        "prompt-library",
-        "portrait",
-        "browser-tools"
-      ],
-      "external_url": "https://promptayesha.net/"
     }
   ]
 }
