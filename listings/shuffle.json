@@ -1,0 +1,23 @@
+{
+  "slug": "shuffle",
+  "name": "Shuffle",
+  "url": "https://www.textshuffle.com",
+  "description": "Ask your Shuffle AI assistant to turn photos into a short video, write the caption and cross-post the approved video to Instagram and TikTok without opening either app. Manage eight social platforms in one place. Publish now or schedule automatic posting. Posting your own media is free. AI generation uses credits.",
+  "category": "agent",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://www.textshuffle.com/llms.txt",
+    "mcp": "https://app.addshuffle.com/api/v1/mcp"
+  },
+  "tags": [
+    "social-media",
+    "video-generation",
+    "cross-posting",
+    "marketing",
+    "mcp"
+  ],
+  "created": "2026-12-18",
+  "github_user": "cherry-nft",
+  "tier": "free",
+  "origin": "self-registered"
+}

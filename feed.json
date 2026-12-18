@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/shuffle.html",
+      "url": "https://index.percall.dev/l/shuffle.html",
+      "title": "Shuffle",
+      "content_text": "Ask your Shuffle AI assistant to turn photos into a short video, write the caption and cross-post the approved video to Instagram and TikTok without opening either app. Manage eight social platforms in one place. Publish now or schedule automatic posting. Posting your own media is free. AI generation uses credits.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "tags": [
+        "agent",
+        "social-media",
+        "video-generation",
+        "cross-posting",
+        "marketing",
+        "mcp"
+      ],
+      "external_url": "https://www.textshuffle.com"
+    },
+    {
       "id": "https://index.percall.dev/l/baljugalpi-brief-check.html",
       "url": "https://index.percall.dev/l/baljugalpi-brief-check.html",
       "title": "Brief Check by Baljugalpi",
@@ -757,22 +773,6 @@
         "b2b-api"
       ],
       "external_url": "https://djovan-ai-gateway.djovanart.workers.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/fundadmin-ai.html",
-      "url": "https://index.percall.dev/l/fundadmin-ai.html",
-      "title": "FundAdmin AI",
-      "content_text": "Open-source AI skills for fund accountants to check capital calls, reconcile investor statements and trace obligations in partnership agreements. Findings are drafts for human review. AI host charges may apply.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "other",
-        "fund-administration",
-        "fund-accounting",
-        "private-equity",
-        "agent-skills",
-        "document-review"
-      ],
-      "external_url": "https://fundadmin.dev/"
     }
   ]
 }

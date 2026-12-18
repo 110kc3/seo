@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 533 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 534 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,16 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (533)
+## All listings (534)
+
+### Shuffle (shuffle)
+- url: https://www.textshuffle.com
+- category: agent · pricing: freemium · tags: social-media, video-generation, cross-posting, marketing, mcp
+- Ask your Shuffle AI assistant to turn photos into a short video, write the caption and cross-post the approved video to Instagram and TikTok without opening either app. Manage eight social platforms in one place. Publish now or schedule automatic posting. Posting your own media is free. AI generation uses credits.
+- llms_txt: https://www.textshuffle.com/llms.txt
+- mcp: https://app.addshuffle.com/api/v1/mcp
+- listing JSON: https://index.percall.dev/listings/shuffle.json
+- listing page: https://index.percall.dev/l/shuffle.html
 
 ### Brief Check by Baljugalpi (baljugalpi-brief-check)
 - url: https://baljugalpi.spacev-7383.chatgpt.site/brief-check

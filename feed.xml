@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Shuffle</title>
+    <link>https://index.percall.dev/l/shuffle.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/shuffle.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>agent</category>
+    <description>Ask your Shuffle AI assistant to turn photos into a short video, write the caption and cross-post the approved video to Instagram and TikTok without opening either app. Manage eight social platforms in one place. Publish now or schedule automatic posting. Posting your own media is free. AI generation uses credits.</description>
+  </item>
+  <item>
     <title>Brief Check by Baljugalpi</title>
     <link>https://index.percall.dev/l/baljugalpi-brief-check.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/baljugalpi-brief-check.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>DJOVAN AI Gateway is a B2B REST API for creative research with 3,007 descriptive records: 2,045 images and 962 music tracks. Professional registration is free, with no mandatory subscription. Purchases and top-ups are not yet available. No original media files or usage rights are provided.</description>
-  </item>
-  <item>
-    <title>FundAdmin AI</title>
-    <link>https://index.percall.dev/l/fundadmin-ai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/fundadmin-ai.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>Open-source AI skills for fund accountants to check capital calls, reconcile investor statements and trace obligations in partnership agreements. Findings are drafts for human review. AI host charges may apply.</description>
   </item>
 </channel>
 </rss>
