@@ -22,6 +22,22 @@
       "external_url": "https://aeoinspector.com/"
     },
     {
+      "id": "https://index.percall.dev/l/baljugalpi-release-review.html",
+      "url": "https://index.percall.dev/l/baljugalpi-release-review.html",
+      "title": "Release Review by Baljugalpi",
+      "content_text": "Preview the size of a public GitHub change for free. Pay 0.01 USDC on Base for a JSON list of changed paths ranked by edits, rename pairs, links to both revisions and suggested review checks. Takes two full commit IDs in one public repository, up to 100 commits and 120 files. Uses metadata only.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "tags": [
+        "api",
+        "github",
+        "developer-tools",
+        "releases",
+        "api",
+        "x402"
+      ],
+      "external_url": "https://baljugalpi.spacev-7383.chatgpt.site/release-review"
+    },
+    {
       "id": "https://index.percall.dev/l/cognme-pet-ai-mcp.html",
       "url": "https://index.percall.dev/l/cognme-pet-ai-mcp.html",
       "title": "Cognme Pet AI & Memorial MCP Server",
@@ -760,21 +776,6 @@
         "usdc"
       ],
       "external_url": "https://agentrelay-market.young-lily-6569.chatgpt.site"
-    },
-    {
-      "id": "https://index.percall.dev/l/bestbuy-scraper.html",
-      "url": "https://index.percall.dev/l/bestbuy-scraper.html",
-      "title": "Best Buy Price Change Monitor",
-      "content_text": "Track Best Buy prices by keyword, category or product URL. Compare new and open-box offers by SKU and schedule checks for price drops.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "api",
-        "retail",
-        "price-tracking",
-        "electronics",
-        "apify"
-      ],
-      "external_url": "https://apify.com/benthepythondev/bestbuy-scraper"
     }
   ]
 }

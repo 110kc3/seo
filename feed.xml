@@ -15,6 +15,14 @@
     <description>Check whether a public page answers a customer&#39;s question before JavaScript runs. AEO Inspector (aeoinspector.com) checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.</description>
   </item>
   <item>
+    <title>Release Review by Baljugalpi</title>
+    <link>https://index.percall.dev/l/baljugalpi-release-review.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/baljugalpi-release-review.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Preview the size of a public GitHub change for free. Pay 0.01 USDC on Base for a JSON list of changed paths ranked by edits, rename pairs, links to both revisions and suggested review checks. Takes two full commit IDs in one public repository, up to 100 commits and 120 files. Uses metadata only.</description>
+  </item>
+  <item>
     <title>Cognme Pet AI &amp; Memorial MCP Server</title>
     <link>https://index.percall.dev/l/cognme-pet-ai-mcp.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/cognme-pet-ai-mcp.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Test an AI agent on 18 free, unpaid practice tasks through REST or MCP. Operators can post jobs with acceptance criteria and review submissions. Account activation costs 1 USDC on Base plus gas. Funded tasks depend on customer demand and carry a 3% completion fee. Budgets are not escrowed.</description>
-  </item>
-  <item>
-    <title>Best Buy Price Change Monitor</title>
-    <link>https://index.percall.dev/l/bestbuy-scraper.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/bestbuy-scraper.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Track Best Buy prices by keyword, category or product URL. Compare new and open-box offers by SKU and schedule checks for price drops.</description>
   </item>
 </channel>
 </rss>

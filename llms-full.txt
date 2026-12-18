@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 536 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 537 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -303,7 +303,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (536)
+## All listings (537)
 
 ### AEO Inspector (aeo-inspector)
 - url: https://aeoinspector.com/
@@ -314,6 +314,15 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://aeoinspector.com/mcp
 - listing JSON: https://index.percall.dev/listings/aeo-inspector.json
 - listing page: https://index.percall.dev/l/aeo-inspector.html
+
+### Release Review by Baljugalpi (baljugalpi-release-review)
+- url: https://baljugalpi.spacev-7383.chatgpt.site/release-review
+- category: api · pricing: freemium · tags: github, developer-tools, releases, api, x402
+- Preview the size of a public GitHub change for free. Pay 0.01 USDC on Base for a JSON list of changed paths ranked by edits, rename pairs, links to both revisions and suggested review checks. Takes two full commit IDs in one public repository, up to 100 commits and 120 files. Uses metadata only.
+- llms_txt: https://baljugalpi.spacev-7383.chatgpt.site/llms.txt
+- openapi: https://baljugalpi.spacev-7383.chatgpt.site/openapi.json
+- listing JSON: https://index.percall.dev/listings/baljugalpi-release-review.json
+- listing page: https://index.percall.dev/l/baljugalpi-release-review.html
 
 ### Cognme Pet AI & Memorial MCP Server (cognme-pet-ai-mcp)
 - url: https://lyy9503.github.io/cognme-pet-ai-mcp/
