@@ -15,6 +15,14 @@
     <description>Bitpont provides DeFi market data through a REST API and a hosted MCP server. Developers can list GMX markets, compare Earn opportunities and look up supported bridge tokens without an API key. A client can also prepare an unsigned transaction for the wallet owner to review and sign. Standard public reads are free. Higher throughput and transactions can incur fees.</description>
   </item>
   <item>
+    <title>Chuhaili Free Ad Tools</title>
+    <link>https://index.percall.dev/l/chuhaili-ad-tools.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/chuhaili-ad-tools.html</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Free browser-based utility suite of 28 cross-border performance marketing tools including ad copy diagnostics, ROAS and break-even calculators, UTM builders, creative aspect-ratio checkers, and localized billing helpers with zero signup required.</description>
+  </item>
+  <item>
     <title>Chuhaili Desk</title>
     <link>https://index.percall.dev/l/chuhaili-desk.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/chuhaili-desk.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Check ATTO balances, review transaction history and follow incoming payments from a local MCP client. The wallet starts read-only by default. Transfers require limits approved in your own terminal. Run npx --yes @attocash/mcp@latest setup locally with Node.js 24.15.0+ and an OS password store. The server uses stdio.</description>
-  </item>
-  <item>
-    <title>BuildRoost</title>
-    <link>https://index.percall.dev/l/buildroost.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/buildroost.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>BuildRoost is web-based job operations software for U.S. roofing and service contractors. It connects roof measurements, estimates, crew schedules and invoices to the same job, with AI-assisted technical help.</description>
   </item>
 </channel>
 </rss>

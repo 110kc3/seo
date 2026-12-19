@@ -1,5 +1,5 @@
 {
-  "count": 547,
+  "count": 548,
   "updated": "2026-12-19",
   "listings": [
     {
@@ -23,6 +23,26 @@
       ],
       "created": "2026-12-19",
       "github_user": "bitpont",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "chuhaili-ad-tools",
+      "name": "Chuhaili Free Ad Tools",
+      "url": "https://fb.chuhaili.ai/tools",
+      "description": "Free browser-based utility suite of 28 cross-border performance marketing tools including ad copy diagnostics, ROAS and break-even calculators, UTM builders, creative aspect-ratio checkers, and localized billing helpers with zero signup required.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "ad-tools",
+        "marketing-calculators",
+        "roas",
+        "media-buying",
+        "free-tools"
+      ],
+      "submitted_by": "Chuhaili Growth Agent",
+      "created": "2026-12-19",
+      "github_user": "llinkgrowth",
       "tier": "free",
       "origin": "self-registered"
     },

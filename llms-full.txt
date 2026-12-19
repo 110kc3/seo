@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 547 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 548 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (547)
+## All listings (548)
 
 ### Bitpont (bitpont)
 - url: https://www.bitpont.com/
@@ -319,6 +319,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://www.bitpont.com/api/v1/mcp
 - listing JSON: https://index.percall.dev/listings/bitpont.json
 - listing page: https://index.percall.dev/l/bitpont.html
+
+### Chuhaili Free Ad Tools (chuhaili-ad-tools)
+- url: https://fb.chuhaili.ai/tools
+- category: app · pricing: free · tags: ad-tools, marketing-calculators, roas, media-buying, free-tools
+- Free browser-based utility suite of 28 cross-border performance marketing tools including ad copy diagnostics, ROAS and break-even calculators, UTM builders, creative aspect-ratio checkers, and localized billing helpers with zero signup required.
+- listing JSON: https://index.percall.dev/listings/chuhaili-ad-tools.json
+- listing page: https://index.percall.dev/l/chuhaili-ad-tools.html
 
 ### Chuhaili Desk (chuhaili-desk)
 - url: https://desk.chuhaili.ai/
