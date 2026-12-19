@@ -22,6 +22,22 @@
       "external_url": "https://www.bitpont.com/"
     },
     {
+      "id": "https://index.percall.dev/l/chuhaili-scrm.html",
+      "url": "https://index.percall.dev/l/chuhaili-scrm.html",
+      "title": "Chuhaili SCRM",
+      "content_text": "Multi-account WhatsApp and social messaging desktop CRM with isolated browser profiles, historical lead deduplication, online-aware agent routing, side-channel real-time AI translation, and First-Message Pixel Attribution for Meta and TikTok ads.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "app",
+        "whatsapp-crm",
+        "ad-attribution",
+        "multi-account",
+        "customer-messaging",
+        "roas"
+      ],
+      "external_url": "https://scrm.chuhaili.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/tablethis.html",
       "url": "https://index.percall.dev/l/tablethis.html",
       "title": "TableThis",
@@ -756,22 +772,6 @@
         "crm"
       ],
       "external_url": "https://www.corpusiq.io"
-    },
-    {
-      "id": "https://index.percall.dev/l/creditable.html",
-      "url": "https://index.percall.dev/l/creditable.html",
-      "title": "Creditable MCP",
-      "content_text": "Free MCP service for founders and their agents. Search pre-seed and seed pitch routes, find startup credit programs, validate a draft and submit an idea, demo or deck privately to Creditable with the founder’s authorization. The separate /mcp/discovery endpoint is read-only. Applying is free. Selected builders may opt into a funded $200/month AI plan, network access and credit guidance under a separate signed 7% equity agreement.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "mcp",
-        "startup-credits",
-        "pre-seed",
-        "founder-funding",
-        "pitch-decks",
-        "venture-capital"
-      ],
-      "external_url": "https://creditable.vc/agents"
     }
   ]
 }

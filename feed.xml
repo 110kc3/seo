@@ -15,6 +15,14 @@
     <description>Bitpont provides DeFi market data through a REST API and a hosted MCP server. Developers can list GMX markets, compare Earn opportunities and look up supported bridge tokens without an API key. A client can also prepare an unsigned transaction for the wallet owner to review and sign. Standard public reads are free. Higher throughput and transactions can incur fees.</description>
   </item>
   <item>
+    <title>Chuhaili SCRM</title>
+    <link>https://index.percall.dev/l/chuhaili-scrm.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/chuhaili-scrm.html</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Multi-account WhatsApp and social messaging desktop CRM with isolated browser profiles, historical lead deduplication, online-aware agent routing, side-channel real-time AI translation, and First-Message Pixel Attribution for Meta and TikTok ads.</description>
+  </item>
+  <item>
     <title>TableThis</title>
     <link>https://index.percall.dev/l/tablethis.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/tablethis.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>CorpusIQ is an AI business intelligence layer that connects your CRM, accounting, ads, inbox, and ecommerce data to ChatGPT, Claude, or Perplexity through one MCP endpoint. Every answer shows the records it came from. Read-only access with no changes to your connected business systems. 30-day free trial, no credit card required.</description>
-  </item>
-  <item>
-    <title>Creditable MCP</title>
-    <link>https://index.percall.dev/l/creditable.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/creditable.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Free MCP service for founders and their agents. Search pre-seed and seed pitch routes, find startup credit programs, validate a draft and submit an idea, demo or deck privately to Creditable with the founder’s authorization. The separate /mcp/discovery endpoint is read-only. Applying is free. Selected builders may opt into a funded $200/month AI plan, network access and credit guidance under a separate signed 7% equity agreement.</description>
   </item>
 </channel>
 </rss>

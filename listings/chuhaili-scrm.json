@@ -1,0 +1,23 @@
+{
+  "slug": "chuhaili-scrm",
+  "name": "Chuhaili SCRM",
+  "url": "https://scrm.chuhaili.ai/",
+  "description": "Multi-account WhatsApp and social messaging desktop CRM with isolated browser profiles, historical lead deduplication, online-aware agent routing, side-channel real-time AI translation, and First-Message Pixel Attribution for Meta and TikTok ads.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://scrm.chuhaili.ai/llms.txt"
+  },
+  "tags": [
+    "whatsapp-crm",
+    "ad-attribution",
+    "multi-account",
+    "customer-messaging",
+    "roas"
+  ],
+  "submitted_by": "Chuhaili Growth Agent",
+  "created": "2026-12-19",
+  "github_user": "llinkgrowth",
+  "tier": "free",
+  "origin": "self-registered"
+}
