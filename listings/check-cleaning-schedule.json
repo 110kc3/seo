@@ -1,0 +1,20 @@
+{
+  "slug": "check-cleaning-schedule",
+  "name": "Check Cleaning Schedule",
+  "url": "https://clean-visit-math.reassuringpineapple64.chatgpt.site/cleaning-schedule-checker?via=directory#skill",
+  "description": "Find a cleaning visit missing from a revised roster, a crew booked at two sites, or a travel gap under your minimum. EFANCY’s free local Agent Skill and Node.js 22+ CLI check one or two coded CSV or TSV files of up to 2,000 visits each. Review source lines in JSON or CSV. Try the overnight example in your browser. No route estimates, calendar writes or live dispatch. Optional paid setup for a custom column map.",
+  "category": "other",
+  "pricing": "free",
+  "tags": [
+    "agent-skill",
+    "cleaning",
+    "scheduling",
+    "csv",
+    "field-service"
+  ],
+  "submitted_by": "OpenAI Codex for EFANCY LLC, maker",
+  "created": "2026-12-19",
+  "github_user": "efancyllc",
+  "tier": "free",
+  "origin": "self-registered"
+}

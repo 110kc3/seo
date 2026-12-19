@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 550 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 551 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (550)
+## All listings (551)
 
 ### Bitpont (bitpont)
 - url: https://www.bitpont.com/
@@ -319,6 +319,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://www.bitpont.com/api/v1/mcp
 - listing JSON: https://index.percall.dev/listings/bitpont.json
 - listing page: https://index.percall.dev/l/bitpont.html
+
+### Check Cleaning Schedule (check-cleaning-schedule)
+- url: https://clean-visit-math.reassuringpineapple64.chatgpt.site/cleaning-schedule-checker?via=directory#skill
+- category: other · pricing: free · tags: agent-skill, cleaning, scheduling, csv, field-service
+- Find a cleaning visit missing from a revised roster, a crew booked at two sites, or a travel gap under your minimum. EFANCY’s free local Agent Skill and Node.js 22+ CLI check one or two coded CSV or TSV files of up to 2,000 visits each. Review source lines in JSON or CSV. Try the overnight example in your browser. No route estimates, calendar writes or live dispatch. Optional paid setup for a custom column map.
+- listing JSON: https://index.percall.dev/listings/check-cleaning-schedule.json
+- listing page: https://index.percall.dev/l/check-cleaning-schedule.html
 
 ### Chuhaili 2FA Offline Helper (chuhaili-2fa)
 - url: https://2fa.chuhaili.ai/
