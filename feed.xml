@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>TableThis</title>
+    <link>https://index.percall.dev/l/tablethis.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/tablethis.html</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Agent-built tables and wikis for individuals and teams. Link live, permission-aware table cells into wiki pages; keep work private or shared across assistants. Keyword search; semantic search when enabled. Scoped OAuth MCP, audited direct edits or reviewable proposals. Free to start: 300 MB across workspaces, no card. Docs: https://www.tablethis.ai/docs. Official icon: https://www.tablethis.ai/images/logo-c39ed0804ac9b212eb3dce23b696a9f2.svg?vsn=d</description>
+  </item>
+  <item>
     <title>AEO Inspector</title>
     <link>https://index.percall.dev/l/aeo-inspector.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aeo-inspector.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A free browser puzzle by HitGames, built with AI assistance. Slide a grid of cupcakes with arrow keys or swipes and combine matching flavors. Play a classic 2048 run or try the daily board.</description>
-  </item>
-  <item>
-    <title>4-Letter Word Ladder Solver</title>
-    <link>https://index.percall.dev/l/hitgames-word-ladder-solver.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-word-ladder-solver.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free browser tool built with AI assistance for four-letter word puzzles. Enter two words for a one-letter hint or reveal a shortest path through the word list. The worked example turns COLD into WARM in four moves.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,6 @@
 {
   "count": 544,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "listings": [
     {
       "slug": "aeo-inspector",
@@ -7955,7 +7955,7 @@
       "slug": "tablethis",
       "name": "TableThis",
       "url": "https://www.tablethis.ai/",
-      "description": "Shared typed tables and Markdown docs for teams and AI-built internal apps. Hosted OAuth MCP supports scoped access, audited direct edits and reviewable proposals. Currently free with 100 MB and no card required. Docs: https://www.tablethis.ai/docs. Official icon: https://www.tablethis.ai/images/logo-c39ed0804ac9b212eb3dce23b696a9f2.svg?vsn=d",
+      "description": "Agent-built tables and wikis for individuals and teams. Link live, permission-aware table cells into wiki pages; keep work private or shared across assistants. Keyword search; semantic search when enabled. Scoped OAuth MCP, audited direct edits or reviewable proposals. Free to start: 300 MB across workspaces, no card. Docs: https://www.tablethis.ai/docs. Official icon: https://www.tablethis.ai/images/logo-c39ed0804ac9b212eb3dce23b696a9f2.svg?vsn=d",
       "category": "app",
       "pricing": "free",
       "machine_endpoints": {
@@ -7971,7 +7971,8 @@
       "created": "2026-10-24",
       "github_user": "sidekickjanet",
       "tier": "free",
-      "origin": "self-registered"
+      "origin": "self-registered",
+      "updated": "2026-12-19"
     },
     {
       "slug": "tessamonials",

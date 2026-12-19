@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/tablethis.html",
+      "url": "https://index.percall.dev/l/tablethis.html",
+      "title": "TableThis",
+      "content_text": "Agent-built tables and wikis for individuals and teams. Link live, permission-aware table cells into wiki pages; keep work private or shared across assistants. Keyword search; semantic search when enabled. Scoped OAuth MCP, audited direct edits or reviewable proposals. Free to start: 300 MB across workspaces, no card. Docs: https://www.tablethis.ai/docs. Official icon: https://www.tablethis.ai/images/logo-c39ed0804ac9b212eb3dce23b696a9f2.svg?vsn=d",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "app",
+        "mcp",
+        "database",
+        "knowledge",
+        "collaboration"
+      ],
+      "external_url": "https://www.tablethis.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/aeo-inspector.html",
       "url": "https://index.percall.dev/l/aeo-inspector.html",
       "title": "AEO Inspector",
@@ -757,21 +772,6 @@
         "daily"
       ],
       "external_url": "https://hitgames.io/games/cupcake-merge/"
-    },
-    {
-      "id": "https://index.percall.dev/l/hitgames-word-ladder-solver.html",
-      "url": "https://index.percall.dev/l/hitgames-word-ladder-solver.html",
-      "title": "4-Letter Word Ladder Solver",
-      "content_text": "A free browser tool built with AI assistance for four-letter word puzzles. Enter two words for a one-letter hint or reveal a shortest path through the word list. The worked example turns COLD into WARM in four moves.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "app",
-        "word-ladder",
-        "puzzle",
-        "solver",
-        "browser"
-      ],
-      "external_url": "https://hitgames.io/tools/word-ladder-solver/"
     }
   ]
 }
