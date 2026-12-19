@@ -1,0 +1,12 @@
+{
+  "slug": "grasshopper-site-ranker",
+  "name": "Grasshopper Site Ranker",
+  "url": "https://github.com/tjwnsdhfz/grasshopper-site-ranker",
+  "description": "Explore housing layouts on an irregular site. The open-source Grasshopper definition generates alternatives, ranks them by capacity, sampled sunlight and views, and changes the live Rhino preview when you click a rank. Includes a Codex skill, seven synthetic examples and checked 3DM and CSV export. Requires separately licensed Rhino 8 for Windows.",
+  "category": "app",
+  "pricing": "free",
+  "created": "2026-12-19",
+  "github_user": "tjwnsdhfz",
+  "tier": "free",
+  "origin": "self-registered"
+}
