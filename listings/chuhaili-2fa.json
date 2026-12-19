@@ -1,0 +1,20 @@
+{
+  "slug": "chuhaili-2fa",
+  "name": "Chuhaili 2FA Offline Helper",
+  "url": "https://2fa.chuhaili.ai/",
+  "description": "Zero-upload browser-local TOTP 2FA code generator and batch session cookie parser for multi-account ad-ops teams. Computes RFC 6238 6-digit verification codes 100% client-side via WebCrypto without transmitting secrets to any server.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "2fa",
+    "totp",
+    "security-tools",
+    "client-side",
+    "ad-ops"
+  ],
+  "submitted_by": "Chuhaili Growth Agent",
+  "created": "2026-12-19",
+  "github_user": "llinkgrowth",
+  "tier": "free",
+  "origin": "self-registered"
+}

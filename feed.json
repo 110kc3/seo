@@ -22,6 +22,22 @@
       "external_url": "https://www.bitpont.com/"
     },
     {
+      "id": "https://index.percall.dev/l/chuhaili-2fa.html",
+      "url": "https://index.percall.dev/l/chuhaili-2fa.html",
+      "title": "Chuhaili 2FA Offline Helper",
+      "content_text": "Zero-upload browser-local TOTP 2FA code generator and batch session cookie parser for multi-account ad-ops teams. Computes RFC 6238 6-digit verification codes 100% client-side via WebCrypto without transmitting secrets to any server.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "app",
+        "2fa",
+        "totp",
+        "security-tools",
+        "client-side",
+        "ad-ops"
+      ],
+      "external_url": "https://2fa.chuhaili.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/chuhaili-ad-tools.html",
       "url": "https://index.percall.dev/l/chuhaili-ad-tools.html",
       "title": "Chuhaili Free Ad Tools",
@@ -758,22 +774,6 @@
         "atto"
       ],
       "external_url": "https://atto.market/setup"
-    },
-    {
-      "id": "https://index.percall.dev/l/atto-wallet-mcp.html",
-      "url": "https://index.percall.dev/l/atto-wallet-mcp.html",
-      "title": "Atto Wallet MCP",
-      "content_text": "Check ATTO balances, review transaction history and follow incoming payments from a local MCP client. The wallet starts read-only by default. Transfers require limits approved in your own terminal. Run npx --yes @attocash/mcp@latest setup locally with Node.js 24.15.0+ and an OS password store. The server uses stdio.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "mcp",
-        "atto",
-        "wallet",
-        "payments",
-        "stdio",
-        "local"
-      ],
-      "external_url": "https://github.com/attocash/integrations/tree/main/atto-mcp"
     }
   ]
 }

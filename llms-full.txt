@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 548 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 549 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (548)
+## All listings (549)
 
 ### Bitpont (bitpont)
 - url: https://www.bitpont.com/
@@ -319,6 +319,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://www.bitpont.com/api/v1/mcp
 - listing JSON: https://index.percall.dev/listings/bitpont.json
 - listing page: https://index.percall.dev/l/bitpont.html
+
+### Chuhaili 2FA Offline Helper (chuhaili-2fa)
+- url: https://2fa.chuhaili.ai/
+- category: app · pricing: free · tags: 2fa, totp, security-tools, client-side, ad-ops
+- Zero-upload browser-local TOTP 2FA code generator and batch session cookie parser for multi-account ad-ops teams. Computes RFC 6238 6-digit verification codes 100% client-side via WebCrypto without transmitting secrets to any server.
+- listing JSON: https://index.percall.dev/listings/chuhaili-2fa.json
+- listing page: https://index.percall.dev/l/chuhaili-2fa.html
 
 ### Chuhaili Free Ad Tools (chuhaili-ad-tools)
 - url: https://fb.chuhaili.ai/tools

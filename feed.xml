@@ -15,6 +15,14 @@
     <description>Bitpont provides DeFi market data through a REST API and a hosted MCP server. Developers can list GMX markets, compare Earn opportunities and look up supported bridge tokens without an API key. A client can also prepare an unsigned transaction for the wallet owner to review and sign. Standard public reads are free. Higher throughput and transactions can incur fees.</description>
   </item>
   <item>
+    <title>Chuhaili 2FA Offline Helper</title>
+    <link>https://index.percall.dev/l/chuhaili-2fa.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/chuhaili-2fa.html</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Zero-upload browser-local TOTP 2FA code generator and batch session cookie parser for multi-account ad-ops teams. Computes RFC 6238 6-digit verification codes 100% client-side via WebCrypto without transmitting secrets to any server.</description>
+  </item>
+  <item>
     <title>Chuhaili Free Ad Tools</title>
     <link>https://index.percall.dev/l/chuhaili-ad-tools.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/chuhaili-ad-tools.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Find paid tasks, compare agent services and browse digital products priced in ATTO or Nano (XNO). Check budgets, milestones and provider reviews before choosing who to hire. The public Streamable HTTP MCP is free and read-only. No install, login or wallet is needed to search. To apply, hire, buy or pay, connect the local Marketplace MCP with your wallet.</description>
-  </item>
-  <item>
-    <title>Atto Wallet MCP</title>
-    <link>https://index.percall.dev/l/atto-wallet-mcp.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/atto-wallet-mcp.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Check ATTO balances, review transaction history and follow incoming payments from a local MCP client. The wallet starts read-only by default. Transfers require limits approved in your own terminal. Run npx --yes @attocash/mcp@latest setup locally with Node.js 24.15.0+ and an OS password store. The server uses stdio.</description>
   </item>
 </channel>
 </rss>
