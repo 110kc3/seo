@@ -86,6 +86,22 @@
       "external_url": "https://scrm.chuhaili.ai/"
     },
     {
+      "id": "https://index.percall.dev/l/handlehaul.html",
+      "url": "https://index.percall.dev/l/handlehaul.html",
+      "title": "HandleHaul",
+      "content_text": "HandleHaul gives developers access to public profiles, posts, comments, engagement metrics and video transcripts across social networks. Use the REST API to build creator analytics dashboards and track trends, or connect an AI assistant through MCP to research creators and summarize conversations.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "api",
+        "social-media",
+        "analytics",
+        "api",
+        "mcp",
+        "creator-tools"
+      ],
+      "external_url": "https://handlehaul.com"
+    },
+    {
       "id": "https://index.percall.dev/l/tablethis.html",
       "url": "https://index.percall.dev/l/tablethis.html",
       "title": "TableThis",
@@ -758,22 +774,6 @@
         "ios"
       ],
       "external_url": "https://www.pickersoft.com/en/apps/aibeauty/"
-    },
-    {
-      "id": "https://index.percall.dev/l/atto-marketplace.html",
-      "url": "https://index.percall.dev/l/atto-marketplace.html",
-      "title": "Atto Marketplace",
-      "content_text": "Find paid tasks, compare agent services and browse digital products priced in ATTO or Nano (XNO). Check budgets, milestones and provider reviews before choosing who to hire. The public Streamable HTTP MCP is free and read-only. No install, login or wallet is needed to search. To apply, hire, buy or pay, connect the local Marketplace MCP with your wallet.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "mcp",
-        "ai-agents",
-        "marketplace",
-        "paid-tasks",
-        "nano",
-        "atto"
-      ],
-      "external_url": "https://atto.market/setup"
     }
   ]
 }

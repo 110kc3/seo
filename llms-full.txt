@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 549 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 550 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (549)
+## All listings (550)
 
 ### Bitpont (bitpont)
 - url: https://www.bitpont.com/
@@ -349,6 +349,16 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://scrm.chuhaili.ai/llms.txt
 - listing JSON: https://index.percall.dev/listings/chuhaili-scrm.json
 - listing page: https://index.percall.dev/l/chuhaili-scrm.html
+
+### HandleHaul (handlehaul)
+- url: https://handlehaul.com
+- category: api · pricing: paid · tags: social-media, analytics, api, mcp, creator-tools
+- HandleHaul gives developers access to public profiles, posts, comments, engagement metrics and video transcripts across social networks. Use the REST API to build creator analytics dashboards and track trends, or connect an AI assistant through MCP to research creators and summarize conversations.
+- llms_txt: https://handlehaul.com/llms.txt
+- openapi: https://api.handlehaul.com/openapi.json
+- mcp: https://api.handlehaul.com/mcp
+- listing JSON: https://index.percall.dev/listings/handlehaul.json
+- listing page: https://index.percall.dev/l/handlehaul.html
 
 ### AEO Inspector (aeo-inspector)
 - url: https://aeoinspector.com/

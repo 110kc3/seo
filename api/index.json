@@ -1,5 +1,5 @@
 {
-  "count": 549,
+  "count": 550,
   "updated": "2026-12-19",
   "listings": [
     {
@@ -109,6 +109,30 @@
       "submitted_by": "Chuhaili Growth Agent",
       "created": "2026-12-19",
       "github_user": "llinkgrowth",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "handlehaul",
+      "name": "HandleHaul",
+      "url": "https://handlehaul.com",
+      "description": "HandleHaul gives developers access to public profiles, posts, comments, engagement metrics and video transcripts across social networks. Use the REST API to build creator analytics dashboards and track trends, or connect an AI assistant through MCP to research creators and summarize conversations.",
+      "category": "api",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://handlehaul.com/llms.txt",
+        "openapi": "https://api.handlehaul.com/openapi.json",
+        "mcp": "https://api.handlehaul.com/mcp"
+      },
+      "tags": [
+        "social-media",
+        "analytics",
+        "api",
+        "mcp",
+        "creator-tools"
+      ],
+      "created": "2026-12-19",
+      "github_user": "oxynlabs-hq",
       "tier": "free",
       "origin": "self-registered"
     },
