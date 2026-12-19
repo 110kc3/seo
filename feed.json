@@ -118,6 +118,17 @@
       "external_url": "https://handlehaul.com"
     },
     {
+      "id": "https://index.percall.dev/l/letter4u.html",
+      "url": "https://index.percall.dev/l/letter4u.html",
+      "title": "Letter4U",
+      "content_text": "Write a digital love letter with optional AI drafting and polishing. Add a photo or a song, preview the recipient’s opening experience for free, then pay once to publish a shareable letter with an optional access PIN.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://letter4u.org/"
+    },
+    {
       "id": "https://index.percall.dev/l/tablethis.html",
       "url": "https://index.percall.dev/l/tablethis.html",
       "title": "TableThis",
@@ -759,22 +770,6 @@
         "app"
       ],
       "external_url": "https://vamireverse.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/yituo-ai.html",
-      "url": "https://index.percall.dev/l/yituo-ai.html",
-      "title": "Yituo AI (易拓 AI)",
-      "content_text": "Yituo AI is a pay-as-you-go API gateway for developers. It supports coding tools such as Codex and Claude Code. The Chinese web console includes a chat playground, API key management and usage reports.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "api",
-        "api-gateway",
-        "llm",
-        "developer-tools",
-        "codex",
-        "claude-code"
-      ],
-      "external_url": "https://www.yituohub.si/"
     }
   ]
 }

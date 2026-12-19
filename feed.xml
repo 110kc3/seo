@@ -63,6 +63,14 @@
     <description>HandleHaul gives developers access to public profiles, posts, comments, engagement metrics and video transcripts across social networks. Use the REST API to build creator analytics dashboards and track trends, or connect an AI assistant through MCP to research creators and summarize conversations.</description>
   </item>
   <item>
+    <title>Letter4U</title>
+    <link>https://index.percall.dev/l/letter4u.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/letter4u.html</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Write a digital love letter with optional AI drafting and polishing. Add a photo or a song, preview the recipient’s opening experience for free, then pay once to publish a shareable letter with an optional access PIN.</description>
+  </item>
+  <item>
     <title>TableThis</title>
     <link>https://index.percall.dev/l/tablethis.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/tablethis.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>VamiReverse by VamiSec GmbH helps security teams assess suspicious files. Its AI-assisted reports link findings to evidence and show what the analysis did not cover.</description>
-  </item>
-  <item>
-    <title>Yituo AI (易拓 AI)</title>
-    <link>https://index.percall.dev/l/yituo-ai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/yituo-ai.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Yituo AI is a pay-as-you-go API gateway for developers. It supports coding tools such as Codex and Claude Code. The Chinese web console includes a chat playground, API key management and usage reports.</description>
   </item>
 </channel>
 </rss>

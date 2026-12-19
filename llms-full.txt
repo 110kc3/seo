@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 551 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 552 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (551)
+## All listings (552)
 
 ### Bitpont (bitpont)
 - url: https://www.bitpont.com/
@@ -366,6 +366,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://api.handlehaul.com/mcp
 - listing JSON: https://index.percall.dev/listings/handlehaul.json
 - listing page: https://index.percall.dev/l/handlehaul.html
+
+### Letter4U (letter4u)
+- url: https://letter4u.org/
+- category: app · pricing: freemium
+- Write a digital love letter with optional AI drafting and polishing. Add a photo or a song, preview the recipient’s opening experience for free, then pay once to publish a shareable letter with an optional access PIN.
+- listing JSON: https://index.percall.dev/listings/letter4u.json
+- listing page: https://index.percall.dev/l/letter4u.html
 
 ### AEO Inspector (aeo-inspector)
 - url: https://aeoinspector.com/
