@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 544 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 545 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,17 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (544)
+## All listings (545)
+
+### Bitpont (bitpont)
+- url: https://www.bitpont.com/
+- category: api · pricing: freemium · tags: defi, market-data, mcp, crypto, cross-chain
+- Bitpont provides DeFi market data through a REST API and a hosted MCP server. Developers can list GMX markets, compare Earn opportunities and look up supported bridge tokens without an API key. A client can also prepare an unsigned transaction for the wallet owner to review and sign. Standard public reads are free. Higher throughput and transactions can incur fees.
+- llms_txt: https://www.bitpont.com/llms.txt
+- openapi: https://www.bitpont.com/assets/docs/bitpont-openapi.json
+- mcp: https://www.bitpont.com/api/v1/mcp
+- listing JSON: https://index.percall.dev/listings/bitpont.json
+- listing page: https://index.percall.dev/l/bitpont.html
 
 ### AEO Inspector (aeo-inspector)
 - url: https://aeoinspector.com/

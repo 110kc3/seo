@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/bitpont.html",
+      "url": "https://index.percall.dev/l/bitpont.html",
+      "title": "Bitpont",
+      "content_text": "Bitpont provides DeFi market data through a REST API and a hosted MCP server. Developers can list GMX markets, compare Earn opportunities and look up supported bridge tokens without an API key. A client can also prepare an unsigned transaction for the wallet owner to review and sign. Standard public reads are free. Higher throughput and transactions can incur fees.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "api",
+        "defi",
+        "market-data",
+        "mcp",
+        "crypto",
+        "cross-chain"
+      ],
+      "external_url": "https://www.bitpont.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/tablethis.html",
       "url": "https://index.percall.dev/l/tablethis.html",
       "title": "TableThis",
@@ -756,22 +772,6 @@
         "venture-capital"
       ],
       "external_url": "https://creditable.vc/agents"
-    },
-    {
-      "id": "https://index.percall.dev/l/hitgames-cupcake-merge.html",
-      "url": "https://index.percall.dev/l/hitgames-cupcake-merge.html",
-      "title": "Cupcake Merge 2048",
-      "content_text": "A free browser puzzle by HitGames, built with AI assistance. Slide a grid of cupcakes with arrow keys or swipes and combine matching flavors. Play a classic 2048 run or try the daily board.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "app",
-        "game",
-        "puzzle",
-        "2048",
-        "browser",
-        "daily"
-      ],
-      "external_url": "https://hitgames.io/games/cupcake-merge/"
     }
   ]
 }

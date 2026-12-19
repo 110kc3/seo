@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Bitpont</title>
+    <link>https://index.percall.dev/l/bitpont.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/bitpont.html</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Bitpont provides DeFi market data through a REST API and a hosted MCP server. Developers can list GMX markets, compare Earn opportunities and look up supported bridge tokens without an API key. A client can also prepare an unsigned transaction for the wallet owner to review and sign. Standard public reads are free. Higher throughput and transactions can incur fees.</description>
+  </item>
+  <item>
     <title>TableThis</title>
     <link>https://index.percall.dev/l/tablethis.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/tablethis.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Free MCP service for founders and their agents. Search pre-seed and seed pitch routes, find startup credit programs, validate a draft and submit an idea, demo or deck privately to Creditable with the founder’s authorization. The separate /mcp/discovery endpoint is read-only. Applying is free. Selected builders may opt into a funded $200/month AI plan, network access and credit guidance under a separate signed 7% equity agreement.</description>
-  </item>
-  <item>
-    <title>Cupcake Merge 2048</title>
-    <link>https://index.percall.dev/l/hitgames-cupcake-merge.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/hitgames-cupcake-merge.html</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free browser puzzle by HitGames, built with AI assistance. Slide a grid of cupcakes with arrow keys or swipes and combine matching flavors. Play a classic 2048 run or try the daily board.</description>
   </item>
 </channel>
 </rss>
