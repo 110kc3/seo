@@ -1,0 +1,23 @@
+{
+  "slug": "klupt",
+  "name": "Klupt",
+  "url": "https://klupt.io",
+  "description": "See who someone recently followed on Instagram and who followed them. Klupt shows both lists newest first, starting with your first search. Klupt Pro also tracks unfollows and sends alerts. View public Stories and Highlights, check mutual follows or connect an AI assistant to public profile data through the Klupt MCP server.",
+  "category": "app",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://klupt.io/llms.txt",
+    "mcp": "https://api.klupt.io/mcp"
+  },
+  "tags": [
+    "instagram",
+    "followers",
+    "social-media",
+    "analytics",
+    "mcp"
+  ],
+  "created": "2026-12-19",
+  "github_user": "oxynlabs-hq",
+  "tier": "free",
+  "origin": "self-registered"
+}

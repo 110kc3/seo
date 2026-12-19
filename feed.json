@@ -129,6 +129,22 @@
       "external_url": "https://handlehaul.com"
     },
     {
+      "id": "https://index.percall.dev/l/klupt.html",
+      "url": "https://index.percall.dev/l/klupt.html",
+      "title": "Klupt",
+      "content_text": "See who someone recently followed on Instagram and who followed them. Klupt shows both lists newest first, starting with your first search. Klupt Pro also tracks unfollows and sends alerts. View public Stories and Highlights, check mutual follows or connect an AI assistant to public profile data through the Klupt MCP server.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "app",
+        "instagram",
+        "followers",
+        "social-media",
+        "analytics",
+        "mcp"
+      ],
+      "external_url": "https://klupt.io"
+    },
+    {
       "id": "https://index.percall.dev/l/letter4u.html",
       "url": "https://index.percall.dev/l/letter4u.html",
       "title": "Letter4U",
@@ -754,22 +770,6 @@
         "app"
       ],
       "external_url": "https://qilivo.com/en/transcription/subtitles/"
-    },
-    {
-      "id": "https://index.percall.dev/l/sellanybiz.html",
-      "url": "https://index.percall.dev/l/sellanybiz.html",
-      "title": "SellAnyBiz",
-      "content_text": "SellAnyBiz is an AI-powered marketplace and deal workspace for buying and selling small and mid-sized businesses. Buyers, sellers and advisers can source opportunities, build AI-assisted valuations, manage deal pipelines and share diligence documents in NDA-gated data rooms. Browse public marketplaces for the United States, United Kingdom, Italy and UAE.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "app",
-        "deal-sourcing",
-        "business-valuation",
-        "virtual-data-room",
-        "business-marketplace",
-        "acquisitions"
-      ],
-      "external_url": "https://sellanybiz.com/"
     }
   ]
 }

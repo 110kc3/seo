@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 553 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 554 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (553)
+## All listings (554)
 
 ### Bitpont (bitpont)
 - url: https://www.bitpont.com/
@@ -373,6 +373,15 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://api.handlehaul.com/mcp
 - listing JSON: https://index.percall.dev/listings/handlehaul.json
 - listing page: https://index.percall.dev/l/handlehaul.html
+
+### Klupt (klupt)
+- url: https://klupt.io
+- category: app · pricing: paid · tags: instagram, followers, social-media, analytics, mcp
+- See who someone recently followed on Instagram and who followed them. Klupt shows both lists newest first, starting with your first search. Klupt Pro also tracks unfollows and sends alerts. View public Stories and Highlights, check mutual follows or connect an AI assistant to public profile data through the Klupt MCP server.
+- llms_txt: https://klupt.io/llms.txt
+- mcp: https://api.klupt.io/mcp
+- listing JSON: https://index.percall.dev/listings/klupt.json
+- listing page: https://index.percall.dev/l/klupt.html
 
 ### Letter4U (letter4u)
 - url: https://letter4u.org/

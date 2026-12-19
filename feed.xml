@@ -71,6 +71,14 @@
     <description>HandleHaul gives developers access to public profiles, posts, comments, engagement metrics and video transcripts across social networks. Use the REST API to build creator analytics dashboards and track trends, or connect an AI assistant through MCP to research creators and summarize conversations.</description>
   </item>
   <item>
+    <title>Klupt</title>
+    <link>https://index.percall.dev/l/klupt.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/klupt.html</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>See who someone recently followed on Instagram and who followed them. Klupt shows both lists newest first, starting with your first search. Klupt Pro also tracks unfollows and sends alerts. View public Stories and Highlights, check mutual follows or connect an AI assistant to public profile data through the Klupt MCP server.</description>
+  </item>
+  <item>
     <title>Letter4U</title>
     <link>https://index.percall.dev/l/letter4u.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/letter4u.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Generate SRT or WebVTT subtitles from up to five minutes of English speech in your browser. Edit caption text and timing before saving.</description>
-  </item>
-  <item>
-    <title>SellAnyBiz</title>
-    <link>https://index.percall.dev/l/sellanybiz.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/sellanybiz.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>SellAnyBiz is an AI-powered marketplace and deal workspace for buying and selling small and mid-sized businesses. Buyers, sellers and advisers can source opportunities, build AI-assisted valuations, manage deal pipelines and share diligence documents in NDA-gated data rooms. Browse public marketplaces for the United States, United Kingdom, Italy and UAE.</description>
   </item>
 </channel>
 </rss>
