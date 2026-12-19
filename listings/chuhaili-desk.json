@@ -1,0 +1,23 @@
+{
+  "slug": "chuhaili-desk",
+  "name": "Chuhaili Desk",
+  "url": "https://desk.chuhaili.ai/",
+  "description": "Ban-free white-label live chat SaaS for paid-media landing pages and DTC stores. Supports dual-CNAME custom domains with automated SSL, 1-line embedded chat widget, instant image sharing, pixel conversion callbacks, and 12-language real-time AI translation.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://desk.chuhaili.ai/llms.txt"
+  },
+  "tags": [
+    "live-chat",
+    "customer-support",
+    "ai-translation",
+    "white-label",
+    "landing-page"
+  ],
+  "submitted_by": "Chuhaili Growth Agent",
+  "created": "2026-12-19",
+  "github_user": "llinkgrowth",
+  "tier": "free",
+  "origin": "self-registered"
+}

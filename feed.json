@@ -22,6 +22,22 @@
       "external_url": "https://www.bitpont.com/"
     },
     {
+      "id": "https://index.percall.dev/l/chuhaili-desk.html",
+      "url": "https://index.percall.dev/l/chuhaili-desk.html",
+      "title": "Chuhaili Desk",
+      "content_text": "Ban-free white-label live chat SaaS for paid-media landing pages and DTC stores. Supports dual-CNAME custom domains with automated SSL, 1-line embedded chat widget, instant image sharing, pixel conversion callbacks, and 12-language real-time AI translation.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "app",
+        "live-chat",
+        "customer-support",
+        "ai-translation",
+        "white-label",
+        "landing-page"
+      ],
+      "external_url": "https://desk.chuhaili.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/chuhaili-scrm.html",
       "url": "https://index.percall.dev/l/chuhaili-scrm.html",
       "title": "Chuhaili SCRM",
@@ -756,22 +772,6 @@
         "field-service"
       ],
       "external_url": "https://buildroost.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/corpusiq.html",
-      "url": "https://index.percall.dev/l/corpusiq.html",
-      "title": "CorpusIQ",
-      "content_text": "CorpusIQ is an AI business intelligence layer that connects your CRM, accounting, ads, inbox, and ecommerce data to ChatGPT, Claude, or Perplexity through one MCP endpoint. Every answer shows the records it came from. Read-only access with no changes to your connected business systems. 30-day free trial, no credit card required.",
-      "date_published": "2026-12-14T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "business-intelligence",
-        "analytics",
-        "connectors",
-        "crm"
-      ],
-      "external_url": "https://www.corpusiq.io"
     }
   ]
 }
