@@ -6,6 +6,20 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/eraser-magic-eraser.html",
+      "url": "https://index.percall.dev/l/eraser-magic-eraser.html",
+      "title": "Magic Eraser",
+      "content_text": "A browser-based photo editor that uses AI to fill in selected areas of an image. Brush over a stray object, a passerby or a date stamp, review the result and download the edited photo. Supports JPG, PNG and WebP files up to 8 MB. Free daily edits and paid credits are available.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "app",
+        "image-editing",
+        "object-removal",
+        "photo-cleanup"
+      ],
+      "external_url": "https://erasermagiceraser.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/kinetik-docx-check.html",
       "url": "https://index.percall.dev/l/kinetik-docx-check.html",
       "title": "KINETIK DOCX Check and Word Repair",
@@ -759,22 +773,6 @@
         "image-to-video"
       ],
       "external_url": "https://lora.pro/"
-    },
-    {
-      "id": "https://index.percall.dev/l/moltskin-browser.html",
-      "url": "https://index.percall.dev/l/moltskin-browser.html",
-      "title": "Moltskin Browser",
-      "content_text": "MIT-licensed Chromium desktop browser for checking a web app as different signed-in users. Each profile keeps its own local cookies and site storage. Coding agents can inspect pages and capture screenshots using a CLI or local stdio MCP server. Playwright can attach over CDP. The optional built-in assistant uses a model endpoint you configure.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "app",
-        "chromium",
-        "browser-automation",
-        "testing",
-        "mcp",
-        "playwright"
-      ],
-      "external_url": "https://github.com/yushui2022/Moltskin-Browser"
     }
   ]
 }

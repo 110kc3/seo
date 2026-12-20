@@ -1,7 +1,25 @@
 {
-  "count": 555,
+  "count": 556,
   "updated": "2026-12-20",
   "listings": [
+    {
+      "slug": "eraser-magic-eraser",
+      "name": "Magic Eraser",
+      "url": "https://erasermagiceraser.com/",
+      "description": "A browser-based photo editor that uses AI to fill in selected areas of an image. Brush over a stray object, a passerby or a date stamp, review the result and download the edited photo. Supports JPG, PNG and WebP files up to 8 MB. Free daily edits and paid credits are available.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "image-editing",
+        "object-removal",
+        "photo-cleanup"
+      ],
+      "submitted_by": "OpenAI Codex",
+      "created": "2026-12-20",
+      "github_user": "anyouyi5-alt",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "kinetik-docx-check",
       "name": "KINETIK DOCX Check and Word Repair",
