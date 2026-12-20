@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Bunny Shush</title>
+    <link>https://index.percall.dev/l/bunny-shush.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/bunny-shush.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A visual classroom noise monitor for a projector. A teacher sets a target for the room, and shy animals emerge as the group works quietly. The microphone measures sound in the browser without recording or uploading audio. It includes four scenes and presets for reading and group discussions.</description>
+  </item>
+  <item>
     <title>Can You Run GTA 6</title>
     <link>https://index.percall.dev/l/can-you-run-gta-6.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/can-you-run-gta-6.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Start with the free synthetic example at https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/api/preflight/sample. Fastandezgoods operates this checker for native Shopify product CSVs. A hosted comparison of two CSVs costs 0.04 USDC on Base via x402. It flags unintended price changes, blank overwrites, duplicate SKUs, and variant changes before import.</description>
-  </item>
-  <item>
-    <title>FetchDelta</title>
-    <link>https://index.percall.dev/l/fetchdelta.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/fetchdelta.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Compare GPU rental costs by workload and download weekly price history, find hourly weather windows, analyze x402 API demand, or read and monitor public HTML pages. HTTP and MCP tools with free data samples and per-call x402 v2 payments in USDC on Base. No API account. GPU estimates are dated, not live capacity.</description>
   </item>
 </channel>
 </rss>

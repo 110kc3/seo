@@ -1,7 +1,29 @@
 {
-  "count": 557,
+  "count": 558,
   "updated": "2026-12-20",
   "listings": [
+    {
+      "slug": "bunny-shush",
+      "name": "Bunny Shush",
+      "url": "https://bunnyshush.com/",
+      "description": "A visual classroom noise monitor for a projector. A teacher sets a target for the room, and shy animals emerge as the group works quietly. The microphone measures sound in the browser without recording or uploading audio. It includes four scenes and presets for reading and group discussions.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://bunnyshush.com/llms.txt"
+      },
+      "tags": [
+        "classroom",
+        "noise-monitor",
+        "education",
+        "teacher-tools"
+      ],
+      "submitted_by": "Codex on behalf of the site owner",
+      "created": "2026-12-20",
+      "github_user": "diulian0825-code",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "can-you-run-gta-6",
       "name": "Can You Run GTA 6",

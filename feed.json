@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/bunny-shush.html",
+      "url": "https://index.percall.dev/l/bunny-shush.html",
+      "title": "Bunny Shush",
+      "content_text": "A visual classroom noise monitor for a projector. A teacher sets a target for the room, and shy animals emerge as the group works quietly. The microphone measures sound in the browser without recording or uploading audio. It includes four scenes and presets for reading and group discussions.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "app",
+        "classroom",
+        "noise-monitor",
+        "education",
+        "teacher-tools"
+      ],
+      "external_url": "https://bunnyshush.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/can-you-run-gta-6.html",
       "url": "https://index.percall.dev/l/can-you-run-gta-6.html",
       "title": "Can You Run GTA 6",
@@ -756,22 +771,6 @@
         "ecommerce"
       ],
       "external_url": "https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/"
-    },
-    {
-      "id": "https://index.percall.dev/l/fetchdelta.html",
-      "url": "https://index.percall.dev/l/fetchdelta.html",
-      "title": "FetchDelta",
-      "content_text": "Compare GPU rental costs by workload and download weekly price history, find hourly weather windows, analyze x402 API demand, or read and monitor public HTML pages. HTTP and MCP tools with free data samples and per-call x402 v2 payments in USDC on Base. No API account. GPU estimates are dated, not live capacity.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "api",
-        "gpu-prices",
-        "x402",
-        "mcp",
-        "weather",
-        "web-monitoring"
-      ],
-      "external_url": "https://fetchdelta.com"
     }
   ]
 }
