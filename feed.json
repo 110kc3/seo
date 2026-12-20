@@ -51,6 +51,22 @@
       "external_url": "https://canyourungta6.com/"
     },
     {
+      "id": "https://index.percall.dev/l/clippingai-co.html",
+      "url": "https://index.percall.dev/l/clippingai-co.html",
+      "title": "Clipping AI",
+      "content_text": "Paste a YouTube, Twitch, Kick, TikTok or Instagram link and Clipping AI cuts the best moments into vertical 9:16 clips of 45 seconds to 2 minutes, with word-by-word captions, a crop that follows the speaker and an opening hook. Each clip is scored 0-100. On long YouTube videos you can start from the Most replayed curve and pay only for the part you clip. MP4 downloads with no watermark. 6 free clips a month.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-clipping",
+        "short-form-video",
+        "video-editing",
+        "captions",
+        "podcasting"
+      ],
+      "external_url": "https://clippingai.co"
+    },
+    {
       "id": "https://index.percall.dev/l/eraser-magic-eraser.html",
       "url": "https://index.percall.dev/l/eraser-magic-eraser.html",
       "title": "Magic Eraser",
@@ -754,22 +770,6 @@
         "multiplayer"
       ],
       "external_url": "https://dotstown.org/?play=1&lang=en&src=directory"
-    },
-    {
-      "id": "https://index.percall.dev/l/dry-hours.html",
-      "url": "https://index.percall.dev/l/dry-hours.html",
-      "title": "Dry Hours",
-      "content_text": "Find a stretch of low rain risk for an outdoor job by US ZIP. Set working hours, drying time, temperature and wind limits. The free planner and read-only MCP report the first fit, reasons for exclusions and weather.gov forecast timestamps. A separate x402 API returns 96–120 hourly forecasts per area and schedules one crew across up to five nearby stops for 0.01 USDC total. Contiguous US. Recheck conditions before dispatch.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "mcp",
-        "weather",
-        "scheduling",
-        "field-service",
-        "forecast",
-        "x402"
-      ],
-      "external_url": "https://claim-window-data.pages.dev/dry-hours"
     }
   ]
 }

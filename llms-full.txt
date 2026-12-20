@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 559 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 560 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (559)
+## All listings (560)
 
 ### Block Puzzle Torture (block-puzzle-torture)
 - url: https://puzzleblocktorture.xyz/
@@ -333,6 +333,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://canyourungta6.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/can-you-run-gta-6.json
 - listing page: https://index.percall.dev/l/can-you-run-gta-6.html
+
+### Clipping AI (clippingai-co)
+- url: https://clippingai.co
+- category: app · pricing: freemium · tags: ai-clipping, short-form-video, video-editing, captions, podcasting
+- Paste a YouTube, Twitch, Kick, TikTok or Instagram link and Clipping AI cuts the best moments into vertical 9:16 clips of 45 seconds to 2 minutes, with word-by-word captions, a crop that follows the speaker and an opening hook. Each clip is scored 0-100. On long YouTube videos you can start from the Most replayed curve and pay only for the part you clip. MP4 downloads with no watermark. 6 free clips a month.
+- llms_txt: https://clippingai.co/llms.txt
+- listing JSON: https://index.percall.dev/listings/clippingai-co.json
+- listing page: https://index.percall.dev/l/clippingai-co.html
 
 ### Magic Eraser (eraser-magic-eraser)
 - url: https://erasermagiceraser.com/

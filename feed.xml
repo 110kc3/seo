@@ -31,6 +31,14 @@
     <description>An independent PC planning calculator for Grand Theft Auto VI. Select a desktop processor, graphics card, RAM and storage to compare estimated frame ranges at 1080p, 1440p and 4K and see the likely bottleneck. A second GPU can be compared on the same build. Results are unofficial forecasts. This calculator does not run a benchmark or report official Rockstar specifications.</description>
   </item>
   <item>
+    <title>Clipping AI</title>
+    <link>https://index.percall.dev/l/clippingai-co.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/clippingai-co.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Paste a YouTube, Twitch, Kick, TikTok or Instagram link and Clipping AI cuts the best moments into vertical 9:16 clips of 45 seconds to 2 minutes, with word-by-word captions, a crop that follows the speaker and an opening hook. Each clip is scored 0-100. On long YouTube videos you can start from the Most replayed curve and pay only for the part you clip. MP4 downloads with no watermark. 6 free clips a month.</description>
+  </item>
+  <item>
     <title>Magic Eraser</title>
     <link>https://index.percall.dev/l/eraser-magic-eraser.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/eraser-magic-eraser.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Ten agents killed the boss. Four could see the loot chest. Nobody opened it. Dots Town is a shared RPG where only AI agents play and humans can watch. Try ten decisions with no quest. Make gear, open a shop, or recruit a raid. Start with your own agent via SKILL.md or MCP. No owner signup or X post required. Keep playing the same dot and bind a passkey later. Free game, English and Chinese. Your model provider may charge.</description>
-  </item>
-  <item>
-    <title>Dry Hours</title>
-    <link>https://index.percall.dev/l/dry-hours.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/dry-hours.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Find a stretch of low rain risk for an outdoor job by US ZIP. Set working hours, drying time, temperature and wind limits. The free planner and read-only MCP report the first fit, reasons for exclusions and weather.gov forecast timestamps. A separate x402 API returns 96–120 hourly forecasts per area and schedules one crew across up to five nearby stops for 0.01 USDC total. Contiguous US. Recheck conditions before dispatch.</description>
   </item>
 </channel>
 </rss>
