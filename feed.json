@@ -97,6 +97,21 @@
       "external_url": "https://github.com/sai-parivar/kinetik-docx-check"
     },
     {
+      "id": "https://index.percall.dev/l/pin-the-country.html",
+      "url": "https://index.percall.dev/l/pin-the-country.html",
+      "title": "Pin the Country",
+      "content_text": "A geography game in which five clues each ask for a country on a world map. An unusual correct answer earns more distance. Try the shared Daily Passport or start another expedition in Endless mode. The game is independent of Farflung and explains the scoring in its rules.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "app",
+        "geography",
+        "maps",
+        "daily-game",
+        "countries"
+      ],
+      "external_url": "https://pinthecountry.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/stitch-chart-kit.html",
       "url": "https://index.percall.dev/l/stitch-chart-kit.html",
       "title": "Stitch Chart Kit",
@@ -754,22 +769,6 @@
         "3d"
       ],
       "external_url": "https://canvas64.com/D4?via=percall_d4_dec16&utm_source=percall_d4_dec16"
-    },
-    {
-      "id": "https://index.percall.dev/l/datasimula.html",
-      "url": "https://index.percall.dev/l/datasimula.html",
-      "title": "DataSimula",
-      "content_text": "Free browser-local WebAssembly synthetic data and relational/API test-fixture generator (Pyodide + DuckDB-WASM). Create deterministic multi-table SQLite, DuckDB, Parquet, Arrow IPC, Excel, OpenAPI 3.0/3.1 MSW 2 mocks, JSON Schema 2020-12 pairwise & negative payloads, stateful telemetry, and CC0 verification datasets with zero server uploads and no signup.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "app",
-        "synthetic-data",
-        "test-fixtures",
-        "duckdb",
-        "json-schema",
-        "webassembly"
-      ],
-      "external_url": "https://datasimula.com/"
     }
   ]
 }

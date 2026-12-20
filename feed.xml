@@ -55,6 +55,14 @@
     <description>Check a finished Word report for collapsed code lines, broken table property order and footnote separator markers. The offline browser and CLI tools are free. Agents can use check_repair_word over MCP with permission to upload a nonsensitive DOCX. Eligible repairs cost $1 per file with separate payment approval during the pilot ending January 1, 2027 at 13:30 UTC. Check availability before checkout.</description>
   </item>
   <item>
+    <title>Pin the Country</title>
+    <link>https://index.percall.dev/l/pin-the-country.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/pin-the-country.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A geography game in which five clues each ask for a country on a world map. An unusual correct answer earns more distance. Try the shared Daily Passport or start another expedition in Endless mode. The game is independent of Farflung and explains the scoring in its rules.</description>
+  </item>
+  <item>
     <title>Stitch Chart Kit</title>
     <link>https://index.percall.dev/l/stitch-chart-kit.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/stitch-chart-kit.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Open D4 and choose “Try your photo” to see your profile above a 3D city. Preview privately in your browser without a wallet. A paid cell gives you a shareable address for your image and social links until another buyer replaces you. Use MCP to inspect the live quote, conditional payouts and royalties or prepare an unsigned purchase. Buying requires your own USDC and ETH for gas on Base. Edits require the owning EOA’s signature. Independent audit pending.</description>
-  </item>
-  <item>
-    <title>DataSimula</title>
-    <link>https://index.percall.dev/l/datasimula.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/datasimula.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free browser-local WebAssembly synthetic data and relational/API test-fixture generator (Pyodide + DuckDB-WASM). Create deterministic multi-table SQLite, DuckDB, Parquet, Arrow IPC, Excel, OpenAPI 3.0/3.1 MSW 2 mocks, JSON Schema 2020-12 pairwise &amp; negative payloads, stateful telemetry, and CC0 verification datasets with zero server uploads and no signup.</description>
   </item>
 </channel>
 </rss>
