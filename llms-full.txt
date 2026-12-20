@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 560 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 561 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (560)
+## All listings (561)
 
 ### Block Puzzle Torture (block-puzzle-torture)
 - url: https://puzzleblocktorture.xyz/
@@ -358,6 +358,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://kinetik-agents.netlify.app/mcp
 - listing JSON: https://index.percall.dev/listings/kinetik-docx-check.json
 - listing page: https://index.percall.dev/l/kinetik-docx-check.html
+
+### Stitch Chart Kit (stitch-chart-kit)
+- url: https://stitchchartkit.com/
+- category: app · pricing: free · tags: cross-stitch, embroidery, color-palette, printable, crafts
+- Turn a photo into a printable cross-stitch pattern in your browser. Choose the Aida fabric count and finished width to set the grid. Stitches are matched to 489 solid DMC cotton shades. Download a PDF with symbols and a thread key without uploading your photo.
+- llms_txt: https://stitchchartkit.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/stitch-chart-kit.json
+- listing page: https://index.percall.dev/l/stitch-chart-kit.html
 
 ### Bitpont (bitpont)
 - url: https://www.bitpont.com/

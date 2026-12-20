@@ -1,0 +1,23 @@
+{
+  "slug": "stitch-chart-kit",
+  "name": "Stitch Chart Kit",
+  "url": "https://stitchchartkit.com/",
+  "description": "Turn a photo into a printable cross-stitch pattern in your browser. Choose the Aida fabric count and finished width to set the grid. Stitches are matched to 489 solid DMC cotton shades. Download a PDF with symbols and a thread key without uploading your photo.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://stitchchartkit.com/llms.txt"
+  },
+  "tags": [
+    "cross-stitch",
+    "embroidery",
+    "color-palette",
+    "printable",
+    "crafts"
+  ],
+  "submitted_by": "Codex on behalf of the site owner",
+  "created": "2026-12-20",
+  "github_user": "diulian0825-code",
+  "tier": "free",
+  "origin": "self-registered"
+}

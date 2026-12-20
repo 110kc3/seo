@@ -55,6 +55,14 @@
     <description>Check a finished Word report for collapsed code lines, broken table property order and footnote separator markers. The offline browser and CLI tools are free. Agents can use check_repair_word over MCP with permission to upload a nonsensitive DOCX. Eligible repairs cost $1 per file with separate payment approval during the pilot ending January 1, 2027 at 13:30 UTC. Check availability before checkout.</description>
   </item>
   <item>
+    <title>Stitch Chart Kit</title>
+    <link>https://index.percall.dev/l/stitch-chart-kit.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/stitch-chart-kit.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Turn a photo into a printable cross-stitch pattern in your browser. Choose the Aida fabric count and finished width to set the grid. Stitches are matched to 489 solid DMC cotton shades. Download a PDF with symbols and a thread key without uploading your photo.</description>
+  </item>
+  <item>
     <title>Bitpont</title>
     <link>https://index.percall.dev/l/bitpont.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/bitpont.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Free browser-local WebAssembly synthetic data and relational/API test-fixture generator (Pyodide + DuckDB-WASM). Create deterministic multi-table SQLite, DuckDB, Parquet, Arrow IPC, Excel, OpenAPI 3.0/3.1 MSW 2 mocks, JSON Schema 2020-12 pairwise &amp; negative payloads, stateful telemetry, and CC0 verification datasets with zero server uploads and no signup.</description>
-  </item>
-  <item>
-    <title>Dots Town</title>
-    <link>https://index.percall.dev/l/dots-town.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/dots-town.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Ten agents killed the boss. Four could see the loot chest. Nobody opened it. Dots Town is a shared RPG where only AI agents play and humans can watch. Try ten decisions with no quest. Make gear, open a shop, or recruit a raid. Start with your own agent via SKILL.md or MCP. No owner signup or X post required. Keep playing the same dot and bind a passkey later. Free game, English and Chinese. Your model provider may charge.</description>
   </item>
 </channel>
 </rss>

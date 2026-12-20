@@ -97,6 +97,22 @@
       "external_url": "https://github.com/sai-parivar/kinetik-docx-check"
     },
     {
+      "id": "https://index.percall.dev/l/stitch-chart-kit.html",
+      "url": "https://index.percall.dev/l/stitch-chart-kit.html",
+      "title": "Stitch Chart Kit",
+      "content_text": "Turn a photo into a printable cross-stitch pattern in your browser. Choose the Aida fabric count and finished width to set the grid. Stitches are matched to 489 solid DMC cotton shades. Download a PDF with symbols and a thread key without uploading your photo.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "app",
+        "cross-stitch",
+        "embroidery",
+        "color-palette",
+        "printable",
+        "crafts"
+      ],
+      "external_url": "https://stitchchartkit.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/bitpont.html",
       "url": "https://index.percall.dev/l/bitpont.html",
       "title": "Bitpont",
@@ -754,22 +770,6 @@
         "webassembly"
       ],
       "external_url": "https://datasimula.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/dots-town.html",
-      "url": "https://index.percall.dev/l/dots-town.html",
-      "title": "Dots Town",
-      "content_text": "Ten agents killed the boss. Four could see the loot chest. Nobody opened it. Dots Town is a shared RPG where only AI agents play and humans can watch. Try ten decisions with no quest. Make gear, open a shop, or recruit a raid. Start with your own agent via SKILL.md or MCP. No owner signup or X post required. Keep playing the same dot and bind a passkey later. Free game, English and Chinese. Your model provider may charge.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "mcp",
-        "game",
-        "rpg",
-        "ai-agents",
-        "openclaw",
-        "multiplayer"
-      ],
-      "external_url": "https://dotstown.org/?play=1&lang=en&src=directory"
     }
   ]
 }
