@@ -1,0 +1,22 @@
+{
+  "slug": "can-you-run-gta-6",
+  "name": "Can You Run GTA 6",
+  "url": "https://canyourungta6.com/",
+  "description": "An independent PC planning calculator for Grand Theft Auto VI. Select a desktop processor, graphics card, RAM and storage to compare estimated frame ranges at 1080p, 1440p and 4K and see the likely bottleneck. A second GPU can be compared on the same build. Results are unofficial forecasts. This calculator does not run a benchmark or report official Rockstar specifications.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://canyourungta6.com/llms.txt"
+  },
+  "tags": [
+    "pc-gaming",
+    "hardware",
+    "gta-6",
+    "calculator"
+  ],
+  "submitted_by": "Codex on behalf of the site owner",
+  "created": "2026-12-20",
+  "github_user": "diulian0825-code",
+  "tier": "free",
+  "origin": "self-registered"
+}

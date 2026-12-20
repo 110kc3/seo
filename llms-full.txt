@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 556 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 557 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (556)
+## All listings (557)
+
+### Can You Run GTA 6 (can-you-run-gta-6)
+- url: https://canyourungta6.com/
+- category: app · pricing: free · tags: pc-gaming, hardware, gta-6, calculator
+- An independent PC planning calculator for Grand Theft Auto VI. Select a desktop processor, graphics card, RAM and storage to compare estimated frame ranges at 1080p, 1440p and 4K and see the likely bottleneck. A second GPU can be compared on the same build. Results are unofficial forecasts. This calculator does not run a benchmark or report official Rockstar specifications.
+- llms_txt: https://canyourungta6.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/can-you-run-gta-6.json
+- listing page: https://index.percall.dev/l/can-you-run-gta-6.html
 
 ### Magic Eraser (eraser-magic-eraser)
 - url: https://erasermagiceraser.com/
