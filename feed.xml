@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Block Puzzle Torture</title>
+    <link>https://index.percall.dev/l/block-puzzle-torture.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/block-puzzle-torture.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>An independent packing puzzle for the browser, inspired by Hyeomgyu’s Block Puzzle. Fit pieces into a square tray and spend limited cuts along the seams to remove spare cells. Daily mode offers four board sizes, with a fresh set each UTC day. No download or account is needed.</description>
+  </item>
+  <item>
     <title>Bunny Shush</title>
     <link>https://index.percall.dev/l/bunny-shush.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/bunny-shush.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Find a stretch of low rain risk for an outdoor job by US ZIP. Set working hours, drying time, temperature and wind limits. The free planner and read-only MCP report the first fit, reasons for exclusions and weather.gov forecast timestamps. A separate x402 API returns 96–120 hourly forecasts per area and schedules one crew across up to five nearby stops for 0.01 USDC total. Contiguous US. Recheck conditions before dispatch.</description>
-  </item>
-  <item>
-    <title>Fastandezgoods Shopify CSV Preflight</title>
-    <link>https://index.percall.dev/l/fastandezgoods-shopify-csv-preflight.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/fastandezgoods-shopify-csv-preflight.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Start with the free synthetic example at https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/api/preflight/sample. Fastandezgoods operates this checker for native Shopify product CSVs. A hosted comparison of two CSVs costs 0.04 USDC on Base via x402. It flags unintended price changes, blank overwrites, duplicate SKUs, and variant changes before import.</description>
   </item>
 </channel>
 </rss>

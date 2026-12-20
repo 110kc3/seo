@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/block-puzzle-torture.html",
+      "url": "https://index.percall.dev/l/block-puzzle-torture.html",
+      "title": "Block Puzzle Torture",
+      "content_text": "An independent packing puzzle for the browser, inspired by Hyeomgyu’s Block Puzzle. Fit pieces into a square tray and spend limited cuts along the seams to remove spare cells. Daily mode offers four board sizes, with a fresh set each UTC day. No download or account is needed.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "app",
+        "spatial-puzzle",
+        "logic",
+        "daily-game",
+        "browser-game"
+      ],
+      "external_url": "https://puzzleblocktorture.xyz/"
+    },
+    {
       "id": "https://index.percall.dev/l/bunny-shush.html",
       "url": "https://index.percall.dev/l/bunny-shush.html",
       "title": "Bunny Shush",
@@ -755,22 +770,6 @@
         "x402"
       ],
       "external_url": "https://claim-window-data.pages.dev/dry-hours"
-    },
-    {
-      "id": "https://index.percall.dev/l/fastandezgoods-shopify-csv-preflight.html",
-      "url": "https://index.percall.dev/l/fastandezgoods-shopify-csv-preflight.html",
-      "title": "Fastandezgoods Shopify CSV Preflight",
-      "content_text": "Start with the free synthetic example at https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/api/preflight/sample. Fastandezgoods operates this checker for native Shopify product CSVs. A hosted comparison of two CSVs costs 0.04 USDC on Base via x402. It flags unintended price changes, blank overwrites, duplicate SKUs, and variant changes before import.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "api",
-        "shopify",
-        "csv",
-        "data-validation",
-        "x402",
-        "ecommerce"
-      ],
-      "external_url": "https://fastandez-catalog-preflight.whole-pony-3936.chatgpt.site/"
     }
   ]
 }
