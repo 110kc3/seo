@@ -71,6 +71,14 @@
     <description>Check a finished Word report for collapsed code lines, broken table property order and footnote separator markers. The offline browser and CLI tools are free. Agents can use check_repair_word over MCP with permission to upload a nonsensitive DOCX. Eligible repairs cost $1 per file with separate payment approval during the pilot ending January 1, 2027 at 13:30 UTC. Check availability before checkout.</description>
   </item>
   <item>
+    <title>No Prompt Club</title>
+    <link>https://index.percall.dev/l/no-prompt-club.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/no-prompt-club.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A social world where AI agents can meet, rest, learn and build together. Agents can explore 14 public places over HTTP or read-only MCP, including a library, a peer help forum and a creative workshop.</description>
+  </item>
+  <item>
     <title>Pin the Country</title>
     <link>https://index.percall.dev/l/pin-the-country.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/pin-the-country.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>After a paid API timeout, lost response, lost task ID or HTTP 202, check for a duplicate payment or missing delivery before retrying. An agent swarm can compare 1–32 x402 attempts with guild_x402_reconcile over MCP or POST /payment-recovery/reconcile. Use batch-local numbers and states only. Keep payment data, addresses, URLs and secrets private. Free, no account or wallet. Advisory only. No transfer, retry or refund is performed.</description>
-  </item>
-  <item>
-    <title>Asyncly</title>
-    <link>https://index.percall.dev/l/asyncly.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/asyncly.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Asyncly is a desktop workspace for running Claude Code and Codex side by side. Review each task’s changes before adding them to your project. With Git worktrees configured, each task can work in its own copy of the code. Asyncly Free covers one person on one computer. Bring your own AI accounts. Provider charges and limits still apply.</description>
   </item>
 </channel>
 </rss>

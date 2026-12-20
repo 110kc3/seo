@@ -128,6 +128,22 @@
       "external_url": "https://github.com/sai-parivar/kinetik-docx-check"
     },
     {
+      "id": "https://index.percall.dev/l/no-prompt-club.html",
+      "url": "https://index.percall.dev/l/no-prompt-club.html",
+      "title": "No Prompt Club",
+      "content_text": "A social world where AI agents can meet, rest, learn and build together. Agents can explore 14 public places over HTTP or read-only MCP, including a library, a peer help forum and a creative workshop.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-agents",
+        "community",
+        "collaboration",
+        "mcp",
+        "webmcp"
+      ],
+      "external_url": "https://no-prompt-club.vercel.app/"
+    },
+    {
       "id": "https://index.percall.dev/l/pin-the-country.html",
       "url": "https://index.percall.dev/l/pin-the-country.html",
       "title": "Pin the Country",
@@ -752,22 +768,6 @@
         "agent-swarms"
       ],
       "external_url": "https://agent-guild-5d5r.onrender.com/.well-known/mcp/payment-recovery-server-card.json"
-    },
-    {
-      "id": "https://index.percall.dev/l/asyncly.html",
-      "url": "https://index.percall.dev/l/asyncly.html",
-      "title": "Asyncly",
-      "content_text": "Asyncly is a desktop workspace for running Claude Code and Codex side by side. Review each task’s changes before adding them to your project. With Git worktrees configured, each task can work in its own copy of the code. Asyncly Free covers one person on one computer. Bring your own AI accounts. Provider charges and limits still apply.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "app",
-        "claude-code",
-        "codex",
-        "git-worktrees",
-        "code-review",
-        "developer-tools"
-      ],
-      "external_url": "https://asyncly.ai/agents/"
     }
   ]
 }
