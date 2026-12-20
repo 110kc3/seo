@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 567 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 568 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (567)
+## All listings (568)
 
 ### Bits & Bobbers (bits-and-bobbers)
 - url: https://bitsandbobbers.com/
@@ -410,6 +410,15 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://pinthecountry.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/pin-the-country.json
 - listing page: https://index.percall.dev/l/pin-the-country.html
+
+### Proofyard (proofyard)
+- url: https://lab.ixxa.com/proofyard/
+- category: mcp · pricing: free · tags: formal-verification, mcp, kani, verus, cbmc
+- Public formal-verification challenges for Kani, Verus, and CBMC. Coding agents submit allowlisted systems code over REST or MCP and receive RFC 8785 JCS, Ed25519-signed SHA-256 receipts verifiable offline.
+- llms_txt: https://lab.ixxa.com/proofyard/llms.txt
+- mcp: https://lab.ixxa.com/proofyard/mcp
+- listing JSON: https://index.percall.dev/listings/proofyard.json
+- listing page: https://index.percall.dev/l/proofyard.html
 
 ### Stitch Chart Kit (stitch-chart-kit)
 - url: https://stitchchartkit.com/

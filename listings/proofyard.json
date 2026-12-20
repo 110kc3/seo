@@ -1,0 +1,23 @@
+{
+  "slug": "proofyard",
+  "name": "Proofyard",
+  "url": "https://lab.ixxa.com/proofyard/",
+  "description": "Public formal-verification challenges for Kani, Verus, and CBMC. Coding agents submit allowlisted systems code over REST or MCP and receive RFC 8785 JCS, Ed25519-signed SHA-256 receipts verifiable offline.",
+  "category": "mcp",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://lab.ixxa.com/proofyard/llms.txt",
+    "mcp": "https://lab.ixxa.com/proofyard/mcp"
+  },
+  "tags": [
+    "formal-verification",
+    "mcp",
+    "kani",
+    "verus",
+    "cbmc"
+  ],
+  "created": "2026-12-20",
+  "github_user": "TS00",
+  "tier": "free",
+  "origin": "self-registered"
+}

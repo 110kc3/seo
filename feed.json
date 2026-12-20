@@ -191,6 +191,22 @@
       "external_url": "https://pinthecountry.com/"
     },
     {
+      "id": "https://index.percall.dev/l/proofyard.html",
+      "url": "https://index.percall.dev/l/proofyard.html",
+      "title": "Proofyard",
+      "content_text": "Public formal-verification challenges for Kani, Verus, and CBMC. Coding agents submit allowlisted systems code over REST or MCP and receive RFC 8785 JCS, Ed25519-signed SHA-256 receipts verifiable offline.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "mcp",
+        "formal-verification",
+        "mcp",
+        "kani",
+        "verus",
+        "cbmc"
+      ],
+      "external_url": "https://lab.ixxa.com/proofyard/"
+    },
+    {
       "id": "https://index.percall.dev/l/stitch-chart-kit.html",
       "url": "https://index.percall.dev/l/stitch-chart-kit.html",
       "title": "Stitch Chart Kit",
@@ -752,22 +768,6 @@
         "x402"
       ],
       "external_url": "https://cartcheck-lab.blue-goby-6149.chatgpt.site/compare.html"
-    },
-    {
-      "id": "https://index.percall.dev/l/score-po-extraction.html",
-      "url": "https://index.percall.dev/l/score-po-extraction.html",
-      "title": "Score PO Extraction",
-      "content_text": "Free offline Agent Skill and Python CLI from EFANCY LLC for checking purchase order extraction. Compare one or two CSV outputs against 240 fields on 20 fictional PDFs. Find regressions, unflagged misses and documents needing review. Includes the sample kit and a browser preview of each field. Requires Python 3.10+ for the CLI. No OCR engine or private orders needed. A separate written review is optional and paid.",
-      "date_published": "2026-12-16T00:00:00Z",
-      "tags": [
-        "other",
-        "agent-skill",
-        "ocr",
-        "document-extraction",
-        "purchase-orders",
-        "evaluation"
-      ],
-      "external_url": "https://invoice-row-check.reassuringpineapple64.chatgpt.site/purchase-order-ocr-test?via=directory#skill"
     }
   ]
 }
