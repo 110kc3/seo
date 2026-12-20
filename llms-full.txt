@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 569 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 570 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,16 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (569)
+## All listings (570)
+
+### apmix — каталог бытовой техники (apmix)
+- url: https://apmix.ru/ai
+- category: api · pricing: free · tags: appliances, ecommerce, product-search, novosibirsk, russia
+- Открытый API интернет-магазина apmix для подбора техники в Новосибирске. Поиск и сравнение моделей по характеристикам, проверка цен в рублях, наличия и сроков доставки. Карточки доступны в JSON и Markdown. Free read-only appliance catalog API for Novosibirsk, Russia. Products are sold separately.
+- llms_txt: https://apmix.ru/llms.txt
+- openapi: https://apmix.ru/ai/openapi.json
+- listing JSON: https://index.percall.dev/listings/apmix.json
+- listing page: https://index.percall.dev/l/apmix.html
 
 ### Bits & Bobbers (bits-and-bobbers)
 - url: https://bitsandbobbers.com/
