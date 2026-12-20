@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 568 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 569 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (568)
+## All listings (569)
 
 ### Bits & Bobbers (bits-and-bobbers)
 - url: https://bitsandbobbers.com/
@@ -410,6 +410,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://pinthecountry.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/pin-the-country.json
 - listing page: https://index.percall.dev/l/pin-the-country.html
+
+### Plutonus Douyin Search API (plutonus-douyin-search-api)
+- url: https://x402.plutonus.tech/
+- category: api · pricing: paid · tags: douyin, keyword-search, social-media, creator-research, x402
+- Search public Douyin videos and image posts with up to 20 keywords per order. Retrieve deduplicated results with keyword attribution, creator enrichment and research reports. Request MP4s, covers and slideshow images as needed. Orders are asynchronous and settle in metered Base USDC via x402 v2 upto with Permit2.
+- openapi: https://x402.plutonus.tech/v1/douyin/openapi.json
+- listing JSON: https://index.percall.dev/listings/plutonus-douyin-search-api.json
+- listing page: https://index.percall.dev/l/plutonus-douyin-search-api.html
 
 ### Proofyard (proofyard)
 - url: https://lab.ixxa.com/proofyard/

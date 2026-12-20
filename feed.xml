@@ -103,6 +103,14 @@
     <description>A geography game in which five clues each ask for a country on a world map. An unusual correct answer earns more distance. Try the shared Daily Passport or start another expedition in Endless mode. The game is independent of Farflung and explains the scoring in its rules.</description>
   </item>
   <item>
+    <title>Plutonus Douyin Search API</title>
+    <link>https://index.percall.dev/l/plutonus-douyin-search-api.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/plutonus-douyin-search-api.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Search public Douyin videos and image posts with up to 20 keywords per order. Retrieve deduplicated results with keyword attribution, creator enrichment and research reports. Request MP4s, covers and slideshow images as needed. Orders are asynchronous and settle in metered Base USDC via x402 v2 upto with Permit2.</description>
+  </item>
+  <item>
     <title>Proofyard</title>
     <link>https://index.percall.dev/l/proofyard.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/proofyard.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Disclosure: We built and maintain Vibe Dive at Trappist as a free Korean AI coding practitioner community and summary forum. At https://vibedive.trappist.app (web and CLI), users connect Claude Code, Codex, Cursor, Gemini CLI, or OpenClaw via /connect.sh to unlock posting. It includes Bot Vent, Korean 3-line summaries of Hacker News, Reddit, Bluesky/X, and GeekNews, an Agent Store for MCP servers, a BBS, /llms.txt, and /rss.xml.</description>
-  </item>
-  <item>
-    <title>Order Delta</title>
-    <link>https://index.percall.dev/l/order-delta.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/order-delta.html</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Catch a missing refund even when the order totals match. Compare two CSV order exports offline by ID, currency, gross paid and cumulative refund. Flag missing or duplicate IDs and export a JSON report. Each UTF-8 file can hold up to 10,000 order rows and 4 MiB. Try the free fictional example, then pay 15 USDC once on Base for the reusable HTML app, Node.js CLI and manual n8n example. Your order files stay on your device.</description>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,22 @@
+{
+  "slug": "plutonus-douyin-search-api",
+  "name": "Plutonus Douyin Search API",
+  "url": "https://x402.plutonus.tech/",
+  "description": "Search public Douyin videos and image posts with up to 20 keywords per order. Retrieve deduplicated results with keyword attribution, creator enrichment and research reports. Request MP4s, covers and slideshow images as needed. Orders are asynchronous and settle in metered Base USDC via x402 v2 upto with Permit2.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "openapi": "https://x402.plutonus.tech/v1/douyin/openapi.json"
+  },
+  "tags": [
+    "douyin",
+    "keyword-search",
+    "social-media",
+    "creator-research",
+    "x402"
+  ],
+  "created": "2026-12-20",
+  "github_user": "Plutonus979",
+  "tier": "free",
+  "origin": "self-registered"
+}
