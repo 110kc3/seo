@@ -55,6 +55,14 @@
     <description>Compare AI models with the Gradually Meta-Score for language models and the GraduallyBench results for image and speech models. The hosted, read-only MCP server returns leaderboards, benchmark results and the results of a single model. No account or API key is required.</description>
   </item>
   <item>
+    <title>Ignav</title>
+    <link>https://index.percall.dev/l/ignav.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/ignav.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Flight search API and hosted MCP server for travel apps and AI assistants. Compare prices across up to 31 departure dates, search exact itineraries and request checkout links for the traveler’s chosen flights. The response identifies separate purchases. Travelers book with the seller. Each new account gets 1,000 free requests once, then usage-based pricing applies.</description>
+  </item>
+  <item>
     <title>KINETIK DOCX Check and Word Repair</title>
     <link>https://index.percall.dev/l/kinetik-docx-check.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/kinetik-docx-check.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Asyncly is a desktop workspace for running Claude Code and Codex side by side. Review each task’s changes before adding them to your project. With Git worktrees configured, each task can work in its own copy of the code. Asyncly Free covers one person on one computer. Bring your own AI accounts. Provider charges and limits still apply.</description>
-  </item>
-  <item>
-    <title>CancelYourSaaS</title>
-    <link>https://index.percall.dev/l/cancelyoursaas.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/cancelyoursaas.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Six free MIT-licensed MCP servers for AI agents: Hookcut (long videos to captioned vertical shorts), Slidecut (photo slideshows), Publishr (SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot), SEO MCP (Search Console, GA4, IndexNow, AI visibility), AI Detector (flags AI-sounding copy) and X MCP (X posts and replies).</description>
   </item>
 </channel>
 </rss>

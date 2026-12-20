@@ -96,6 +96,22 @@
       "external_url": "https://www.gradually.ai/"
     },
     {
+      "id": "https://index.percall.dev/l/ignav.html",
+      "url": "https://index.percall.dev/l/ignav.html",
+      "title": "Ignav",
+      "content_text": "Flight search API and hosted MCP server for travel apps and AI assistants. Compare prices across up to 31 departure dates, search exact itineraries and request checkout links for the traveler’s chosen flights. The response identifies separate purchases. Travelers book with the seller. Each new account gets 1,000 free requests once, then usage-based pricing applies.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "api",
+        "flight-search",
+        "airfare",
+        "travel",
+        "booking-links",
+        "mcp"
+      ],
+      "external_url": "https://ignav.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/kinetik-docx-check.html",
       "url": "https://index.percall.dev/l/kinetik-docx-check.html",
       "title": "KINETIK DOCX Check and Word Repair",
@@ -752,22 +768,6 @@
         "developer-tools"
       ],
       "external_url": "https://asyncly.ai/agents/"
-    },
-    {
-      "id": "https://index.percall.dev/l/cancelyoursaas.html",
-      "url": "https://index.percall.dev/l/cancelyoursaas.html",
-      "title": "CancelYourSaaS",
-      "content_text": "Six free MIT-licensed MCP servers for AI agents: Hookcut (long videos to captioned vertical shorts), Slidecut (photo slideshows), Publishr (SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot), SEO MCP (Search Console, GA4, IndexNow, AI visibility), AI Detector (flags AI-sounding copy) and X MCP (X posts and replies).",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "video",
-        "seo",
-        "publishing",
-        "social-media"
-      ],
-      "external_url": "https://cancelyoursaas.com"
     }
   ]
 }
