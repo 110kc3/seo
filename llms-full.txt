@@ -385,11 +385,11 @@ A response does not verify authentication, payment or tool behavior.
 - listing page: https://index.percall.dev/l/kinetik-docx-check.html
 
 ### KINETIK GPU Optimizer (kinetik-gpu-optimizer)
-- url: https://ogdjqrhiykduflmtaasl.supabase.co/functions/v1/gpu-optimizer
+- url: https://kinetik-gpu-optimizer.netlify.app
 - category: api · pricing: paid · tags: gpu, inference, training, mpp, cloud
-- Compare two to five current GPU rental quotes for one job. Check eligibility free. A $1 Stripe MPP card payment unlocks a ranked JSON and CSV cost breakdown and a 20% slower runtime scenario. Checkout requires at least $10 estimated savings after the fee. Bring confirmed capacity, prices and overheads. No hardware is booked.
-- llms_txt: https://ogdjqrhiykduflmtaasl.supabase.co/functions/v1/gpu-optimizer/llms.txt
-- openapi: https://ogdjqrhiykduflmtaasl.supabase.co/functions/v1/gpu-optimizer/openapi.json
+- Estimate the total cost of GPU rentals with a private browser calculator, or compare two to five current on-demand offers for the same job. A free check flags eligibility. A $1 Stripe MPP card report includes itemized costs, CSV and a 20% slower runtime scenario. At least $10 estimated net savings required after the fee. No hardware is booked.
+- llms_txt: https://kinetik-gpu-optimizer.netlify.app/llms.txt
+- openapi: https://kinetik-gpu-optimizer.netlify.app/openapi.json
 - listing JSON: https://index.percall.dev/listings/kinetik-gpu-optimizer.json
 - listing page: https://index.percall.dev/l/kinetik-gpu-optimizer.html
 
