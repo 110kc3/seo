@@ -47,6 +47,14 @@
     <description>A browser-based photo editor that uses AI to fill in selected areas of an image. Brush over a stray object, a passerby or a date stamp, review the result and download the edited photo. Supports JPG, PNG and WebP files up to 8 MB. Free daily edits and paid credits are available.</description>
   </item>
   <item>
+    <title>Gradually AI Benchmarks</title>
+    <link>https://index.percall.dev/l/gradually-ai-benchmarks.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/gradually-ai-benchmarks.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Compare AI models with the Gradually Meta-Score for language models and the GraduallyBench results for image and speech models. The hosted, read-only MCP server returns leaderboards, benchmark results and the results of a single model. No account or API key is required.</description>
+  </item>
+  <item>
     <title>KINETIK DOCX Check and Word Repair</title>
     <link>https://index.percall.dev/l/kinetik-docx-check.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/kinetik-docx-check.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Six free MIT-licensed MCP servers for AI agents: Hookcut (long videos to captioned vertical shorts), Slidecut (photo slideshows), Publishr (SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot), SEO MCP (Search Console, GA4, IndexNow, AI visibility), AI Detector (flags AI-sounding copy) and X MCP (X posts and replies).</description>
-  </item>
-  <item>
-    <title>Canvas64</title>
-    <link>https://index.percall.dev/l/canvas64.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/canvas64.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Open D4 and choose “Try your photo” to see your profile above a 3D city. Preview privately in your browser without a wallet. A paid cell gives you a shareable address for your image and social links until another buyer replaces you. Use MCP to inspect the live quote, conditional payouts and royalties or prepare an unsigned purchase. Buying requires your own USDC and ETH for gas on Base. Edits require the owning EOA’s signature. Independent audit pending.</description>
   </item>
 </channel>
 </rss>

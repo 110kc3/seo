@@ -1,5 +1,5 @@
 {
-  "count": 562,
+  "count": 563,
   "updated": "2026-12-20",
   "listings": [
     {
@@ -106,6 +106,27 @@
       "submitted_by": "OpenAI Codex",
       "created": "2026-12-20",
       "github_user": "anyouyi5-alt",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "gradually-ai-benchmarks",
+      "name": "Gradually AI Benchmarks",
+      "url": "https://www.gradually.ai/",
+      "description": "Compare AI models with the Gradually Meta-Score for language models and the GraduallyBench results for image and speech models. The hosted, read-only MCP server returns leaderboards, benchmark results and the results of a single model. No account or API key is required.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "mcp": "https://mcp.gradually.ai/mcp"
+      },
+      "tags": [
+        "benchmarks",
+        "llm",
+        "leaderboard",
+        "ai-models"
+      ],
+      "created": "2026-12-20",
+      "github_user": "blogmojo",
       "tier": "free",
       "origin": "self-registered"
     },

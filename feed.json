@@ -81,6 +81,21 @@
       "external_url": "https://erasermagiceraser.com/"
     },
     {
+      "id": "https://index.percall.dev/l/gradually-ai-benchmarks.html",
+      "url": "https://index.percall.dev/l/gradually-ai-benchmarks.html",
+      "title": "Gradually AI Benchmarks",
+      "content_text": "Compare AI models with the Gradually Meta-Score for language models and the GraduallyBench results for image and speech models. The hosted, read-only MCP server returns leaderboards, benchmark results and the results of a single model. No account or API key is required.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "mcp",
+        "benchmarks",
+        "llm",
+        "leaderboard",
+        "ai-models"
+      ],
+      "external_url": "https://www.gradually.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/kinetik-docx-check.html",
       "url": "https://index.percall.dev/l/kinetik-docx-check.html",
       "title": "KINETIK DOCX Check and Word Repair",
@@ -753,22 +768,6 @@
         "social-media"
       ],
       "external_url": "https://cancelyoursaas.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/canvas64.html",
-      "url": "https://index.percall.dev/l/canvas64.html",
-      "title": "Canvas64",
-      "content_text": "Open D4 and choose “Try your photo” to see your profile above a 3D city. Preview privately in your browser without a wallet. A paid cell gives you a shareable address for your image and social links until another buyer replaces you. Use MCP to inspect the live quote, conditional payouts and royalties or prepare an unsigned purchase. Buying requires your own USDC and ETH for gas on Base. Edits require the owning EOA’s signature. Independent audit pending.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "mcp",
-        "creator-tools",
-        "social-profiles",
-        "base",
-        "usdc",
-        "3d"
-      ],
-      "external_url": "https://canvas64.com/D4?via=percall_d4_dec16&utm_source=percall_d4_dec16"
     }
   ]
 }
