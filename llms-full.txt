@@ -321,7 +321,7 @@ A response does not verify authentication, payment or tool behavior.
 ### Bunny Shush (bunny-shush)
 - url: https://bunnyshush.com/
 - category: app · pricing: free · tags: classroom, noise-monitor, education, teacher-tools
-- A visual classroom noise monitor for a projector. A teacher sets a target for the room, and shy animals emerge as the group works quietly. The microphone measures sound in the browser without recording or uploading audio. It includes four scenes and presets for reading and group discussions.
+- Teachers can project one of four animal scenes during quiet work. Shy animals appear as the room stays quiet and retreat when noise persists. A live bar shows relative volume against a fixed target. The browser processes sound locally without recording or uploading audio.
 - llms_txt: https://bunnyshush.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/bunny-shush.json
 - listing page: https://index.percall.dev/l/bunny-shush.html

@@ -28,7 +28,7 @@
       "slug": "bunny-shush",
       "name": "Bunny Shush",
       "url": "https://bunnyshush.com/",
-      "description": "A visual classroom noise monitor for a projector. A teacher sets a target for the room, and shy animals emerge as the group works quietly. The microphone measures sound in the browser without recording or uploading audio. It includes four scenes and presets for reading and group discussions.",
+      "description": "Teachers can project one of four animal scenes during quiet work. Shy animals appear as the room stays quiet and retreat when noise persists. A live bar shows relative volume against a fixed target. The browser processes sound locally without recording or uploading audio.",
       "category": "app",
       "pricing": "free",
       "machine_endpoints": {
@@ -44,7 +44,8 @@
       "created": "2026-12-20",
       "github_user": "diulian0825-code",
       "tier": "free",
-      "origin": "self-registered"
+      "origin": "self-registered",
+      "updated": "2026-12-20"
     },
     {
       "slug": "can-you-run-gta-6",
