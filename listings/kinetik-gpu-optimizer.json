@@ -1,0 +1,23 @@
+{
+  "slug": "kinetik-gpu-optimizer",
+  "name": "KINETIK GPU Optimizer",
+  "url": "https://ogdjqrhiykduflmtaasl.supabase.co/functions/v1/gpu-optimizer",
+  "description": "Compare two to five current GPU rental quotes for one job. Check eligibility free. A $1 Stripe MPP card payment unlocks a ranked JSON and CSV cost breakdown and a 20% slower runtime scenario. Checkout requires at least $10 estimated savings after the fee. Bring confirmed capacity, prices and overheads. No hardware is booked.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://ogdjqrhiykduflmtaasl.supabase.co/functions/v1/gpu-optimizer/llms.txt",
+    "openapi": "https://ogdjqrhiykduflmtaasl.supabase.co/functions/v1/gpu-optimizer/openapi.json"
+  },
+  "tags": [
+    "gpu",
+    "inference",
+    "training",
+    "mpp",
+    "cloud"
+  ],
+  "created": "2026-12-20",
+  "github_user": "sai-parivar",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -79,6 +79,14 @@
     <description>Check a finished Word report for collapsed code lines, broken table property order and footnote separator markers. The offline browser and CLI tools are free. Agents can use check_repair_word over MCP with permission to upload a nonsensitive DOCX. Eligible repairs cost $1 per file with separate payment approval during the pilot ending January 1, 2027 at 13:30 UTC. Check availability before checkout.</description>
   </item>
   <item>
+    <title>KINETIK GPU Optimizer</title>
+    <link>https://index.percall.dev/l/kinetik-gpu-optimizer.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/kinetik-gpu-optimizer.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Compare two to five current GPU rental quotes for one job. Check eligibility free. A $1 Stripe MPP card payment unlocks a ranked JSON and CSV cost breakdown and a 20% slower runtime scenario. Checkout requires at least $10 estimated savings after the fee. Bring confirmed capacity, prices and overheads. No hardware is booked.</description>
+  </item>
+  <item>
     <title>No Prompt Club</title>
     <link>https://index.percall.dev/l/no-prompt-club.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/no-prompt-club.html</guid>
@@ -397,18 +405,6 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>Free offline Agent Skill and Python CLI from EFANCY LLC for checking purchase order extraction. Compare one or two CSV outputs against 240 fields on 20 fictional PDFs. Find regressions, unflagged misses and documents needing review. Includes the sample kit and a browser preview of each field. Requires Python 3.10+ for the CLI. No OCR engine or private orders needed. A separate written review is optional and paid.</description>
-  </item>
-  <item>
-    <title>Celery - Agentic Pixel Cards</title>
-    <link>https://index.percall.dev/l/celery-bnb-game.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/celery-bnb-game.html</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Play a BNB Chain pixel card game with Binance Agentic Wallet. Agent ID optional. Fuse 8 same-tier parts. Eligible wallets get one Standard card price waiver. Uses a slot or credit. Keeper and gas cost BNB. Random draws are nonrefundable.
-Free practice, no wallet https://celery-web.github.io/leaf-lab/
-像素卡牌游戏，14 包能集齐 8 张吗？免费抽卡练习无需钱包，无奖品。正式版符合条件者首抽免卡价，仍需 BNB 付结算费和 Gas。
-https://celery-web.github.io/leaf-lab/zh/
-Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</description>
   </item>
 </channel>
 </rss>
