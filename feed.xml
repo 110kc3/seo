@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>KINETIK DOCX Check and Word Repair</title>
+    <link>https://index.percall.dev/l/kinetik-docx-check.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/kinetik-docx-check.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Check a finished Word report for collapsed code lines, broken table property order and footnote separator markers. The offline browser and CLI tools are free. Agents can use check_repair_word over MCP with permission to upload a nonsensitive DOCX. Eligible repairs cost $1 per file with separate payment approval during the pilot ending January 1, 2027 at 13:30 UTC. Check availability before checkout.</description>
+  </item>
+  <item>
     <title>Bitpont</title>
     <link>https://index.percall.dev/l/bitpont.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/bitpont.html</guid>
@@ -401,14 +409,6 @@ Skill warnings https://skills.sh/celery-pub/celery-agent/celery/security/snyk</d
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>MIT-licensed Chromium desktop browser for checking a web app as different signed-in users. Each profile keeps its own local cookies and site storage. Coding agents can inspect pages and capture screenshots using a CLI or local stdio MCP server. Playwright can attach over CDP. The optional built-in assistant uses a model endpoint you configure.</description>
-  </item>
-  <item>
-    <title>Qilivo Subtitle Generator</title>
-    <link>https://index.percall.dev/l/qilivo-subtitle-generator.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/qilivo-subtitle-generator.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Generate SRT or WebVTT subtitles from up to five minutes of English speech in your browser. Edit caption text and timing before saving.</description>
   </item>
 </channel>
 </rss>

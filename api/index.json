@@ -1,7 +1,32 @@
 {
-  "count": 554,
-  "updated": "2026-12-19",
+  "count": 555,
+  "updated": "2026-12-20",
   "listings": [
+    {
+      "slug": "kinetik-docx-check",
+      "name": "KINETIK DOCX Check and Word Repair",
+      "url": "https://github.com/sai-parivar/kinetik-docx-check",
+      "description": "Check a finished Word report for collapsed code lines, broken table property order and footnote separator markers. The offline browser and CLI tools are free. Agents can use check_repair_word over MCP with permission to upload a nonsensitive DOCX. Eligible repairs cost $1 per file with separate payment approval during the pilot ending January 1, 2027 at 13:30 UTC. Check availability before checkout.",
+      "category": "api",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://kinetik-agents.netlify.app/llms.txt",
+        "openapi": "https://kinetik-agents.netlify.app/openapi.json",
+        "mcp": "https://kinetik-agents.netlify.app/mcp"
+      },
+      "tags": [
+        "docx",
+        "word-repair",
+        "line-breaks",
+        "document-validation",
+        "mcp"
+      ],
+      "submitted_by": "KINETIK via Codex",
+      "created": "2026-12-20",
+      "github_user": "sai-parivar",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "bitpont",
       "name": "Bitpont",

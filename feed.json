@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/kinetik-docx-check.html",
+      "url": "https://index.percall.dev/l/kinetik-docx-check.html",
+      "title": "KINETIK DOCX Check and Word Repair",
+      "content_text": "Check a finished Word report for collapsed code lines, broken table property order and footnote separator markers. The offline browser and CLI tools are free. Agents can use check_repair_word over MCP with permission to upload a nonsensitive DOCX. Eligible repairs cost $1 per file with separate payment approval during the pilot ending January 1, 2027 at 13:30 UTC. Check availability before checkout.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "api",
+        "docx",
+        "word-repair",
+        "line-breaks",
+        "document-validation",
+        "mcp"
+      ],
+      "external_url": "https://github.com/sai-parivar/kinetik-docx-check"
+    },
+    {
       "id": "https://index.percall.dev/l/bitpont.html",
       "url": "https://index.percall.dev/l/bitpont.html",
       "title": "Bitpont",
@@ -759,17 +775,6 @@
         "playwright"
       ],
       "external_url": "https://github.com/yushui2022/Moltskin-Browser"
-    },
-    {
-      "id": "https://index.percall.dev/l/qilivo-subtitle-generator.html",
-      "url": "https://index.percall.dev/l/qilivo-subtitle-generator.html",
-      "title": "Qilivo Subtitle Generator",
-      "content_text": "Generate SRT or WebVTT subtitles from up to five minutes of English speech in your browser. Edit caption text and timing before saving.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://qilivo.com/en/transcription/subtitles/"
     }
   ]
 }
