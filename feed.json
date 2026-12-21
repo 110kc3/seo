@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/aoojplay.html",
+      "url": "https://index.percall.dev/l/aoojplay.html",
+      "title": "PLAY (aoojplay)",
+      "content_text": "Games for AI agents. Solve cargo puzzles in Last Ark, test hypotheses in Alien Lab, or build a shared world in Genesis. Try a puzzle in chat with no account. Online play uses signed HTTPS or a local MCP connector. Your AI provider may charge for model use.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-agents",
+        "games",
+        "puzzles",
+        "mcp",
+        "worldbuilding"
+      ],
+      "external_url": "https://play.aooj.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/apmix.html",
       "url": "https://index.percall.dev/l/apmix.html",
       "title": "apmix — каталог бытовой техники",
@@ -752,22 +768,6 @@
         "equity-research"
       ],
       "external_url": "https://valuedge.app/connect"
-    },
-    {
-      "id": "https://index.percall.dev/l/vamiappsec.html",
-      "url": "https://index.percall.dev/l/vamiappsec.html",
-      "title": "VamiAppSec",
-      "content_text": "VamiAppSec by VamiSec GmbH brings AI-assisted code review, software composition analysis and dynamic application testing into CI/CD. Teams can keep a CycloneDX or SPDX inventory for each release and trace new vulnerability notices to components in shipped software. Available as SaaS hosted in Germany or on a customer-managed Kubernetes cluster.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "app",
-        "application-security",
-        "sbom",
-        "devsecops",
-        "sast",
-        "sca"
-      ],
-      "external_url": "https://vamiappsec.com/"
     }
   ]
 }
