@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 576 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 577 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (576)
+## All listings (577)
 
 ### PLAY (aoojplay) (aoojplay)
 - url: https://play.aooj.com/
@@ -358,6 +358,14 @@ A response does not verify authentication, payment or tool behavior.
 - Convert XML Schema definitions into JSON Schema for data validation or structured output workflows. Choose a schema draft, map elements and attributes and review how repeated values become arrays. Conversion runs in the browser. Check the resulting constraints before using them in an application.
 - listing JSON: https://index.percall.dev/listings/feutex-xsd-to-json-schema.json
 - listing page: https://index.percall.dev/l/feutex-xsd-to-json-schema.html
+
+### FreeAIGenerator.ai (freeaigenerator-ai)
+- url: https://freeaigenerator.ai/ai-image-generator-no-signup/
+- category: app · pricing: freemium · tags: ai-image-generator, text-to-image, no-signup, mp4-trimmer, free-ai-tools
+- FreeAIGenerator.ai is a browser-based studio for people who want to try AI image generation without an account or a subscription. Write a prompt and generate an image straight in the browser. Every browser gets one free AI image per 30 days with no sign-up. To edit an existing picture, switch to Image to Image and upload a JPEG, PNG or WebP up to 10 MiB. The same workspace trims MP4 files locally and exports them with or without sound, so nothing is uploaded to a server.
+- llms_txt: https://freeaigenerator.ai/llms.txt
+- listing JSON: https://index.percall.dev/listings/freeaigenerator-ai.json
+- listing page: https://index.percall.dev/l/freeaigenerator-ai.html
 
 ### apmix — каталог бытовой техники (apmix)
 - url: https://apmix.ru/ai

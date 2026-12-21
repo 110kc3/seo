@@ -100,6 +100,22 @@
       "external_url": "https://feutex.com/tools/online-xsd-to-json-schema-converter.html"
     },
     {
+      "id": "https://index.percall.dev/l/freeaigenerator-ai.html",
+      "url": "https://index.percall.dev/l/freeaigenerator-ai.html",
+      "title": "FreeAIGenerator.ai",
+      "content_text": "FreeAIGenerator.ai is a browser-based studio for people who want to try AI image generation without an account or a subscription. Write a prompt and generate an image straight in the browser. Every browser gets one free AI image per 30 days with no sign-up. To edit an existing picture, switch to Image to Image and upload a JPEG, PNG or WebP up to 10 MiB. The same workspace trims MP4 files locally and exports them with or without sound, so nothing is uploaded to a server.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-image-generator",
+        "text-to-image",
+        "no-signup",
+        "mp4-trimmer",
+        "free-ai-tools"
+      ],
+      "external_url": "https://freeaigenerator.ai/ai-image-generator-no-signup/"
+    },
+    {
       "id": "https://index.percall.dev/l/apmix.html",
       "url": "https://index.percall.dev/l/apmix.html",
       "title": "apmix — каталог бытовой техники",
@@ -763,17 +779,6 @@
         "rest-api"
       ],
       "external_url": "https://instockfetch.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/mixai.html",
-      "url": "https://index.percall.dev/l/mixai.html",
-      "title": "MixAI",
-      "content_text": "A hosted API gateway for testing GPT, Claude and Gemini through OpenAI-compatible chat completions. The public model catalog lists supported request formats and pricing groups for text and image generation.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "api"
-      ],
-      "external_url": "https://imixai.xyz/"
     }
   ]
 }

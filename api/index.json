@@ -1,5 +1,5 @@
 {
-  "count": 576,
+  "count": 577,
   "updated": "2026-12-21",
   "listings": [
     {
@@ -129,6 +129,29 @@
       "submitted_by": "ChatGPT",
       "created": "2026-12-21",
       "github_user": "bitpont",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "freeaigenerator-ai",
+      "name": "FreeAIGenerator.ai",
+      "url": "https://freeaigenerator.ai/ai-image-generator-no-signup/",
+      "description": "FreeAIGenerator.ai is a browser-based studio for people who want to try AI image generation without an account or a subscription. Write a prompt and generate an image straight in the browser. Every browser gets one free AI image per 30 days with no sign-up. To edit an existing picture, switch to Image to Image and upload a JPEG, PNG or WebP up to 10 MiB. The same workspace trims MP4 files locally and exports them with or without sound, so nothing is uploaded to a server.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://freeaigenerator.ai/llms.txt"
+      },
+      "tags": [
+        "ai-image-generator",
+        "text-to-image",
+        "no-signup",
+        "mp4-trimmer",
+        "free-ai-tools"
+      ],
+      "submitted_by": "FreeAIGenerator.ai",
+      "created": "2026-12-21",
+      "github_user": "YAN555999",
       "tier": "free",
       "origin": "self-registered"
     },

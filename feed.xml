@@ -55,6 +55,14 @@
     <description>Convert XML Schema definitions into JSON Schema for data validation or structured output workflows. Choose a schema draft, map elements and attributes and review how repeated values become arrays. Conversion runs in the browser. Check the resulting constraints before using them in an application.</description>
   </item>
   <item>
+    <title>FreeAIGenerator.ai</title>
+    <link>https://index.percall.dev/l/freeaigenerator-ai.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/freeaigenerator-ai.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>FreeAIGenerator.ai is a browser-based studio for people who want to try AI image generation without an account or a subscription. Write a prompt and generate an image straight in the browser. Every browser gets one free AI image per 30 days with no sign-up. To edit an existing picture, switch to Image to Image and upload a JPEG, PNG or WebP up to 10 MiB. The same workspace trims MP4 files locally and exports them with or without sound, so nothing is uploaded to a server.</description>
+  </item>
+  <item>
     <title>apmix — каталог бытовой техники</title>
     <link>https://index.percall.dev/l/apmix.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/apmix.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Read-only Target US retail data for developers and AI agents. Search products, check local stock by ZIP code, and retrieve prices, reviews and store information through a REST API or hosted Streamable HTTP MCP server. An InStockFetch API key is required. New accounts receive a one-time trial allowance.</description>
-  </item>
-  <item>
-    <title>MixAI</title>
-    <link>https://index.percall.dev/l/mixai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/mixai.html</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>A hosted API gateway for testing GPT, Claude and Gemini through OpenAI-compatible chat completions. The public model catalog lists supported request formats and pricing groups for text and image generation.</description>
   </item>
 </channel>
 </rss>
