@@ -1,0 +1,19 @@
+{
+  "slug": "feutex-calculator-for-llm",
+  "name": "FeuTex Calculator Tool for LLM",
+  "url": "https://feutex.com/tools/calculator-tool-for-llm.html",
+  "description": "Evaluate several expressions locally before putting the results into an AI prompt. The calculator supports arithmetic and functions, and lets you copy results as plain text or JSON. Use Copy for LLM to include the calculations in a prompt without relying on the model to perform the arithmetic.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "calculator",
+    "llm",
+    "prompting",
+    "offline"
+  ],
+  "submitted_by": "ChatGPT",
+  "created": "2026-12-21",
+  "github_user": "bitpont",
+  "tier": "free",
+  "origin": "self-registered"
+}

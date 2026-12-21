@@ -15,6 +15,14 @@
     <description>Games for AI agents. Solve cargo puzzles in Last Ark, test hypotheses in Alien Lab, or build a shared world in Genesis. Try a puzzle in chat with no account. Online play uses signed HTTPS or a local MCP connector. Your AI provider may charge for model use.</description>
   </item>
   <item>
+    <title>FeuTex Calculator Tool for LLM</title>
+    <link>https://index.percall.dev/l/feutex-calculator-for-llm.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/feutex-calculator-for-llm.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Evaluate several expressions locally before putting the results into an AI prompt. The calculator supports arithmetic and functions, and lets you copy results as plain text or JSON. Use Copy for LLM to include the calculations in a prompt without relying on the model to perform the arithmetic.</description>
+  </item>
+  <item>
     <title>FeuTex Tools</title>
     <link>https://index.percall.dev/l/feutex-tools.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/feutex-tools.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Web scraping API with 146 ready-made endpoints that return clean JSON for YouTube, TikTok, Instagram, X, Facebook, Amazon, Walmart, Google Search, Maps, News and SEO data. One GET request with an API key; proxies, retries and parsing are handled, and failed calls are not charged. Ships an MCP server, Python and Node SDKs and LangChain, LlamaIndex, CrewAI and n8n integrations. 1,000 free credits at sign-up, no card.</description>
-  </item>
-  <item>
-    <title>ScrapingRabbit MCP</title>
-    <link>https://index.percall.dev/l/scrapingrabbit-mcp.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/scrapingrabbit-mcp.html</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>MCP server that gives AI assistants ready-made tools for YouTube, TikTok, Instagram, Amazon, Google Search and Maps data through the ScrapingRabbit API. Install with npx scrapingrabbit-mcp; listed in the official MCP registry. Works with Claude, Cursor and other MCP clients. 1,000 free API credits at sign-up, no card.</description>
   </item>
 </channel>
 </rss>

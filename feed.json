@@ -22,6 +22,21 @@
       "external_url": "https://play.aooj.com/"
     },
     {
+      "id": "https://index.percall.dev/l/feutex-calculator-for-llm.html",
+      "url": "https://index.percall.dev/l/feutex-calculator-for-llm.html",
+      "title": "FeuTex Calculator Tool for LLM",
+      "content_text": "Evaluate several expressions locally before putting the results into an AI prompt. The calculator supports arithmetic and functions, and lets you copy results as plain text or JSON. Use Copy for LLM to include the calculations in a prompt without relying on the model to perform the arithmetic.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "app",
+        "calculator",
+        "llm",
+        "prompting",
+        "offline"
+      ],
+      "external_url": "https://feutex.com/tools/calculator-tool-for-llm.html"
+    },
+    {
       "id": "https://index.percall.dev/l/feutex-tools.html",
       "url": "https://index.percall.dev/l/feutex-tools.html",
       "title": "FeuTex Tools",
@@ -753,22 +768,6 @@
         "mcp"
       ],
       "external_url": "https://scrapingrabbit.com/apis"
-    },
-    {
-      "id": "https://index.percall.dev/l/scrapingrabbit-mcp.html",
-      "url": "https://index.percall.dev/l/scrapingrabbit-mcp.html",
-      "title": "ScrapingRabbit MCP",
-      "content_text": "MCP server that gives AI assistants ready-made tools for YouTube, TikTok, Instagram, Amazon, Google Search and Maps data through the ScrapingRabbit API. Install with npx scrapingrabbit-mcp; listed in the official MCP registry. Works with Claude, Cursor and other MCP clients. 1,000 free API credits at sign-up, no card.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "web-scraping",
-        "youtube",
-        "social-media",
-        "serp"
-      ],
-      "external_url": "https://github.com/scrapingrabbit/scrapingrabbit-mcp"
     }
   ]
 }
