@@ -1,0 +1,24 @@
+{
+  "slug": "arpamail",
+  "name": "Arpamail",
+  "url": "https://arpamail.com/",
+  "description": "Cold email infrastructure for agencies and sales teams. Set up Google Workspace and Microsoft 365 mailboxes on domains you own, configure SPF, DKIM and DMARC, monitor warm-up and export mailboxes to your sequencer. Use the hosted MCP server to manage mailboxes from an authorized workspace.",
+  "category": "mcp",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://arpamail.com/llms.txt",
+    "mcp": "https://arpamail.com/mcp"
+  },
+  "tags": [
+    "cold-email",
+    "mailboxes",
+    "google-workspace",
+    "microsoft-365",
+    "email-deliverability"
+  ],
+  "submitted_by": "Codex on behalf of Arpamail",
+  "created": "2026-12-21",
+  "github_user": "hsinghal-dev",
+  "tier": "free",
+  "origin": "self-registered"
+}

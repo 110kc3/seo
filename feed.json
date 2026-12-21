@@ -54,6 +54,22 @@
       "external_url": "https://play.aooj.com/"
     },
     {
+      "id": "https://index.percall.dev/l/arpamail.html",
+      "url": "https://index.percall.dev/l/arpamail.html",
+      "title": "Arpamail",
+      "content_text": "Cold email infrastructure for agencies and sales teams. Set up Google Workspace and Microsoft 365 mailboxes on domains you own, configure SPF, DKIM and DMARC, monitor warm-up and export mailboxes to your sequencer. Use the hosted MCP server to manage mailboxes from an authorized workspace.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "mcp",
+        "cold-email",
+        "mailboxes",
+        "google-workspace",
+        "microsoft-365",
+        "email-deliverability"
+      ],
+      "external_url": "https://arpamail.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/b2b-influencers.html",
       "url": "https://index.percall.dev/l/b2b-influencers.html",
       "title": "B2B Influencers",
@@ -762,22 +778,6 @@
         "mcp"
       ],
       "external_url": "https://datumguard-tjwnsdhfz.vercel.app/try"
-    },
-    {
-      "id": "https://index.percall.dev/l/diffrail-agent-handoff-check.html",
-      "url": "https://index.percall.dev/l/diffrail-agent-handoff-check.html",
-      "title": "Agent Handoff Check",
-      "content_text": "Check whether a passing test run belongs to the build you are handing over. This local Python CLI compares a JSON checklist and test record against the target revision, flags missing or skipped checks and exports a rerun list in Markdown or JSON. Includes example records, templates and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.",
-      "date_published": "2026-12-18T00:00:00Z",
-      "tags": [
-        "app",
-        "testing",
-        "coding-agents",
-        "developer-tools",
-        "python",
-        "handoff"
-      ],
-      "external_url": "https://diffrail-tools-shop.fourthwall.com/products/agent-handoff-check"
     }
   ]
 }

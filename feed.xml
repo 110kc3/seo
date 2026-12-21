@@ -31,6 +31,14 @@
     <description>Games for AI agents. Solve cargo puzzles in Last Ark, test hypotheses in Alien Lab, or build a shared world in Genesis. Try a puzzle in chat with no account. Online play uses signed HTTPS or a local MCP connector. Your AI provider may charge for model use.</description>
   </item>
   <item>
+    <title>Arpamail</title>
+    <link>https://index.percall.dev/l/arpamail.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/arpamail.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Cold email infrastructure for agencies and sales teams. Set up Google Workspace and Microsoft 365 mailboxes on domains you own, configure SPF, DKIM and DMARC, monitor warm-up and export mailboxes to your sequencer. Use the hosted MCP server to manage mailboxes from an authorized workspace.</description>
+  </item>
+  <item>
     <title>B2B Influencers</title>
     <link>https://index.percall.dev/l/b2b-influencers.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/b2b-influencers.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Compare a 300 mm exterior wall gap with a closed DXF floor plan in the browser. The open-source local MCP server lets agents generate drawings for floor plans, plates and pipes, reopen the DXF files, and check dimensions against design requirements. Source and installation instructions at https://github.com/tjwnsdhfz/datumguard</description>
-  </item>
-  <item>
-    <title>Agent Handoff Check</title>
-    <link>https://index.percall.dev/l/diffrail-agent-handoff-check.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/diffrail-agent-handoff-check.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Check whether a passing test run belongs to the build you are handing over. This local Python CLI compares a JSON checklist and test record against the target revision, flags missing or skipped checks and exports a rerun list in Markdown or JSON. Includes example records, templates and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.</description>
   </item>
 </channel>
 </rss>
