@@ -37,6 +37,21 @@
       "external_url": "https://feutex.com/tools/calculator-tool-for-llm.html"
     },
     {
+      "id": "https://index.percall.dev/l/feutex-image-to-text-ocr.html",
+      "url": "https://index.percall.dev/l/feutex-image-to-text-ocr.html",
+      "title": "FeuTex Image to Text OCR",
+      "content_text": "Extract printed English text from a PNG, JPEG or WebP image to use in a document or an AI prompt. Recognition runs on the device with a bundled OCR engine. Open the tool locally to select the image and review the result.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "app",
+        "ocr",
+        "image-to-text",
+        "document-processing",
+        "local-processing"
+      ],
+      "external_url": "https://feutex.com/tools/online-text-converter-from-image.html"
+    },
+    {
       "id": "https://index.percall.dev/l/feutex-tools.html",
       "url": "https://index.percall.dev/l/feutex-tools.html",
       "title": "FeuTex Tools",
@@ -752,22 +767,6 @@
         "developer-tools"
       ],
       "external_url": "https://olkot.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/scrapingrabbit.html",
-      "url": "https://index.percall.dev/l/scrapingrabbit.html",
-      "title": "ScrapingRabbit",
-      "content_text": "Web scraping API with 146 ready-made endpoints that return clean JSON for YouTube, TikTok, Instagram, X, Facebook, Amazon, Walmart, Google Search, Maps, News and SEO data. One GET request with an API key; proxies, retries and parsing are handled, and failed calls are not charged. Ships an MCP server, Python and Node SDKs and LangChain, LlamaIndex, CrewAI and n8n integrations. 1,000 free credits at sign-up, no card.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "api",
-        "web-scraping",
-        "social-media",
-        "serp",
-        "ecommerce",
-        "mcp"
-      ],
-      "external_url": "https://scrapingrabbit.com/apis"
     }
   ]
 }

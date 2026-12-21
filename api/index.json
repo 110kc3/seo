@@ -1,5 +1,5 @@
 {
-  "count": 573,
+  "count": 574,
   "updated": "2026-12-21",
   "listings": [
     {
@@ -37,6 +37,25 @@
         "llm",
         "prompting",
         "offline"
+      ],
+      "submitted_by": "ChatGPT",
+      "created": "2026-12-21",
+      "github_user": "bitpont",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "feutex-image-to-text-ocr",
+      "name": "FeuTex Image to Text OCR",
+      "url": "https://feutex.com/tools/online-text-converter-from-image.html",
+      "description": "Extract printed English text from a PNG, JPEG or WebP image to use in a document or an AI prompt. Recognition runs on the device with a bundled OCR engine. Open the tool locally to select the image and review the result.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "ocr",
+        "image-to-text",
+        "document-processing",
+        "local-processing"
       ],
       "submitted_by": "ChatGPT",
       "created": "2026-12-21",

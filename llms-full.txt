@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 573 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 574 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (573)
+## All listings (574)
 
 ### PLAY (aoojplay) (aoojplay)
 - url: https://play.aooj.com/
@@ -325,6 +325,13 @@ A response does not verify authentication, payment or tool behavior.
 - Evaluate several expressions locally before putting the results into an AI prompt. The calculator supports arithmetic and functions, and lets you copy results as plain text or JSON. Use Copy for LLM to include the calculations in a prompt without relying on the model to perform the arithmetic.
 - listing JSON: https://index.percall.dev/listings/feutex-calculator-for-llm.json
 - listing page: https://index.percall.dev/l/feutex-calculator-for-llm.html
+
+### FeuTex Image to Text OCR (feutex-image-to-text-ocr)
+- url: https://feutex.com/tools/online-text-converter-from-image.html
+- category: app · pricing: free · tags: ocr, image-to-text, document-processing, local-processing
+- Extract printed English text from a PNG, JPEG or WebP image to use in a document or an AI prompt. Recognition runs on the device with a bundled OCR engine. Open the tool locally to select the image and review the result.
+- listing JSON: https://index.percall.dev/listings/feutex-image-to-text-ocr.json
+- listing page: https://index.percall.dev/l/feutex-image-to-text-ocr.html
 
 ### FeuTex Tools (feutex-tools)
 - url: https://feutex.com/tools/

@@ -23,6 +23,14 @@
     <description>Evaluate several expressions locally before putting the results into an AI prompt. The calculator supports arithmetic and functions, and lets you copy results as plain text or JSON. Use Copy for LLM to include the calculations in a prompt without relying on the model to perform the arithmetic.</description>
   </item>
   <item>
+    <title>FeuTex Image to Text OCR</title>
+    <link>https://index.percall.dev/l/feutex-image-to-text-ocr.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/feutex-image-to-text-ocr.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Extract printed English text from a PNG, JPEG or WebP image to use in a document or an AI prompt. Recognition runs on the device with a bundled OCR engine. Open the tool locally to select the image and review the result.</description>
+  </item>
+  <item>
     <title>FeuTex Tools</title>
     <link>https://index.percall.dev/l/feutex-tools.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/feutex-tools.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Find APIs by task, check access requirements and read selected documentation over MCP or HTTP.</description>
-  </item>
-  <item>
-    <title>ScrapingRabbit</title>
-    <link>https://index.percall.dev/l/scrapingrabbit.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/scrapingrabbit.html</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Web scraping API with 146 ready-made endpoints that return clean JSON for YouTube, TikTok, Instagram, X, Facebook, Amazon, Walmart, Google Search, Maps, News and SEO data. One GET request with an API key; proxies, retries and parsing are handled, and failed calls are not charged. Ships an MCP server, Python and Node SDKs and LangChain, LlamaIndex, CrewAI and n8n integrations. 1,000 free credits at sign-up, no card.</description>
   </item>
 </channel>
 </rss>
