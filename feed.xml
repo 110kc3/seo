@@ -103,6 +103,14 @@
     <description>My PSL Scale shows the progress of the local photo check. The browser loads a landmark model before it can draw the face mesh. The PSL score test begins on your device with a free check of the image you selected. An optional AI report uses 10 credits, covered once by a new account’s welcome credits.</description>
   </item>
   <item>
+    <title>SiftingIO Market Data API</title>
+    <link>https://index.percall.dev/l/siftingio.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/siftingio.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Market data for US stocks, forex, commodities and crypto through REST, WebSocket and MCP. Build financial research, charts and portfolio applications with live prices and historical data. Account-based API access includes a free evaluation plan. A separate x402 service offers public discovery and paid data calls from 0.002 USDC per request, without an account or API key. Documentation: https://sifting.io/integrations/mcp. Contact: info@sifting.io.</description>
+  </item>
+  <item>
     <title>Uncensored Relay</title>
     <link>https://index.percall.dev/l/uncensored-relay.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/uncensored-relay.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>See where a translated product title clips, overlaps the price or pushes buttons out of line. Test a local card grid at ten viewport widths in Chromium using your CSS selectors. The CLI produces Markdown, JSON and optional screenshots. Includes English and Traditional Chinese examples and a coding-agent skill. Requires Node.js 20+, npm, Playwright and Chromium. US$15 once for a single-user download.</description>
-  </item>
-  <item>
-    <title>Pitstop for Claude Code</title>
-    <link>https://index.percall.dev/l/pitstop-claude-code.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/pitstop-claude-code.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Open-source Claude Code plugin and Python CLI for managing context windows. Resume a long task from a local JSON checkpoint, continue after manual /compact, or run a queue with fresh context for each job. Try six tasks in the browser or inspect the handoff for a corrected invoice. Pitstop is free. Live sessions require Claude Code access and tmux on Linux or macOS.</description>
   </item>
 </channel>
 </rss>

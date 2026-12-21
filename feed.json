@@ -195,6 +195,22 @@
       "external_url": "https://mypslscale.com/"
     },
     {
+      "id": "https://index.percall.dev/l/siftingio.html",
+      "url": "https://index.percall.dev/l/siftingio.html",
+      "title": "SiftingIO Market Data API",
+      "content_text": "Market data for US stocks, forex, commodities and crypto through REST, WebSocket and MCP. Build financial research, charts and portfolio applications with live prices and historical data. Account-based API access includes a free evaluation plan. A separate x402 service offers public discovery and paid data calls from 0.002 USDC per request, without an account or API key. Documentation: https://sifting.io/integrations/mcp. Contact: info@sifting.io.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "api",
+        "market-data",
+        "finance",
+        "x402",
+        "mcp",
+        "historical-data"
+      ],
+      "external_url": "https://sifting.io"
+    },
+    {
       "id": "https://index.percall.dev/l/uncensored-relay.html",
       "url": "https://index.percall.dev/l/uncensored-relay.html",
       "title": "Uncensored Relay",
@@ -762,22 +778,6 @@
         "testing"
       ],
       "external_url": "https://diffrail-tools-shop.fourthwall.com/products/multilingual-layout-check"
-    },
-    {
-      "id": "https://index.percall.dev/l/pitstop-claude-code.html",
-      "url": "https://index.percall.dev/l/pitstop-claude-code.html",
-      "title": "Pitstop for Claude Code",
-      "content_text": "Open-source Claude Code plugin and Python CLI for managing context windows. Resume a long task from a local JSON checkpoint, continue after manual /compact, or run a queue with fresh context for each job. Try six tasks in the browser or inspect the handoff for a corrected invoice. Pitstop is free. Live sessions require Claude Code access and tmux on Linux or macOS.",
-      "date_published": "2026-12-18T00:00:00Z",
-      "tags": [
-        "app",
-        "claude-code",
-        "context-management",
-        "plugin",
-        "task-queue",
-        "cli"
-      ],
-      "external_url": "https://jackpas23.github.io/pitstop/"
     }
   ]
 }
