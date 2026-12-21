@@ -1,0 +1,18 @@
+{
+  "slug": "my-psl-scale",
+  "name": "My PSL Scale",
+  "url": "https://mypslscale.com/",
+  "description": "My PSL Scale shows the progress of the local photo check. The browser loads a landmark model before it can draw the face mesh. The PSL score test begins on your device with a free check of the image you selected. An optional AI report uses 10 credits, covered once by a new account’s welcome credits.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "photo-analysis",
+    "face-mesh",
+    "portrait",
+    "face-analysis"
+  ],
+  "created": "2026-12-21",
+  "github_user": "litao82122911-glitch",
+  "tier": "free",
+  "origin": "self-registered"
+}

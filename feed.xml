@@ -95,6 +95,14 @@
     <description>Search LinkedIn and Meta ads by advertiser, keyword or image. Compare headlines and offers, inspect captured landing pages and open the source ads. The API and MCP server let agents search without a key. Saving ads to a board requires a personal key.</description>
   </item>
   <item>
+    <title>My PSL Scale</title>
+    <link>https://index.percall.dev/l/my-psl-scale.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/my-psl-scale.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>My PSL Scale shows the progress of the local photo check. The browser loads a landmark model before it can draw the face mesh. The PSL score test begins on your device with a free check of the image you selected. An optional AI report uses 10 credits, covered once by a new account’s welcome credits.</description>
+  </item>
+  <item>
     <title>Uncensored Relay</title>
     <link>https://index.percall.dev/l/uncensored-relay.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/uncensored-relay.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Pay-per-call security intelligence, Base chain data, web extraction/search, market data, and utility API for agents. x402 v2 exact USDC on Base; machine catalog at /.well-known/x402.</description>
-  </item>
-  <item>
-    <title>Saipnote KRW Clearance Scenarios</title>
-    <link>https://index.percall.dev/l/saipnote-krw-clearance.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/saipnote-krw-clearance.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Test an apparel markdown calculator against Korean won examples. Get a free sample or download a fixed JSON dataset of 18 retail scenarios and 10 same-volume comparisons for 0.002 USDC on Base via x402. Includes minimum prices, budget limits and how far each offer falls short of its target. All examples use hypothetical prices and sales.</description>
   </item>
 </channel>
 </rss>
