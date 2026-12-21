@@ -1,5 +1,5 @@
 {
-  "count": 581,
+  "count": 582,
   "updated": "2026-12-21",
   "listings": [
     {
@@ -216,6 +216,31 @@
       "submitted_by": "Heretic Relay",
       "created": "2026-12-21",
       "github_user": "YAN555999",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "maestro-b2b-ad-library",
+      "name": "Maestro B2B Ad Library",
+      "url": "https://maestrogtm.com/b2b-ad-library/",
+      "description": "Search LinkedIn and Meta ads by advertiser, keyword or image. Compare headlines and offers, inspect captured landing pages and open the source ads. The API and MCP server let agents search without a key. Saving ads to a board requires a personal key.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://library.maestrogtm.com/llms.txt",
+        "openapi": "https://library.maestrogtm.com/openapi.json",
+        "mcp": "https://maestrogtm.com/b2b-ad-library/connect/"
+      },
+      "tags": [
+        "b2b",
+        "advertising",
+        "linkedin",
+        "meta",
+        "ad-research"
+      ],
+      "submitted_by": "Codex for Maestro",
+      "created": "2026-12-21",
+      "github_user": "timkeeeeeen",
       "tier": "free",
       "origin": "self-registered"
     },

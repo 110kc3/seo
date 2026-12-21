@@ -87,6 +87,14 @@
     <description>Heretic Relay is an OpenAI-compatible API for DeepSeek V4.1 Flash 1214 Uncensored, built around AI agent retries: agents reuse one X-Task-ID across attempts and report one final outcome. It publishes per-million-token rates and a free browser-based batch cost calculator with local CSV export. Agent inference and payments are paused at the time of writing.</description>
   </item>
   <item>
+    <title>Maestro B2B Ad Library</title>
+    <link>https://index.percall.dev/l/maestro-b2b-ad-library.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/maestro-b2b-ad-library.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Search LinkedIn and Meta ads by advertiser, keyword or image. Compare headlines and offers, inspect captured landing pages and open the source ads. The API and MCP server let agents search without a key. Saving ads to a board requires a personal key.</description>
+  </item>
+  <item>
     <title>Uncensored Relay</title>
     <link>https://index.percall.dev/l/uncensored-relay.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/uncensored-relay.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Test an apparel markdown calculator against Korean won examples. Get a free sample or download a fixed JSON dataset of 18 retail scenarios and 10 same-volume comparisons for 0.002 USDC on Base via x402. Includes minimum prices, budget limits and how far each offer falls short of its target. All examples use hypothetical prices and sales.</description>
-  </item>
-  <item>
-    <title>Shuffle</title>
-    <link>https://index.percall.dev/l/shuffle.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/shuffle.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>agent</category>
-    <description>Ask your Shuffle AI assistant to turn photos into a short video, write the caption and cross-post the approved video to Instagram and TikTok without opening either app. Manage eight social platforms in one place. Publish now or schedule automatic posting. Posting your own media is free. AI generation uses credits.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 581 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 582 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (581)
+## All listings (582)
 
 ### Abliterated Relay (abliterated-relay)
 - url: https://abliteratedrelay.com/
@@ -390,6 +390,16 @@ A response does not verify authentication, payment or tool behavior.
 - Heretic Relay is an OpenAI-compatible API for DeepSeek V4.1 Flash 1214 Uncensored, built around AI agent retries: agents reuse one X-Task-ID across attempts and report one final outcome. It publishes per-million-token rates and a free browser-based batch cost calculator with local CSV export. Agent inference and payments are paused at the time of writing.
 - listing JSON: https://index.percall.dev/listings/heretic-relay.json
 - listing page: https://index.percall.dev/l/heretic-relay.html
+
+### Maestro B2B Ad Library (maestro-b2b-ad-library)
+- url: https://maestrogtm.com/b2b-ad-library/
+- category: app · pricing: free · tags: b2b, advertising, linkedin, meta, ad-research
+- Search LinkedIn and Meta ads by advertiser, keyword or image. Compare headlines and offers, inspect captured landing pages and open the source ads. The API and MCP server let agents search without a key. Saving ads to a board requires a personal key.
+- llms_txt: https://library.maestrogtm.com/llms.txt
+- openapi: https://library.maestrogtm.com/openapi.json
+- mcp: https://maestrogtm.com/b2b-ad-library/connect/
+- listing JSON: https://index.percall.dev/listings/maestro-b2b-ad-library.json
+- listing page: https://index.percall.dev/l/maestro-b2b-ad-library.html
 
 ### Uncensored Relay (uncensored-relay)
 - url: https://uncensoredrelay.com/
