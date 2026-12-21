@@ -31,6 +31,14 @@
     <description>Extract printed English text from a PNG, JPEG or WebP image to use in a document or an AI prompt. Recognition runs on the device with a bundled OCR engine. Open the tool locally to select the image and review the result.</description>
   </item>
   <item>
+    <title>FeuTex Test Case Generator</title>
+    <link>https://index.percall.dev/l/feutex-test-case-generator.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/feutex-test-case-generator.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Turn requirements or acceptance criteria into a draft test plan with positive, negative and boundary cases. Export Markdown, CSV or JSON in the browser. For agent workflows, the FeuTex MCP server also runs the default generator using the tool ID legacy-test-case-generator-online.</description>
+  </item>
+  <item>
     <title>FeuTex Tools</title>
     <link>https://index.percall.dev/l/feutex-tools.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/feutex-tools.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Independent browser tool for turning text prompts into images. Choose an aspect ratio or use presets for transparent PNG stickers and 16:9 banners. The limited free daily preview is watermarked. Optional one-time credits are used for successful renders in 2K Studio. Not affiliated with Google.</description>
-  </item>
-  <item>
-    <title>OLKOT</title>
-    <link>https://index.percall.dev/l/olkot.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/olkot.html</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Find APIs by task, check access requirements and read selected documentation over MCP or HTTP.</description>
   </item>
 </channel>
 </rss>

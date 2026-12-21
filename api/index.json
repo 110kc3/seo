@@ -1,5 +1,5 @@
 {
-  "count": 574,
+  "count": 575,
   "updated": "2026-12-21",
   "listings": [
     {
@@ -56,6 +56,30 @@
         "image-to-text",
         "document-processing",
         "local-processing"
+      ],
+      "submitted_by": "ChatGPT",
+      "created": "2026-12-21",
+      "github_user": "bitpont",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "feutex-test-case-generator",
+      "name": "FeuTex Test Case Generator",
+      "url": "https://feutex.com/tools/test-case-generator-online.html",
+      "description": "Turn requirements or acceptance criteria into a draft test plan with positive, negative and boundary cases. Export Markdown, CSV or JSON in the browser. For agent workflows, the FeuTex MCP server also runs the default generator using the tool ID legacy-test-case-generator-online.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "openapi": "https://feutex.com/api/v1/openapi.json",
+        "mcp": "https://feutex.com/mcp"
+      },
+      "tags": [
+        "software-testing",
+        "test-cases",
+        "qa",
+        "developer-tools",
+        "mcp"
       ],
       "submitted_by": "ChatGPT",
       "created": "2026-12-21",

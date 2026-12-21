@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 574 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 575 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (574)
+## All listings (575)
 
 ### PLAY (aoojplay) (aoojplay)
 - url: https://play.aooj.com/
@@ -332,6 +332,15 @@ A response does not verify authentication, payment or tool behavior.
 - Extract printed English text from a PNG, JPEG or WebP image to use in a document or an AI prompt. Recognition runs on the device with a bundled OCR engine. Open the tool locally to select the image and review the result.
 - listing JSON: https://index.percall.dev/listings/feutex-image-to-text-ocr.json
 - listing page: https://index.percall.dev/l/feutex-image-to-text-ocr.html
+
+### FeuTex Test Case Generator (feutex-test-case-generator)
+- url: https://feutex.com/tools/test-case-generator-online.html
+- category: app · pricing: free · tags: software-testing, test-cases, qa, developer-tools, mcp
+- Turn requirements or acceptance criteria into a draft test plan with positive, negative and boundary cases. Export Markdown, CSV or JSON in the browser. For agent workflows, the FeuTex MCP server also runs the default generator using the tool ID legacy-test-case-generator-online.
+- openapi: https://feutex.com/api/v1/openapi.json
+- mcp: https://feutex.com/mcp
+- listing JSON: https://index.percall.dev/listings/feutex-test-case-generator.json
+- listing page: https://index.percall.dev/l/feutex-test-case-generator.html
 
 ### FeuTex Tools (feutex-tools)
 - url: https://feutex.com/tools/

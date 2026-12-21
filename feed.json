@@ -52,6 +52,22 @@
       "external_url": "https://feutex.com/tools/online-text-converter-from-image.html"
     },
     {
+      "id": "https://index.percall.dev/l/feutex-test-case-generator.html",
+      "url": "https://index.percall.dev/l/feutex-test-case-generator.html",
+      "title": "FeuTex Test Case Generator",
+      "content_text": "Turn requirements or acceptance criteria into a draft test plan with positive, negative and boundary cases. Export Markdown, CSV or JSON in the browser. For agent workflows, the FeuTex MCP server also runs the default generator using the tool ID legacy-test-case-generator-online.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "app",
+        "software-testing",
+        "test-cases",
+        "qa",
+        "developer-tools",
+        "mcp"
+      ],
+      "external_url": "https://feutex.com/tools/test-case-generator-online.html"
+    },
+    {
       "id": "https://index.percall.dev/l/feutex-tools.html",
       "url": "https://index.percall.dev/l/feutex-tools.html",
       "title": "FeuTex Tools",
@@ -753,20 +769,6 @@
         "app"
       ],
       "external_url": "https://nanobanana3generator.app/"
-    },
-    {
-      "id": "https://index.percall.dev/l/olkot.html",
-      "url": "https://index.percall.dev/l/olkot.html",
-      "title": "OLKOT",
-      "content_text": "Find APIs by task, check access requirements and read selected documentation over MCP or HTTP.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "mcp",
-        "api-discovery",
-        "mcp",
-        "developer-tools"
-      ],
-      "external_url": "https://olkot.com/"
     }
   ]
 }
