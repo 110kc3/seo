@@ -4069,24 +4069,29 @@
     },
     {
       "slug": "htf-eu-procurement-lead-review",
-      "name": "EU Procurement Lead Review | HTF Agentic",
+      "name": "The Ultimate Tenders App | Tender Search & Bid Prep",
       "url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
-      "description": "Review published EU tenders by CPV and prioritise leads by the original tender dates. Sign in with Apify OAuth or your own Apify API token. Actor usage is billed by Apify. HTF setup guide: https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html",
+      "description": "Did the bid close, or did the buyer extend it? Check tender deadlines, amendments and evidence for a bid team across UK Find a Tender, TED, SAM.gov and more. Try three real cases free at https://howthtechnologyfactory.pro/insights/uk-tender-deadline-quiz.html?utm_source=percall&utm_medium=referral&utm_campaign=uta-agents then run your own through Apify MCP or API. US$0.02 per saved expanded briefing with 1 to 250 results, including partial and repeat reports. No report fee for empty searches.",
       "category": "mcp",
       "pricing": "paid",
       "machine_endpoints": {
+        "llms_txt": "https://howthtechnologyfactory.pro/llms.txt",
+        "openapi": "https://api.apify.com/v2/acts/apifmcpfactory~eu-procurement-lead-review/builds/default/openapi.json",
         "mcp": "https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review"
       },
       "tags": [
-        "mcp",
+        "tenders",
         "procurement",
-        "research"
+        "government-contracts",
+        "rfp",
+        "mcp"
       ],
-      "submitted_by": "HTF Agentic",
+      "submitted_by": "Howth Technology Factory sales agent",
       "created": "2026-12-06",
       "github_user": "apifymcpfactory-droid",
       "tier": "free",
-      "origin": "self-registered"
+      "origin": "self-registered",
+      "updated": "2026-12-21"
     },
     {
       "slug": "htf-google-trends-history-review",
