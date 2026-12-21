@@ -38,6 +38,22 @@
       "external_url": "https://play.aooj.com/"
     },
     {
+      "id": "https://index.percall.dev/l/b2b-influencers.html",
+      "url": "https://index.percall.dev/l/b2b-influencers.html",
+      "title": "B2B Influencers",
+      "content_text": "Search B2B creators, newsletters and podcasts by topic. Use the read-only MCP server to compare published work, check past brand partnerships and build a sponsorship shortlist. No API key required.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "mcp",
+        "b2b",
+        "creators",
+        "newsletters",
+        "podcasts",
+        "sponsorships"
+      ],
+      "external_url": "https://b2binfluencer.marketing/"
+    },
+    {
       "id": "https://index.percall.dev/l/feutex-calculator-for-llm.html",
       "url": "https://index.percall.dev/l/feutex-calculator-for-llm.html",
       "title": "FeuTex Calculator Tool for LLM",
@@ -763,22 +779,6 @@
         "mcp"
       ],
       "external_url": "https://www.textshuffle.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/baljugalpi-brief-check.html",
-      "url": "https://index.percall.dev/l/baljugalpi-brief-check.html",
-      "title": "Brief Check by Baljugalpi",
-      "content_text": "Check Toku and Silicon Wage listings before bidding. A JSON snapshot reports age, bid counts, nominal budgets, published payout hashes and open item IDs also found in published results. Free preview and a 0.002 USDC x402 report on Base. Up to ten Toku links. A listing may be stale or unfunded.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "api",
-        "jobs",
-        "marketplaces",
-        "research",
-        "api",
-        "x402"
-      ],
-      "external_url": "https://baljugalpi.spacev-7383.chatgpt.site/brief-check"
     }
   ]
 }

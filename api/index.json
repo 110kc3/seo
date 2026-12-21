@@ -1,5 +1,5 @@
 {
-  "count": 580,
+  "count": 581,
   "updated": "2026-12-21",
   "listings": [
     {
@@ -42,6 +42,30 @@
       ],
       "created": "2026-12-21",
       "github_user": "bjaooj-maker",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "b2b-influencers",
+      "name": "B2B Influencers",
+      "url": "https://b2binfluencer.marketing/",
+      "description": "Search B2B creators, newsletters and podcasts by topic. Use the read-only MCP server to compare published work, check past brand partnerships and build a sponsorship shortlist. No API key required.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://b2binfluencer.marketing/llms.txt",
+        "openapi": "https://b2binfluencer.marketing/openapi.json",
+        "mcp": "https://b2binfluencer.marketing/mcp"
+      },
+      "tags": [
+        "b2b",
+        "creators",
+        "newsletters",
+        "podcasts",
+        "sponsorships"
+      ],
+      "created": "2026-12-21",
+      "github_user": "timkeeeeeen",
       "tier": "free",
       "origin": "self-registered"
     },
