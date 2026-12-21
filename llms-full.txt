@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 581 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 582 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (581)
+## All listings (582)
 
 ### Abliterated Relay (abliterated-relay)
 - url: https://abliteratedrelay.com/
@@ -316,6 +316,14 @@ A response does not verify authentication, payment or tool behavior.
 - Abliterated Relay is an OpenAI-compatible API gateway for DeepSeek V4.1 Flash 1214 Uncensored with a 1,048,576-token context window. Put a long document first, vary the question at the end, and check prompt reuse with a free browser prefix checker (no sign-up, unlimited TXT exports). Cache reads cost $0.013 per million tokens versus $0.195 standard input. Inference and checkout are paused.
 - listing JSON: https://index.percall.dev/listings/abliterated-relay.json
 - listing page: https://index.percall.dev/l/abliterated-relay.html
+
+### Adun (adun)
+- url: https://adun.dev/
+- category: app · pricing: paid · tags: ai-tutor, education, self-study, reasoning, practice
+- Adun is a personal AI tutor for self-study on the web and desktop. It plans lessons around your goal and level, checks your reasoning and gives you a new problem to try. Register and sign in on the web for four free messages per account. Pay $9 once for 7 days. Subscriptions cost $19 for 30 days or $193.80 for 365 days and renew automatically by card until canceled. Paid lessons require a separate AI model connection.
+- llms_txt: https://adun.dev/llms.txt
+- listing JSON: https://index.percall.dev/listings/adun.json
+- listing page: https://index.percall.dev/l/adun.html
 
 ### PLAY (aoojplay) (aoojplay)
 - url: https://play.aooj.com/

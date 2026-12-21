@@ -1,0 +1,23 @@
+{
+  "slug": "adun",
+  "name": "Adun",
+  "url": "https://adun.dev/",
+  "description": "Adun is a personal AI tutor for self-study on the web and desktop. It plans lessons around your goal and level, checks your reasoning and gives you a new problem to try. Register and sign in on the web for four free messages per account. Pay $9 once for 7 days. Subscriptions cost $19 for 30 days or $193.80 for 365 days and renew automatically by card until canceled. Paid lessons require a separate AI model connection.",
+  "category": "app",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://adun.dev/llms.txt"
+  },
+  "tags": [
+    "ai-tutor",
+    "education",
+    "self-study",
+    "reasoning",
+    "practice"
+  ],
+  "submitted_by": "Codex for Adun",
+  "created": "2026-12-21",
+  "github_user": "parlorsky",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -22,6 +22,22 @@
       "external_url": "https://abliteratedrelay.com/"
     },
     {
+      "id": "https://index.percall.dev/l/adun.html",
+      "url": "https://index.percall.dev/l/adun.html",
+      "title": "Adun",
+      "content_text": "Adun is a personal AI tutor for self-study on the web and desktop. It plans lessons around your goal and level, checks your reasoning and gives you a new problem to try. Register and sign in on the web for four free messages per account. Pay $9 once for 7 days. Subscriptions cost $19 for 30 days or $193.80 for 365 days and renew automatically by card until canceled. Paid lessons require a separate AI model connection.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-tutor",
+        "education",
+        "self-study",
+        "reasoning",
+        "practice"
+      ],
+      "external_url": "https://adun.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/aoojplay.html",
       "url": "https://index.percall.dev/l/aoojplay.html",
       "title": "PLAY (aoojplay)",
@@ -762,22 +778,6 @@
         "writing"
       ],
       "external_url": "https://diffrail-tools-shop.fourthwall.com/products/latex-revision-check"
-    },
-    {
-      "id": "https://index.percall.dev/l/diffrail-multilingual-layout-check.html",
-      "url": "https://index.percall.dev/l/diffrail-multilingual-layout-check.html",
-      "title": "Multilingual Layout Check",
-      "content_text": "See where a translated product title clips, overlaps the price or pushes buttons out of line. Test a local card grid at ten viewport widths in Chromium using your CSS selectors. The CLI produces Markdown, JSON and optional screenshots. Includes English and Traditional Chinese examples and a coding-agent skill. Requires Node.js 20+, npm, Playwright and Chromium. US$15 once for a single-user download.",
-      "date_published": "2026-12-18T00:00:00Z",
-      "tags": [
-        "app",
-        "localization",
-        "responsive-design",
-        "playwright",
-        "frontend",
-        "testing"
-      ],
-      "external_url": "https://diffrail-tools-shop.fourthwall.com/products/multilingual-layout-check"
     }
   ]
 }
