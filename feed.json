@@ -22,6 +22,22 @@
       "external_url": "https://play.aooj.com/"
     },
     {
+      "id": "https://index.percall.dev/l/feutex-tools.html",
+      "url": "https://index.percall.dev/l/feutex-tools.html",
+      "title": "FeuTex Tools",
+      "content_text": "Search for a browser tool by task, from converting CSV to JSON to checking color contrast. Developers and AI assistants can use FeuTex's REST API and MCP server to discover tools, inspect input schemas and run supported operations. Some tasks open in the browser for local processing.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "app",
+        "data-conversion",
+        "developer-tools",
+        "mcp",
+        "calculators",
+        "text-processing"
+      ],
+      "external_url": "https://feutex.com/tools/"
+    },
+    {
       "id": "https://index.percall.dev/l/apmix.html",
       "url": "https://index.percall.dev/l/apmix.html",
       "title": "apmix — каталог бытовой техники",
@@ -753,21 +769,6 @@
         "serp"
       ],
       "external_url": "https://github.com/scrapingrabbit/scrapingrabbit-mcp"
-    },
-    {
-      "id": "https://index.percall.dev/l/valuedge-stock-analysis.html",
-      "url": "https://index.percall.dev/l/valuedge-stock-analysis.html",
-      "title": "ValuEdge Stock Analysis",
-      "content_text": "Research stock fundamentals and estimated fair value in an MCP-compatible assistant. Compare AAPL and MSFT and review the assumptions behind each estimate. Ticker lookup is available without signing in; valuation, fundamentals and comparisons require ValuEdge OAuth and use your account allowance. No brokerage trade execution.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "mcp",
-        "finance",
-        "stock-analysis",
-        "stock-valuation",
-        "equity-research"
-      ],
-      "external_url": "https://valuedge.app/connect"
     }
   ]
 }

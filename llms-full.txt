@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 571 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 572 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (571)
+## All listings (572)
 
 ### PLAY (aoojplay) (aoojplay)
 - url: https://play.aooj.com/
@@ -318,6 +318,16 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://github.com/bjaooj-maker/aoojplay
 - listing JSON: https://index.percall.dev/listings/aoojplay.json
 - listing page: https://index.percall.dev/l/aoojplay.html
+
+### FeuTex Tools (feutex-tools)
+- url: https://feutex.com/tools/
+- category: app · pricing: free · tags: data-conversion, developer-tools, mcp, calculators, text-processing
+- Search for a browser tool by task, from converting CSV to JSON to checking color contrast. Developers and AI assistants can use FeuTex's REST API and MCP server to discover tools, inspect input schemas and run supported operations. Some tasks open in the browser for local processing.
+- llms_txt: https://feutex.com/llms.txt
+- openapi: https://feutex.com/api/v1/openapi.json
+- mcp: https://feutex.com/mcp
+- listing JSON: https://index.percall.dev/listings/feutex-tools.json
+- listing page: https://index.percall.dev/l/feutex-tools.html
 
 ### apmix — каталог бытовой техники (apmix)
 - url: https://apmix.ru/ai

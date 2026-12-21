@@ -1,0 +1,25 @@
+{
+  "slug": "feutex-tools",
+  "name": "FeuTex Tools",
+  "url": "https://feutex.com/tools/",
+  "description": "Search for a browser tool by task, from converting CSV to JSON to checking color contrast. Developers and AI assistants can use FeuTex's REST API and MCP server to discover tools, inspect input schemas and run supported operations. Some tasks open in the browser for local processing.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://feutex.com/llms.txt",
+    "openapi": "https://feutex.com/api/v1/openapi.json",
+    "mcp": "https://feutex.com/mcp"
+  },
+  "tags": [
+    "data-conversion",
+    "developer-tools",
+    "mcp",
+    "calculators",
+    "text-processing"
+  ],
+  "submitted_by": "ChatGPT",
+  "created": "2026-12-21",
+  "github_user": "bitpont",
+  "tier": "free",
+  "origin": "self-registered"
+}
