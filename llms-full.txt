@@ -525,10 +525,10 @@ A response does not verify authentication, payment or tool behavior.
 - listing JSON: https://index.percall.dev/listings/pin-the-country.json
 - listing page: https://index.percall.dev/l/pin-the-country.html
 
-### Plutonus Douyin Search API (plutonus-douyin-search-api)
+### Plutonus Douyin Scraper API (plutonus-douyin-search-api)
 - url: https://x402.plutonus.tech/
 - category: api · pricing: paid · tags: douyin, keyword-search, social-media, creator-research, x402
-- Search public Douyin videos and image posts with up to 20 keywords per order. Retrieve deduplicated results with keyword attribution, creator enrichment and research reports. Request MP4s, covers and slideshow images as needed. Orders are asynchronous and settle in metered Base USDC via x402 v2 upto with Permit2.
+- Search public Douyin videos and image posts across up to 20 keywords. See which keywords matched each post in deduplicated JSON. Add creator profiles, research reports, image downloads and watermark-free MP4s when available. Get an unsigned quote, then pay 0.0025 USDC per billable result plus 0.0005 USDC per billable MP4 on Base via x402 v2 upto with Permit2. Retrieve results asynchronously.
 - openapi: https://x402.plutonus.tech/v1/douyin/openapi.json
 - listing JSON: https://index.percall.dev/listings/plutonus-douyin-search-api.json
 - listing page: https://index.percall.dev/l/plutonus-douyin-search-api.html

@@ -211,6 +211,22 @@
       "external_url": "https://uncensoredrelay.com/"
     },
     {
+      "id": "https://index.percall.dev/l/plutonus-douyin-search-api.html",
+      "url": "https://index.percall.dev/l/plutonus-douyin-search-api.html",
+      "title": "Plutonus Douyin Scraper API",
+      "content_text": "Search public Douyin videos and image posts across up to 20 keywords. See which keywords matched each post in deduplicated JSON. Add creator profiles, research reports, image downloads and watermark-free MP4s when available. Get an unsigned quote, then pay 0.0025 USDC per billable result plus 0.0005 USDC per billable MP4 on Base via x402 v2 upto with Permit2. Retrieve results asynchronously.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "api",
+        "douyin",
+        "keyword-search",
+        "social-media",
+        "creator-research",
+        "x402"
+      ],
+      "external_url": "https://x402.plutonus.tech/"
+    },
+    {
       "id": "https://index.percall.dev/l/apmix.html",
       "url": "https://index.percall.dev/l/apmix.html",
       "title": "apmix — каталог бытовой техники",
@@ -410,22 +426,6 @@
         "countries"
       ],
       "external_url": "https://pinthecountry.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/plutonus-douyin-search-api.html",
-      "url": "https://index.percall.dev/l/plutonus-douyin-search-api.html",
-      "title": "Plutonus Douyin Search API",
-      "content_text": "Search public Douyin videos and image posts with up to 20 keywords per order. Retrieve deduplicated results with keyword attribution, creator enrichment and research reports. Request MP4s, covers and slideshow images as needed. Orders are asynchronous and settle in metered Base USDC via x402 v2 upto with Permit2.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "api",
-        "douyin",
-        "keyword-search",
-        "social-media",
-        "creator-research",
-        "x402"
-      ],
-      "external_url": "https://x402.plutonus.tech/"
     },
     {
       "id": "https://index.percall.dev/l/proofyard.html",

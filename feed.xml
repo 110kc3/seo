@@ -111,6 +111,14 @@
     <description>Uncensored Relay is an OpenAI-compatible chat API for the listed model deepseek-v4.1-flash-1214-uncensored. The base URL is https://uncensoredrelay.com/v1 with POST /v1/chat/completions and GET /v1/models. Its browser-based chat JSON builder exports requests for free with no sign-up. Token rates: standard input $0.195, cache reads $0.013, output $0.780 per million tokens. The site states inference and payments are currently paused.</description>
   </item>
   <item>
+    <title>Plutonus Douyin Scraper API</title>
+    <link>https://index.percall.dev/l/plutonus-douyin-search-api.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/plutonus-douyin-search-api.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Search public Douyin videos and image posts across up to 20 keywords. See which keywords matched each post in deduplicated JSON. Add creator profiles, research reports, image downloads and watermark-free MP4s when available. Get an unsigned quote, then pay 0.0025 USDC per billable result plus 0.0005 USDC per billable MP4 on Base via x402 v2 upto with Permit2. Retrieve results asynchronously.</description>
+  </item>
+  <item>
     <title>apmix — каталог бытовой техники</title>
     <link>https://index.percall.dev/l/apmix.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/apmix.html</guid>
@@ -213,14 +221,6 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A geography game in which five clues each ask for a country on a world map. An unusual correct answer earns more distance. Try the shared Daily Passport or start another expedition in Endless mode. The game is independent of Farflung and explains the scoring in its rules.</description>
-  </item>
-  <item>
-    <title>Plutonus Douyin Search API</title>
-    <link>https://index.percall.dev/l/plutonus-douyin-search-api.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/plutonus-douyin-search-api.html</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Search public Douyin videos and image posts with up to 20 keywords per order. Retrieve deduplicated results with keyword attribution, creator enrichment and research reports. Request MP4s, covers and slideshow images as needed. Orders are asynchronous and settle in metered Base USDC via x402 v2 upto with Permit2.</description>
   </item>
   <item>
     <title>Proofyard</title>
