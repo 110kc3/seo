@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 583 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 580 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (583)
+## All listings (580)
 
 ### Abliterated Relay (abliterated-relay)
 - url: https://abliteratedrelay.com/
@@ -4145,13 +4145,6 @@ A response does not verify authentication, payment or tool behavior.
 - listing JSON: https://index.percall.dev/listings/invoiceadept.json
 - listing page: https://index.percall.dev/l/invoiceadept.html
 
-### Clarity (clarity-x402-base)
-- url: https://agent-tools.cloud/services/desktop-o99r0sf-tail935fba-ts-net-sub899
-- category: api · pricing: paid · tags: x402, base, usdc, research, agent
-- Base mainnet x402 AI research service for humans and agents. Free discovery at /.well-known/x402. External Base USDC payers: $2 research report and $0.001 OpenAI-compatible chat.
-- listing JSON: https://index.percall.dev/listings/clarity-x402-base.json
-- listing page: https://index.percall.dev/l/clarity-x402-base.html
-
 ### DeskBot (deskbot)
 - url: https://deskbot.store
 - category: app · pricing: paid · tags: trading, automation, desktop, fintech
@@ -4492,15 +4485,6 @@ A response does not verify authentication, payment or tool behavior.
 - listing JSON: https://index.percall.dev/listings/the-human-record.json
 - listing page: https://index.percall.dev/l/the-human-record.html
 
-### Obol Blockchain Data (obol-blockchain-data)
-- url: https://obol.danieldutoit.net
-- category: api · pricing: paid · tags: x402, blockchain-data, address-labels, sanctions, market-data
-- Independent pay-per-call blockchain data API offering exact address labels, sanctions screening, transaction lookups, market history, and multi-provider network snapshots. Nineteen routes settle canonical USDC on Base through x402; exact address-label misses are free.
-- llms_txt: https://obol.danieldutoit.net/llms.txt
-- openapi: https://obol.danieldutoit.net/openapi.json
-- listing JSON: https://index.percall.dev/listings/obol-blockchain-data.json
-- listing page: https://index.percall.dev/l/obol-blockchain-data.html
-
 ### msgboard.dev (msgboard)
 - url: https://msgboard.dev
 - category: api · pricing: free
@@ -4599,14 +4583,6 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mcp.100hires.com/mcp
 - listing JSON: https://index.percall.dev/listings/100hires-ai-ats-recruitment-software.json
 - listing page: https://index.percall.dev/l/100hires-ai-ats-recruitment-software.html
-
-### 3TG Test Generation (3tg-test-generation)
-- url: https://3tg.dev
-- category: mcp · pricing: free · tags: mcp, remote
-- 3rd Generation Testing (3TG) — generate deterministic test suites from Markdown spec tables via MCP.
-- mcp: https://mcp.3tg.dev/mcp
-- listing JSON: https://index.percall.dev/listings/3tg-test-generation.json
-- listing page: https://index.percall.dev/l/3tg-test-generation.html
 
 ### AI Visibility Checker (ai-visibility-checker)
 - url: https://aivisibility.agentexchange.work

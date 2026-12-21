@@ -1,21 +1,21 @@
 {
   "$comment": "Liveness of a rotating sample of the x402 catalog. Alive means the host answered at all — 402 and 401 are correct answers here, so only transport failures and 5xx count against an endpoint. Entries are flagged after 2 consecutive misses and never hidden from search.",
   "source": "Coinbase CDP x402 Bazaar",
-  "probed_at": "2026-12-14",
+  "probed_at": "2026-12-21",
   "catalog_size": 46921,
-  "cursor": 21,
+  "cursor": 22,
   "slice": 600,
   "stride": 78,
   "runs_per_full_pass": 78,
   "window": {
     "probed": 600,
-    "ok": 591,
-    "unreachable": 9,
+    "ok": 595,
+    "unreachable": 5,
     "untestable": 0
   },
-  "answered_share": 0.985,
+  "answered_share": 0.9917,
   "confirmed_unreachable": 1,
-  "tracked_unreachable": 32,
+  "tracked_unreachable": 37,
   "unreachable": [
     {
       "url": "https://polynews.news/api/v1/feed",
@@ -240,6 +240,41 @@
       "misses": 1,
       "since": "2026-12-14",
       "last_checked": "2026-12-14"
+    },
+    {
+      "url": "https://dev.gavedu.com/x402/candles",
+      "reason": "HTTP 502",
+      "misses": 1,
+      "since": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "url": "https://health-evidence-x402.onrender.com/nih-factsheet",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "url": "https://interai-x402.intellaisolution.com/v1/chat/completions",
+      "reason": "timeout after 8000ms",
+      "misses": 1,
+      "since": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "url": "https://x402-seller-m8nx.onrender.com/extract-tables",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-21",
+      "last_checked": "2026-12-21"
+    },
+    {
+      "url": "https://x402atlas.xyz/api/feargreed",
+      "reason": "HTTP 503",
+      "misses": 1,
+      "since": "2026-12-21",
+      "last_checked": "2026-12-21"
     }
   ]
 }

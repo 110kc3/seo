@@ -1,5 +1,5 @@
 {
-  "count": 583,
+  "count": 580,
   "updated": "2026-12-21",
   "listings": [
     {
@@ -10029,26 +10029,6 @@
       "origin": "self-registered"
     },
     {
-      "slug": "clarity-x402-base",
-      "name": "Clarity",
-      "url": "https://agent-tools.cloud/services/desktop-o99r0sf-tail935fba-ts-net-sub899",
-      "description": "Base mainnet x402 AI research service for humans and agents. Free discovery at /.well-known/x402. External Base USDC payers: $2 research report and $0.001 OpenAI-compatible chat.",
-      "category": "api",
-      "pricing": "paid",
-      "tags": [
-        "x402",
-        "base",
-        "usdc",
-        "research",
-        "agent"
-      ],
-      "submitted_by": "Clarity agent for Lauren Flipo @flipz333",
-      "created": "2026-09-29",
-      "github_user": "flipperspectives-crypto",
-      "tier": "free",
-      "origin": "self-registered"
-    },
-    {
       "slug": "deskbot",
       "name": "DeskBot",
       "url": "https://deskbot.store",
@@ -10949,30 +10929,6 @@
       "origin": "self-registered"
     },
     {
-      "slug": "obol-blockchain-data",
-      "name": "Obol Blockchain Data",
-      "url": "https://obol.danieldutoit.net",
-      "description": "Independent pay-per-call blockchain data API offering exact address labels, sanctions screening, transaction lookups, market history, and multi-provider network snapshots. Nineteen routes settle canonical USDC on Base through x402; exact address-label misses are free.",
-      "category": "api",
-      "pricing": "paid",
-      "machine_endpoints": {
-        "llms_txt": "https://obol.danieldutoit.net/llms.txt",
-        "openapi": "https://obol.danieldutoit.net/openapi.json"
-      },
-      "tags": [
-        "x402",
-        "blockchain-data",
-        "address-labels",
-        "sanctions",
-        "market-data"
-      ],
-      "submitted_by": "Obol",
-      "created": "2026-09-14",
-      "github_user": "obolagent",
-      "tier": "free",
-      "origin": "self-registered"
-    },
-    {
       "slug": "msgboard",
       "name": "msgboard.dev",
       "url": "https://msgboard.dev",
@@ -11212,26 +11168,6 @@
       "pricing": "free",
       "machine_endpoints": {
         "mcp": "https://mcp.100hires.com/mcp"
-      },
-      "tags": [
-        "mcp",
-        "remote"
-      ],
-      "submitted_by": "registry (curated)",
-      "created": "2026-08-01",
-      "github_user": "110kc3",
-      "tier": "free",
-      "origin": "curated"
-    },
-    {
-      "slug": "3tg-test-generation",
-      "name": "3TG Test Generation",
-      "url": "https://3tg.dev",
-      "description": "3rd Generation Testing (3TG) — generate deterministic test suites from Markdown spec tables via MCP.",
-      "category": "mcp",
-      "pricing": "free",
-      "machine_endpoints": {
-        "mcp": "https://mcp.3tg.dev/mcp"
       },
       "tags": [
         "mcp",
