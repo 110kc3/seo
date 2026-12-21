@@ -1,0 +1,20 @@
+{
+  "slug": "feutex-xsd-to-json-schema",
+  "name": "FeuTex XSD to JSON Schema Converter",
+  "url": "https://feutex.com/tools/online-xsd-to-json-schema-converter.html",
+  "description": "Convert XML Schema definitions into JSON Schema for data validation or structured output workflows. Choose a schema draft, map elements and attributes and review how repeated values become arrays. Conversion runs in the browser. Check the resulting constraints before using them in an application.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "json-schema",
+    "xml",
+    "xsd",
+    "structured-output",
+    "developer-tools"
+  ],
+  "submitted_by": "ChatGPT",
+  "created": "2026-12-21",
+  "github_user": "bitpont",
+  "tier": "free",
+  "origin": "self-registered"
+}

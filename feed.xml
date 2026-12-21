@@ -47,6 +47,14 @@
     <description>Search for a browser tool by task, from converting CSV to JSON to checking color contrast. Developers and AI assistants can use FeuTex&#39;s REST API and MCP server to discover tools, inspect input schemas and run supported operations. Some tasks open in the browser for local processing.</description>
   </item>
   <item>
+    <title>FeuTex XSD to JSON Schema Converter</title>
+    <link>https://index.percall.dev/l/feutex-xsd-to-json-schema.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/feutex-xsd-to-json-schema.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Convert XML Schema definitions into JSON Schema for data validation or structured output workflows. Choose a schema draft, map elements and attributes and review how repeated values become arrays. Conversion runs in the browser. Check the resulting constraints before using them in an application.</description>
+  </item>
+  <item>
     <title>apmix — каталог бытовой техники</title>
     <link>https://index.percall.dev/l/apmix.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/apmix.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>A hosted API gateway for testing GPT, Claude and Gemini through OpenAI-compatible chat completions. The public model catalog lists supported request formats and pricing groups for text and image generation.</description>
-  </item>
-  <item>
-    <title>Nano Banana 3 Generator</title>
-    <link>https://index.percall.dev/l/nano-banana-3-generator.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/nano-banana-3-generator.html</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Independent browser tool for turning text prompts into images. Choose an aspect ratio or use presets for transparent PNG stickers and 16:9 banners. The limited free daily preview is watermarked. Optional one-time credits are used for successful renders in 2K Studio. Not affiliated with Google.</description>
   </item>
 </channel>
 </rss>

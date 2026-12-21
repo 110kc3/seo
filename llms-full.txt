@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 575 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 576 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (575)
+## All listings (576)
 
 ### PLAY (aoojplay) (aoojplay)
 - url: https://play.aooj.com/
@@ -351,6 +351,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://feutex.com/mcp
 - listing JSON: https://index.percall.dev/listings/feutex-tools.json
 - listing page: https://index.percall.dev/l/feutex-tools.html
+
+### FeuTex XSD to JSON Schema Converter (feutex-xsd-to-json-schema)
+- url: https://feutex.com/tools/online-xsd-to-json-schema-converter.html
+- category: app · pricing: free · tags: json-schema, xml, xsd, structured-output, developer-tools
+- Convert XML Schema definitions into JSON Schema for data validation or structured output workflows. Choose a schema draft, map elements and attributes and review how repeated values become arrays. Conversion runs in the browser. Check the resulting constraints before using them in an application.
+- listing JSON: https://index.percall.dev/listings/feutex-xsd-to-json-schema.json
+- listing page: https://index.percall.dev/l/feutex-xsd-to-json-schema.html
 
 ### apmix — каталог бытовой техники (apmix)
 - url: https://apmix.ru/ai

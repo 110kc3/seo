@@ -84,6 +84,22 @@
       "external_url": "https://feutex.com/tools/"
     },
     {
+      "id": "https://index.percall.dev/l/feutex-xsd-to-json-schema.html",
+      "url": "https://index.percall.dev/l/feutex-xsd-to-json-schema.html",
+      "title": "FeuTex XSD to JSON Schema Converter",
+      "content_text": "Convert XML Schema definitions into JSON Schema for data validation or structured output workflows. Choose a schema draft, map elements and attributes and review how repeated values become arrays. Conversion runs in the browser. Check the resulting constraints before using them in an application.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "app",
+        "json-schema",
+        "xml",
+        "xsd",
+        "structured-output",
+        "developer-tools"
+      ],
+      "external_url": "https://feutex.com/tools/online-xsd-to-json-schema-converter.html"
+    },
+    {
       "id": "https://index.percall.dev/l/apmix.html",
       "url": "https://index.percall.dev/l/apmix.html",
       "title": "apmix — каталог бытовой техники",
@@ -758,17 +774,6 @@
         "api"
       ],
       "external_url": "https://imixai.xyz/"
-    },
-    {
-      "id": "https://index.percall.dev/l/nano-banana-3-generator.html",
-      "url": "https://index.percall.dev/l/nano-banana-3-generator.html",
-      "title": "Nano Banana 3 Generator",
-      "content_text": "Independent browser tool for turning text prompts into images. Choose an aspect ratio or use presets for transparent PNG stickers and 16:9 banners. The limited free daily preview is watermarked. Optional one-time credits are used for successful renders in 2K Studio. Not affiliated with Google.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://nanobanana3generator.app/"
     }
   ]
 }
