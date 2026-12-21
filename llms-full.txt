@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 579 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 580 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (579)
+## All listings (580)
 
 ### Abliterated Relay (abliterated-relay)
 - url: https://abliteratedrelay.com/
@@ -373,6 +373,13 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://freeaigenerator.ai/llms.txt
 - listing JSON: https://index.percall.dev/listings/freeaigenerator-ai.json
 - listing page: https://index.percall.dev/l/freeaigenerator-ai.html
+
+### Heretic Relay (heretic-relay)
+- url: https://hereticrelay.com/
+- category: api · pricing: paid · tags: ai-api, openai-compatible, deepseek, ai-agents, cost-calculator
+- Heretic Relay is an OpenAI-compatible API for DeepSeek V4.1 Flash 1214 Uncensored, built around AI agent retries: agents reuse one X-Task-ID across attempts and report one final outcome. It publishes per-million-token rates and a free browser-based batch cost calculator with local CSV export. Agent inference and payments are paused at the time of writing.
+- listing JSON: https://index.percall.dev/listings/heretic-relay.json
+- listing page: https://index.percall.dev/l/heretic-relay.html
 
 ### Uncensored Relay (uncensored-relay)
 - url: https://uncensoredrelay.com/

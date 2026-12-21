@@ -132,6 +132,22 @@
       "external_url": "https://freeaigenerator.ai/ai-image-generator-no-signup/"
     },
     {
+      "id": "https://index.percall.dev/l/heretic-relay.html",
+      "url": "https://index.percall.dev/l/heretic-relay.html",
+      "title": "Heretic Relay",
+      "content_text": "Heretic Relay is an OpenAI-compatible API for DeepSeek V4.1 Flash 1214 Uncensored, built around AI agent retries: agents reuse one X-Task-ID across attempts and report one final outcome. It publishes per-million-token rates and a free browser-based batch cost calculator with local CSV export. Agent inference and payments are paused at the time of writing.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "api",
+        "ai-api",
+        "openai-compatible",
+        "deepseek",
+        "ai-agents",
+        "cost-calculator"
+      ],
+      "external_url": "https://hereticrelay.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/uncensored-relay.html",
       "url": "https://index.percall.dev/l/uncensored-relay.html",
       "title": "Uncensored Relay",
@@ -763,22 +779,6 @@
         "x402"
       ],
       "external_url": "https://baljugalpi.spacev-7383.chatgpt.site/brief-check"
-    },
-    {
-      "id": "https://index.percall.dev/l/baljugalpi-order-recheck.html",
-      "url": "https://index.percall.dev/l/baljugalpi-order-recheck.html",
-      "title": "Order Recheck by Baljugalpi",
-      "content_text": "Compare an already-sent order CSV with the latest export offline. Flag repeated lines, changed quantities and cancellations, then export an Excel review and drafts by supplier. Basic runs in desktop Chrome. Standard adds a Node.js CLI, SKILL.md and a separate Korean workbook tool. Free worked ZIP, paid one-shop licenses via Toku or x402 on Base.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "app",
-        "csv",
-        "excel",
-        "ecommerce",
-        "offline",
-        "x402"
-      ],
-      "external_url": "https://baljugalpi.spacev-7383.chatgpt.site/order-recheck"
     }
   ]
 }

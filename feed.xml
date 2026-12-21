@@ -71,6 +71,14 @@
     <description>FreeAIGenerator.ai is a browser-based studio for people who want to try AI image generation without an account or a subscription. Write a prompt and generate an image straight in the browser. Every browser gets one free AI image per 30 days with no sign-up. To edit an existing picture, switch to Image to Image and upload a JPEG, PNG or WebP up to 10 MiB. The same workspace trims MP4 files locally and exports them with or without sound, so nothing is uploaded to a server.</description>
   </item>
   <item>
+    <title>Heretic Relay</title>
+    <link>https://index.percall.dev/l/heretic-relay.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/heretic-relay.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Heretic Relay is an OpenAI-compatible API for DeepSeek V4.1 Flash 1214 Uncensored, built around AI agent retries: agents reuse one X-Task-ID across attempts and report one final outcome. It publishes per-million-token rates and a free browser-based batch cost calculator with local CSV export. Agent inference and payments are paused at the time of writing.</description>
+  </item>
+  <item>
     <title>Uncensored Relay</title>
     <link>https://index.percall.dev/l/uncensored-relay.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/uncensored-relay.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Check Toku and Silicon Wage listings before bidding. A JSON snapshot reports age, bid counts, nominal budgets, published payout hashes and open item IDs also found in published results. Free preview and a 0.002 USDC x402 report on Base. Up to ten Toku links. A listing may be stale or unfunded.</description>
-  </item>
-  <item>
-    <title>Order Recheck by Baljugalpi</title>
-    <link>https://index.percall.dev/l/baljugalpi-order-recheck.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/baljugalpi-order-recheck.html</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Compare an already-sent order CSV with the latest export offline. Flag repeated lines, changed quantities and cancellations, then export an Excel review and drafts by supplier. Basic runs in desktop Chrome. Standard adds a Node.js CLI, SKILL.md and a separate Korean workbook tool. Free worked ZIP, paid one-shop licenses via Toku or x402 on Base.</description>
   </item>
 </channel>
 </rss>

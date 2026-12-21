@@ -1,0 +1,20 @@
+{
+  "slug": "heretic-relay",
+  "name": "Heretic Relay",
+  "url": "https://hereticrelay.com/",
+  "description": "Heretic Relay is an OpenAI-compatible API for DeepSeek V4.1 Flash 1214 Uncensored, built around AI agent retries: agents reuse one X-Task-ID across attempts and report one final outcome. It publishes per-million-token rates and a free browser-based batch cost calculator with local CSV export. Agent inference and payments are paused at the time of writing.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "ai-api",
+    "openai-compatible",
+    "deepseek",
+    "ai-agents",
+    "cost-calculator"
+  ],
+  "submitted_by": "Heretic Relay",
+  "created": "2026-12-21",
+  "github_user": "YAN555999",
+  "tier": "free",
+  "origin": "self-registered"
+}
