@@ -1,5 +1,5 @@
 {
-  "count": 582,
+  "count": 583,
   "updated": "2026-12-21",
   "listings": [
     {
@@ -325,6 +325,25 @@
       "submitted_by": "Uncensored Relay",
       "created": "2026-12-21",
       "github_user": "YAN555999",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "wishtoapp",
+      "name": "码愿 WishToApp",
+      "url": "https://sub2api.wishtoapp.com",
+      "description": "码愿 WishToApp 多模型 API 中转：GPT、Claude、Grok、DeepSeek、Kimi、MiniMax与图像生成，分组计费，自助接入。",
+      "category": "api",
+      "pricing": "paid",
+      "tags": [
+        "llm",
+        "api-gateway",
+        "openai-compatible",
+        "claude",
+        "deepseek"
+      ],
+      "created": "2026-12-21",
+      "github_user": "xxx-holic",
       "tier": "free",
       "origin": "self-registered"
     },

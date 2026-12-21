@@ -243,6 +243,22 @@
       "external_url": "https://uncensoredrelay.com/"
     },
     {
+      "id": "https://index.percall.dev/l/wishtoapp.html",
+      "url": "https://index.percall.dev/l/wishtoapp.html",
+      "title": "码愿 WishToApp",
+      "content_text": "码愿 WishToApp 多模型 API 中转：GPT、Claude、Grok、DeepSeek、Kimi、MiniMax与图像生成，分组计费，自助接入。",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "api",
+        "llm",
+        "api-gateway",
+        "openai-compatible",
+        "claude",
+        "deepseek"
+      ],
+      "external_url": "https://sub2api.wishtoapp.com"
+    },
+    {
       "id": "https://index.percall.dev/l/plutonus-douyin-search-api.html",
       "url": "https://index.percall.dev/l/plutonus-douyin-search-api.html",
       "title": "Plutonus Douyin Scraper API",
@@ -762,22 +778,6 @@
         "handoff"
       ],
       "external_url": "https://diffrail-tools-shop.fourthwall.com/products/agent-handoff-check"
-    },
-    {
-      "id": "https://index.percall.dev/l/diffrail-latex-revision-check.html",
-      "url": "https://index.percall.dev/l/diffrail-latex-revision-check.html",
-      "title": "LaTeX Revision Check",
-      "content_text": "Spot a changed citation even when the number of distinct references stays the same. Compare the same main .tex file in two local snapshots, locate added and removed keys, check repeat counts and detect changes to selected files using SHA-256. Includes text and JSON output, example manuscripts and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.",
-      "date_published": "2026-12-18T00:00:00Z",
-      "tags": [
-        "app",
-        "latex",
-        "citations",
-        "research",
-        "python",
-        "writing"
-      ],
-      "external_url": "https://diffrail-tools-shop.fourthwall.com/products/latex-revision-check"
     }
   ]
 }

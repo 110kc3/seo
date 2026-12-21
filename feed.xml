@@ -127,6 +127,14 @@
     <description>Uncensored Relay is an OpenAI-compatible chat API for the listed model deepseek-v4.1-flash-1214-uncensored. The base URL is https://uncensoredrelay.com/v1 with POST /v1/chat/completions and GET /v1/models. Its browser-based chat JSON builder exports requests for free with no sign-up. Token rates: standard input $0.195, cache reads $0.013, output $0.780 per million tokens. The site states inference and payments are currently paused.</description>
   </item>
   <item>
+    <title>码愿 WishToApp</title>
+    <link>https://index.percall.dev/l/wishtoapp.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/wishtoapp.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>码愿 WishToApp 多模型 API 中转：GPT、Claude、Grok、DeepSeek、Kimi、MiniMax与图像生成，分组计费，自助接入。</description>
+  </item>
+  <item>
     <title>Plutonus Douyin Scraper API</title>
     <link>https://index.percall.dev/l/plutonus-douyin-search-api.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/plutonus-douyin-search-api.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Check whether a passing test run belongs to the build you are handing over. This local Python CLI compares a JSON checklist and test record against the target revision, flags missing or skipped checks and exports a rerun list in Markdown or JSON. Includes example records, templates and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.</description>
-  </item>
-  <item>
-    <title>LaTeX Revision Check</title>
-    <link>https://index.percall.dev/l/diffrail-latex-revision-check.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/diffrail-latex-revision-check.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Spot a changed citation even when the number of distinct references stays the same. Compare the same main .tex file in two local snapshots, locate added and removed keys, check repeat counts and detect changes to selected files using SHA-256. Includes text and JSON output, example manuscripts and a coding-agent skill. Requires Python 3.10+. US$12 once for a single-user download.</description>
   </item>
 </channel>
 </rss>
