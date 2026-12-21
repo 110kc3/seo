@@ -116,6 +116,22 @@
       "external_url": "https://freeaigenerator.ai/ai-image-generator-no-signup/"
     },
     {
+      "id": "https://index.percall.dev/l/uncensored-relay.html",
+      "url": "https://index.percall.dev/l/uncensored-relay.html",
+      "title": "Uncensored Relay",
+      "content_text": "Uncensored Relay is an OpenAI-compatible chat API for the listed model deepseek-v4.1-flash-1214-uncensored. The base URL is https://uncensoredrelay.com/v1 with POST /v1/chat/completions and GET /v1/models. Its browser-based chat JSON builder exports requests for free with no sign-up. Token rates: standard input $0.195, cache reads $0.013, output $0.780 per million tokens. The site states inference and payments are currently paused.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "api",
+        "ai-api",
+        "openai-compatible",
+        "chat-json",
+        "deepseek",
+        "uncensored"
+      ],
+      "external_url": "https://uncensoredrelay.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/apmix.html",
       "url": "https://index.percall.dev/l/apmix.html",
       "title": "apmix — каталог бытовой техники",
@@ -763,22 +779,6 @@
         "multilingual"
       ],
       "external_url": "https://github.com/healthvietnam/healthvietnam.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/instockfetch.html",
-      "url": "https://index.percall.dev/l/instockfetch.html",
-      "title": "InStockFetch",
-      "content_text": "Read-only Target US retail data for developers and AI agents. Search products, check local stock by ZIP code, and retrieve prices, reviews and store information through a REST API or hosted Streamable HTTP MCP server. An InStockFetch API key is required. New accounts receive a one-time trial allowance.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "mcp",
-        "target",
-        "retail-data",
-        "inventory",
-        "ecommerce",
-        "rest-api"
-      ],
-      "external_url": "https://instockfetch.com/"
     }
   ]
 }

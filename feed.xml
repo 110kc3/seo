@@ -63,6 +63,14 @@
     <description>FreeAIGenerator.ai is a browser-based studio for people who want to try AI image generation without an account or a subscription. Write a prompt and generate an image straight in the browser. Every browser gets one free AI image per 30 days with no sign-up. To edit an existing picture, switch to Image to Image and upload a JPEG, PNG or WebP up to 10 MiB. The same workspace trims MP4 files locally and exports them with or without sound, so nothing is uploaded to a server.</description>
   </item>
   <item>
+    <title>Uncensored Relay</title>
+    <link>https://index.percall.dev/l/uncensored-relay.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/uncensored-relay.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Uncensored Relay is an OpenAI-compatible chat API for the listed model deepseek-v4.1-flash-1214-uncensored. The base URL is https://uncensoredrelay.com/v1 with POST /v1/chat/completions and GET /v1/models. Its browser-based chat JSON builder exports requests for free with no sign-up. Token rates: standard input $0.195, cache reads $0.013, output $0.780 per million tokens. The site states inference and payments are currently paused.</description>
+  </item>
+  <item>
     <title>apmix — каталог бытовой техники</title>
     <link>https://index.percall.dev/l/apmix.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/apmix.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Free, zero-auth Streamable HTTP MCP server (6 read-only tools), 5 installable clinical/nutrition Agent Skills (SKILL.md), and 41 open medical calculators calibrated for Southeast Asian populations across 8 live languages (15-language directory), licensed under CC BY 4.0.</description>
-  </item>
-  <item>
-    <title>InStockFetch</title>
-    <link>https://index.percall.dev/l/instockfetch.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/instockfetch.html</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Read-only Target US retail data for developers and AI agents. Search products, check local stock by ZIP code, and retrieve prices, reviews and store information through a REST API or hosted Streamable HTTP MCP server. An InStockFetch API key is required. New accounts receive a one-time trial allowance.</description>
   </item>
 </channel>
 </rss>

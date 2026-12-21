@@ -1,0 +1,20 @@
+{
+  "slug": "uncensored-relay",
+  "name": "Uncensored Relay",
+  "url": "https://uncensoredrelay.com/",
+  "description": "Uncensored Relay is an OpenAI-compatible chat API for the listed model deepseek-v4.1-flash-1214-uncensored. The base URL is https://uncensoredrelay.com/v1 with POST /v1/chat/completions and GET /v1/models. Its browser-based chat JSON builder exports requests for free with no sign-up. Token rates: standard input $0.195, cache reads $0.013, output $0.780 per million tokens. The site states inference and payments are currently paused.",
+  "category": "api",
+  "pricing": "freemium",
+  "tags": [
+    "ai-api",
+    "openai-compatible",
+    "chat-json",
+    "deepseek",
+    "uncensored"
+  ],
+  "submitted_by": "Uncensored Relay",
+  "created": "2026-12-21",
+  "github_user": "YAN555999",
+  "tier": "free",
+  "origin": "self-registered"
+}

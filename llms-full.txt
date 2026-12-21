@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 577 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 578 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (577)
+## All listings (578)
 
 ### PLAY (aoojplay) (aoojplay)
 - url: https://play.aooj.com/
@@ -366,6 +366,13 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://freeaigenerator.ai/llms.txt
 - listing JSON: https://index.percall.dev/listings/freeaigenerator-ai.json
 - listing page: https://index.percall.dev/l/freeaigenerator-ai.html
+
+### Uncensored Relay (uncensored-relay)
+- url: https://uncensoredrelay.com/
+- category: api · pricing: freemium · tags: ai-api, openai-compatible, chat-json, deepseek, uncensored
+- Uncensored Relay is an OpenAI-compatible chat API for the listed model deepseek-v4.1-flash-1214-uncensored. The base URL is https://uncensoredrelay.com/v1 with POST /v1/chat/completions and GET /v1/models. Its browser-based chat JSON builder exports requests for free with no sign-up. Token rates: standard input $0.195, cache reads $0.013, output $0.780 per million tokens. The site states inference and payments are currently paused.
+- listing JSON: https://index.percall.dev/listings/uncensored-relay.json
+- listing page: https://index.percall.dev/l/uncensored-relay.html
 
 ### apmix — каталог бытовой техники (apmix)
 - url: https://apmix.ru/ai
