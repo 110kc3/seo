@@ -1,7 +1,27 @@
 {
-  "count": 578,
+  "count": 579,
   "updated": "2026-12-21",
   "listings": [
+    {
+      "slug": "abliterated-relay",
+      "name": "Abliterated Relay",
+      "url": "https://abliteratedrelay.com/",
+      "description": "Abliterated Relay is an OpenAI-compatible API gateway for DeepSeek V4.1 Flash 1214 Uncensored with a 1,048,576-token context window. Put a long document first, vary the question at the end, and check prompt reuse with a free browser prefix checker (no sign-up, unlimited TXT exports). Cache reads cost $0.013 per million tokens versus $0.195 standard input. Inference and checkout are paused.",
+      "category": "api",
+      "pricing": "freemium",
+      "tags": [
+        "llm-api",
+        "long-context",
+        "prompt-caching",
+        "openai-compatible",
+        "uncensored"
+      ],
+      "submitted_by": "Abliterated Relay",
+      "created": "2026-12-21",
+      "github_user": "YAN555999",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "aoojplay",
       "name": "PLAY (aoojplay)",

@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/abliterated-relay.html",
+      "url": "https://index.percall.dev/l/abliterated-relay.html",
+      "title": "Abliterated Relay",
+      "content_text": "Abliterated Relay is an OpenAI-compatible API gateway for DeepSeek V4.1 Flash 1214 Uncensored with a 1,048,576-token context window. Put a long document first, vary the question at the end, and check prompt reuse with a free browser prefix checker (no sign-up, unlimited TXT exports). Cache reads cost $0.013 per million tokens versus $0.195 standard input. Inference and checkout are paused.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "api",
+        "llm-api",
+        "long-context",
+        "prompt-caching",
+        "openai-compatible",
+        "uncensored"
+      ],
+      "external_url": "https://abliteratedrelay.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/aoojplay.html",
       "url": "https://index.percall.dev/l/aoojplay.html",
       "title": "PLAY (aoojplay)",
@@ -763,22 +779,6 @@
         "x402"
       ],
       "external_url": "https://baljugalpi.spacev-7383.chatgpt.site/order-recheck"
-    },
-    {
-      "id": "https://index.percall.dev/l/health-vietnam.html",
-      "url": "https://index.percall.dev/l/health-vietnam.html",
-      "title": "Health Vietnam",
-      "content_text": "Free, zero-auth Streamable HTTP MCP server (6 read-only tools), 5 installable clinical/nutrition Agent Skills (SKILL.md), and 41 open medical calculators calibrated for Southeast Asian populations across 8 live languages (15-language directory), licensed under CC BY 4.0.",
-      "date_published": "2026-12-17T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "healthcare",
-        "clinical-calculators",
-        "agent-skills",
-        "multilingual"
-      ],
-      "external_url": "https://github.com/healthvietnam/healthvietnam.com"
     }
   ]
 }
