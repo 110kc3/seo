@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/dataveilai.html",
+      "url": "https://index.percall.dev/l/dataveilai.html",
+      "title": "DataVeilAI",
+      "content_text": "A prompt security web application that helps people detect sensitive data and review or redact it before sharing text with AI assistants. Offers a free scanner and optional paid features.",
+      "date_published": "2026-12-22T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-security",
+        "privacy",
+        "data-protection",
+        "prompt-security"
+      ],
+      "external_url": "https://dataveilai.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/elvin-ai-review-reply-tool.html",
       "url": "https://index.percall.dev/l/elvin-ai-review-reply-tool.html",
       "title": "Elvin Ai Review Reply Tool",
@@ -764,21 +779,6 @@
         "app"
       ],
       "external_url": "https://letter4u.org/"
-    },
-    {
-      "id": "https://index.percall.dev/l/tablethis.html",
-      "url": "https://index.percall.dev/l/tablethis.html",
-      "title": "TableThis",
-      "content_text": "Agent-built tables and wikis for individuals and teams. Link live, permission-aware table cells into wiki pages; keep work private or shared across assistants. Keyword search; semantic search when enabled. Scoped OAuth MCP, audited direct edits or reviewable proposals. Free to start: 300 MB across workspaces, no card. Docs: https://www.tablethis.ai/docs. Official icon: https://www.tablethis.ai/images/logo-c39ed0804ac9b212eb3dce23b696a9f2.svg?vsn=d",
-      "date_published": "2026-12-19T00:00:00Z",
-      "tags": [
-        "app",
-        "mcp",
-        "database",
-        "knowledge",
-        "collaboration"
-      ],
-      "external_url": "https://www.tablethis.ai/"
     }
   ]
 }

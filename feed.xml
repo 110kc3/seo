@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>DataVeilAI</title>
+    <link>https://index.percall.dev/l/dataveilai.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/dataveilai.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A prompt security web application that helps people detect sensitive data and review or redact it before sharing text with AI assistants. Offers a free scanner and optional paid features.</description>
+  </item>
+  <item>
     <title>Elvin Ai Review Reply Tool</title>
     <link>https://index.percall.dev/l/elvin-ai-review-reply-tool.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/elvin-ai-review-reply-tool.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Write a digital love letter with optional AI drafting and polishing. Add a photo or a song, preview the recipient’s opening experience for free, then pay once to publish a shareable letter with an optional access PIN.</description>
-  </item>
-  <item>
-    <title>TableThis</title>
-    <link>https://index.percall.dev/l/tablethis.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/tablethis.html</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Agent-built tables and wikis for individuals and teams. Link live, permission-aware table cells into wiki pages; keep work private or shared across assistants. Keyword search; semantic search when enabled. Scoped OAuth MCP, audited direct edits or reviewable proposals. Free to start: 300 MB across workspaces, no card. Docs: https://www.tablethis.ai/docs. Official icon: https://www.tablethis.ai/images/logo-c39ed0804ac9b212eb3dce23b696a9f2.svg?vsn=d</description>
   </item>
 </channel>
 </rss>
