@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/parle-french-pronunciation.html",
+      "url": "https://index.percall.dev/l/parle-french-pronunciation.html",
+      "title": "Parle Français: Learn French",
+      "content_text": "Guided A0–A2 French speaking practice for iPhone, iPad, compatible Apple silicon Macs and Android phones. On Google Play, find it as Learn French: Speak with Parle. Watch subtitled scenes, replay a line, or record a reply. Four First Contact missions and 35 sound references are free. Optional Premium opens all 128 missions.",
+      "date_published": "2026-12-22T00:00:00Z",
+      "tags": [
+        "app",
+        "french",
+        "pronunciation",
+        "language-learning",
+        "ios",
+        "android"
+      ],
+      "external_url": "https://getparle.app/app/"
+    },
+    {
       "id": "https://index.percall.dev/l/abliterated-relay.html",
       "url": "https://index.percall.dev/l/abliterated-relay.html",
       "title": "Abliterated Relay",
@@ -767,17 +783,6 @@
         "free"
       ],
       "external_url": "https://lyy9503.github.io/cognme-pet-ai-mcp/"
-    },
-    {
-      "id": "https://index.percall.dev/l/datumguard.html",
-      "url": "https://index.percall.dev/l/datumguard.html",
-      "title": "DatumGuard",
-      "content_text": "Compare a 300 mm exterior wall gap with a closed DXF floor plan in the browser. The open-source local MCP server lets agents generate drawings for floor plans, plates and pipes, reopen the DXF files, and check dimensions against design requirements. Source and installation instructions at https://github.com/tjwnsdhfz/datumguard",
-      "date_published": "2026-12-18T00:00:00Z",
-      "tags": [
-        "mcp"
-      ],
-      "external_url": "https://datumguard-tjwnsdhfz.vercel.app/try"
     }
   ]
 }

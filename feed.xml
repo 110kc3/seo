@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Parle Français: Learn French</title>
+    <link>https://index.percall.dev/l/parle-french-pronunciation.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/parle-french-pronunciation.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Guided A0–A2 French speaking practice for iPhone, iPad, compatible Apple silicon Macs and Android phones. On Google Play, find it as Learn French: Speak with Parle. Watch subtitled scenes, replay a line, or record a reply. Four First Contact missions and 35 sound references are free. Optional Premium opens all 128 missions.</description>
+  </item>
+  <item>
     <title>Abliterated Relay</title>
     <link>https://index.percall.dev/l/abliterated-relay.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/abliterated-relay.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Zero-dependency, zero-auth Streamable HTTP and stdio MCP server by Cognme providing Dr. Alice Villalobos 70-point HHHHHMM Pet Quality-of-Life calculator, 112+ 9-language pet loss sympathy messages, 20-language 3-photo AI pet video prompt builder, and verified 2026 pet memorial &amp; AI video benchmarks.</description>
-  </item>
-  <item>
-    <title>DatumGuard</title>
-    <link>https://index.percall.dev/l/datumguard.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/datumguard.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Compare a 300 mm exterior wall gap with a closed DXF floor plan in the browser. The open-source local MCP server lets agents generate drawings for floor plans, plates and pipes, reopen the DXF files, and check dimensions against design requirements. Source and installation instructions at https://github.com/tjwnsdhfz/datumguard</description>
   </item>
 </channel>
 </rss>
