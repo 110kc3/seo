@@ -46,3 +46,16 @@ test('writing parts produces a manifest and removes parts that are no longer nee
   assert.deepEqual(readCatalogEndpoints(manifest, (name) => parts[name]), endpoints);
   assert.equal(parts['catalog-3.json'].of, 3);
 });
+
+test('the x402 page offers every part as a download when the catalog is split', async () => {
+  const { x402Page } = await import('./pages.mjs');
+  const stats = { source: 'test', source_url: 'https://source.example', fetched: '2026-12-22', endpoints: 2, hosts: 1, price_usd: {}, top_hosts: [] };
+  const parts = [1, 2].map((n) => ({ url: `https://index.example/api/x402/catalog-${n}.json`, count: 1 }));
+  const split = x402Page({ base: 'https://index.example', stats, health: null, parts });
+  assert.match(split, /manifest of 2 parts/);
+  for (const part of parts) assert.ok(split.includes(`"contentUrl": "${part.url}"`), part.url);
+  assert.ok(!split.includes('"contentUrl": "https://index.example/api/x402/catalog.json"'));
+
+  const whole = x402Page({ base: 'https://index.example', stats, health: null });
+  assert.ok(whole.includes('"contentUrl": "https://index.example/api/x402/catalog.json"'));
+});

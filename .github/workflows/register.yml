@@ -1,4 +1,5 @@
 name: register
+run-name: ${{ github.event_name == 'workflow_dispatch' && format('Recover issue #{0}', inputs.issue_number) || github.event.issue.title }}
 
 on:
   issues:
@@ -13,28 +14,54 @@ on:
 permissions:
   contents: write
   issues: write
-  # To dispatch deploy.yml — see "Publish the accepted listing" below. A push
-  # made with the default token cannot trigger it, so it has to be asked for.
   actions: write
 
+concurrency:
+  group: register-issue-${{ github.event.issue.number || inputs.issue_number }}
+  cancel-in-progress: false
+
 jobs:
-  register:
-    # Title-prefix gate, not a label: agents submitting via the raw REST API
-    # cannot set labels on repos they don't have write access to.
+  load:
     if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, '[register]') || startsWith(github.event.issue.title, '[update]') || startsWith(github.event.issue.title, '[upgrade]') || startsWith(github.event.issue.title, '[remove]')
     runs-on: ubuntu-latest
+    outputs:
+      json: ${{ steps.issue.outputs.json }}
+      skip: ${{ steps.issue.outputs.skip }}
     steps:
       - name: Load issue
         id: issue
         env:
           GH_TOKEN: ${{ github.token }}
           ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}
+          EVENT_NAME: ${{ github.event_name }}
         run: |
+          skip() { echo "::notice::#$ISSUE_NUMBER: $1"; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; }
           issue=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER" \
-            --jq '{number, title, body: (.body // ""), user: .user.login, state, pull: has("pull_request")}')
-          jq -e '.state == "open" and (.pull | not) and (.title | test("^\\[(register|update|upgrade|remove)\\]"))' <<<"$issue" >/dev/null
+            --jq '{number, title, body: (.body // ""), user: .user.login, state, created: .created_at, pull: has("pull_request")}')
+          jq -e '.state == "open" and (.pull | not) and (.title | test("^\\[(register|update|upgrade|remove)\\]"))' <<<"$issue" >/dev/null \
+            || skip "not an open registration issue"
+          if [ "$EVENT_NAME" = workflow_dispatch ]; then
+            replies=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/comments" --paginate \
+              --jq '[.[] | select(.user.login == "github-actions[bot]")] | length' | awk '{ total += $1 } END { print total + 0 }')
+            [ "$replies" -eq 0 ] || skip "already answered"
+            created=$(jq -r .created <<<"$issue")
+            commit=$(gh api "repos/$GITHUB_REPOSITORY/commits?sha=main&since=$created&per_page=100" --paginate \
+              --jq ".[] | select(.commit.message | contains(\"(#$ISSUE_NUMBER)\")) | .sha" | head -n 1)
+            if [ -n "$commit" ]; then
+              gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
+                --body "## Already processed"$'\n\n'"This request was applied in $commit. Its reply was not posted at the time, so it was not processed again."
+              gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --reason completed
+              skip "already committed in $commit"
+            fi
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
           echo "json=$(jq -c . <<<"$issue")" >> "$GITHUB_OUTPUT"
 
+  register:
+    needs: load
+    if: needs.load.outputs.skip == 'false'
+    runs-on: ubuntu-latest
+    steps:
       - uses: actions/checkout@v7
 
       - uses: actions/setup-node@v7
@@ -46,9 +73,9 @@ jobs:
       - name: Process submission
         id: process
         env:
-          ISSUE_BODY: ${{ fromJSON(steps.issue.outputs.json).body }}
-          ISSUE_USER: ${{ fromJSON(steps.issue.outputs.json).user }}
-          ISSUE_TITLE: ${{ fromJSON(steps.issue.outputs.json).title }}
+          ISSUE_BODY: ${{ fromJSON(needs.load.outputs.json).body }}
+          ISSUE_USER: ${{ fromJSON(needs.load.outputs.json).user }}
+          ISSUE_TITLE: ${{ fromJSON(needs.load.outputs.json).title }}
         run: node scripts/process-issue.mjs
 
       # Reset-and-redo retry instead of a concurrency group: GitHub cancels
@@ -60,10 +87,10 @@ jobs:
         env:
           SLUG: ${{ steps.process.outputs.slug }}
           VERB: ${{ steps.process.outputs.verb }}
-          ISSUE_NUMBER: ${{ fromJSON(steps.issue.outputs.json).number }}
-          ISSUE_BODY: ${{ fromJSON(steps.issue.outputs.json).body }}
-          ISSUE_USER: ${{ fromJSON(steps.issue.outputs.json).user }}
-          ISSUE_TITLE: ${{ fromJSON(steps.issue.outputs.json).title }}
+          ISSUE_NUMBER: ${{ fromJSON(needs.load.outputs.json).number }}
+          ISSUE_BODY: ${{ fromJSON(needs.load.outputs.json).body }}
+          ISSUE_USER: ${{ fromJSON(needs.load.outputs.json).user }}
+          ISSUE_TITLE: ${{ fromJSON(needs.load.outputs.json).title }}
         run: |
           git config user.name "registry-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -134,7 +161,7 @@ jobs:
         if: success()
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ fromJSON(steps.issue.outputs.json).number }}
+          ISSUE_NUMBER: ${{ fromJSON(needs.load.outputs.json).number }}
         run: |
           retry() { for attempt in 1 2 3 4 5; do "$@" && return 0; sleep $(( attempt * 5 )); done; return 1; }
           retry gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file result.md
@@ -145,7 +172,7 @@ jobs:
         if: failure() && (steps.verify_deploy.outcome == 'failure' || steps.dispatch_deploy.outcome == 'failure')
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ fromJSON(steps.issue.outputs.json).number }}
+          ISSUE_NUMBER: ${{ fromJSON(needs.load.outputs.json).number }}
           SLUG: ${{ steps.process.outputs.slug }}
         run: |
           {
@@ -162,7 +189,7 @@ jobs:
         if: failure() && steps.commit_push.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ fromJSON(steps.issue.outputs.json).number }}
+          ISSUE_NUMBER: ${{ fromJSON(needs.load.outputs.json).number }}
           SLUG: ${{ steps.process.outputs.slug }}
         run: |
           {
@@ -181,10 +208,18 @@ jobs:
         if: failure() && steps.process.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ fromJSON(steps.issue.outputs.json).number }}
+          KEEP_OPEN: ${{ steps.process.outputs.keep_open }}
+          ISSUE_NUMBER: ${{ fromJSON(needs.load.outputs.json).number }}
         run: |
           if [ ! -f result.md ]; then
             printf '## Registration failed\n\nInternal error while processing this submission. Please retry later.\n' > result.md
           fi
           gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file result.md
-          gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --reason "not planned"
+          if [ "$KEEP_OPEN" = true ]; then
+            gh label create needs-owner --repo "$GITHUB_REPOSITORY" --color D93F0B \
+              --description "Needs a decision from the repository owner" --force
+            gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
+              --add-label needs-owner --add-assignee "$GITHUB_REPOSITORY_OWNER"
+          else
+            gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --reason "not planned"
+          fi

@@ -259,7 +259,11 @@ now writes `api/x402/catalog.json` as a manifest (`count`, `fetched` and a `part
 with URL, count and first/last endpoint URL) plus `catalog-N.json` parts of at most
 12 MiB of endpoints each, one endpoint per line, sorted by URL. Parts that are no longer
 needed are deleted. The search index `api/x402/index.json` remains one file; it was
-14.3 MB at 52,403 endpoints. The fetch reads at most 200 pages of 1,000 endpoints;
+14.3 MB at 52,403 endpoints. The fetch script checks the index size before it writes any
+file, so an oversized index fails only the `continue-on-error` catalog step and leaves the
+previous catalog published, instead of failing the build in the health commit. The x402
+page links the manifest and every part, and its schema.org `Dataset` lists one
+`DataDownload` per part. The fetch reads at most 200 pages of 1,000 endpoints;
 the earlier 60-page bound would have cut the catalog off without an error.
 
 ## Data stores
@@ -332,11 +336,27 @@ accepts `workflow_dispatch` with an `issue_number`, loads that issue from the AP
 (refusing closed issues, pull requests and titles without a registration prefix) and
 processes it exactly like an opened event. The deploy sweep dispatches it for any open
 registration issue older than 30 minutes with no bot comment.
+
+The 22 December bug review found that recovery could process an issue twice or retry it
+forever. `register.yml` therefore runs in two jobs. The `load` job reads the issue and
+decides whether there is work: it skips anything that is not an open issue with a
+`[register]`, `[update]`, `[upgrade]` or `[remove]` title prefix (a prefix rather than a
+label, because API submitters without write access cannot set labels). A dispatched run
+also skips an issue that already has a bot reply. If a commit naming `(#N)` reached
+`main` after the issue was opened, the run posts "Already processed" and closes the issue,
+so a lost reply can never cause a second, false rejection. Runs share a per-issue
+concurrency group, and dispatched runs are named `Recover issue #N`. The sweep does not
+dispatch while such a run is queued or running. After three recovery runs it stops,
+adds the `needs-owner` label, assigns the owner and mentions them. The sweep skips
+every issue that carries `needs-owner`.
 A `[remove]` issue carries `{"slug": "..."}`. `process-issue.mjs` applies the same
 ownership rule as `[update]`: only the listing's `github_user` or the repository
 owner may remove it. The script deletes the listing file and the intake run verifies
 that the page returns HTTP 404. Nothing republishes a removed listing; only a new
-`[register]` issue adds it again. The slug's entries in `scores.json`, `health.json`
+`[register]` issue adds it again. A rejected `[remove]` (wrong account, unknown slug or no
+usable JSON) is not closed: removal is promised for curated listings and catalog entries
+too, and those belong to the owner account. The reply explains the handoff, and the issue
+gets the `needs-owner` label and the owner as assignee. The slug's entries in `scores.json`, `health.json`
 and `health-weeks.json` are deleted too, because those files are served publicly;
 liveness delisting keeps them.
 Weekly liveness reports are posted as closed records because strikes and delisting

@@ -3,6 +3,7 @@ import { writeFileSync, mkdirSync, statSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { writeCatalogParts } from './catalog-parts.mjs';
+import { MAX_ASSET_BYTES } from './asset-sizes.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8')).base.replace(/\/+$/, '');
@@ -141,6 +142,18 @@ const stats = {
   top_hosts: hosts.slice(0, 25).map(([host, count]) => ({ host, endpoints: count })),
 };
 
+const INDEX_FIELDS = ['url', 'host', 'description', 'price', 'chain', 'method', 'x402_version'];
+const indexJson = `${JSON.stringify({
+  $comment: 'Compact search index over the parts listed in api/x402/catalog.json. rows are positional, keyed by `fields`.',
+  fetched: stats.fetched,
+  count: endpoints.length,
+  fields: INDEX_FIELDS,
+  rows: endpoints.map((e) => [e.url, e.host, clean(e.description, 200), e.price, e.chain, e.method, e.x402_version]),
+})}\n`;
+if (Buffer.byteLength(indexJson) > MAX_ASSET_BYTES) {
+  throw new Error(`x402 search index exceeds ${MAX_ASSET_BYTES} bytes (${Buffer.byteLength(indexJson)} bytes); nothing was written, so the previous catalog stays published`);
+}
+
 mkdirSync(join(ROOT, 'api', 'x402'), { recursive: true });
 const catalogDir = join(ROOT, 'api', 'x402');
 const manifest = writeCatalogParts(catalogDir, {
@@ -154,14 +167,7 @@ const manifest = writeCatalogParts(catalogDir, {
 
 writeFileSync(join(ROOT, 'api', 'x402', 'stats.json'), `${JSON.stringify(stats, null, 2)}\n`);
 
-const INDEX_FIELDS = ['url', 'host', 'description', 'price', 'chain', 'method', 'x402_version'];
-writeFileSync(join(ROOT, 'api', 'x402', 'index.json'), `${JSON.stringify({
-  $comment: 'Compact search index over the parts listed in api/x402/catalog.json. rows are positional, keyed by `fields`.',
-  fetched: stats.fetched,
-  count: endpoints.length,
-  fields: INDEX_FIELDS,
-  rows: endpoints.map((e) => [e.url, e.host, clean(e.description, 200), e.price, e.chain, e.method, e.x402_version]),
-})}\n`);
+writeFileSync(join(ROOT, 'api', 'x402', 'index.json'), indexJson);
 
 const mb = (p) => (statSync(join(ROOT, p)).size / 1048576).toFixed(1);
 console.log(`x402 catalog: ${endpoints.length} endpoints across ${hosts.length} hosts`

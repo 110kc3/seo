@@ -239,7 +239,18 @@ It is a reading, not a census.</p>
 }
 
 
-export function catalogPage({ base, kind, stats, health, title, lede, columns, searchPath, extraSections = '' }) {
+function catalogDownloadLinks(base, kind, parts) {
+  if (!parts?.length) return `<a href="${base}/api/${kind}/catalog.json">catalog.json</a>`;
+  const partLinks = parts.map((part) => `<a href="${esc(part.url)}">${esc(part.url.split('/').at(-1))}</a>`).join(' · ');
+  return `<a href="${base}/api/${kind}/catalog.json">catalog.json</a> (manifest of ${parts.length} parts: ${partLinks})`;
+}
+
+function catalogDistribution(base, kind, parts) {
+  const urls = parts?.length ? parts.map((part) => part.url) : [`${base}/api/${kind}/catalog.json`];
+  return urls.map((contentUrl) => ({ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl }));
+}
+
+export function catalogPage({ base, kind, stats, health, title, lede, columns, searchPath, extraSections = '', parts = null }) {
   const total = stats.endpoints ?? stats.remote_endpoints;
   const topHosts = (stats.top_hosts ?? []).slice(0, 25);
   const hostRows = topHosts.map((h, i) => `<tr>
@@ -269,7 +280,7 @@ export function catalogPage({ base, kind, stats, health, title, lede, columns, s
 <p class="lede">${lede}</p>
 <p class="meta">Mirrored from <a href="${esc(stats.source_url)}">${esc(stats.source)}</a> on ${esc(stats.fetched)}${health ? `, liveness probed ${esc(health.probed_at)}` : ''}.
 Raw: <a href="${base}/api/${kind}/stats.json">stats.json</a> ·
-<a href="${base}/api/${kind}/catalog.json">catalog.json</a>${health ? ` · <a href="${base}/api/${kind}/health.json">health.json</a>` : ''}.</p>
+${catalogDownloadLinks(base, kind, parts)}${health ? ` · <a href="${base}/api/${kind}/health.json">health.json</a>` : ''}.</p>
 
 ${extraSections}
 
@@ -335,15 +346,13 @@ no justification needed, and it is removed on the next build.</p>
       creator: { '@type': 'Organization', name: 'AI Product Index', url: `${base}/` },
       isBasedOn: stats.source_url,
       dateModified: stats.fetched,
-      distribution: [
-        { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${base}/api/${kind}/catalog.json` },
-      ],
+      distribution: catalogDistribution(base, kind, parts),
     },
     body,
   });
 }
 
-export function x402Page({ base, stats, health }) {
+export function x402Page({ base, stats, health, parts = null }) {
   const p = stats.price_usd ?? {};
   const extra = `
 ${statCards([
@@ -382,6 +391,7 @@ sorted as free.</p>`;
       { key: 'description', label: 'what it does', wrap: true },
     ],
     extraSections: extra,
+    parts,
   });
 }
 

@@ -272,7 +272,7 @@ if (x402Stats && mcpStats) {
   pagePaths.push(['/report.html', traffic?.series?.at(-1)?.date]);
 }
 if (x402Stats) {
-  writeFileSync(join(ROOT, 'x402.html'), x402Page({ base: BASE, stats: x402Stats, health: x402Health }));
+  writeFileSync(join(ROOT, 'x402.html'), x402Page({ base: BASE, stats: x402Stats, health: x402Health, parts: readJson('api/x402/catalog.json')?.parts }));
   pagePaths.push(['/x402.html', x402Stats.fetched]);
 }
 if (mcpStats) {

@@ -30,6 +30,14 @@ Owner action outstanding: publish the `v1.0.0` release to Marketplace (accept th
 Marketplace Developer Agreement, edit the release, tick "Publish this Action to the
 GitHub Marketplace", pick a category; needs 2FA).
 
+### 2026-12-22 — bug review fixes
+
+A review of the work since `a24f62d` found six bugs; all are fixed. Registration
+recovery now skips answered or already committed issues, never runs twice for one issue,
+and hands an issue to the owner after three failed recoveries. Rejected `[remove]`
+requests stay open with `needs-owner`. The x402 page lists every catalog part. An
+oversized x402 search index now fails before anything is written.
+
 ### 2026-12-22 — x402 catalog split into parts
 
 The 21 December health run failed. The x402 catalog had outgrown Cloudflare's 25 MiB

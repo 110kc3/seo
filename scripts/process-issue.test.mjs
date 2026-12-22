@@ -171,13 +171,31 @@ test('removal also forgets the slug in public score and strike files', async () 
   }
 });
 
-test('nobody else can remove a listing', async () => {
+test('nobody else can remove a listing, and the request is handed to the owner instead of closed', async () => {
   const dir = await sandbox({ 'test-product': stored() });
   const r = await run(dir, removal('test-product', 'an-impostor'));
 
   assert.equal(r.code, 1);
   assert.equal(rejection(r.result).code, 'not_owner');
   assert.equal(await listingExists(dir, 'test-product'), true);
+  assert.match(r.output, /keep_open=true/);
+  assert.match(r.result, /stays open until they handle it/);
+});
+
+test('a removal without usable json is also handed to the owner', async () => {
+  const dir = await sandbox({ 'test-product': stored() });
+  const r = await run(dir, { ISSUE_TITLE: '[remove] Please delist us', ISSUE_USER: 'operator', ISSUE_BODY: 'Please remove our product.' });
+
+  assert.equal(r.code, 1);
+  assert.match(r.output, /keep_open=true/);
+});
+
+test('a rejected update is closed as usual, not handed to the owner', async () => {
+  const dir = await sandbox({ 'test-product': stored() });
+  const r = await run(dir, issue(listing(), { ISSUE_TITLE: '[update] Test Product', ISSUE_USER: 'an-impostor' }));
+
+  assert.equal(rejection(r.result).code, 'not_owner');
+  assert.doesNotMatch(r.output, /keep_open/);
 });
 
 test('the repo owner can remove anyone listing', async () => {

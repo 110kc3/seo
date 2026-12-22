@@ -15,8 +15,11 @@ const user = (process.env.ISSUE_USER ?? '').trim();
 const title = process.env.ISSUE_TITLE ?? '[register]';
 const MODE = ['update', 'upgrade', 'remove'].find((mode) => title.startsWith(`[${mode}]`)) ?? 'register';
 
+const REMOVAL_HANDOFF = 'A removal that cannot be applied automatically goes to the repository owner, who honours removal requests for curated listings and catalog entries too. This issue stays open until they handle it.';
+
 function reject(errors, code = 'invalid') {
   const payload = JSON.stringify({ ok: false, code, errors }, null, 2).replaceAll('```', "'''");
+  const keepOpen = MODE === 'remove' && code !== 'internal';
   writeFileSync(join(ROOT, 'result.md'), [
     `## ${MODE[0].toUpperCase() + MODE.slice(1)} rejected`,
     '',
@@ -24,8 +27,9 @@ function reject(errors, code = 'invalid') {
     payload,
     '````',
     '',
-    `Fix the errors and open a new \`[${MODE}]\` issue. Schema: ${BASE}/api/schema.json · protocol: ${BASE}/llms.txt`,
+    keepOpen ? REMOVAL_HANDOFF : `Fix the errors and open a new \`[${MODE}]\` issue. Schema: ${BASE}/api/schema.json · protocol: ${BASE}/llms.txt`,
   ].join('\n') + '\n');
+  if (keepOpen) output({ keep_open: 'true' });
   console.error(`rejected (${code}): ${errors.join(' | ')}`);
   process.exit(1);
 }

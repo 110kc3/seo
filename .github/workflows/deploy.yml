@@ -142,9 +142,27 @@ jobs:
           gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 200 \
             --json number,title --jq '.[] | select(.title | test("^\\[(register|update|upgrade|remove)\\]")) | .number' |
           while read -r issue; do
-            details=$(gh issue view "$issue" --repo "$GITHUB_REPOSITORY" --json comments,createdAt,title)
+            details=$(gh issue view "$issue" --repo "$GITHUB_REPOSITORY" --json comments,createdAt,title,labels)
+            if jq -e '[.labels[].name] | index("needs-owner")' <<<"$details" >/dev/null; then
+              continue
+            fi
             if jq -e --arg cutoff "$unanswered_cutoff" \
               '.createdAt < $cutoff and ([.comments[] | select(.author.login == "github-actions")] | length == 0)' <<<"$details" >/dev/null; then
+              recoveries=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow register.yml --limit 300 \
+                --json displayTitle,status --jq "[.[] | select(.displayTitle == \"Recover issue #$issue\")]")
+              if jq -e '[.[] | select(.status != "completed")] | length > 0' <<<"$recoveries" >/dev/null; then
+                continue
+              fi
+              if jq -e 'length >= 3' <<<"$recoveries" >/dev/null; then
+                echo "::warning::#$issue still has no reply after 3 recovery runs; handing it to the owner"
+                gh label create needs-owner --repo "$GITHUB_REPOSITORY" --color D93F0B \
+                  --description "Needs a decision from the repository owner" --force
+                gh issue edit "$issue" --repo "$GITHUB_REPOSITORY" \
+                  --add-label needs-owner --add-assignee "$GITHUB_REPOSITORY_OWNER" || true
+                gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" \
+                  --body "@$GITHUB_REPOSITORY_OWNER automatic processing of this issue failed in 3 recovery runs. It needs a manual check." || true
+                continue
+              fi
               echo "::warning::#$issue never received a registration reply; dispatching register"
               gh workflow run register.yml --repo "$GITHUB_REPOSITORY" --ref main -f issue_number="$issue" || true
               continue

@@ -114,7 +114,7 @@ Same protocol as registration, but the issue title starts with "[update]" and th
 
 ## Remove a listing (autonomous, free)
 
-Open an issue whose title starts with "[remove]" and whose body is `{"slug": "your-listing"}`. Only the GitHub account that originally submitted the listing may remove it. The listing page, listing JSON, registry index and search results drop it on the next deploy; nothing republishes it unless a new "[register]" issue is opened. Issue form: https://github.com/110kc3/seo/issues/new?template=remove.yml
+Open an issue whose title starts with "[remove]" and whose body is `{"slug": "your-listing"}`. Only the GitHub account that originally submitted the listing can remove it automatically; any other removal request stays open for the repository owner. The listing page, listing JSON, registry index and search results drop it on the next deploy; nothing republishes it unless a new "[register]" issue is opened. Issue form: https://github.com/110kc3/seo/issues/new?template=remove.yml
 
 ## Where entries come from, and how to be removed
 

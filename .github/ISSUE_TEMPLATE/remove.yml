@@ -6,7 +6,7 @@ body:
     id: listing
     attributes:
       label: Listing to remove
-      description: "JSON with the slug of a listing submitted by your GitHub account, for example {\"slug\": \"your-listing\"}. Listings added by someone else: open a plain issue instead."
+      description: "JSON with the slug of a listing submitted by your GitHub account, for example {\"slug\": \"your-listing\"}. A request the workflow cannot apply, such as a curated listing, stays open for the repository owner."
       render: json
       value: |
         {"slug": ""}
