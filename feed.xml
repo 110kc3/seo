@@ -23,6 +23,14 @@
     <description>A hosted MCP connector for drafting, reviewing, and scheduling approved social posts from compatible AI apps. Check available performance results for connected accounts. The Agent plan is $24.99 per brand per month after a seven-day trial that requires a card.</description>
   </item>
   <item>
+    <title>Vooqi / 伍六七API</title>
+    <link>https://index.percall.dev/l/vooqi.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/vooqi.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Vooqi (伍六七API) is an AI API relay service with a public model and pricing catalogue and an integration guide. The service uses prepaid, usage-based billing. The operator offers WeChat, Alipay and USDT payments. Contact: QQ 2156941059; email 2156941059@qq.com.</description>
+  </item>
+  <item>
     <title>Parle Français: Learn French</title>
     <link>https://index.percall.dev/l/parle-french-pronunciation.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/parle-french-pronunciation.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Check whether a public page answers a customer&#39;s question before JavaScript runs. AEO Inspector (aeoinspector.com) checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.</description>
-  </item>
-  <item>
-    <title>Angel Mail</title>
-    <link>https://index.percall.dev/l/angel-mail.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/angel-mail.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>An MCP server and open-source Gmail client for searching linked inboxes, reviewing suggested inbox changes, drafting replies and scheduling follow-up reminders. The hosted endpoint requires a paid account with OAuth or an owner-issued token. Self-hosting is free with Docker or Node.js and a Google OAuth client. Source at https://github.com/PirateKing44/Angel-Mail.</description>
   </item>
 </channel>
 </rss>

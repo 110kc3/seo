@@ -1,0 +1,18 @@
+{
+  "slug": "vooqi",
+  "name": "Vooqi / 伍六七API",
+  "url": "https://vooqi.xyz/",
+  "description": "Vooqi (伍六七API) is an AI API relay service with a public model and pricing catalogue and an integration guide. The service uses prepaid, usage-based billing. The operator offers WeChat, Alipay and USDT payments. Contact: QQ 2156941059; email 2156941059@qq.com.",
+  "category": "api",
+  "pricing": "paid",
+  "tags": [
+    "ai-api",
+    "api-gateway",
+    "llm",
+    "developer-tools"
+  ],
+  "created": "2026-12-22",
+  "github_user": "feng2026-3",
+  "tier": "free",
+  "origin": "self-registered"
+}

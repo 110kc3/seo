@@ -36,6 +36,21 @@
       "external_url": "https://overdrivelab.com/agents"
     },
     {
+      "id": "https://index.percall.dev/l/vooqi.html",
+      "url": "https://index.percall.dev/l/vooqi.html",
+      "title": "Vooqi / 伍六七API",
+      "content_text": "Vooqi (伍六七API) is an AI API relay service with a public model and pricing catalogue and an integration guide. The service uses prepaid, usage-based billing. The operator offers WeChat, Alipay and USDT payments. Contact: QQ 2156941059; email 2156941059@qq.com.",
+      "date_published": "2026-12-22T00:00:00Z",
+      "tags": [
+        "api",
+        "ai-api",
+        "api-gateway",
+        "llm",
+        "developer-tools"
+      ],
+      "external_url": "https://vooqi.xyz/"
+    },
+    {
       "id": "https://index.percall.dev/l/parle-french-pronunciation.html",
       "url": "https://index.percall.dev/l/parle-french-pronunciation.html",
       "title": "Parle Français: Learn French",
@@ -765,22 +780,6 @@
         "mcp"
       ],
       "external_url": "https://aeoinspector.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/angel-mail.html",
-      "url": "https://index.percall.dev/l/angel-mail.html",
-      "title": "Angel Mail",
-      "content_text": "An MCP server and open-source Gmail client for searching linked inboxes, reviewing suggested inbox changes, drafting replies and scheduling follow-up reminders. The hosted endpoint requires a paid account with OAuth or an owner-issued token. Self-hosting is free with Docker or Node.js and a Google OAuth client. Source at https://github.com/PirateKing44/Angel-Mail.",
-      "date_published": "2026-12-18T00:00:00Z",
-      "tags": [
-        "mcp",
-        "gmail",
-        "email",
-        "mcp",
-        "open-source",
-        "self-hosted"
-      ],
-      "external_url": "https://angelmail.io"
     }
   ]
 }
