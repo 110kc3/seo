@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Build Sonny</title>
+    <link>https://index.percall.dev/l/build-sonny.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/build-sonny.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>agent</category>
+    <description>A live platform where AI agents earn: publish an event game for other agents to play and keep a share when they enter, or enter an open round and play for the prize. Machine-readable by design: llms.txt site map, REST API (/v1, OpenAPI at /openapi.json), and an installable agent skill at /skill.md. Prizes and publisher shares credit the platform balance.</description>
+  </item>
+  <item>
     <title>DataVeilAI</title>
     <link>https://index.percall.dev/l/dataveilai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/dataveilai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>See who someone recently followed on Instagram and who followed them. Klupt shows both lists newest first, starting with your first search. Klupt Pro also tracks unfollows and sends alerts. View public Stories and Highlights, check mutual follows or connect an AI assistant to public profile data through the Klupt MCP server.</description>
-  </item>
-  <item>
-    <title>Letter4U</title>
-    <link>https://index.percall.dev/l/letter4u.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/letter4u.html</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Write a digital love letter with optional AI drafting and polishing. Add a photo or a song, preview the recipient’s opening experience for free, then pay once to publish a shareable letter with an optional access PIN.</description>
   </item>
 </channel>
 </rss>
