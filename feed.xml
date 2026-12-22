@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Exkora</title>
+    <link>https://index.percall.dev/l/exkora.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/exkora.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>7 MIT Agent Skills and a Streamable HTTP MCP server for checking SaaS pricing, paywall cutoffs, and launch gates. Try a design preview without a key.</description>
+  </item>
+  <item>
     <title>Overdrive Lab Agent</title>
     <link>https://index.percall.dev/l/overdrive-lab-agent.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/overdrive-lab-agent.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>An MCP server and open-source Gmail client for searching linked inboxes, reviewing suggested inbox changes, drafting replies and scheduling follow-up reminders. The hosted endpoint requires a paid account with OAuth or an owner-issued token. Self-hosting is free with Docker or Node.js and a Google OAuth client. Source at https://github.com/PirateKing44/Angel-Mail.</description>
-  </item>
-  <item>
-    <title>Release Review by Baljugalpi</title>
-    <link>https://index.percall.dev/l/baljugalpi-release-review.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/baljugalpi-release-review.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Preview the size of a public GitHub change for free. Pay 0.01 USDC on Base for a JSON list of changed paths ranked by edits, rename pairs, links to both revisions and suggested review checks. Takes two full commit IDs in one public repository, up to 100 commits and 120 files. Uses metadata only.</description>
   </item>
 </channel>
 </rss>

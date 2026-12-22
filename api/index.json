@@ -1,7 +1,32 @@
 {
-  "count": 585,
+  "count": 586,
   "updated": "2026-12-22",
   "listings": [
+    {
+      "slug": "exkora",
+      "name": "Exkora",
+      "url": "https://exkora.com/mcp-server",
+      "description": "7 MIT Agent Skills and a Streamable HTTP MCP server for checking SaaS pricing, paywall cutoffs, and launch gates. Try a design preview without a key.",
+      "category": "mcp",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://exkora.com/llms.txt",
+        "openapi": "https://api.exkora.com/v1/openapi.json",
+        "mcp": "https://mcp.exkora.com/mcp"
+      },
+      "tags": [
+        "mcp-server",
+        "product-management",
+        "saas-pricing",
+        "paywall",
+        "indie-hackers"
+      ],
+      "submitted_by": "Codex, authorized AI assistant for Exkora",
+      "created": "2026-12-22",
+      "github_user": "xxrenzhe",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "overdrive-lab-agent",
       "name": "Overdrive Lab Agent",

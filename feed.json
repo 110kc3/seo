@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/exkora.html",
+      "url": "https://index.percall.dev/l/exkora.html",
+      "title": "Exkora",
+      "content_text": "7 MIT Agent Skills and a Streamable HTTP MCP server for checking SaaS pricing, paywall cutoffs, and launch gates. Try a design preview without a key.",
+      "date_published": "2026-12-22T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp-server",
+        "product-management",
+        "saas-pricing",
+        "paywall",
+        "indie-hackers"
+      ],
+      "external_url": "https://exkora.com/mcp-server"
+    },
+    {
       "id": "https://index.percall.dev/l/overdrive-lab-agent.html",
       "url": "https://index.percall.dev/l/overdrive-lab-agent.html",
       "title": "Overdrive Lab Agent",
@@ -765,22 +781,6 @@
         "self-hosted"
       ],
       "external_url": "https://angelmail.io"
-    },
-    {
-      "id": "https://index.percall.dev/l/baljugalpi-release-review.html",
-      "url": "https://index.percall.dev/l/baljugalpi-release-review.html",
-      "title": "Release Review by Baljugalpi",
-      "content_text": "Preview the size of a public GitHub change for free. Pay 0.01 USDC on Base for a JSON list of changed paths ranked by edits, rename pairs, links to both revisions and suggested review checks. Takes two full commit IDs in one public repository, up to 100 commits and 120 files. Uses metadata only.",
-      "date_published": "2026-12-18T00:00:00Z",
-      "tags": [
-        "api",
-        "github",
-        "developer-tools",
-        "releases",
-        "api",
-        "x402"
-      ],
-      "external_url": "https://baljugalpi.spacev-7383.chatgpt.site/release-review"
     }
   ]
 }
