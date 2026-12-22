@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
+import { readCatalogEndpoints } from './catalog-parts.mjs';
+import { MAX_ASSET_BYTES } from './asset-sizes.mjs';
 
 import { classifyUserAgent, classifyPath } from '../worker/classify.js';
 import { alternatesFor, negotiate, alternateContentType } from '../worker/negotiate.js';
@@ -1889,6 +1891,17 @@ test('x402 search survives a missing catalog without poisoning later requests', 
 test('the x402 catalog artifacts carry their provenance', async () => {
   const catalog = JSON.parse(await readFile(new URL('../api/x402/catalog.json', import.meta.url), 'utf8'));
   const idx = JSON.parse(await readFile(new URL('../api/x402/index.json', import.meta.url), 'utf8'));
+  const partFiles = {};
+  for (const part of catalog.parts) {
+    const name = part.url.split('/').at(-1);
+    const text = await readFile(new URL(`../api/x402/${name}`, import.meta.url), 'utf8');
+    assert.ok(Buffer.byteLength(text) < MAX_ASSET_BYTES, `${name} must stay under the asset size limit`);
+    partFiles[name] = JSON.parse(text);
+    assert.equal(partFiles[name].count, part.count);
+    assert.equal(partFiles[name].fetched, catalog.fetched);
+  }
+  catalog.endpoints = readCatalogEndpoints(catalog, (name) => partFiles[name]);
+  assert.equal(catalog.endpoints.length, catalog.count);
   const st = JSON.parse(await readFile(new URL('../api/x402/stats.json', import.meta.url), 'utf8'));
 
   assert.match(catalog.$comment, /mirror/i);

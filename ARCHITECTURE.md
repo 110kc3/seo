@@ -250,6 +250,18 @@ points to a problem on our side rather than on the targets. The job summary alwa
 lists every remaining failure with its HTTP status and the Worker's error `code`, and
 `GITHUB_OUTPUT` reports both `complete` and `acceptable`.
 
+### x402 catalog parts — 2026-12-22
+
+Cloudflare rejects static assets over 25 MiB. The x402 Bazaar mirror reached 27.2 MB
+in compact JSON (51,268 endpoints), so the 14 and 21 December refreshes stopped at the
+size guard and the catalog stayed at its 9 December state. `scripts/catalog-parts.mjs`
+now writes `api/x402/catalog.json` as a manifest (`count`, `fetched` and a `parts` list
+with URL, count and first/last endpoint URL) plus `catalog-N.json` parts of at most
+12 MiB of endpoints each, one endpoint per line, sorted by URL. Parts that are no longer
+needed are deleted. The search index `api/x402/index.json` remains one file; it was
+14.3 MB at 52,403 endpoints. The fetch reads at most 200 pages of 1,000 endpoints;
+the earlier 60-page bound would have cut the catalog off without an error.
+
 ## Data stores
 
 One KV namespace (`PAYMENTS`), three prefixes, chosen so each read is cheap:

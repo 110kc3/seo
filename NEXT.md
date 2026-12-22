@@ -30,6 +30,15 @@ Owner action outstanding: publish the `v1.0.0` release to Marketplace (accept th
 Marketplace Developer Agreement, edit the release, tick "Publish this Action to the
 GitHub Marketplace", pick a category; needs 2FA).
 
+### 2026-12-22 — x402 catalog split into parts
+
+The 21 December health run failed. The x402 catalog had outgrown Cloudflare's 25 MiB
+asset limit, so it had been stale since 9 December. It is now a manifest plus parts
+under 12 MiB, refreshed on 22 December (52,403 endpoints, 3 parts). Its three
+unexplained scoring failures were transient: all three URLs returned 200 on 22 December.
+#745 was registered by hand because its title lacked the `[register]` prefix.
+Check the 28 December health run once.
+
 ### 2026-12-18 — self-service listing removal
 
 #681 asked to withdraw `neuraliquid-signals`; the issue author `Marcolist` is the

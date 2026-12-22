@@ -1,13 +1,14 @@
 
-import { writeFileSync, mkdirSync, statSync } from 'node:fs';
+import { writeFileSync, mkdirSync, statSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { MAX_ASSET_BYTES } from './asset-sizes.mjs';
+import { writeCatalogParts } from './catalog-parts.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const BASE = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8')).base.replace(/\/+$/, '');
 const DISCOVERY = 'https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources';
 const PAGE = 1000;
-const MAX_PAGES = 60;
+const MAX_PAGES = 200;
 
 const CHAINS = {
   'eip155:8453': 'base',
@@ -141,30 +142,21 @@ const stats = {
 };
 
 mkdirSync(join(ROOT, 'api', 'x402'), { recursive: true });
-const catalogPayload = {
-  $comment: 'A normalized mirror of the Coinbase CDP x402 Bazaar, republished so it can be searched. The facts belong to the endpoint operators; the normalization, search and aggregates are the contribution. Refreshed weekly; report a wrong or unwanted entry at https://github.com/110kc3/seo/issues and it will be removed.',
+const catalogDir = join(ROOT, 'api', 'x402');
+const manifest = writeCatalogParts(catalogDir, {
+  comment: 'A normalized mirror of the Coinbase CDP x402 Bazaar, republished so it can be searched. The facts belong to the endpoint operators; the normalization, search and aggregates are the contribution. Refreshed weekly; report a wrong or unwanted entry at https://github.com/110kc3/seo/issues and it will be removed. The endpoints are split across the files listed in `parts`, sorted by URL, so each file stays under the hosting size limit.',
   source: stats.source,
-  source_url: DISCOVERY,
+  sourceUrl: DISCOVERY,
   fetched: stats.fetched,
-  count: endpoints.length,
+  publicBase: `${BASE}/api/x402`,
   endpoints,
-};
-
-let catalogJson = `${JSON.stringify(catalogPayload, null, 1)}\n`;
-if (Buffer.byteLength(catalogJson) > MAX_ASSET_BYTES) {
-  catalogJson = `${JSON.stringify(catalogPayload)}\n`;
-}
-if (Buffer.byteLength(catalogJson) > MAX_ASSET_BYTES) {
-  throw new Error(`x402 catalog exceeds ${MAX_ASSET_BYTES} bytes limit (${Buffer.byteLength(catalogJson)} bytes)`);
-}
-
-writeFileSync(join(ROOT, 'api', 'x402', 'catalog.json'), catalogJson);
+});
 
 writeFileSync(join(ROOT, 'api', 'x402', 'stats.json'), `${JSON.stringify(stats, null, 2)}\n`);
 
 const INDEX_FIELDS = ['url', 'host', 'description', 'price', 'chain', 'method', 'x402_version'];
 writeFileSync(join(ROOT, 'api', 'x402', 'index.json'), `${JSON.stringify({
-  $comment: 'Compact search index over api/x402/catalog.json. rows are positional, keyed by `fields`.',
+  $comment: 'Compact search index over the parts listed in api/x402/catalog.json. rows are positional, keyed by `fields`.',
   fetched: stats.fetched,
   count: endpoints.length,
   fields: INDEX_FIELDS,
@@ -177,4 +169,4 @@ console.log(`x402 catalog: ${endpoints.length} endpoints across ${hosts.length} 
 console.log(`  chains: ${Object.entries(stats.by_chain).slice(0, 4).map(([k, v]) => `${k} ${v}`).join(', ')}`);
 console.log(`  price:  min $${stats.price_usd.min} · p50 $${stats.price_usd.p50} · p90 $${stats.price_usd.p90} · max $${stats.price_usd.max}`);
 console.log(`  top 10 hosts hold ${(stats.concentration.top_10_hosts_share * 100).toFixed(1)}% of all endpoints`);
-console.log(`  wrote api/x402/catalog.json (${mb('api/x402/catalog.json')} MB) and index.json (${mb('api/x402/index.json')} MB)`);
+console.log(`  wrote api/x402/catalog.json with ${manifest.parts.length} part(s): ${manifest.parts.map((part) => `${part.url.split('/').at(-1)} ${mb(`api/x402/${part.url.split('/').at(-1)}`)} MB`).join(', ')}; index.json ${mb('api/x402/index.json')} MB`);

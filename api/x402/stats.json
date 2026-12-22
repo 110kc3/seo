@@ -1,149 +1,147 @@
 {
   "source": "Coinbase CDP x402 Bazaar",
   "source_url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources",
-  "fetched": "2026-12-07",
-  "endpoints": 46921,
-  "hosts": 3787,
+  "fetched": "2026-12-22",
+  "endpoints": 52403,
+  "hosts": 3804,
   "concentration": {
-    "top_10_hosts_share": 0.176,
+    "top_10_hosts_share": 0.186,
     "note": "A handful of operators publish thousands of endpoints each, so the endpoint count overstates the number of distinct services."
   },
   "by_chain": {
-    "base": 45929,
-    "solana": 633,
-    "base-sepolia": 134,
-    "arbitrum": 85,
-    "xrpl:0": 58,
-    "x-layer": 27,
-    "eip155:4663": 23,
-    "eip155:42220": 7,
-    "polygon": 7,
-    "kadena:mainnet01": 6,
-    "eip155:5042": 5,
-    "eip155:8217": 2,
-    "eip155:46630": 2,
-    "solana-devnet": 1,
+    "base": 51509,
+    "solana": 586,
+    "base-sepolia": 105,
+    "arbitrum": 83,
+    "xrpl:0": 57,
+    "eip155:1776": 12,
+    "eip155:4663": 12,
+    "polygon": 11,
+    "eip155:42220": 8,
+    "x-layer": 7,
+    "solana-devnet": 5,
+    "eip155:8217": 4,
+    "eip155:5042": 2,
     "eip155:56": 1,
     "eip155:143": 1
   },
   "by_version": {
-    "1": 263,
-    "2": 46658
+    "1": 267,
+    "2": 52136
   },
   "by_method": {
-    "POST": 28618,
-    "GET": 18095,
-    "PUT": 1,
-    "DELETE": 1
+    "POST": 27648,
+    "GET": 24454,
+    "PUT": 1
   },
   "price_usd": {
-    "priced": 46783,
-    "unpriced": 138,
-    "min": 0.001,
+    "priced": 52291,
+    "unpriced": 112,
+    "min": 0.0001,
     "p50": 0.005,
-    "p90": 0.031,
+    "p90": 0.05,
     "max": 1000
   },
   "top_hosts": [
     {
-      "host": "detect.halowerk.com",
-      "endpoints": 1968
-    },
-    {
-      "host": "research.halowerk.com",
-      "endpoints": 987
-    },
-    {
-      "host": "daten.halowerk.com",
-      "endpoints": 920
-    },
-    {
-      "host": "api.magentlab.com",
-      "endpoints": 833
-    },
-    {
-      "host": "agent-data-tools.revmesh2074.workers.dev",
-      "endpoints": 776
-    },
-    {
-      "host": "agent402.tools",
-      "endpoints": 647
-    },
-    {
-      "host": "paket.halowerk.com",
-      "endpoints": 547
-    },
-    {
-      "host": "handel.halowerk.com",
-      "endpoints": 546
-    },
-    {
-      "host": "text.halowerk.com",
-      "endpoints": 511
-    },
-    {
-      "host": "ort.halowerk.com",
-      "endpoints": 509
-    },
-    {
-      "host": "finanz.halowerk.com",
-      "endpoints": 487
-    },
-    {
-      "host": "tasksai-agent-commerce-live-10437713249.us-central1.run.app",
-      "endpoints": 485
-    },
-    {
-      "host": "geo.halowerk.com",
-      "endpoints": 480
-    },
-    {
-      "host": "www.brainiac.software",
-      "endpoints": 469
-    },
-    {
-      "host": "format.halowerk.com",
-      "endpoints": 461
-    },
-    {
-      "host": "kette.halowerk.com",
-      "endpoints": 420
-    },
-    {
-      "host": "klima.halowerk.com",
-      "endpoints": 410
+      "host": "vanbornlabs.com",
+      "endpoints": 1412
     },
     {
       "host": "specfleet.kopachelli.workers.dev",
-      "endpoints": 407
+      "endpoints": 1234
     },
     {
-      "host": "buero.halowerk.com",
-      "endpoints": 385
+      "host": "detect.halowerk.com",
+      "endpoints": 1160
     },
     {
-      "host": "welt.halowerk.com",
-      "endpoints": 379
+      "host": "x402warehouse.com",
+      "endpoints": 1079
+    },
+    {
+      "host": "api.xsi-ai.com",
+      "endpoints": 992
+    },
+    {
+      "host": "southpow.media",
+      "endpoints": 923
+    },
+    {
+      "host": "api.magentlab.com",
+      "endpoints": 840
+    },
+    {
+      "host": "x402.aispace.bot",
+      "endpoints": 734
+    },
+    {
+      "host": "taiwan-business-day-live.wuryan529.workers.dev",
+      "endpoints": 688
+    },
+    {
+      "host": "agent402.tools",
+      "endpoints": 679
+    },
+    {
+      "host": "sipiteno.com",
+      "endpoints": 600
+    },
+    {
+      "host": "research.halowerk.com",
+      "endpoints": 560
+    },
+    {
+      "host": "daten.halowerk.com",
+      "endpoints": 558
+    },
+    {
+      "host": "agentconcierge.biz",
+      "endpoints": 526
+    },
+    {
+      "host": "x402.freeq.one",
+      "endpoints": 472
+    },
+    {
+      "host": "boternity.com",
+      "endpoints": 466
+    },
+    {
+      "host": "www.brainiac.software",
+      "endpoints": 452
+    },
+    {
+      "host": "geo.halowerk.com",
+      "endpoints": 396
     },
     {
       "host": "apexfaucet.xyz",
-      "endpoints": 367
+      "endpoints": 390
     },
     {
-      "host": "rechen.halowerk.com",
-      "endpoints": 367
+      "host": "handel.halowerk.com",
+      "endpoints": 378
+    },
+    {
+      "host": "x402.opendata.best",
+      "endpoints": 360
     },
     {
       "host": "coinsbridge.online",
-      "endpoints": 335
+      "endpoints": 354
+    },
+    {
+      "host": "pay.edge-agents.ai",
+      "endpoints": 341
+    },
+    {
+      "host": "api.grid904.com",
+      "endpoints": 326
     },
     {
       "host": "datenvertrag.halowerk.com",
       "endpoints": 325
-    },
-    {
-      "host": "medien.halowerk.com",
-      "endpoints": 315
     }
   ]
 }

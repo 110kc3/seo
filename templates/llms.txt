@@ -31,7 +31,7 @@ finds declared remote endpoints; setup, credentials and task-level behavior stil
 they can actually be searched — upstream offers offset paging and no query.
 
 - Search: {{BASE}}/api/x402/search?q=weather&max_price=0.01 — filters: `chain`, `method`, `host`, `max_price`, `limit`. Ranked by relevance, then cheapest first.
-- Full catalog (JSON, {{X402_COUNT}} entries): {{BASE}}/api/x402/catalog.json
+- Full catalog (JSON, {{X402_COUNT}} entries): {{BASE}}/api/x402/catalog.json is a manifest; download every file listed in its `parts`, each sorted by URL and under 25 MiB.
 - Ecosystem aggregates — price percentiles, chains, host concentration: {{BASE}}/api/x402/stats.json
 - Liveness of a weekly rotating sample: {{BASE}}/api/x402/health.json
 

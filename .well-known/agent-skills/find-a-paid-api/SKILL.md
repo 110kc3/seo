@@ -27,7 +27,8 @@ GET https://index.percall.dev/api/x402/search?q=weather&max_price=0.01
 Ranked by relevance, then **cheapest first** — on a pay-per-call rail that is
 the tiebreak that matters.
 
-Full catalog: `https://index.percall.dev/api/x402/catalog.json`.
+Full catalog: `https://index.percall.dev/api/x402/catalog.json` lists the part files
+(`catalog-1.json`, `catalog-2.json`, …); download every part for all endpoints.
 Aggregates — price percentiles, chains, host concentration:
 `https://index.percall.dev/api/x402/stats.json`.
 

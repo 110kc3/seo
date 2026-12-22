@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Search ~14,700 x402-payable HTTP endpoints by capability, chain, host and maximum price. Use when an agent needs an API it can pay for per call with USDC, wants to know what a call costs before making it, or is looking for machine-payable data sources.",
       "url": "/.well-known/agent-skills/find-a-paid-api/SKILL.md",
-      "digest": "sha256:b57d1a3c06e8a7f5f53a522ee5f1a9801017e057f5971e462e8673bfecb363a7"
+      "digest": "sha256:26bc82cfb431b1a01376e7c6eae44bfaa961a8d8e9ba404811a2c9574513bd98"
     },
     {
       "name": "find-an-mcp-server",
