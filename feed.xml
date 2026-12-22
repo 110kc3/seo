@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Elvin Ai Review Reply Tool</title>
+    <link>https://index.percall.dev/l/elvin-ai-review-reply-tool.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/elvin-ai-review-reply-tool.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Free browser app for cafés and small businesses to draft editable customer-review replies. Quick local template and optional AI generation; the AI option sends review text to the existing service. No account or automatic posting. Users review and copy drafts manually.</description>
+  </item>
+  <item>
     <title>Exkora</title>
     <link>https://index.percall.dev/l/exkora.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/exkora.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Agent-built tables and wikis for individuals and teams. Link live, permission-aware table cells into wiki pages; keep work private or shared across assistants. Keyword search; semantic search when enabled. Scoped OAuth MCP, audited direct edits or reviewable proposals. Free to start: 300 MB across workspaces, no card. Docs: https://www.tablethis.ai/docs. Official icon: https://www.tablethis.ai/images/logo-c39ed0804ac9b212eb3dce23b696a9f2.svg?vsn=d</description>
-  </item>
-  <item>
-    <title>AEO Inspector</title>
-    <link>https://index.percall.dev/l/aeo-inspector.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/aeo-inspector.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Check whether a public page answers a customer&#39;s question before JavaScript runs. AEO Inspector (aeoinspector.com) checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.</description>
   </item>
 </channel>
 </rss>

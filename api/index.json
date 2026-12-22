@@ -1,7 +1,28 @@
 {
-  "count": 587,
+  "count": 588,
   "updated": "2026-12-22",
   "listings": [
+    {
+      "slug": "elvin-ai-review-reply-tool",
+      "name": "Elvin Ai Review Reply Tool",
+      "url": "https://elvinling.com/tool",
+      "description": "Free browser app for cafés and small businesses to draft editable customer-review replies. Quick local template and optional AI generation; the AI option sends review text to the existing service. No account or automatic posting. Users review and copy drafts manually.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://elvinling.com/llms.txt"
+      },
+      "tags": [
+        "customer-support",
+        "writing",
+        "small-business",
+        "review-replies"
+      ],
+      "created": "2026-12-22",
+      "github_user": "elvinator420",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "exkora",
       "name": "Exkora",

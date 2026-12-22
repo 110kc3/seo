@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/elvin-ai-review-reply-tool.html",
+      "url": "https://index.percall.dev/l/elvin-ai-review-reply-tool.html",
+      "title": "Elvin Ai Review Reply Tool",
+      "content_text": "Free browser app for cafés and small businesses to draft editable customer-review replies. Quick local template and optional AI generation; the AI option sends review text to the existing service. No account or automatic posting. Users review and copy drafts manually.",
+      "date_published": "2026-12-22T00:00:00Z",
+      "tags": [
+        "app",
+        "customer-support",
+        "writing",
+        "small-business",
+        "review-replies"
+      ],
+      "external_url": "https://elvinling.com/tool"
+    },
+    {
       "id": "https://index.percall.dev/l/exkora.html",
       "url": "https://index.percall.dev/l/exkora.html",
       "title": "Exkora",
@@ -764,22 +779,6 @@
         "collaboration"
       ],
       "external_url": "https://www.tablethis.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/aeo-inspector.html",
-      "url": "https://index.percall.dev/l/aeo-inspector.html",
-      "title": "AEO Inspector",
-      "content_text": "Check whether a public page answers a customer's question before JavaScript runs. AEO Inspector (aeoinspector.com) checks crawler access, initial HTML and structured data. Web and SEO agencies can turn a free browser check into a one-page client assessment with evidence, owners and next steps. The MCP pricing tool is free. Automated scans and AI citation reports require payment.",
-      "date_published": "2026-12-18T00:00:00Z",
-      "tags": [
-        "app",
-        "aeo",
-        "technical-seo",
-        "ai-search",
-        "agencies",
-        "mcp"
-      ],
-      "external_url": "https://aeoinspector.com/"
     }
   ]
 }
