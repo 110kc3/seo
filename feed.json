@@ -6,6 +6,20 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/overdrive-lab-agent.html",
+      "url": "https://index.percall.dev/l/overdrive-lab-agent.html",
+      "title": "Overdrive Lab Agent",
+      "content_text": "A hosted MCP connector for drafting, reviewing, and scheduling approved social posts from compatible AI apps. Check available performance results for connected accounts. The Agent plan is $24.99 per brand per month after a seven-day trial that requires a card.",
+      "date_published": "2026-12-22T00:00:00Z",
+      "tags": [
+        "mcp",
+        "social-media",
+        "marketing",
+        "mcp"
+      ],
+      "external_url": "https://overdrivelab.com/agents"
+    },
+    {
       "id": "https://index.percall.dev/l/parle-french-pronunciation.html",
       "url": "https://index.percall.dev/l/parle-french-pronunciation.html",
       "title": "Parle Français: Learn French",
@@ -767,22 +781,6 @@
         "x402"
       ],
       "external_url": "https://baljugalpi.spacev-7383.chatgpt.site/release-review"
-    },
-    {
-      "id": "https://index.percall.dev/l/cognme-pet-ai-mcp.html",
-      "url": "https://index.percall.dev/l/cognme-pet-ai-mcp.html",
-      "title": "Cognme Pet AI & Memorial MCP Server",
-      "content_text": "Zero-dependency, zero-auth Streamable HTTP and stdio MCP server by Cognme providing Dr. Alice Villalobos 70-point HHHHHMM Pet Quality-of-Life calculator, 112+ 9-language pet loss sympathy messages, 20-language 3-photo AI pet video prompt builder, and verified 2026 pet memorial & AI video benchmarks.",
-      "date_published": "2026-12-18T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp-server",
-        "pet-care",
-        "pet-memorial",
-        "ai-video",
-        "free"
-      ],
-      "external_url": "https://lyy9503.github.io/cognme-pet-ai-mcp/"
     }
   ]
 }

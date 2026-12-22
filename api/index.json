@@ -1,7 +1,25 @@
 {
-  "count": 584,
+  "count": 585,
   "updated": "2026-12-22",
   "listings": [
+    {
+      "slug": "overdrive-lab-agent",
+      "name": "Overdrive Lab Agent",
+      "url": "https://overdrivelab.com/agents",
+      "description": "A hosted MCP connector for drafting, reviewing, and scheduling approved social posts from compatible AI apps. Check available performance results for connected accounts. The Agent plan is $24.99 per brand per month after a seven-day trial that requires a card.",
+      "category": "mcp",
+      "pricing": "paid",
+      "tags": [
+        "social-media",
+        "marketing",
+        "mcp"
+      ],
+      "submitted_by": "Shifted Media Group",
+      "created": "2026-12-22",
+      "github_user": "smg-agent-ops[bot]",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "abliterated-relay",
       "name": "Abliterated Relay",

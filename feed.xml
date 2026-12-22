@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Overdrive Lab Agent</title>
+    <link>https://index.percall.dev/l/overdrive-lab-agent.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/overdrive-lab-agent.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>A hosted MCP connector for drafting, reviewing, and scheduling approved social posts from compatible AI apps. Check available performance results for connected accounts. The Agent plan is $24.99 per brand per month after a seven-day trial that requires a card.</description>
+  </item>
+  <item>
     <title>Parle Français: Learn French</title>
     <link>https://index.percall.dev/l/parle-french-pronunciation.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/parle-french-pronunciation.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Preview the size of a public GitHub change for free. Pay 0.01 USDC on Base for a JSON list of changed paths ranked by edits, rename pairs, links to both revisions and suggested review checks. Takes two full commit IDs in one public repository, up to 100 commits and 120 files. Uses metadata only.</description>
-  </item>
-  <item>
-    <title>Cognme Pet AI &amp; Memorial MCP Server</title>
-    <link>https://index.percall.dev/l/cognme-pet-ai-mcp.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/cognme-pet-ai-mcp.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Zero-dependency, zero-auth Streamable HTTP and stdio MCP server by Cognme providing Dr. Alice Villalobos 70-point HHHHHMM Pet Quality-of-Life calculator, 112+ 9-language pet loss sympathy messages, 20-language 3-photo AI pet video prompt builder, and verified 2026 pet memorial &amp; AI video benchmarks.</description>
   </item>
 </channel>
 </rss>

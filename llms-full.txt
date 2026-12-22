@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 584 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 585 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (584)
+## All listings (585)
+
+### Overdrive Lab Agent (overdrive-lab-agent)
+- url: https://overdrivelab.com/agents
+- category: mcp · pricing: paid · tags: social-media, marketing, mcp
+- A hosted MCP connector for drafting, reviewing, and scheduling approved social posts from compatible AI apps. Check available performance results for connected accounts. The Agent plan is $24.99 per brand per month after a seven-day trial that requires a card.
+- listing JSON: https://index.percall.dev/listings/overdrive-lab-agent.json
+- listing page: https://index.percall.dev/l/overdrive-lab-agent.html
 
 ### Abliterated Relay (abliterated-relay)
 - url: https://abliteratedrelay.com/
