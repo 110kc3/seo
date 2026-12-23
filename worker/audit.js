@@ -86,33 +86,76 @@ async function readHead(html, baseUrl) {
   return out;
 }
 
-function robotsBlocksAgent(robotsText, agent) {
-  const lines = robotsText.split(/\r?\n/).map((l) => l.replace(/#.*$/, '').trim()).filter(Boolean);
-  let groupAgents = [];
-  let collecting = false;
-  let applies = false;
-  let blocked = false;
-  const target = agent.toLowerCase();
-  for (const line of lines) {
-    const m = line.match(/^([A-Za-z-]+)\s*:\s*(.*)$/);
-    if (!m) continue;
-    const key = m[1].toLowerCase();
-    const value = m[2].trim();
+const ROBOTS_LINE = /^([A-Za-z-]+)\s*:\s*(.*)$/;
+const PRODUCT_TOKEN = /^(?:\*|[A-Za-z_-]+)/;
+
+function normalizeRobotsPath(path) {
+  return path
+    .replace(/%[0-9a-f]{2}/gi, (encoded) => {
+      const char = String.fromCharCode(parseInt(encoded.slice(1), 16));
+      return /[A-Za-z0-9._~-]/.test(char) ? char : encoded.toUpperCase();
+    })
+    .replace(/[^\x00-\x7f]+/g, (text) => encodeURIComponent(text));
+}
+
+function parseRobotsGroups(robotsText) {
+  const groups = [];
+  let group = null;
+  for (const rawLine of robotsText.split(/\r\n|\r|\n/)) {
+    const match = rawLine.replace(/#.*$/, '').trim().match(ROBOTS_LINE);
+    if (!match) continue;
+    const key = match[1].toLowerCase();
+    const value = match[2].trim();
     if (key === 'user-agent') {
-      if (!collecting) { groupAgents = []; collecting = true; }
-      groupAgents.push(value.toLowerCase());
-      continue;
+      if (!group || group.hasRules) {
+        group = { agents: [], rules: [], hasRules: false };
+        groups.push(group);
+      }
+      const token = value.match(PRODUCT_TOKEN)?.[0];
+      if (token) group.agents.push(token.toLowerCase());
+    } else if (group && (key === 'allow' || key === 'disallow')) {
+      group.hasRules = true;
+      if (value) group.rules.push({ allow: key === 'allow', pattern: normalizeRobotsPath(value) });
     }
-    if (collecting) {
-      collecting = false;
-      applies = groupAgents.includes(target) || groupAgents.includes('*');
-    }
-    if (!applies) continue;
-    const specific = groupAgents.includes(target);
-    if (key === 'disallow' && value === '/') blocked = true;
-    else if (key === 'allow' && (value === '/' || value === '') && specific) blocked = false;
   }
-  return blocked;
+  return groups;
+}
+
+function robotsPatternMatches(pattern, path) {
+  const anchored = pattern.endsWith('$');
+  const [prefix, ...rest] = (anchored ? pattern.slice(0, -1) : pattern).split('*');
+  if (!path.startsWith(prefix)) return false;
+  if (rest.length === 0) return !anchored || path === prefix;
+  const suffix = anchored ? rest.pop() : '';
+  let position = prefix.length;
+  for (const part of rest) {
+    const found = path.indexOf(part, position);
+    if (found === -1) return false;
+    position = found + part.length;
+  }
+  return path.length - suffix.length >= position && path.endsWith(suffix);
+}
+
+function rulesBlockPath(rules, path) {
+  let winner = null;
+  for (const rule of rules) {
+    if (!robotsPatternMatches(rule.pattern, path)) continue;
+    const longer = !winner || rule.pattern.length > winner.pattern.length;
+    const allowTie = winner && rule.allow && rule.pattern.length === winner.pattern.length;
+    if (longer || allowTie) winner = rule;
+  }
+  return winner !== null && !winner.allow;
+}
+
+function robotsBlockedAgents(robotsText, agents, path = '/') {
+  const groups = parseRobotsGroups(robotsText);
+  const target = normalizeRobotsPath(path);
+  const groupsNaming = (token) => groups.filter((group) => group.agents.includes(token));
+  return agents.filter((agent) => {
+    const named = groupsNaming(agent.toLowerCase());
+    const applicable = named.length ? named : groupsNaming('*');
+    return rulesBlockPath(applicable.flatMap((group) => group.rules), target);
+  });
 }
 
 function llmsTxtShape(text) {
@@ -398,7 +441,8 @@ const missing = (doc, path) => (doc.soft404
 
 export async function auditUrl(target, fetchImpl = fetch, signHeaders = null, checkSet = DEFAULT_CHECK_SET) {
   const set = resolveCheckSet(checkSet);
-  const origin = new URL(target).origin;
+  const { origin, pathname, search } = new URL(target);
+  const auditedPath = pathname + search;
   const at = (p) => new URL(p, origin).toString();
   const one = (url, opts = {}) => get(url, { ...opts, fetchImpl, signHeaders });
 
@@ -442,7 +486,7 @@ export async function auditUrl(target, fetchImpl = fetch, signHeaders = null, ch
   const ld = parseJsonLd(head.jsonLd);
   const llmsShape = llms.ok ? llmsTxtShape(llms.body) : { hasH1: false, hasSummary: false };
   const blockedAgents = robots.ok
-    ? AI_CRAWLER_AGENTS.filter((a) => robotsBlocksAgent(robots.body, a))
+    ? robotsBlockedAgents(robots.body, AI_CRAWLER_AGENTS, auditedPath)
     : [];
   const machineAlternates = head.alternates.filter((a) =>
     a.type.includes('json') || a.type.includes('markdown') || a.type.includes('plain'));
@@ -594,4 +638,4 @@ export function parseAuditRequest(obj) {
   return { url: obj.url, checkSet: resolveCheckSet(obj.checks) };
 }
 
-export const __testing = { jsonDoc, missing, robotsBlocksAgent, llmsTxtShape, parseJsonLd, AI_CRAWLER_AGENTS, scoreChecks, signal, V2_WEIGHTS, resolveCheckSet, get };
+export const __testing = { jsonDoc, missing, robotsBlockedAgents, llmsTxtShape, parseJsonLd, AI_CRAWLER_AGENTS, scoreChecks, signal, V2_WEIGHTS, resolveCheckSet, get };

@@ -7,7 +7,7 @@ import { MAX_ASSET_BYTES } from './asset-sizes.mjs';
 import { classifyUserAgent, classifyPath } from '../worker/classify.js';
 import { alternatesFor, negotiate, alternateContentType } from '../worker/negotiate.js';
 import { paymentRequirements, paymentRequirementsV1, requirePayment, attachSettlement, __testing as x402 } from '../worker/x402.js';
-import { parseAuditRequest, __testing as audit } from '../worker/audit.js';
+import { auditUrl, parseAuditRequest, __testing as audit } from '../worker/audit.js';
 import { __testing as stats } from '../worker/stats.js';
 import { resolveX402, needsCdpAuth } from './x402-config.mjs';
 import { createCdpAuthHeader, facilitatorHeaders } from '../worker/cdp-auth.js';
@@ -1396,6 +1396,8 @@ test('parseAuditRequest rejects non-object bodies', () => {
 });
 
 
+const robotsBlocksAgent = (robots, agent, path) => audit.robotsBlockedAgents(robots, [agent], path).length > 0;
+
 test('robotsBlocksAgent respects group scoping', () => {
   const robots = `
 User-agent: *
@@ -1404,8 +1406,8 @@ Disallow: /
 User-agent: GPTBot
 Allow: /
 `;
-  assert.equal(audit.robotsBlocksAgent(robots, 'GPTBot'), false);
-  assert.equal(audit.robotsBlocksAgent(robots, 'ClaudeBot'), true);
+  assert.equal(robotsBlocksAgent(robots, 'GPTBot'), false);
+  assert.equal(robotsBlocksAgent(robots, 'ClaudeBot'), true);
 });
 
 test('robotsBlocksAgent detects a targeted block', () => {
@@ -1416,13 +1418,91 @@ Allow: /
 User-agent: CCBot
 Disallow: /
 `;
-  assert.equal(audit.robotsBlocksAgent(robots, 'CCBot'), true);
-  assert.equal(audit.robotsBlocksAgent(robots, 'GPTBot'), false);
+  assert.equal(robotsBlocksAgent(robots, 'CCBot'), true);
+  assert.equal(robotsBlocksAgent(robots, 'GPTBot'), false);
 });
 
 test('robotsBlocksAgent ignores comments and a permissive default', () => {
-  assert.equal(audit.robotsBlocksAgent('# nothing here\nUser-agent: *\nAllow: /\n', 'GPTBot'), false);
-  assert.equal(audit.robotsBlocksAgent('', 'GPTBot'), false);
+  assert.equal(robotsBlocksAgent('# nothing here\nUser-agent: *\nAllow: /\n', 'GPTBot'), false);
+  assert.equal(robotsBlocksAgent('', 'GPTBot'), false);
+});
+
+test('a group that names the agent replaces the wildcard group in either order', () => {
+  const wildcardBlock = 'User-agent: *\nDisallow: /\n';
+  for (const named of [
+    'User-agent: GPTBot\nAllow: /\n',
+    'User-agent: GPTBot\nDisallow:\n',
+    'User-agent: GPTBot\nDisallow: /private\n',
+    'User-agent: gptbot/1.2\nAllow: /\n',
+  ]) {
+    for (const robots of [`${named}\n${wildcardBlock}`, `${wildcardBlock}\n${named}`]) {
+      assert.equal(robotsBlocksAgent(robots, 'GPTBot'), false, robots);
+      assert.equal(robotsBlocksAgent(robots, 'ClaudeBot'), true, robots);
+    }
+  }
+  const namedBlock = 'User-agent: GPTBot\nDisallow: /\n';
+  const wildcardAllow = 'User-agent: *\nAllow: /\n';
+  assert.equal(robotsBlocksAgent(namedBlock + wildcardAllow, 'GPTBot'), true);
+  assert.equal(robotsBlocksAgent(wildcardAllow + namedBlock, 'GPTBot'), true);
+});
+
+test('all robots groups that name the agent are combined', () => {
+  const robots = 'User-agent: GPTBot\nDisallow: /private\n\nUser-agent: *\nAllow: /\n\nUser-agent: CCBot\nUser-agent: GPTBot\nDisallow: /\n';
+  assert.equal(robotsBlocksAgent(robots, 'GPTBot'), true);
+  assert.equal(robotsBlocksAgent(robots, 'CCBot'), true);
+  assert.equal(robotsBlocksAgent(robots, 'ClaudeBot'), false);
+});
+
+test('only allow and disallow lines end a list of robots user agents', () => {
+  const robots = 'User-agent: GPTBot\nCrawl-delay: 1\nSitemap: https://a.example/s.xml\n\nUser-agent: CCBot\nDisallow: /\n';
+  assert.equal(robotsBlocksAgent(robots, 'GPTBot'), true);
+  assert.equal(robotsBlocksAgent(robots, 'CCBot'), true);
+});
+
+test('the longest matching robots rule wins and allow wins a tie', () => {
+  const group = (...rules) => `User-agent: *\n${rules.join('\n')}\n`;
+  const cases = [
+    [['Allow: /', 'Disallow: /'], '/', false],
+    [['Disallow: /', 'Allow: /'], '/', false],
+    [['Disallow: /', 'Allow: /docs'], '/docs/a', false],
+    [['Disallow: /', 'Allow: /docs'], '/', true],
+    [['Allow: /', 'Disallow: /docs'], '/docs/a', true],
+    [['Disallow: /*'], '/', true],
+    [['Disallow: /', 'Allow: /$'], '/', false],
+    [['Disallow: /', 'Allow: /$'], '/docs', true],
+    [['Disallow: /*.pdf$'], '/a.pdf', true],
+    [['Disallow: /*.pdf$'], '/a.pdf?x=1', false],
+    [['Disallow: /a*b$'], '/ab-ab', true],
+    [['Disallow: /ab*b$'], '/ab', false],
+    [['Disallow: /zażółć'], new URL('https://a.example/zażółć').pathname, true],
+    [['Disallow: /%7euser'], '/~user', true],
+    [['Disallow: docs'], '/docs', false],
+  ];
+  for (const [rules, path, blocked] of cases) {
+    assert.equal(robotsBlocksAgent(group(...rules), 'GPTBot', path), blocked, `${rules.join(' + ')} at ${path}`);
+  }
+});
+
+test('a robots pattern with many wildcards is matched in linear time', () => {
+  const robots = `User-agent: *\nDisallow: /${'a*'.repeat(20_000)}b$\n`;
+  assert.equal(robotsBlocksAgent(robots, 'GPTBot', `/${'a'.repeat(5_000)}`), false);
+});
+
+test('the audit grades AI crawler access for the audited path', async () => {
+  const robots = 'User-agent: GPTBot\nAllow: /\n\nUser-agent: *\nDisallow: /\nAllow: /docs\n';
+  const fetchImpl = async (url) => new Response(
+    new URL(url).pathname === '/robots.txt' ? robots : '<title>Page</title>',
+    { status: 200, headers: { 'content-type': 'text/html' } },
+  );
+  const crawlerCheck = async (target) => {
+    const report = await withPageFetch(() => auditUrl(target, fetchImpl));
+    return report.checks.find((c) => c.id === 'ai_crawlers_allowed');
+  };
+  assert.equal((await crawlerCheck('https://a.example/docs')).pass, true);
+  const home = await crawlerCheck('https://a.example/');
+  assert.equal(home.pass, false);
+  assert.match(home.detail, /ClaudeBot/);
+  assert.doesNotMatch(home.detail, /GPTBot/);
 });
 
 

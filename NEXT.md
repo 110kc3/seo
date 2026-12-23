@@ -30,6 +30,13 @@ Owner action outstanding: publish the `v1.0.0` release to Marketplace (accept th
 Marketplace Developer Agreement, edit the release, tick "Publish this Action to the
 GitHub Marketplace", pick a category; needs 2FA).
 
+### 2026-12-23 — robots.txt groups in the audit
+
+The AI crawler check applied the `*` group to crawlers that had their own group, so
+sites that allow AI crawlers on purpose lost 10 points. It now follows RFC 9309 (see
+`ARCHITECTURE.md`, "robots.txt evaluation"). Stored registry grades change at the next
+weekly health run; no grade was edited by hand.
+
 ### 2026-12-23 — listing text could corrupt the homepage
 
 A listing with `$&`, `` $` `` or `$$` in its name or description was expanded by the

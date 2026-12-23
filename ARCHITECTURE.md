@@ -191,6 +191,16 @@ sets and letter thresholds are unchanged. Both audit and free score responses
 explain interpretation; free checks add scope and applicability. The free-result
 cache prefix is versioned separately from check sets to discard older projections.
 
+### robots.txt evaluation — 2026-12-23
+
+`ai_crawlers_allowed` follows RFC 9309. All groups that name a crawler are combined; the
+`*` groups apply only when no group names it. The longest matching rule wins, and `Allow`
+wins a tie. `*` and `$` in patterns are supported. Rules are tested against the path and
+query of the audited URL, so a rule for another part of the site does not count. Only
+`Allow` and `Disallow` lines end a list of `User-agent` lines. Until 23 December the
+wildcard group also applied to crawlers with their own group, so some sites lost 10
+points.
+
 ### Score GitHub Action — 2026-12-13
 
 The [agent-readability GitHub Action](https://github.com/110kc3/agent-readability-action)
