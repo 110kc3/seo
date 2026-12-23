@@ -66,7 +66,7 @@ const fill = (s, extra = {}) =>
     BASE, REPO, APEX, ROUTER: ROUTER_BASE, CHECKS,
     COUNT: String(listings.length), X402_COUNT, MCP_COUNT, ...extra,
   })
-    .reduce((acc, [k, v]) => acc.replaceAll(`{{${k}}}`, v), s);
+    .reduce((acc, [k, v]) => acc.replaceAll(`{{${k}}}`, () => v), s);
 
 const PAGE_CSS = `
   :root { --bg:#fff; --fg:#1a1a1a; --muted:#666; --accent:#0b6e4f; --card:#f5f5f4; --border:#e2e2e0; }

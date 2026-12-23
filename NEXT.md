@@ -30,6 +30,13 @@ Owner action outstanding: publish the `v1.0.0` release to Marketplace (accept th
 Marketplace Developer Agreement, edit the release, tick "Publish this Action to the
 GitHub Marketplace", pick a category; needs 2FA).
 
+### 2026-12-23 — listing text could corrupt the homepage
+
+A listing with `$&`, `` $` `` or `$$` in its name or description was expanded by the
+template fill, so one registration could multiply the homepage size and later block
+every build. Values are now inserted literally, and `scripts/build.test.mjs` runs a real
+build with such text. No published listing contained one.
+
 ### 2026-12-22 — bug review fixes
 
 A review of the work since `a24f62d` found six bugs; all are fixed. Registration

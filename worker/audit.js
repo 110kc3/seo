@@ -347,7 +347,8 @@ Link: <{{ORIGIN}}/llms.txt>; rel="alternate"; type="text/markdown"`,
 
 export function snippetFor(id, origin) {
   const template = SNIPPETS[id];
-  return template ? template.replaceAll('{{ORIGIN}}', origin.replace(/\/+$/, '')) : null;
+  const cleanOrigin = origin.replace(/\/+$/, '');
+  return template ? template.replaceAll('{{ORIGIN}}', () => cleanOrigin) : null;
 }
 
 export const SCORE_INTERPRETATION = 'This score measures coverage of a published technical checklist. It does not measure AI visibility, referrals, content understanding or successful agent tasks. Optional service interfaces may not apply to your site; missing them still affects this fixed checklist.';

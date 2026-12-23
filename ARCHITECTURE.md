@@ -75,6 +75,7 @@ Everything that reaches disk or generated HTML goes through `scripts/validate.mj
 - **One `esc()`** for all HTML text and attributes. Not several.
 - **Scheme-allowlisted URLs only** (`urlError()`): http/https, public hostnames, no private/loopback/`.local` literals. This same function is the SSRF gate for the audit endpoint's attacker-supplied target — one boundary, two callers.
 - **JSON-LD `<`-escaped** against `</script>` breakout.
+- **Template values inserted literally**: `fill()` passes a replacement function, so `$&`, `` $` `` and `$$` in a listing are never expanded.
 - **Slug regex + resolved-path assertion** stop path traversal.
 - **`reconstruct()` rebuilds accepted objects field-by-field from an allowlist** — the submitted object is never written through, so `__proto__` and junk keys cannot survive.
 - **`origin` is server-set and ignored as input**, like `tier`; the per-account cap counts `self-registered` listings, and a listing without `origin` defaults to `self-registered` so it costs its account a slot (fail closed).
