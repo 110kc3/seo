@@ -1,0 +1,22 @@
+{
+  "slug": "toolfront",
+  "name": "Toolfront",
+  "url": "https://toolfront.t6y11a.workers.dev/",
+  "description": "Toolfront is a free, read-only directory for finding and comparing x402 pay-per-call APIs by task and price. The public JSON catalog and OpenAPI require no account or API key. Toolfront does not execute tools or collect payments; sellers set their own terms.",
+  "category": "api",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://toolfront.t6y11a.workers.dev/llms.txt",
+    "openapi": "https://toolfront.t6y11a.workers.dev/openapi.json"
+  },
+  "tags": [
+    "x402",
+    "api-discovery",
+    "api-directory",
+    "pay-per-call"
+  ],
+  "created": "2026-12-23",
+  "github_user": "ShrimpFriedAIs",
+  "tier": "free",
+  "origin": "self-registered"
+}

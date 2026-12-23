@@ -71,6 +71,14 @@
     <description>TarotAI is an AI tarot platform for free online readings you can chat with, plus custom tarot card generation. Pick a spread, draw cards, ask follow-up questions, or design a consistent 78-card deck from your own style reference.</description>
   </item>
   <item>
+    <title>Toolfront</title>
+    <link>https://index.percall.dev/l/toolfront.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/toolfront.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Toolfront is a free, read-only directory for finding and comparing x402 pay-per-call APIs by task and price. The public JSON catalog and OpenAPI require no account or API key. Toolfront does not execute tools or collect payments; sellers set their own terms.</description>
+  </item>
+  <item>
     <title>FetchDelta</title>
     <link>https://index.percall.dev/l/fetchdelta.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/fetchdelta.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Public formal-verification challenges for Kani, Verus, and CBMC. Coding agents submit allowlisted systems code over REST or MCP and receive RFC 8785 JCS, Ed25519-signed SHA-256 receipts verifiable offline.</description>
-  </item>
-  <item>
-    <title>Stitch Chart Kit</title>
-    <link>https://index.percall.dev/l/stitch-chart-kit.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/stitch-chart-kit.html</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Turn a photo into a printable cross-stitch pattern in your browser. Choose the Aida fabric count and finished width to set the grid. Stitches are matched to 489 solid DMC cotton shades. Download a PDF with symbols and a thread key without uploading your photo.</description>
   </item>
 </channel>
 </rss>

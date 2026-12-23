@@ -128,6 +128,21 @@
       "external_url": "https://tarotai.art/"
     },
     {
+      "id": "https://index.percall.dev/l/toolfront.html",
+      "url": "https://index.percall.dev/l/toolfront.html",
+      "title": "Toolfront",
+      "content_text": "Toolfront is a free, read-only directory for finding and comparing x402 pay-per-call APIs by task and price. The public JSON catalog and OpenAPI require no account or API key. Toolfront does not execute tools or collect payments; sellers set their own terms.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "api",
+        "x402",
+        "api-discovery",
+        "api-directory",
+        "pay-per-call"
+      ],
+      "external_url": "https://toolfront.t6y11a.workers.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/fetchdelta.html",
       "url": "https://index.percall.dev/l/fetchdelta.html",
       "title": "FetchDelta",
@@ -767,22 +782,6 @@
         "cbmc"
       ],
       "external_url": "https://lab.ixxa.com/proofyard/"
-    },
-    {
-      "id": "https://index.percall.dev/l/stitch-chart-kit.html",
-      "url": "https://index.percall.dev/l/stitch-chart-kit.html",
-      "title": "Stitch Chart Kit",
-      "content_text": "Turn a photo into a printable cross-stitch pattern in your browser. Choose the Aida fabric count and finished width to set the grid. Stitches are matched to 489 solid DMC cotton shades. Download a PDF with symbols and a thread key without uploading your photo.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "app",
-        "cross-stitch",
-        "embroidery",
-        "color-palette",
-        "printable",
-        "crafts"
-      ],
-      "external_url": "https://stitchchartkit.com/"
     }
   ]
 }
