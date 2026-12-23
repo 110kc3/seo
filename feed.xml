@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Beav</title>
+    <link>https://index.percall.dev/l/beav.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/beav.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Beav 是面向小红书 AI 运营的桌面创作工作台。把照片整理进本地素材库，一键生成含封面、内页配图和文案的整套笔记，也能剪辑短视频、制作数字人口播。Beav helps social media teams organize assets, prepare a RedNote carousel and edit talking avatar videos. Supported AI clients can access a selected workspace over local MCP.</description>
+  </item>
+  <item>
     <title>Cut Pair</title>
     <link>https://index.percall.dev/l/cut-pair.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/cut-pair.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Bitpont provides DeFi market data through a REST API and a hosted MCP server. Developers can list GMX markets, compare Earn opportunities and look up supported bridge tokens without an API key. A client can also prepare an unsigned transaction for the wallet owner to review and sign. Standard public reads are free. Higher throughput and transactions can incur fees.</description>
-  </item>
-  <item>
-    <title>Check Cleaning Schedule</title>
-    <link>https://index.percall.dev/l/check-cleaning-schedule.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/check-cleaning-schedule.html</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>Find a cleaning visit missing from a revised roster, a crew booked at two sites, or a travel gap under your minimum. EFANCY’s free local Agent Skill and Node.js 22+ CLI check one or two coded CSV or TSV files of up to 2,000 visits each. Review source lines in JSON or CSV. Try the overnight example in your browser. No route estimates, calendar writes or live dispatch. Optional paid setup for a custom column map.</description>
   </item>
 </channel>
 </rss>

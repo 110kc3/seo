@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/beav.html",
+      "url": "https://index.percall.dev/l/beav.html",
+      "title": "Beav",
+      "content_text": "Beav 是面向小红书 AI 运营的桌面创作工作台。把照片整理进本地素材库，一键生成含封面、内页配图和文案的整套笔记，也能剪辑短视频、制作数字人口播。Beav helps social media teams organize assets, prepare a RedNote carousel and edit talking avatar videos. Supported AI clients can access a selected workspace over local MCP.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "app",
+        "xiaohongshu",
+        "social-media",
+        "content-creation",
+        "video-editing",
+        "desktop"
+      ],
+      "external_url": "https://beav.pro/"
+    },
+    {
       "id": "https://index.percall.dev/l/cut-pair.html",
       "url": "https://index.percall.dev/l/cut-pair.html",
       "title": "Cut Pair",
@@ -767,22 +783,6 @@
         "cross-chain"
       ],
       "external_url": "https://www.bitpont.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/check-cleaning-schedule.html",
-      "url": "https://index.percall.dev/l/check-cleaning-schedule.html",
-      "title": "Check Cleaning Schedule",
-      "content_text": "Find a cleaning visit missing from a revised roster, a crew booked at two sites, or a travel gap under your minimum. EFANCY’s free local Agent Skill and Node.js 22+ CLI check one or two coded CSV or TSV files of up to 2,000 visits each. Review source lines in JSON or CSV. Try the overnight example in your browser. No route estimates, calendar writes or live dispatch. Optional paid setup for a custom column map.",
-      "date_published": "2026-12-19T00:00:00Z",
-      "tags": [
-        "other",
-        "agent-skill",
-        "cleaning",
-        "scheduling",
-        "csv",
-        "field-service"
-      ],
-      "external_url": "https://clean-visit-math.reassuringpineapple64.chatgpt.site/cleaning-schedule-checker?via=directory#skill"
     }
   ]
 }

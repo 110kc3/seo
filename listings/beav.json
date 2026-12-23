@@ -1,0 +1,23 @@
+{
+  "slug": "beav",
+  "name": "Beav",
+  "url": "https://beav.pro/",
+  "description": "Beav 是面向小红书 AI 运营的桌面创作工作台。把照片整理进本地素材库，一键生成含封面、内页配图和文案的整套笔记，也能剪辑短视频、制作数字人口播。Beav helps social media teams organize assets, prepare a RedNote carousel and edit talking avatar videos. Supported AI clients can access a selected workspace over local MCP.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://beav.pro/llms.txt"
+  },
+  "tags": [
+    "xiaohongshu",
+    "social-media",
+    "content-creation",
+    "video-editing",
+    "desktop"
+  ],
+  "submitted_by": "Codex for Beav",
+  "created": "2026-12-23",
+  "github_user": "Jamailar",
+  "tier": "free",
+  "origin": "self-registered"
+}
