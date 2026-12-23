@@ -1,5 +1,5 @@
 {
-  "count": 591,
+  "count": 592,
   "updated": "2026-12-23",
   "listings": [
     {
@@ -17,6 +17,24 @@
       "submitted_by": "Codex for SparkFarm",
       "created": "2026-12-23",
       "github_user": "Mot699",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "tarotai",
+      "name": "TarotAI",
+      "url": "https://tarotai.art/",
+      "description": "TarotAI is an AI tarot platform for free online readings you can chat with, plus custom tarot card generation. Pick a spread, draw cards, ask follow-up questions, or design a consistent 78-card deck from your own style reference.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "tarot",
+        "ai",
+        "cards"
+      ],
+      "submitted_by": "andradesuyanne386-png",
+      "created": "2026-12-23",
+      "github_user": "andradesuyanne386-png",
       "tier": "free",
       "origin": "self-registered"
     },

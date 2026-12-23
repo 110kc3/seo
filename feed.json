@@ -20,6 +20,20 @@
       "external_url": "https://proofwork-desk.pages.dev/cut-pair/"
     },
     {
+      "id": "https://index.percall.dev/l/tarotai.html",
+      "url": "https://index.percall.dev/l/tarotai.html",
+      "title": "TarotAI",
+      "content_text": "TarotAI is an AI tarot platform for free online readings you can chat with, plus custom tarot card generation. Pick a spread, draw cards, ask follow-up questions, or design a consistent 78-card deck from your own style reference.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "app",
+        "tarot",
+        "ai",
+        "cards"
+      ],
+      "external_url": "https://tarotai.art/"
+    },
+    {
       "id": "https://index.percall.dev/l/build-sonny.html",
       "url": "https://index.percall.dev/l/build-sonny.html",
       "title": "Build Sonny",
@@ -766,22 +780,6 @@
         "app"
       ],
       "external_url": "https://github.com/tjwnsdhfz/grasshopper-site-ranker"
-    },
-    {
-      "id": "https://index.percall.dev/l/handlehaul.html",
-      "url": "https://index.percall.dev/l/handlehaul.html",
-      "title": "HandleHaul",
-      "content_text": "HandleHaul gives developers access to public profiles, posts, comments, engagement metrics and video transcripts across social networks. Use the REST API to build creator analytics dashboards and track trends, or connect an AI assistant through MCP to research creators and summarize conversations.",
-      "date_published": "2026-12-19T00:00:00Z",
-      "tags": [
-        "api",
-        "social-media",
-        "analytics",
-        "api",
-        "mcp",
-        "creator-tools"
-      ],
-      "external_url": "https://handlehaul.com"
     }
   ]
 }
