@@ -235,6 +235,11 @@ Invalid payloads return 400; mismatched terms, replayed authorizations and faile
 settlement return 402. A replayed authorization is refused across both versions,
 not once per version. Spec: https://docs.x402.org
 
+If the settlement result is unknown, the endpoint returns 503 with code
+"settlement_unconfirmed". Do not sign a new payment: repeat the request with the
+same payment header after 60 seconds. If the first attempt settled, you get the
+audit without a second charge. Code "payment_in_progress" (409) means the same.
+
 The URL is validated before any charge, so a request that would be rejected is
 never billed. While no receiving address is configured the endpoint returns 503
 with code "payments_not_enabled" rather than serving free.

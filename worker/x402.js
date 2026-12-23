@@ -2,6 +2,9 @@
 import { resolveX402 } from '../scripts/x402-config.mjs';
 import { facilitatorHeaders } from './cdp-auth.js';
 import { recordSettlement } from './revenue.js';
+import {
+  authorizationExpired, intentKeyFor, lookUpAuthorization, persist, readIntent, settlementOutcome, writeIntent,
+} from './settlement.js';
 
 const HDR_REQUIRED = 'PAYMENT-REQUIRED';
 const HDR_SIGNATURE = 'PAYMENT-SIGNATURE';
@@ -83,11 +86,36 @@ function paymentRequiredResponse(requirements, requirementsV1, resource, error, 
   return new Response(JSON.stringify({ ...body, docs: 'https://docs.x402.org' }, null, 2) + '\n', { status: 402, headers });
 }
 
-function fail(code, error, status = 400) {
+function fail(code, error, status = 400, headers = {}) {
   return new Response(JSON.stringify({ ok: false, code, error }, null, 2) + '\n', {
     status,
-    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' },
+    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers },
   });
+}
+
+const unconfirmedResponse = () => fail(
+  'settlement_unconfirmed',
+  'the payment may have settled, but this is not confirmed yet. Do not sign a new payment: repeat this request with the same payment header after 60 seconds. If the payment settled, the audit is returned without a second charge',
+  503,
+  { 'retry-after': '60' },
+);
+
+const RESERVED = 'reserved';
+const NONCE_RETENTION_SECONDS = 60 * 60 * 24 * 30;
+
+async function completePayment(env, { nonceKey, intentKey, intent, settlement, version }) {
+  const record = {
+    ...intent.record,
+    transaction: settlement.transaction ?? '',
+    payer: settlement.payer ?? intent.record.payer,
+  };
+  const spent = JSON.stringify({ transaction: record.transaction, payer: record.payer, at: record.ts });
+  const [recorded] = await Promise.all([
+    recordSettlement(env, record),
+    persist('x402 spent marker', () => env.PAYMENTS.put(nonceKey, spent, { expirationTtl: NONCE_RETENTION_SECONDS })),
+  ]);
+  if (recorded) await persist('x402 intent removal', () => env.PAYMENTS.delete(intentKey));
+  return { paid: true, settlement, version };
 }
 
 async function facilitator(url, path, body, authHeaders = {}) {
@@ -193,87 +221,145 @@ export async function requirePayment(request, env, cfg, { amountAtomic, resource
 
   const nonceKey = `x402:nonce:${requirements.network}:${auth.nonce.toLowerCase()}`;
   const seen = await env.PAYMENTS.get(nonceKey);
+  if (seen === RESERVED) {
+    return {
+      paid: false,
+      response: fail(
+        'payment_in_progress',
+        'this payment authorization is being processed. Do not sign a new payment: repeat this request with the same payment header after 60 seconds',
+        409,
+        { 'retry-after': '60' },
+      ),
+    };
+  }
   if (seen) {
     return {
       paid: false,
       response: challenge('payment authorization has already been used', null, version),
     };
   }
-  await env.PAYMENTS.put(nonceKey, 'reserved', { expirationTtl: 300 });
+  await env.PAYMENTS.put(nonceKey, RESERVED, { expirationTtl: 300 });
 
-  const body = { x402Version: version, paymentPayload: payload, paymentRequirements: terms };
   const rail = resolveX402(cfg);
   const url = rail.facilitator_url;
+  const intentKey = intentKeyFor(requirements.network, auth.nonce);
+  const signature = JSON.stringify(payload.payload.signature ?? null);
+  const releaseNonce = () => persist('x402 nonce release', () => env.PAYMENTS.delete(nonceKey));
+
+  let intent;
+  try {
+    intent = await readIntent(env.PAYMENTS, intentKey);
+  } catch (e) {
+    console.error(`x402 intent read failed: ${e.message}`);
+    await releaseNonce();
+    return { paid: false, response: unconfirmedResponse() };
+  }
+
+  if (intent) {
+    if (intent.signature !== signature || !sameAddress(intent.record.payer, auth.from)) {
+      await releaseNonce();
+      return { paid: false, response: challenge('payment signature does not match the earlier attempt', null, version) };
+    }
+    const earlier = await lookUpAuthorization(rail, intent.record);
+    if (earlier.state === 'settled') {
+      const settlement = {
+        success: true,
+        transaction: earlier.transaction,
+        network: terms.network,
+        payer: intent.record.payer,
+      };
+      return completePayment(env, { nonceKey, intentKey, intent, settlement, version });
+    }
+    if (earlier.state === 'unproven') {
+      await releaseNonce();
+      return { paid: false, response: unconfirmedResponse() };
+    }
+    if (authorizationExpired(auth)) {
+      await persist('x402 intent removal', () => env.PAYMENTS.delete(intentKey));
+      await releaseNonce();
+      return {
+        paid: false,
+        response: challenge('the earlier payment attempt did not settle and its authorization has expired', null, version),
+      };
+    }
+  }
+
+  const earlierAttemptOpen = Boolean(intent);
+  const refuse = async (response) => {
+    await releaseNonce();
+    return { paid: false, response: earlierAttemptOpen ? unconfirmedResponse() : response };
+  };
+
+  const body = { x402Version: version, paymentPayload: payload, paymentRequirements: terms };
 
   const verifyAuth = await facilitatorHeaders(rail, env, 'POST', `${url.replace(/\/+$/, '')}/verify`);
-  if (!verifyAuth.ok) {
-    await env.PAYMENTS.delete(nonceKey);
-    return { paid: false, response: fail(verifyAuth.code, verifyAuth.error, 503) };
-  }
+  if (!verifyAuth.ok) return refuse(fail(verifyAuth.code, verifyAuth.error, 503));
 
   let verify;
   try {
     verify = await facilitator(url, '/verify', body, verifyAuth.headers);
   } catch (e) {
-    await env.PAYMENTS.delete(nonceKey);
-    return { paid: false, response: fail('facilitator_unreachable', `payment facilitator did not respond: ${e.name}`, 502) };
+    return refuse(fail('facilitator_unreachable', `payment facilitator did not respond: ${e.name}`, 502));
   }
   if (!verify.json?.isValid) {
-    await env.PAYMENTS.delete(nonceKey);
-    return {
-      paid: false,
-      response: challenge(
-        `payment verification failed: ${verify.json?.invalidReason ?? `facilitator HTTP ${verify.status}`}`,
-        null, version,
-      ),
-    };
+    return refuse(challenge(
+      `payment verification failed: ${verify.json?.invalidReason ?? `facilitator HTTP ${verify.status}`}`,
+      null, version,
+    ));
   }
 
   const settleAuth = await facilitatorHeaders(rail, env, 'POST', `${url.replace(/\/+$/, '')}/settle`);
-  if (!settleAuth.ok) {
-    await env.PAYMENTS.delete(nonceKey);
-    return { paid: false, response: fail(settleAuth.code, settleAuth.error, 503) };
+  if (!settleAuth.ok) return refuse(fail(settleAuth.code, settleAuth.error, 503));
+
+  if (!intent) {
+    intent = {
+      signature,
+      record: {
+        ts: new Date().toISOString(),
+        amount: requirements.amount,
+        decimals: rail.asset_decimals,
+        asset_name: rail.asset_name,
+        network: requirements.network,
+        rail: rail.rail,
+        resource: resource?.url ?? '',
+        payer: auth.from ?? '',
+        nonce: auth.nonce.toLowerCase(),
+      },
+    };
+    const recorded = await persist('x402 intent write', () => writeIntent(env.PAYMENTS, intentKey, intent));
+    if (!recorded) {
+      return refuse(fail('ledger_unavailable', 'the payment could not be recorded, so it was not settled and nothing was charged; retry later', 503));
+    }
   }
 
   let settle;
   try {
     settle = await facilitator(url, '/settle', body, settleAuth.headers);
   } catch (e) {
-    await env.PAYMENTS.delete(nonceKey);
-    return { paid: false, response: fail('facilitator_unreachable', `payment settlement did not respond: ${e.name}`, 502) };
+    console.error(`x402 settlement unconfirmed for nonce ${intent.record.nonce}: ${e.name}`);
+    await releaseNonce();
+    return { paid: false, response: unconfirmedResponse() };
   }
   const settlement = settle.json ?? { success: false, errorReason: `facilitator HTTP ${settle.status}`, transaction: '', network: requirements.network };
-  if (!settlement.success) {
-    await env.PAYMENTS.delete(nonceKey);
-    return {
-      paid: false,
-      response: challenge(
-        `payment settlement failed: ${settlement.errorReason ?? 'unknown reason'}`,
-        settlement, version,
-      ),
-    };
+  const outcome = settlementOutcome(settle);
+  if (outcome === 'unknown') {
+    console.error(`x402 settlement unconfirmed for nonce ${intent.record.nonce}: ${settlement.errorReason ?? `facilitator HTTP ${settle.status}`}`);
+    await releaseNonce();
+    return { paid: false, response: unconfirmedResponse() };
+  }
+  if (outcome === 'rejected') {
+    if (!earlierAttemptOpen) {
+      const onChain = await lookUpAuthorization(rail, intent.record);
+      if (onChain.state !== 'unused') return refuse(unconfirmedResponse());
+      await persist('x402 intent removal', () => env.PAYMENTS.delete(intentKey));
+    }
+    return refuse(challenge(
+      `payment settlement failed: ${settlement.errorReason ?? 'unknown reason'}`,
+      settlement, version,
+    ));
   }
 
-  const at = new Date().toISOString();
-  await env.PAYMENTS.put(nonceKey, JSON.stringify({
-    transaction: settlement.transaction ?? '',
-    payer: settlement.payer ?? auth.from ?? null,
-    at,
-  }), { expirationTtl: 60 * 60 * 24 * 30 });
-
-  await recordSettlement(env, {
-    ts: at,
-    amount: requirements.amount,
-    decimals: rail.asset_decimals,
-    asset_name: rail.asset_name,
-    network: requirements.network,
-    rail: rail.rail,
-    resource: resource?.url ?? '',
-    transaction: settlement.transaction ?? '',
-    payer: settlement.payer ?? auth.from ?? '',
-  });
-
-  return { paid: true, settlement, version };
+  return completePayment(env, { nonceKey, intentKey, intent, settlement, version });
 }
 
 export function attachSettlement(response, settlement, version = X402_VERSION) {

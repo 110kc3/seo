@@ -1,4 +1,6 @@
 
+import { INTENT_PREFIX } from './settlement.js';
+
 const PREFIX = 'revenue:';
 const RETENTION_SECONDS = 60 * 60 * 24 * 400;
 const MAX_RECORDS = 1000;
@@ -11,7 +13,7 @@ const json = (body, status = 200, headers = {}) =>
   });
 
 export async function recordSettlement(env, record) {
-  if (!env?.PAYMENTS) return;
+  if (!env?.PAYMENTS) return false;
   try {
     const ts = record.ts ?? new Date().toISOString();
     const key = `${PREFIX}${ts}:${String(record.transaction ?? '').slice(2, 12)}`;
@@ -26,11 +28,14 @@ export async function recordSettlement(env, record) {
         resource: record.resource ?? '',
         transaction: record.transaction ?? '',
         payer: record.payer ?? '',
+        nonce: record.nonce ?? '',
       },
       expirationTtl: RETENTION_SECONDS,
     });
-  } catch {
-    // Telemetry must never break a paid response.
+    return true;
+  } catch (e) {
+    console.error(`revenue record for ${record.transaction} failed: ${e.message}`);
+    return false;
   }
 }
 
@@ -105,6 +110,17 @@ export function summarise(records) {
   };
 }
 
+async function listUnconfirmed(kv, records) {
+  const listed = await kv.list({ prefix: INTENT_PREFIX, limit: MAX_RECORDS });
+  const recordedNonces = new Set(records.map((r) => r.nonce).filter(Boolean));
+  return (listed.keys ?? [])
+    .map((k) => k.metadata)
+    .filter((intent) => intent && !recordedNonces.has(intent.nonce))
+    .map(({ ts, amount, decimals, resource, payer, nonce, network }) => ({
+      ts, amount: formatAmount(amount, decimals), resource, payer, nonce, network,
+    }));
+}
+
 export const COOKIE = 'aipi_dash';
 
 function tokensMatch(a, b) {
@@ -163,19 +179,23 @@ export async function handleRevenue(request, env, rail) {
   }
 
   let listed;
+  let records;
+  let unconfirmed;
   try {
     listed = await env.PAYMENTS.list({ prefix: PREFIX, limit: MAX_RECORDS });
+    records = (listed.keys ?? []).map((k) => k.metadata).filter(Boolean);
+    unconfirmed = await listUnconfirmed(env.PAYMENTS, records);
   } catch (e) {
     return json({ ok: false, code: 'ledger_unavailable', error: e.message }, 502);
   }
 
-  const records = (listed.keys ?? []).map((k) => k.metadata).filter(Boolean);
   return json({
     ok: true,
     generated_at: new Date().toISOString(),
     rail: rail ? { name: rail.rail, network: rail.network, live: rail.network === 'eip155:8453', explorer: rail.explorer } : null,
     truncated: Boolean(listed.list_complete === false),
     ...summarise(records),
+    unconfirmed,
   });
 }
 

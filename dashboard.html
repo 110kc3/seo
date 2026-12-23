@@ -131,6 +131,7 @@
   <div class="card">
     <h2>Total settled</h2>
     <p class="sub" id="total-sub">All payments recorded by this Worker</p>
+    <p class="err" id="unconfirmed" hidden></p>
     <p class="hero-value" id="hero">—<span class="hero-unit" id="hero-unit"></span></p>
   </div>
 
@@ -292,6 +293,9 @@
   function render(d) {
     el('generated').textContent = 'updated ' + new Date(d.generated_at).toLocaleString();
     el('hero').innerHTML = esc(d.total) + '<span class="hero-unit">' + esc(d.currency) + '</span>';
+    var unconfirmed = d.unconfirmed || [];
+    el('unconfirmed').hidden = !unconfirmed.length;
+    el('unconfirmed').textContent = unconfirmed.length + ' payment attempt(s) with an unconfirmed result, not in the total. See "unconfirmed" in /api/revenue.json.';
     el('k-count').textContent = d.settlements;
     el('k-avg').textContent = d.average;
     el('k-payers').textContent = d.unique_payers;

@@ -366,9 +366,15 @@ paths:
           description: Invalid JSON, invalid target URL, or malformed payment payload.
         "402":
           description: Payment required, terms mismatched, authorization replayed, or settlement failed.
+        "409":
+          description: This payment authorization is being processed (code payment_in_progress). Repeat with the same payment header after 60 seconds.
         "413":
           description: Body too large.
         "502":
           description: Target unreachable, or the payment facilitator did not respond.
         "503":
-          description: Payment rails not configured (code payments_not_enabled).
+          description: |
+            Payment rails not configured (code payments_not_enabled), payment not
+            recorded and nothing charged (code ledger_unavailable), or settlement
+            result unknown (code settlement_unconfirmed). For the last one, do not
+            sign a new payment; repeat with the same payment header after 60 seconds.

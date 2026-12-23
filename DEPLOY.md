@@ -221,7 +221,8 @@ console.log((await r.text()).slice(0,400));'
 
 3. Confirm a replay of the same authorization is refused (402, "already been
    used"). Note a *failed* settlement releases the nonce on purpose, so only a
-   settled payment burns it.
+   settled payment burns it. A settlement with an unknown result returns 503
+   `settlement_unconfirmed`; see `ARCHITECTURE.md`, "Settlement failures".
 4. Confirm settlement on `https://sepolia.basescan.org/address/0x48934cDA4F8f3F692d4deEED3D2B4f15852E2424`.
 
 **You will not see testnet funds in the Binance app** — wallets don't list testnets. The explorer is the source of truth here.

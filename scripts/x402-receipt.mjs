@@ -35,7 +35,7 @@ export function tierPriceAtomic(x402, tier) {
   return typeof price === 'string' && /^\d{1,78}$/.test(price) ? price : null;
 }
 
-async function rpc(url, method, params) {
+export async function rpc(url, method, params) {
   const ctl = new AbortController();
   const timer = setTimeout(() => ctl.abort(), 15_000);
   try {
