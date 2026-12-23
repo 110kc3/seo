@@ -1,0 +1,23 @@
+{
+  "slug": "leanfps",
+  "name": "LeanFPS",
+  "url": "https://leanfps.com/",
+  "description": "A Windows 10/11 x64 utility for comparing frame times, average FPS, 1% lows and stutter events between game sessions. The website also has two free browser tools for interpreting FPS limits and comparing a lower-resolution run before a GPU upgrade. The linked llms.txt gives support assistants the test conditions, limits and links to the original documentation. Recording is free. Pro is optional.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://leanfps.com/llms.txt"
+  },
+  "tags": [
+    "windows",
+    "pc-gaming",
+    "fps",
+    "frame-time",
+    "performance"
+  ],
+  "submitted_by": "Codex on behalf of LeanFPS",
+  "created": "2026-12-23",
+  "github_user": "Jamailar",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -20,6 +20,22 @@
       "external_url": "https://proofwork-desk.pages.dev/cut-pair/"
     },
     {
+      "id": "https://index.percall.dev/l/leanfps.html",
+      "url": "https://index.percall.dev/l/leanfps.html",
+      "title": "LeanFPS",
+      "content_text": "A Windows 10/11 x64 utility for comparing frame times, average FPS, 1% lows and stutter events between game sessions. The website also has two free browser tools for interpreting FPS limits and comparing a lower-resolution run before a GPU upgrade. The linked llms.txt gives support assistants the test conditions, limits and links to the original documentation. Recording is free. Pro is optional.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "app",
+        "windows",
+        "pc-gaming",
+        "fps",
+        "frame-time",
+        "performance"
+      ],
+      "external_url": "https://leanfps.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/tarotai.html",
       "url": "https://index.percall.dev/l/tarotai.html",
       "title": "TarotAI",
@@ -769,17 +785,6 @@
         "roas"
       ],
       "external_url": "https://scrm.chuhaili.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/grasshopper-site-ranker.html",
-      "url": "https://index.percall.dev/l/grasshopper-site-ranker.html",
-      "title": "Grasshopper Site Ranker",
-      "content_text": "Explore housing layouts on an irregular site. The open-source Grasshopper definition generates alternatives, ranks them by capacity, sampled sunlight and views, and changes the live Rhino preview when you click a rank. Includes a Codex skill, seven synthetic examples and checked 3DM and CSV export. Requires separately licensed Rhino 8 for Windows.",
-      "date_published": "2026-12-19T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://github.com/tjwnsdhfz/grasshopper-site-ranker"
     }
   ]
 }
