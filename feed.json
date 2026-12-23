@@ -6,6 +6,20 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/cut-pair.html",
+      "url": "https://index.percall.dev/l/cut-pair.html",
+      "title": "Cut Pair",
+      "content_text": "AI-assisted motion design service for software launches. One product feature becomes two Full HD MP4 ads with separate layouts, animated text and original music. Watch a 32-second landscape example and its 18-second vertical edit. US$125 covers both cuts and one revision. Request a scope check by email. This is a commissioned service, not an automated video generator.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "other",
+        "motion-design",
+        "product-video",
+        "software-demo"
+      ],
+      "external_url": "https://proofwork-desk.pages.dev/cut-pair/"
+    },
+    {
       "id": "https://index.percall.dev/l/build-sonny.html",
       "url": "https://index.percall.dev/l/build-sonny.html",
       "title": "Build Sonny",
@@ -768,22 +782,6 @@
         "creator-tools"
       ],
       "external_url": "https://handlehaul.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/klupt.html",
-      "url": "https://index.percall.dev/l/klupt.html",
-      "title": "Klupt",
-      "content_text": "See who someone recently followed on Instagram and who followed them. Klupt shows both lists newest first, starting with your first search. Klupt Pro also tracks unfollows and sends alerts. View public Stories and Highlights, check mutual follows or connect an AI assistant to public profile data through the Klupt MCP server.",
-      "date_published": "2026-12-19T00:00:00Z",
-      "tags": [
-        "app",
-        "instagram",
-        "followers",
-        "social-media",
-        "analytics",
-        "mcp"
-      ],
-      "external_url": "https://klupt.io"
     }
   ]
 }
