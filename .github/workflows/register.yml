@@ -1,5 +1,5 @@
 name: register
-run-name: ${{ github.event_name == 'workflow_dispatch' && format('Recover issue #{0}', inputs.issue_number) || github.event.issue.title }}
+run-name: "${{ github.event_name == 'workflow_dispatch' && format('Recover issue #{0}', inputs.issue_number) || github.event.issue.title }}"
 
 on:
   issues:
