@@ -10,6 +10,7 @@ const BASE = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8')).ba
 const DISCOVERY = 'https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources';
 const PAGE = 1000;
 const MAX_PAGES = 200;
+const MIN_CATALOG_SHARE = 0.9;
 
 const CHAINS = {
   'eip155:8453': 'base',
@@ -86,14 +87,18 @@ function normalize(record) {
 const raw = [];
 let reported = null;
 for (let i = 0; i < MAX_PAGES; i += 1) {
-  const body = await page(i * PAGE);
+  const body = await page(raw.length);
   const batch = body.items ?? [];
   reported = body.pagination?.total ?? reported;
   raw.push(...batch);
   process.stderr.write(`\rfetched ${raw.length}${reported ? `/${reported}` : ''}`);
-  if (batch.length < PAGE) break;
+  const complete = reported === null ? batch.length < PAGE : raw.length >= reported;
+  if (batch.length === 0 || complete) break;
 }
 process.stderr.write('\n');
+if (raw.length === 0 || raw.length < (reported ?? 0) * MIN_CATALOG_SHARE) {
+  throw new Error(`discovery returned ${raw.length} of ${reported ?? 'an unknown number of'} endpoints; nothing was written, so the previous catalog stays published`);
+}
 
 const byUrl = new Map();
 let skipped = 0;

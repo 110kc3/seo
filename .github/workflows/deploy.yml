@@ -140,14 +140,14 @@ jobs:
         run: |
           unanswered_cutoff=$(date -u -d '30 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
           gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 200 \
-            --json number,title --jq '.[] | select(.title | test("^\\[(register|update|upgrade|remove)\\]")) | .number' |
+            --json number,title --jq '.[] | select(.title | test("^\\[(register|update|upgrade|remove)\\]"; "i")) | .number' |
           while read -r issue; do
             details=$(gh issue view "$issue" --repo "$GITHUB_REPOSITORY" --json comments,createdAt,title,labels)
             if jq -e '[.labels[].name] | index("needs-owner")' <<<"$details" >/dev/null; then
               continue
             fi
             if jq -e --arg cutoff "$unanswered_cutoff" \
-              '.createdAt < $cutoff and ([.comments[] | select(.author.login == "github-actions")] | length == 0)' <<<"$details" >/dev/null; then
+              '.createdAt < $cutoff and ([.comments[] | select(.author.login == "github-actions") | select(.body | contains("The registration will be retried.") | not)] | length == 0)' <<<"$details" >/dev/null; then
               recoveries=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow register.yml --limit 300 \
                 --json displayTitle,status --jq "[.[] | select(.displayTitle == \"Recover issue #$issue\")]")
               if jq -e '[.[] | select(.status != "completed")] | length > 0' <<<"$recoveries" >/dev/null; then
@@ -170,7 +170,7 @@ jobs:
             slug=$(jq -r '[.comments[] | select(.author.login == "github-actions") | .body | capture("Your listing `(?<s>[a-z0-9-]+)`") | .s] | last // empty' <<<"$details")
             [ -n "$slug" ] || continue
             target="https://index.percall.dev/l/${slug}.html"
-            if jq -e '.title | startswith("[remove]")' <<<"$details" >/dev/null; then
+            if jq -e '.title | test("^\\[remove\\]"; "i")' <<<"$details" >/dev/null; then
               [ ! -f "listings/$slug.json" ] || continue
               expected=404
               heading="Listing removed"

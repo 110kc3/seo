@@ -37,6 +37,16 @@ sites that allow AI crawlers on purpose lost 10 points. It now follows RFC 9309 
 `ARCHITECTURE.md`, "robots.txt evaluation"). Stored registry grades change at the next
 weekly health run; no grade was edited by hand.
 
+### 2026-12-23 — low-priority repairs
+
+A paid audit now records the settlement attempt before it charges, and a retry after an
+unknown result checks the chain before any new payment is requested (see `ARCHITECTURE.md`,
+"Settlement failures"). No real payment was made to test this. Registration replies now
+separate a lost race from a failed push, accept repeated updates and any letter case in the
+title prefix, and the deploy sweep retries what it promised. The weekly run keeps its
+readings after a push retry, spends one watch credit per week, probes the whole catalog and
+refuses a truncated x402 catalog.
+
 ### 2026-12-23 — listing text could corrupt the homepage
 
 A listing with `$&`, `` $` `` or `$$` in its name or description was expanded by the
@@ -63,8 +73,9 @@ oversized x402 search index now fails before anything is written.
 
 The 21 December health run failed. The x402 catalog had outgrown Cloudflare's 25 MiB
 asset limit, so it had been stale since 9 December. It is now a manifest plus parts
-under 12 MiB, refreshed on 22 December (52,403 endpoints, 3 parts). Its three
-unexplained scoring failures were transient: all three URLs returned 200 on 22 December.
+under 12 MiB, refreshed on 22 December (52,403 endpoints, 3 parts). Six
+scoring failures were unexplained (listed under "Accepted next work"); three of those URLs
+were checked on 22 December and returned 200.
 #745 was registered by hand because its title lacked the `[register]` prefix.
 Check the 28 December health run once.
 
@@ -98,8 +109,12 @@ posts a "deployment pending" comment if it still fails, so deploys close such is
 
 ### Accepted next work
 
-- [ ] Read the 7 December scheduled health run once: it should be green, or each
-  failure should be explained by liveness.
+- [x] Read the 7 December scheduled health run: [green](https://github.com/110kc3/seo/actions/runs/47854625942),
+  397 of 401 refreshed, all four failures explained by liveness.
+- [ ] Read the 28 December health run once. Check the six listings whose scoring failure
+  was unexplained on 21 December: `health-vietnam` (HTTP 502 `audit_failed`),
+  `hyperconsciousness`, `moltskin-browser`, `partyroomgames`, `photo-tool-shed` and
+  `scrapingrabbit-mcp` (HTTP 503).
 
 ### Health runs — recorded 2026-12-02
 

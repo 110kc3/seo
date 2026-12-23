@@ -154,6 +154,8 @@ jobs:
           echo "pushed=false" >> "$GITHUB_OUTPUT"
           git config user.name "registry-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          readings=$(mktemp -d)
+          cp --parents api/traffic.json api/x402/health.json api/mcp/health.json "$readings"
           for attempt in 1 2 3; do
             node scripts/build.mjs
             git add -A
@@ -168,6 +170,7 @@ jobs:
             fi
             git fetch origin main
             git reset --hard origin/main
+            cp -r "$readings/." .
             node scripts/check-liveness.mjs
             if ! node scripts/score-listings.mjs; then
               echo "scoring_failed=true" >> "$GITHUB_OUTPUT"

@@ -159,6 +159,38 @@ The facilitator verifies signatures, balances, and simulates the transfer. **It 
 - the nonce is **reserved in KV before settling**, so a concurrent replay loses the race rather than settling twice;
 - the audit target passes `urlError()` **before any charge** — nobody pays for a request we would reject.
 
+### Settlement failures — 2026-12-23
+
+A settle call can time out after the facilitator has already sent the transaction. Before
+23 December that answer released the nonce and left no trace of a possible charge. A KV
+error after a successful settlement returned HTTP 500 with no revenue record. The order in
+`worker/x402.js` is now:
+
+1. Write an intent (`x402:intent:<network>:<nonce>`) before `/settle`. If KV refuses it,
+   answer 503 `ledger_unavailable`; nothing is settled.
+2. Settle. Only a clear refusal counts as "not settled", and only when the chain also shows
+   the authorization as unused. Then the intent is deleted and the client gets a 402.
+3. On success, write the revenue record and the spent marker. The payment counts as paid
+   even if KV refuses either write. The intent is deleted only after the revenue record exists.
+4. A timeout, a 5xx answer, an unreadable answer, a failure that names a transaction or a
+   timeout reason is *unknown*. The client gets 503 `settlement_unconfirmed` with
+   `Retry-After: 60` and must repeat the same payment header, not sign a new one.
+
+A retry that finds an intent must carry the same signature. `worker/settlement.js` then asks
+the token contract for `authorizationState`. An unused authorization is settled again, which
+cannot charge twice because the contract accepts each nonce once. A used one is accepted as
+paid only with an `AuthorizationUsed` log followed by a `Transfer` of the exact amount to our
+address in the same transaction; a cancelled authorization is also "used", so the state alone
+proves nothing. If the chain cannot be read, the answer stays `settlement_unconfirmed`. An
+unused authorization that expired more than two minutes ago is closed, and only then is a new
+payment requested. A request that arrives while the nonce is reserved gets 409
+`payment_in_progress`.
+
+The revenue feed lists open intents as `unconfirmed`, outside the total, and the dashboard
+shows their count. The block range for the log search is estimated from the current block
+rate, because Base has changed its block time. KV is eventually consistent, so a retry from
+another region within about a minute can miss the intent; that is why the client is told to wait.
+
 ### Two transports, two verification methods
 
 | Path | Transport | How payment is proven |
@@ -241,6 +273,9 @@ health workflow. The initial dates come from the October 19 liveness report.
 Undated legacy state starts a new streak rather than risking premature removal.
 Each probe releases its response body and clears its timeout on both success
 and failure. Obsolete local reports are removed when no listing is failing.
+A prepaid watch is also swept at most once per UTC week, so a manual rerun spends no credit.
+When a push is rejected, the retry restores the traffic reading and both probe results after
+the reset; it does not measure them again.
 Scoring remains independent: an inaccessible site receives no invented grade,
 and retained grades keep their dates.
 
@@ -275,7 +310,9 @@ file, so an oversized index fails only the `continue-on-error` catalog step and 
 previous catalog published, instead of failing the build in the health commit. The x402
 page links the manifest and every part, and its schema.org `Dataset` lists one
 `DataDownload` per part. The fetch reads at most 200 pages of 1,000 endpoints;
-the earlier 60-page bound would have cut the catalog off without an error.
+the earlier 60-page bound would have cut the catalog off without an error. The offset follows
+the number of endpoints received, because the API may return shorter pages than requested.
+A result below 90% of the reported total fails the step and leaves the previous catalog.
 
 ## Data stores
 
@@ -284,6 +321,7 @@ One KV namespace (`PAYMENTS`), three prefixes, chosen so each read is cheap:
 | Prefix | Holds | Why this shape |
 |---|---|---|
 | `x402:nonce:` | spent/reserved payment authorizations | reserve-before-settle beats a concurrent replay |
+| `x402:intent:` | settlement attempts not yet in the ledger, 400 days | written before `/settle`, so a timeout or KV error cannot hide a charge |
 | `revenue:` | settlement records **in KV metadata** | one `list()` returns every record — no N gets, and no read-modify-write to lose writes to a race |
 | `stats:` | cached analytics rollup | keeps the SQL API off the hot path |
 | `probe:v1:` | one endpoint's last probe, 60s | courtesy to the endpoint being probed, not speed for us — a burst of callers becomes one request |
@@ -353,7 +391,14 @@ started a registration run and sat open for a month. `register.yml` therefore al
 accepts `workflow_dispatch` with an `issue_number`, loads that issue from the API
 (refusing closed issues, pull requests and titles without a registration prefix) and
 processes it exactly like an opened event. The deploy sweep dispatches it for any open
-registration issue older than 30 minutes with no bot comment.
+registration issue older than 30 minutes with no bot comment. The "will be retried" comment,
+posted when ten pushes failed, does not count as an answer, so the sweep keeps that promise.
+Title prefixes match in any letter case, as the job's own `startsWith` condition does.
+
+The push loop re-runs `process-issue.mjs` on fresh `main`. If that run rejects the request
+(for example, another issue took the slug first), the step sets `rejected=true` and the
+submitter gets the rejection from `result.md`. A request that changes nothing, such as a
+repeated identical `[update]`, is treated as already applied.
 
 The 22 December bug review found that recovery could process an issue twice or retry it
 forever. `register.yml` therefore runs in two jobs. The `load` job reads the issue and

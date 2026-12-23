@@ -1,4 +1,6 @@
 
+import { weekStart } from '../scripts/week.mjs';
+
 const WATCH_PREFIX = 'watch:v1:';
 const WATCH_TTL_S = 400 * 24 * 3600;
 export const MAX_SWEEPS = 52;
@@ -105,19 +107,20 @@ export async function handleWatch(request, env, cfg, { gate, urlError, base } = 
   }));
 }
 
-export async function handleSweep(request, env, { probe, cfg, fetchImpl = fetch, authorized } = {}) {
+export async function handleSweep(request, env, { probe, cfg, fetchImpl = fetch, authorized, now = () => new Date() } = {}) {
   if (!authorized) {
     return json({ ok: false, code: 'not_found', error: 'not found' }, 404);
   }
   const listed = await env?.PAYMENTS?.list({ prefix: WATCH_PREFIX });
   const keys = listed?.keys ?? [];
-  const results = { swept: 0, alerted: 0, exhausted: 0, failed_delivery: 0 };
-  const at = new Date().toISOString();
+  const results = { swept: 0, already_swept: 0, alerted: 0, exhausted: 0, failed_delivery: 0 };
+  const at = now().toISOString();
 
   for (const { name } of keys) {
     const watch = await env.PAYMENTS.get(name, 'json');
     if (!watch) continue;
     if ((watch.credits ?? 0) <= 0) { results.exhausted++; continue; }
+    if (watch.last_swept && weekStart(watch.last_swept) === weekStart(at)) { results.already_swept++; continue; }
 
     const result = await probe(watch.url, { cfg, fetchImpl });
     const state = healthyForWatch(result) ? 'answering' : 'failing';

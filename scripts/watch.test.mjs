@@ -75,6 +75,8 @@ test('a settled payment whose watch cannot be stored says so, and does not claim
 });
 
 
+const nextWeek = () => new Date(Date.now() + 7 * 24 * 60 * 60 * 1000);
+
 const seed = async (env, over = {}) => {
   const w = { url: 'https://a.example/x', webhook: 'https://you.example/h', payer: PAYER, credits: 3, sweeps_run: 0, last_state: null, last_swept: null, ...over };
   await env.PAYMENTS.put(watchKey(PAYER, w.url), JSON.stringify(w));
@@ -119,7 +121,7 @@ test('the alert fires on the edge, in both directions', async () => {
   assert.equal(sent[0].body.changed, true);
 
   await handleSweep(new Request(`${BASE}/api/watch/sweep`, { method: 'POST' }), env, {
-    authorized: true, cfg,
+    authorized: true, cfg, now: nextWeek,
     probe: async () => ({ alive: true, status: 402 }),
     fetchImpl: async (url, init) => { sent.push({ url, body: JSON.parse(init.body) }); return { ok: true }; },
   });
@@ -143,7 +145,7 @@ test('an exhausted watch stops costing probes, and the last alert says why', asy
   assert.doesNotMatch(sent.at(-1).note, /Top up at/);
 
   const second = await (await handleSweep(new Request(`${BASE}/api/watch/sweep`, { method: 'POST' }), env, {
-    authorized: true, cfg,
+    authorized: true, cfg, now: nextWeek,
     probe: async () => { throw new Error('must not probe an exhausted watch'); },
     fetchImpl: async () => ({ ok: true }),
   })).json();
@@ -203,9 +205,29 @@ test('the alert says whether the server errored or vanished', async () => {
   assert.equal(sent[0].reason, 'HTTP 503');
 
   await handleSweep(new Request(`${BASE}/api/watch/sweep`, { method: 'POST' }), env, {
-    authorized: true, cfg,
+    authorized: true, cfg, now: nextWeek,
     probe: async () => ({ alive: false, status: 0, error: 'timeout' }),
     fetchImpl: async (url, init) => { sent.push(JSON.parse(init.body)); return { ok: true }; },
   });
   assert.equal(sent.length, 1, 'failing -> failing is not an edge');
+});
+
+test('a second sweep in the same UTC week spends no credit and sends nothing', async () => {
+  const env = { PAYMENTS: fakeKv() };
+  await seed(env, { credits: 5, last_state: 'answering' });
+  const sweepAt = async (iso) => (await handleSweep(new Request(`${BASE}/api/watch/sweep`, { method: 'POST' }), env, {
+    authorized: true, cfg,
+    now: () => new Date(iso),
+    probe: async () => ({ alive: true, status: 200 }),
+    fetchImpl: async () => { throw new Error('must not alert'); },
+  })).json();
+  const credits = async () => (await env.PAYMENTS.get(watchKey(PAYER, 'https://a.example/x'), 'json')).credits;
+
+  assert.equal((await sweepAt('2026-12-21T04:17:00Z')).swept, 1);
+  const rerun = await sweepAt('2026-12-27T23:00:00Z');
+  assert.equal(rerun.swept, 0);
+  assert.equal(rerun.already_swept, 1);
+  assert.equal(await credits(), 4);
+  assert.equal((await sweepAt('2026-12-28T04:17:00Z')).swept, 1);
+  assert.equal(await credits(), 3);
 });

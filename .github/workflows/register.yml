@@ -38,11 +38,11 @@ jobs:
           skip() { echo "::notice::#$ISSUE_NUMBER: $1"; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; }
           issue=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER" \
             --jq '{number, title, body: (.body // ""), user: .user.login, state, created: .created_at, pull: has("pull_request")}')
-          jq -e '.state == "open" and (.pull | not) and (.title | test("^\\[(register|update|upgrade|remove)\\]"))' <<<"$issue" >/dev/null \
+          jq -e '.state == "open" and (.pull | not) and (.title | test("^\\[(register|update|upgrade|remove)\\]"; "i"))' <<<"$issue" >/dev/null \
             || skip "not an open registration issue"
           if [ "$EVENT_NAME" = workflow_dispatch ]; then
             replies=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/comments" --paginate \
-              --jq '[.[] | select(.user.login == "github-actions[bot]")] | length' | awk '{ total += $1 } END { print total + 0 }')
+              --jq '[.[] | select(.user.login == "github-actions[bot]") | select(.body | contains("The registration will be retried.") | not)] | length' | awk '{ total += $1 } END { print total + 0 }')
             [ "$replies" -eq 0 ] || skip "already answered"
             created=$(jq -r .created <<<"$issue")
             commit=$(gh api "repos/$GITHUB_REPOSITORY/commits?sha=main&since=$created&per_page=100" --paginate \
@@ -97,13 +97,21 @@ jobs:
           for attempt in $(seq 1 10); do
             node scripts/build.mjs
             git add -A
+            if git diff --cached --quiet; then
+              echo "::notice::the submission matches what is already on main"
+              exit 0
+            fi
             git commit -m "${VERB} listing: ${SLUG} (#${ISSUE_NUMBER})"
             if git push origin main; then
               exit 0
             fi
             git fetch origin main
             git reset --hard origin/main
-            node scripts/process-issue.mjs
+            rm -f result.md
+            if ! node scripts/process-issue.mjs; then
+              echo "rejected=true" >> "$GITHUB_OUTPUT"
+              exit 1
+            fi
             sleep $(( (RANDOM % (attempt * 4)) + attempt + 2 ))
           done
           echo "failed to push after 10 attempts" >&2
@@ -186,7 +194,7 @@ jobs:
           gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --add-label listing || true
 
       - name: Reply (commit not pushed)
-        if: failure() && steps.commit_push.outcome == 'failure'
+        if: failure() && steps.commit_push.outcome == 'failure' && steps.commit_push.outputs.rejected != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           ISSUE_NUMBER: ${{ fromJSON(needs.load.outputs.json).number }}
@@ -205,10 +213,10 @@ jobs:
           done
 
       - name: Reply (rejected or failed)
-        if: failure() && steps.process.outcome == 'failure'
+        if: failure() && (steps.process.outcome == 'failure' || steps.commit_push.outputs.rejected == 'true')
         env:
           GH_TOKEN: ${{ github.token }}
-          KEEP_OPEN: ${{ steps.process.outputs.keep_open }}
+          KEEP_OPEN: ${{ steps.process.outputs.keep_open || steps.commit_push.outputs.keep_open }}
           ISSUE_NUMBER: ${{ fromJSON(needs.load.outputs.json).number }}
         run: |
           if [ ! -f result.md ]; then

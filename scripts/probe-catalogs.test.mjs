@@ -136,3 +136,17 @@ test('the most-missed entries sort first, so truncation keeps the real deaths', 
 
   assert.deepEqual(merged.map((e) => e.misses), [5, 3, 1]);
 });
+
+test('a full pass reaches the tail of a catalog that is not a multiple of the slice', () => {
+  const rows = Array.from({ length: 52403 }, (_, i) => i);
+  const seen = new Set();
+  let cursor = 0;
+  const { stride } = strideSlice(rows, cursor, 600);
+  for (let run = 0; run < stride; run += 1) {
+    const { picked, nextCursor } = strideSlice(rows, cursor, 600);
+    assert.ok(picked.length <= 600);
+    for (const { index } of picked) seen.add(index);
+    cursor = nextCursor;
+  }
+  assert.equal(seen.size, rows.length);
+});

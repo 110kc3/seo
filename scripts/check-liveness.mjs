@@ -1,17 +1,11 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, rmSync, appendFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { weekStart } from './week.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const MAX_STRIKES = 3;
 const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
-
-function weekStart(date) {
-  const monday = new Date(date);
-  monday.setUTCHours(0, 0, 0, 0);
-  monday.setUTCDate(monday.getUTCDate() - (monday.getUTCDay() + 6) % 7);
-  return monday.toISOString().slice(0, 10);
-}
 
 async function alive(url, base, fetchImpl, timeoutMs) {
   const ctl = new AbortController();

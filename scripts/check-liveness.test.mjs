@@ -97,6 +97,7 @@ test('CLI preserves listings on rerun, delists only in the third week and remove
   await mkdir(join(root, 'scripts'));
   await mkdir(join(root, 'listings'));
   await cp(new URL('./check-liveness.mjs', import.meta.url), join(root, 'scripts/check-liveness.mjs'));
+  await cp(new URL('./week.mjs', import.meta.url), join(root, 'scripts/week.mjs'));
   await writeFile(join(root, 'site.config.json'), JSON.stringify({ base }));
   const source = join(root, 'listings/fixture.json');
   await writeFile(source, JSON.stringify(listing));

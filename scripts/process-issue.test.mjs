@@ -480,3 +480,10 @@ test('an upgrade of a listing that does not exist is refused', async () => {
   assert.equal(r.code, 1);
   assert.equal(rejection(r.result).code, 'not_found');
 });
+
+test('the title prefix selects the mode in any letter case', async () => {
+  const dir = await sandbox({ 'test-product': stored() });
+  const r = await run(dir, issue(listing(), { ISSUE_TITLE: '[Update] Test Product', ISSUE_USER: 'original-owner' }));
+  assert.equal(r.code, 0, r.result);
+  assert.match(r.output, /verb=Update/);
+});

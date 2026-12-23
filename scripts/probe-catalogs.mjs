@@ -75,11 +75,10 @@ async function pool(items, worker, size) {
 export function strideSlice(rows, cursor, size) {
   if (!rows.length) return { picked: [], nextCursor: 0, stride: 1 };
   const n = Math.min(size, rows.length);
-  const stride = Math.max(1, Math.floor(rows.length / n));
+  const stride = Math.ceil(rows.length / n);
   const start = ((cursor % stride) + stride) % stride;
   const picked = [];
-  for (let i = 0; i < n; i += 1) {
-    const index = (start + i * stride) % rows.length;
+  for (let index = start; index < rows.length; index += stride) {
     picked.push({ row: rows[index], index });
   }
   return { picked, nextCursor: (start + 1) % stride, stride };

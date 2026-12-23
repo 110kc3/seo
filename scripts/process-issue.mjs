@@ -13,7 +13,7 @@ const OWNER = cfg.repo.split('/')[0];
 const body = process.env.ISSUE_BODY ?? '';
 const user = (process.env.ISSUE_USER ?? '').trim();
 const title = process.env.ISSUE_TITLE ?? '[register]';
-const MODE = ['update', 'upgrade', 'remove'].find((mode) => title.startsWith(`[${mode}]`)) ?? 'register';
+const MODE = ['update', 'upgrade', 'remove'].find((mode) => title.toLowerCase().startsWith(`[${mode}]`)) ?? 'register';
 
 const REMOVAL_HANDOFF = 'A removal that cannot be applied automatically goes to the repository owner, who honours removal requests for curated listings and catalog entries too. This issue stays open until they handle it.';
 
