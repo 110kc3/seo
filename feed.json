@@ -83,6 +83,21 @@
       "external_url": "https://leanfps.com/"
     },
     {
+      "id": "https://index.percall.dev/l/orikite.html",
+      "url": "https://index.percall.dev/l/orikite.html",
+      "title": "Orikite",
+      "content_text": "Study lecture notes one section at a time and check your understanding with quizzes. The browser includes 13 bilingual courses and a limited AI tutor trial. On Windows and macOS, learners can import PDFs and practice Python locally without a model key.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "app",
+        "education",
+        "python",
+        "learning",
+        "pdf"
+      ],
+      "external_url": "https://edupilot.online/"
+    },
+    {
       "id": "https://index.percall.dev/l/tarotai.html",
       "url": "https://index.percall.dev/l/tarotai.html",
       "title": "TarotAI",
@@ -768,22 +783,6 @@
         "field-service"
       ],
       "external_url": "https://clean-visit-math.reassuringpineapple64.chatgpt.site/cleaning-schedule-checker?via=directory#skill"
-    },
-    {
-      "id": "https://index.percall.dev/l/chuhaili-2fa.html",
-      "url": "https://index.percall.dev/l/chuhaili-2fa.html",
-      "title": "Chuhaili 2FA Offline Helper",
-      "content_text": "Zero-upload browser-local TOTP 2FA code generator and batch session cookie parser for multi-account ad-ops teams. Computes RFC 6238 6-digit verification codes 100% client-side via WebCrypto without transmitting secrets to any server.",
-      "date_published": "2026-12-19T00:00:00Z",
-      "tags": [
-        "app",
-        "2fa",
-        "totp",
-        "security-tools",
-        "client-side",
-        "ad-ops"
-      ],
-      "external_url": "https://2fa.chuhaili.ai/"
     }
   ]
 }

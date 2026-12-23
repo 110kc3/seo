@@ -1,5 +1,5 @@
 {
-  "count": 596,
+  "count": 597,
   "updated": "2026-12-23",
   "listings": [
     {
@@ -110,6 +110,24 @@
       "submitted_by": "Codex on behalf of LeanFPS",
       "created": "2026-12-23",
       "github_user": "Jamailar",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "orikite",
+      "name": "Orikite",
+      "url": "https://edupilot.online/",
+      "description": "Study lecture notes one section at a time and check your understanding with quizzes. The browser includes 13 bilingual courses and a limited AI tutor trial. On Windows and macOS, learners can import PDFs and practice Python locally without a model key.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "education",
+        "python",
+        "learning",
+        "pdf"
+      ],
+      "created": "2026-12-23",
+      "github_user": "2092372408-pixel",
       "tier": "free",
       "origin": "self-registered"
     },

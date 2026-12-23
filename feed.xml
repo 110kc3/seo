@@ -47,6 +47,14 @@
     <description>A Windows 10/11 x64 utility for comparing frame times, average FPS, 1% lows and stutter events between game sessions. The website also has two free browser tools for interpreting FPS limits and comparing a lower-resolution run before a GPU upgrade. The linked llms.txt gives support assistants the test conditions, limits and links to the original documentation. Recording is free. Pro is optional.</description>
   </item>
   <item>
+    <title>Orikite</title>
+    <link>https://index.percall.dev/l/orikite.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/orikite.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Study lecture notes one section at a time and check your understanding with quizzes. The browser includes 13 bilingual courses and a limited AI tutor trial. On Windows and macOS, learners can import PDFs and practice Python locally without a model key.</description>
+  </item>
+  <item>
     <title>TarotAI</title>
     <link>https://index.percall.dev/l/tarotai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/tarotai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>Find a cleaning visit missing from a revised roster, a crew booked at two sites, or a travel gap under your minimum. EFANCY’s free local Agent Skill and Node.js 22+ CLI check one or two coded CSV or TSV files of up to 2,000 visits each. Review source lines in JSON or CSV. Try the overnight example in your browser. No route estimates, calendar writes or live dispatch. Optional paid setup for a custom column map.</description>
-  </item>
-  <item>
-    <title>Chuhaili 2FA Offline Helper</title>
-    <link>https://index.percall.dev/l/chuhaili-2fa.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/chuhaili-2fa.html</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Zero-upload browser-local TOTP 2FA code generator and batch session cookie parser for multi-account ad-ops teams. Computes RFC 6238 6-digit verification codes 100% client-side via WebCrypto without transmitting secrets to any server.</description>
   </item>
 </channel>
 </rss>
