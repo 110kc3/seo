@@ -1,0 +1,25 @@
+{
+  "slug": "ibanforge",
+  "name": "IBANforge",
+  "url": "https://ibanforge.com/",
+  "description": "Validate IBAN structure and checksums, look up bank codes and BICs with sources where available, and check Swiss QR bills and payment references. Free format checks and a limited keyless trial for full validation. No account ownership verification or payment initiation.",
+  "category": "api",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://ibanforge.com/llms.txt",
+    "openapi": "https://api.ibanforge.com/openapi.json",
+    "mcp": "https://api.ibanforge.com/mcp"
+  },
+  "tags": [
+    "iban",
+    "bic",
+    "sepa",
+    "swiss-qr-bill",
+    "bank-data"
+  ],
+  "submitted_by": "IBANforge via Codex",
+  "created": "2026-12-23",
+  "github_user": "cammac-creator",
+  "tier": "free",
+  "origin": "self-registered"
+}

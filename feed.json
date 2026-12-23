@@ -20,6 +20,22 @@
       "external_url": "https://proofwork-desk.pages.dev/cut-pair/"
     },
     {
+      "id": "https://index.percall.dev/l/ibanforge.html",
+      "url": "https://index.percall.dev/l/ibanforge.html",
+      "title": "IBANforge",
+      "content_text": "Validate IBAN structure and checksums, look up bank codes and BICs with sources where available, and check Swiss QR bills and payment references. Free format checks and a limited keyless trial for full validation. No account ownership verification or payment initiation.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "api",
+        "iban",
+        "bic",
+        "sepa",
+        "swiss-qr-bill",
+        "bank-data"
+      ],
+      "external_url": "https://ibanforge.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/leanfps.html",
       "url": "https://index.percall.dev/l/leanfps.html",
       "title": "LeanFPS",
@@ -769,22 +785,6 @@
         "landing-page"
       ],
       "external_url": "https://desk.chuhaili.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/chuhaili-scrm.html",
-      "url": "https://index.percall.dev/l/chuhaili-scrm.html",
-      "title": "Chuhaili SCRM",
-      "content_text": "Multi-account WhatsApp and social messaging desktop CRM with isolated browser profiles, historical lead deduplication, online-aware agent routing, side-channel real-time AI translation, and First-Message Pixel Attribution for Meta and TikTok ads.",
-      "date_published": "2026-12-19T00:00:00Z",
-      "tags": [
-        "app",
-        "whatsapp-crm",
-        "ad-attribution",
-        "multi-account",
-        "customer-messaging",
-        "roas"
-      ],
-      "external_url": "https://scrm.chuhaili.ai/"
     }
   ]
 }
