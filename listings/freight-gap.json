@@ -1,0 +1,18 @@
+{
+  "slug": "freight-gap",
+  "name": "Freight Gap",
+  "url": "https://proofwork-desk.pages.dev/freight-gap/?ref=demo",
+  "description": "AI-assisted shipping invoice review for small online shops. Compare shipping collected with posted label charges and credits. A free browser worksheet runs locally and includes six fictional orders. The US$39 review covers one USD invoice, up to 100 shipping lines and 100 order rows, a one-page summary, an exception table and one revision. Request a reply before sharing any redacted rows. The worksheet uses fixed rules. AI assistance applies to the commissioned review.",
+  "category": "other",
+  "pricing": "freemium",
+  "tags": [
+    "shipping",
+    "ecommerce",
+    "invoice-review"
+  ],
+  "submitted_by": "Codex for SparkFarm",
+  "created": "2026-12-23",
+  "github_user": "Mot699",
+  "tier": "free",
+  "origin": "self-registered"
+}

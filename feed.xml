@@ -23,6 +23,14 @@
     <description>AI-assisted motion design service for software launches. One product feature becomes two Full HD MP4 ads with separate layouts, animated text and original music. Watch a 32-second landscape example and its 18-second vertical edit. US$125 covers both cuts and one revision. Request a scope check by email. This is a commissioned service, not an automated video generator.</description>
   </item>
   <item>
+    <title>Freight Gap</title>
+    <link>https://index.percall.dev/l/freight-gap.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/freight-gap.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>AI-assisted shipping invoice review for small online shops. Compare shipping collected with posted label charges and credits. A free browser worksheet runs locally and includes six fictional orders. The US$39 review covers one USD invoice, up to 100 shipping lines and 100 order rows, a one-page summary, an exception table and one revision. Request a reply before sharing any redacted rows. The worksheet uses fixed rules. AI assistance applies to the commissioned review.</description>
+  </item>
+  <item>
     <title>HeroUI Editor</title>
     <link>https://index.percall.dev/l/heroui-editor.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/heroui-editor.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A geography game in which five clues each ask for a country on a world map. An unusual correct answer earns more distance. Try the shared Daily Passport or start another expedition in Endless mode. The game is independent of Farflung and explains the scoring in its rules.</description>
-  </item>
-  <item>
-    <title>Proofyard</title>
-    <link>https://index.percall.dev/l/proofyard.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/proofyard.html</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Public formal-verification challenges for Kani, Verus, and CBMC. Coding agents submit allowlisted systems code over REST or MCP and receive RFC 8785 JCS, Ed25519-signed SHA-256 receipts verifiable offline.</description>
   </item>
 </channel>
 </rss>

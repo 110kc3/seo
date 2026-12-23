@@ -36,6 +36,20 @@
       "external_url": "https://proofwork-desk.pages.dev/cut-pair/"
     },
     {
+      "id": "https://index.percall.dev/l/freight-gap.html",
+      "url": "https://index.percall.dev/l/freight-gap.html",
+      "title": "Freight Gap",
+      "content_text": "AI-assisted shipping invoice review for small online shops. Compare shipping collected with posted label charges and credits. A free browser worksheet runs locally and includes six fictional orders. The US$39 review covers one USD invoice, up to 100 shipping lines and 100 order rows, a one-page summary, an exception table and one revision. Request a reply before sharing any redacted rows. The worksheet uses fixed rules. AI assistance applies to the commissioned review.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "other",
+        "shipping",
+        "ecommerce",
+        "invoice-review"
+      ],
+      "external_url": "https://proofwork-desk.pages.dev/freight-gap/?ref=demo"
+    },
+    {
       "id": "https://index.percall.dev/l/heroui-editor.html",
       "url": "https://index.percall.dev/l/heroui-editor.html",
       "title": "HeroUI Editor",
@@ -766,22 +780,6 @@
         "countries"
       ],
       "external_url": "https://pinthecountry.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/proofyard.html",
-      "url": "https://index.percall.dev/l/proofyard.html",
-      "title": "Proofyard",
-      "content_text": "Public formal-verification challenges for Kani, Verus, and CBMC. Coding agents submit allowlisted systems code over REST or MCP and receive RFC 8785 JCS, Ed25519-signed SHA-256 receipts verifiable offline.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "mcp",
-        "formal-verification",
-        "mcp",
-        "kani",
-        "verus",
-        "cbmc"
-      ],
-      "external_url": "https://lab.ixxa.com/proofyard/"
     }
   ]
 }
