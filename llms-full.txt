@@ -1070,7 +1070,7 @@ A response does not verify authentication, payment or tool behavior.
 ### FetchDelta (fetchdelta)
 - url: https://fetchdelta.com
 - category: api · pricing: freemium · tags: gpu-prices, x402, mcp, weather, web-monitoring
-- Compare GPU rental costs by workload and download weekly price history, find hourly weather windows, analyze x402 API demand, or read and monitor public HTML pages. HTTP and MCP tools with free data samples and per-call x402 v2 payments in USDC on Base. No API account. GPU estimates are dated, not live capacity.
+- Compare GPU rental costs by workload and download weekly GPU price history. Find hourly weather windows in a 48-hour weather forecast, or analyze x402 API demand. Web scraping: HTML tables and Markdown, homepage company enrichment and product price lookup by URL. Daily website monitoring or product price tracking with availability by SKU. Estimates and site claims, not live capacity or stock. Free HTTP, MCP and A2A previews. Paid HTTP and MCP tools use x402 v2 in USDC on Base. No API account.
 - llms_txt: https://fetchdelta.com/llms.txt
 - openapi: https://fetchdelta.com/openapi.json
 - mcp: https://fetchdelta.com/mcp

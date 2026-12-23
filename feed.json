@@ -128,6 +128,22 @@
       "external_url": "https://tarotai.art/"
     },
     {
+      "id": "https://index.percall.dev/l/fetchdelta.html",
+      "url": "https://index.percall.dev/l/fetchdelta.html",
+      "title": "FetchDelta",
+      "content_text": "Compare GPU rental costs by workload and download weekly GPU price history. Find hourly weather windows in a 48-hour weather forecast, or analyze x402 API demand. Web scraping: HTML tables and Markdown, homepage company enrichment and product price lookup by URL. Daily website monitoring or product price tracking with availability by SKU. Estimates and site claims, not live capacity or stock. Free HTTP, MCP and A2A previews. Paid HTTP and MCP tools use x402 v2 in USDC on Base. No API account.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "api",
+        "gpu-prices",
+        "x402",
+        "mcp",
+        "weather",
+        "web-monitoring"
+      ],
+      "external_url": "https://fetchdelta.com"
+    },
+    {
       "id": "https://index.percall.dev/l/build-sonny.html",
       "url": "https://index.percall.dev/l/build-sonny.html",
       "title": "Build Sonny",
@@ -767,22 +783,6 @@
         "crafts"
       ],
       "external_url": "https://stitchchartkit.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/bitpont.html",
-      "url": "https://index.percall.dev/l/bitpont.html",
-      "title": "Bitpont",
-      "content_text": "Bitpont provides DeFi market data through a REST API and a hosted MCP server. Developers can list GMX markets, compare Earn opportunities and look up supported bridge tokens without an API key. A client can also prepare an unsigned transaction for the wallet owner to review and sign. Standard public reads are free. Higher throughput and transactions can incur fees.",
-      "date_published": "2026-12-19T00:00:00Z",
-      "tags": [
-        "api",
-        "defi",
-        "market-data",
-        "mcp",
-        "crypto",
-        "cross-chain"
-      ],
-      "external_url": "https://www.bitpont.com/"
     }
   ]
 }
