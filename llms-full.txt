@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 595 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 596 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (595)
+## All listings (596)
 
 ### Cut Pair (cut-pair)
 - url: https://proofwork-desk.pages.dev/cut-pair/
@@ -334,6 +334,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://api.ibanforge.com/mcp
 - listing JSON: https://index.percall.dev/listings/ibanforge.json
 - listing page: https://index.percall.dev/l/ibanforge.html
+
+### Kui (kui)
+- url: https://kui.tszones.com
+- category: other · pricing: free · tags: compose-multiplatform, kotlin, ui-components, mit
+- Compose Multiplatform components for Android, iOS, and Desktop, copied into your project as Kotlin source, without Material. MIT-licensed.
+- llms_txt: https://kui.tszones.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/kui.json
+- listing page: https://index.percall.dev/l/kui.html
 
 ### LeanFPS (leanfps)
 - url: https://leanfps.com/

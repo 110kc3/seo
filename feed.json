@@ -52,6 +52,21 @@
       "external_url": "https://ibanforge.com/"
     },
     {
+      "id": "https://index.percall.dev/l/kui.html",
+      "url": "https://index.percall.dev/l/kui.html",
+      "title": "Kui",
+      "content_text": "Compose Multiplatform components for Android, iOS, and Desktop, copied into your project as Kotlin source, without Material. MIT-licensed.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "other",
+        "compose-multiplatform",
+        "kotlin",
+        "ui-components",
+        "mit"
+      ],
+      "external_url": "https://kui.tszones.com"
+    },
+    {
       "id": "https://index.percall.dev/l/leanfps.html",
       "url": "https://index.percall.dev/l/leanfps.html",
       "title": "LeanFPS",
@@ -769,22 +784,6 @@
         "ad-ops"
       ],
       "external_url": "https://2fa.chuhaili.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/chuhaili-ad-tools.html",
-      "url": "https://index.percall.dev/l/chuhaili-ad-tools.html",
-      "title": "Chuhaili Free Ad Tools",
-      "content_text": "Free browser-based utility suite of 28 cross-border performance marketing tools including ad copy diagnostics, ROAS and break-even calculators, UTM builders, creative aspect-ratio checkers, and localized billing helpers with zero signup required.",
-      "date_published": "2026-12-19T00:00:00Z",
-      "tags": [
-        "app",
-        "ad-tools",
-        "marketing-calculators",
-        "roas",
-        "media-buying",
-        "free-tools"
-      ],
-      "external_url": "https://fb.chuhaili.ai/tools"
     }
   ]
 }

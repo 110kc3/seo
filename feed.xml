@@ -31,6 +31,14 @@
     <description>Validate IBAN structure and checksums, look up bank codes and BICs with sources where available, and check Swiss QR bills and payment references. Free format checks and a limited keyless trial for full validation. No account ownership verification or payment initiation.</description>
   </item>
   <item>
+    <title>Kui</title>
+    <link>https://index.percall.dev/l/kui.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/kui.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>Compose Multiplatform components for Android, iOS, and Desktop, copied into your project as Kotlin source, without Material. MIT-licensed.</description>
+  </item>
+  <item>
     <title>LeanFPS</title>
     <link>https://index.percall.dev/l/leanfps.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/leanfps.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Zero-upload browser-local TOTP 2FA code generator and batch session cookie parser for multi-account ad-ops teams. Computes RFC 6238 6-digit verification codes 100% client-side via WebCrypto without transmitting secrets to any server.</description>
-  </item>
-  <item>
-    <title>Chuhaili Free Ad Tools</title>
-    <link>https://index.percall.dev/l/chuhaili-ad-tools.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/chuhaili-ad-tools.html</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free browser-based utility suite of 28 cross-border performance marketing tools including ad copy diagnostics, ROAS and break-even calculators, UTM builders, creative aspect-ratio checkers, and localized billing helpers with zero signup required.</description>
   </item>
 </channel>
 </rss>

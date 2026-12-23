@@ -1,5 +1,5 @@
 {
-  "count": 595,
+  "count": 596,
   "updated": "2026-12-23",
   "listings": [
     {
@@ -65,6 +65,28 @@
       "submitted_by": "IBANforge via Codex",
       "created": "2026-12-23",
       "github_user": "cammac-creator",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "kui",
+      "name": "Kui",
+      "url": "https://kui.tszones.com",
+      "description": "Compose Multiplatform components for Android, iOS, and Desktop, copied into your project as Kotlin source, without Material. MIT-licensed.",
+      "category": "other",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://kui.tszones.com/llms.txt"
+      },
+      "tags": [
+        "compose-multiplatform",
+        "kotlin",
+        "ui-components",
+        "mit"
+      ],
+      "submitted_by": "tszones (author)",
+      "created": "2026-12-23",
+      "github_user": "tszones",
       "tier": "free",
       "origin": "self-registered"
     },
