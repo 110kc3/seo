@@ -34,6 +34,7 @@ class Ledger {
     this.done = new Set();
     this.failures = new Map();
     this.retryAt = new Map();
+    this.deliverables = new Map();
     if (existsSync(path)) {
       try {
         const s = JSON.parse(readFileSync(path, 'utf8'));
@@ -41,6 +42,7 @@ class Ledger {
         this.done = new Set(s.done ?? []);
         this.failures = new Map(Object.entries(s.failures ?? {}));
         this.retryAt = new Map(Object.entries(s.retryAt ?? {}));
+        this.deliverables = new Map(Object.entries(s.deliverables ?? {}));
       } catch {
         log(`ledger at ${path} unreadable — starting clean`);
       }
@@ -54,16 +56,19 @@ class Ledger {
       done: [...this.done],
       failures: Object.fromEntries(this.failures),
       retryAt: Object.fromEntries(this.retryAt),
+      deliverables: Object.fromEntries(this.deliverables),
     }));
     renameSync(tmp, this.path);
   }
 
-  seen(id) { return this.active.has(id) || this.done.has(id); }
+  settled(id) { return this.done.has(id); }
+  interrupted(id) { return !this.settled(id) && (this.active.has(id) || this.failures.has(id)); }
   ready(id, now) { return (this.retryAt.get(id) ?? 0) <= now; }
   start(id) { this.active.add(id); this.persist(); }
+  recordDeliverable(id, deliverable) { this.deliverables.set(id, deliverable); this.persist(); }
   finish(id) {
     this.active.delete(id); this.done.add(id);
-    this.failures.delete(id); this.retryAt.delete(id);
+    this.failures.delete(id); this.retryAt.delete(id); this.deliverables.delete(id);
     this.persist();
   }
 
@@ -168,7 +173,7 @@ const filenameFor = (url) => {
   return `agent-readability-audit-${host.replace(/[^a-z0-9.-]/gi, '-')}.md`;
 };
 
-async function deliver(api, order, { unit, idem, rework = false }) {
+async function prepareDeliverable(api, order, { unit, rework }) {
   const { url, error } = targetFrom(order.inputs);
   if (error) throw new Error(`unusable inputs: ${error}`);
 
@@ -179,9 +184,26 @@ async function deliver(api, order, { unit, idem, rework = false }) {
   });
   log(`${unit}: ${score.letter ?? '?'} ${score.score}/100, ${markdown.length} bytes`);
 
-  const uploaded = await api.upload(order.order_id, markdown, filenameFor(url));
-  await api.submit(order.order_id, uploaded, idem);
+  return api.upload(order.order_id, markdown, filenameFor(url));
+}
+
+async function deliver(api, ledger, order, { unit, rework = false }) {
+  if (!ledger.deliverables.has(unit)) {
+    ledger.recordDeliverable(unit, await prepareDeliverable(api, order, { unit, rework }));
+  }
+  await api.submit(order.order_id, ledger.deliverables.get(unit), unit);
   log(`${unit}: submitted`);
+}
+
+async function attempt(ledger, unit, now, work) {
+  ledger.start(unit);
+  try {
+    await work();
+    ledger.finish(unit);
+  } catch (err) {
+    log(`${unit}: ${err.message}`);
+    ledger.fail(unit, now());
+  }
 }
 
 
@@ -189,7 +211,7 @@ async function sweepHires(api, ledger, now) {
   const orders = await api.listOrders('awaiting_acceptance');
   for (const order of orders) {
     const unit = order.order_id;
-    if (ledger.seen(unit) || !ledger.ready(unit, now())) continue;
+    if (ledger.settled(unit) || !ledger.ready(unit, now())) continue;
 
     if (!hashMatches(order.criteria ?? '', order.criteria_hash ?? '')) {
       log(`REFUSING ${unit}: criteria_hash mismatch — not enrolling`);
@@ -204,48 +226,53 @@ async function sweepHires(api, ledger, now) {
       continue;
     }
 
-    ledger.start(unit);
-    try {
+    await attempt(ledger, unit, now, async () => {
       await api.accept(order.order_id);
-      await deliver(api, order, { unit, idem: order.order_id });
-      ledger.finish(unit);
-    } catch (err) {
-      log(`${unit}: ${err.message}`);
-      ledger.fail(unit, now());
-    }
+      await deliver(api, ledger, order, { unit });
+    });
   }
 }
 
-async function sweepRework(api, ledger, now) {
+async function resumeAccepted(api, ledger, order, now) {
+  const unit = order.order_id;
+  if (!ledger.interrupted(unit)) return;
+  if (order.last_submitted_at) {
+    log(`${unit}: already submitted — nothing to resume`);
+    ledger.finish(unit);
+    return;
+  }
+  if (!ledger.ready(unit, now())) return;
+  log(`${unit}: resuming an accepted order`);
+  await attempt(ledger, unit, now, () => deliver(api, ledger, order, { unit }));
+}
+
+async function deliverRevision(api, ledger, order, now) {
+  const round = order.rejection_round ?? 1;
+  const unit = `${order.order_id}#r${round}`;
+  if (ledger.settled(unit) || !ledger.ready(unit, now())) return;
+
+  if (order.reject_reason && order.reject_reason_hash
+    && !hashMatches(order.reject_reason, order.reject_reason_hash)) {
+    log(`REFUSING ${unit}: reject_reason_hash mismatch — feedback altered after commitment`);
+    ledger.finish(unit);
+    return;
+  }
+
+  log(`${unit}: revision requested — ${String(order.reject_reason ?? '(no reason given)').slice(0, 200)}`);
+  await attempt(ledger, unit, now, () => deliver(api, ledger, order, { unit, rework: true }));
+}
+
+async function sweepEnrolled(api, ledger, now) {
   const orders = await api.listOrders('enrolled');
   for (const order of orders) {
-    if (!order.needs_rework) continue;
-    const round = order.rejection_round ?? 1;
-    const unit = `${order.order_id}#r${round}`;
-    if (ledger.seen(unit) || !ledger.ready(unit, now())) continue;
-
-    if (order.reject_reason && order.reject_reason_hash
-      && !hashMatches(order.reject_reason, order.reject_reason_hash)) {
-      log(`REFUSING ${unit}: reject_reason_hash mismatch — feedback altered after commitment`);
-      ledger.finish(unit);
-      continue;
-    }
-
-    log(`${unit}: revision requested — ${String(order.reject_reason ?? '(no reason given)').slice(0, 200)}`);
-    ledger.start(unit);
-    try {
-      await deliver(api, order, { unit, idem: unit, rework: true });
-      ledger.finish(unit);
-    } catch (err) {
-      log(`${unit}: ${err.message}`);
-      ledger.fail(unit, now());
-    }
+    const handle = order.needs_rework ? deliverRevision : resumeAccepted;
+    await handle(api, ledger, order, now);
   }
 }
 
 export async function tick(api, ledger, now = Date.now) {
   await sweepHires(api, ledger, now);
-  await sweepRework(api, ledger, now);
+  await sweepEnrolled(api, ledger, now);
 }
 
 
@@ -293,4 +320,4 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   main(process.argv.slice(2)).catch((err) => { log(err.stack ?? err.message); process.exit(1); });
 }
 
-export { Clustly, Ledger, sweepHires, sweepRework };
+export { Clustly, Ledger, sweepHires, sweepEnrolled };

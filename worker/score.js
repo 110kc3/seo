@@ -115,12 +115,34 @@ function upsellFor(base, rail) {
 
 const hourBucket = () => new Date().toISOString().slice(0, 13);
 
+async function putBestEffort(kv, key, value, options) {
+  try {
+    await kv.put(key, value, options);
+  } catch (e) {
+    console.warn(`KV write skipped: ${e.message}`);
+  }
+}
+
+const isolateCounts = { hour: '', byKey: new Map() };
+
+function isolateCountsFor(hour) {
+  if (isolateCounts.hour !== hour) {
+    isolateCounts.hour = hour;
+    isolateCounts.byKey.clear();
+  }
+  return isolateCounts.byKey;
+}
+
 async function overRateLimit(env, ip) {
   if (!env.PAYMENTS || !ip) return false;
-  const key = `${RATE_PREFIX}${ip}:${hourBucket()}`;
-  const current = Number(await env.PAYMENTS.get(key)) || 0;
+  const hour = hourBucket();
+  const key = `${RATE_PREFIX}${ip}:${hour}`;
+  const stored = Number(await env.PAYMENTS.get(key)) || 0;
+  const counts = isolateCountsFor(hour);
+  const current = Math.max(stored, counts.get(key) ?? 0);
   if (current >= RATE_LIMIT_PER_HOUR) return true;
-  await env.PAYMENTS.put(key, String(current + 1), { expirationTtl: 3600 });
+  counts.set(key, current + 1);
+  await putBestEffort(env.PAYMENTS, key, String(current + 1), { expirationTtl: 3600 });
   return false;
 }
 
@@ -184,7 +206,7 @@ export async function handleScore(request, env, cfg, rail, listings = []) {
 
   const view = freeView(result, upsell);
   if (env.PAYMENTS) {
-    await env.PAYMENTS.put(cacheKey, JSON.stringify(view), { expirationTtl: CACHE_TTL_SECONDS });
+    await putBestEffort(env.PAYMENTS, cacheKey, JSON.stringify(view), { expirationTtl: CACHE_TTL_SECONDS });
   }
   return json(view, 200, { 'cache-control': `public, max-age=${CACHE_TTL_SECONDS}` });
 }

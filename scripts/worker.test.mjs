@@ -1053,6 +1053,91 @@ test('the free score is rate limited per IP, and cache hits are not', async () =
 });
 
 
+const pageFetch = async () => new Response('<!DOCTYPE html><title>Audited</title>', {
+  status: 200, headers: { 'content-type': 'text/html' },
+});
+
+async function scoreFrom(ip, target, kv) {
+  const cfg = { base: BASE, payments: CFG.payments };
+  return handleScore(
+    new Request(`${BASE}/api/score?url=${encodeURIComponent(target)}`, { headers: { 'cf-connecting-ip': ip } }),
+    { PAYMENTS: kv }, cfg, resolveX402(cfg),
+  );
+}
+
+async function withPageFetch(run) {
+  const realFetch = globalThis.fetch;
+  const realRewriter = globalThis.HTMLRewriter;
+  globalThis.fetch = pageFetch;
+  globalThis.HTMLRewriter = class {
+    on() { return this; }
+    transform(response) { return response; }
+  };
+  try {
+    return await run();
+  } finally {
+    globalThis.fetch = realFetch;
+    globalThis.HTMLRewriter = realRewriter;
+  }
+}
+
+const rejectedWrite = () => { throw new Error('KV PUT failed: 429 Too Many Requests'); };
+
+test('parallel scores from one IP all get a grade when KV rejects fast counter writes', async () => {
+  const store = new Map();
+  const written = new Set();
+  const kv = {
+    async get(key) { return store.get(key) ?? null; },
+    async put(key, value) {
+      if (written.has(key)) rejectedWrite();
+      written.add(key);
+      store.set(key, value);
+    },
+  };
+  const responses = await withPageFetch(() => Promise.all(
+    ['a', 'b', 'c'].map((name) => scoreFrom('192.0.2.1', `https://${name}.example/`, kv)),
+  ));
+  assert.deepEqual(responses.map((r) => r.status), [200, 200, 200]);
+});
+
+test('a failed cache write still returns the finished grade', async () => {
+  const kv = {
+    async get() { return null; },
+    async put(key) { if (key.startsWith(score.CACHE_PREFIX)) rejectedWrite(); },
+  };
+  const response = await withPageFetch(() => scoreFrom('192.0.2.2', 'https://uncached.example/', kv));
+  assert.equal(response.status, 200);
+  assert.ok((await response.json()).letter);
+});
+
+test('the hourly limit holds when every counter write fails', async () => {
+  const kv = { async get() { return null; }, async put() { rejectedWrite(); } };
+  const requests = Array.from({ length: score.RATE_LIMIT_PER_HOUR + 5 }, (_, i) => `https://burst-${i}.example/`);
+  const responses = await withPageFetch(() => Promise.all(requests.map((target) => scoreFrom('192.0.2.3', target, kv))));
+  assert.equal(responses.filter((r) => r.status === 200).length, score.RATE_LIMIT_PER_HOUR);
+  assert.equal(responses.filter((r) => r.status === 429).length, 5);
+
+  const otherClient = await withPageFetch(() => scoreFrom('192.0.2.4', 'https://other.example/', kv));
+  assert.equal(otherClient.status, 200);
+});
+
+test('a counter write carries the increments that KV rejected earlier', async () => {
+  const writes = [];
+  const kv = {
+    async get() { return null; },
+    async put(key, value) {
+      if (!key.startsWith(score.RATE_PREFIX)) return;
+      writes.push(value);
+      if (writes.length < 3) rejectedWrite();
+    },
+  };
+  await withPageFetch(async () => {
+    for (const name of ['a', 'b', 'c']) await scoreFrom('192.0.2.5', `https://${name}.example/`, kv);
+  });
+  assert.equal(writes.at(-1), '3');
+});
+
+
 test('an ASSETS .html redirect is absorbed, not passed through', async () => {
   const seen = [];
   const env = {

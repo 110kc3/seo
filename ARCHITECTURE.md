@@ -279,6 +279,13 @@ One KV namespace (`PAYMENTS`), three prefixes, chosen so each read is cheap:
 | `probe:v1:` | one endpoint's last probe, 60s | courtesy to the endpoint being probed, not speed for us — a burst of callers becomes one request |
 | `probe:hist:v1:` | per-endpoint probe history, 180d | the Worker cannot commit, and a 24,741-entry file rewritten weekly is a megabyte of git churn for data that changes by the minute |
 
+The free score also keeps `score:v2:` (cached grades, 1h) and `score:rl:` (per-IP hourly
+counter) in this namespace. Both writes are best effort, because KV rejects more than
+about one write per second to one key and a rejected write must not lose a grade. Each
+Worker isolate therefore also counts in memory and enforces the higher of the two
+numbers; its next successful write carries the increments KV refused. The limit is exact
+within one isolate and approximate across isolates.
+
 Analytics Engine holds per-request telemetry: bucketed path, classified client type, method, status class, truncated user-agent, ASN, and **hostname**. **No IP addresses.** Client type is inferred from a self-reported user-agent, so it is a traffic-shape signal, not an identity claim — `/api/stats.json` says so in its own payload.
 
 Hostname is recorded because every host attached to this Worker serves the same paths, so a path bucket can never answer "is the umbrella getting traffic" or "is anyone still arriving on the retired host". It is `url.hostname`, not `url.host`: Cloudflare answers on 8443/8080 too, and the port turned three port-scanner targets into phantom hosts holding real traffic.

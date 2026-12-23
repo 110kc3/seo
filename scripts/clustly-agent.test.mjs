@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { criteriaHash, hashMatches, targetFrom, tick, Ledger } from './clustly-agent.mjs';
@@ -31,6 +31,35 @@ async function withScore(fn, { fail = false } = {}) {
     : new Response(JSON.stringify(SCORE), { status: 200, headers: { 'content-type': 'application/json' } }));
   try { return await fn(); } finally { globalThis.fetch = real; }
 }
+
+const marketplace = (orders) => {
+  const calls = [];
+  const submissions = new Map();
+  let uploads = 0;
+  let submitFault = null;
+  const find = (id) => orders.find((o) => o.order_id === id);
+  return {
+    calls,
+    submissions,
+    failNextSubmit(fault) { submitFault = fault; },
+    async listOrders(status) { return orders.filter((o) => o.status === status).map((o) => ({ ...o })); },
+    async accept(id) { calls.push('accept'); find(id).status = 'enrolled'; },
+    async upload() { calls.push('upload'); uploads += 1; return { deliverable_ref: `r${uploads}`, deliverable_hash: `h${uploads}` }; },
+    async submit(id, deliverable, idem) {
+      calls.push('submit');
+      const fault = submitFault;
+      submitFault = null;
+      if (fault === 'rejected') throw new Error('503');
+      const earlier = submissions.get(idem);
+      if (earlier) assert.deepEqual(deliverable, earlier, 'one idempotency key must always carry one deliverable');
+      submissions.set(idem, deliverable);
+      if (fault === 'response lost') throw new Error('socket hang up');
+      Object.assign(find(id), { status: 'submitted', needs_rework: false, last_submitted_at: '2026-08-05T01:00:00Z' });
+    },
+  };
+};
+
+const makeReady = (l) => { for (const id of l.retryAt.keys()) l.retryAt.set(id, 0); };
 
 const fakeApi = (byStatus) => {
   const calls = [];
@@ -125,6 +154,94 @@ test('a failed audit is retried later, not abandoned on the first error', async 
   l.retryAt.set('ord_1', 0);
   await withScore(() => tick(api, l));
   assert.ok(api.calls.includes('submit:ord_1:ord_1'));
+});
+
+test('an accepted order is resumed after a failed audit and delivered once', async () => {
+  const api = marketplace([order({ status: 'awaiting_acceptance' })]);
+  const l = ledger('resume');
+  await withScore(() => tick(api, l), { fail: true });
+  assert.deepEqual(api.calls, ['accept']);
+
+  for (let i = 0; i < 4; i++) {
+    makeReady(l);
+    await withScore(() => tick(api, l));
+  }
+  assert.deepEqual(api.calls, ['accept', 'upload', 'submit']);
+});
+
+test('an accepted order that keeps failing is given up on', async () => {
+  const api = marketplace([order({ status: 'awaiting_acceptance' })]);
+  const l = ledger('resume-giveup');
+  for (let i = 0; i < 8; i++) {
+    makeReady(l);
+    await withScore(() => tick(api, l), { fail: true });
+  }
+  assert.ok(l.done.has('ord_1'));
+  assert.deepEqual(api.calls, ['accept']);
+});
+
+test('a restart between accept and submit resumes the order without a second accept', async () => {
+  const path = join(tmp, 'crash.json');
+  new Ledger(path).start('ord_1');
+  const api = marketplace([order({ status: 'enrolled' })]);
+  await withScore(() => tick(api, new Ledger(path)));
+  await withScore(() => tick(api, new Ledger(path)));
+  assert.deepEqual(api.calls, ['upload', 'submit']);
+});
+
+test('a restart before accept reached the marketplace still accepts the order', async () => {
+  const path = join(tmp, 'crash-early.json');
+  new Ledger(path).start('ord_1');
+  const api = marketplace([order({ status: 'awaiting_acceptance' })]);
+  await withScore(() => tick(api, new Ledger(path)));
+  assert.deepEqual(api.calls, ['accept', 'upload', 'submit']);
+});
+
+test('a restart during a revision delivers that revision', async () => {
+  const path = join(tmp, 'crash-rework.json');
+  new Ledger(path).start('ord_1#r2');
+  const api = marketplace([order({ status: 'enrolled', needs_rework: true, rejection_round: 2, last_submitted_at: '2026-08-04T00:00:00Z' })]);
+  await withScore(() => tick(api, new Ledger(path)));
+  assert.deepEqual([...api.submissions.keys()], ['ord_1#r2']);
+});
+
+for (const fault of ['rejected', 'response lost']) {
+  test(`a submit that failed (${fault}) is repeated with the same deliverable, also after a restart`, async () => {
+    const path = join(tmp, `submit-${fault.replace(' ', '-')}.json`);
+    const api = marketplace([order({ status: 'awaiting_acceptance' })]);
+    api.failNextSubmit(fault);
+    await withScore(() => tick(api, new Ledger(path)));
+
+    const restarted = new Ledger(path);
+    makeReady(restarted);
+    await withScore(() => tick(api, restarted));
+    assert.deepEqual(api.calls, ['accept', 'upload', 'submit', 'submit']);
+    assert.deepEqual([...api.submissions.keys()], ['ord_1']);
+  });
+}
+
+test('an enrolled order that already has a submission is not submitted again', async () => {
+  const path = join(tmp, 'submitted.json');
+  new Ledger(path).start('ord_1');
+  const api = marketplace([order({ status: 'enrolled', last_submitted_at: '2026-08-05T01:00:00Z' })]);
+  const l = new Ledger(path);
+  await withScore(() => tick(api, l));
+  assert.deepEqual(api.calls, []);
+  assert.ok(l.done.has('ord_1'));
+});
+
+test('an enrolled order that this ledger never started is left alone', async () => {
+  const api = marketplace([order({ status: 'enrolled' })]);
+  await withScore(() => tick(api, ledger('foreign')));
+  assert.deepEqual(api.calls, []);
+});
+
+test('a state file written before deliverables were recorded is still read', async () => {
+  const path = join(tmp, 'old-format.json');
+  writeFileSync(path, JSON.stringify({ active: [], done: ['ord_0'], failures: { ord_1: 1 }, retryAt: { ord_1: 1 } }));
+  const api = marketplace([order({ status: 'enrolled' }), order({ status: 'awaiting_acceptance', order_id: 'ord_0' })]);
+  await withScore(() => tick(api, new Ledger(path)));
+  assert.deepEqual([...api.submissions.keys()], ['ord_1']);
 });
 
 test('a permanently failing order is given up on instead of looping forever', async () => {

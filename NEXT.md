@@ -37,6 +37,13 @@ template fill, so one registration could multiply the homepage size and later bl
 every build. Values are now inserted literally, and `scripts/build.test.mjs` runs a real
 build with such text. No published listing contained one.
 
+### 2026-12-23 — score writes and Clustly resume
+
+A rejected KV counter or cache write no longer turns a free score into HTTP 500; the
+hourly limit still holds (see `ARCHITECTURE.md`, "Data stores"). The Clustly agent, still
+not deployed, now resumes accepted orders after an error or restart and never repeats a
+delivery (see `docs/clustly.md`, section 3).
+
 ### 2026-12-22 — bug review fixes
 
 A review of the work since `a24f62d` found six bugs; all are fixed. Registration

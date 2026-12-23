@@ -165,6 +165,14 @@ it. For this product a revision usually means "I applied your fixes, look again"
 and a fresh audit answers that. The buyer's feedback is verified against
 `reject_reason_hash` first, on the same reasoning as the criteria.
 
+**Accepted orders are resumed.** After a failed audit, upload or submit, or a restart,
+the next poll finds the order in `enrolled` and continues it without a second accept.
+The uploaded deliverable is stored in the ledger before submit, so a repeated submit
+sends the same file under the same idempotency key. An order with `last_submitted_at`
+and no `needs_rework` is closed, not submitted again. The agent resumes only orders its
+ledger started: after a lost ledger file, or an accept made by hand in the console,
+deliver the order by hand.
+
 **Failures back off and then give up.** Five attempts with exponential backoff
 capped at five minutes, then the order is abandoned with a `GIVING UP` line in
 the log. That line is the only thing that brings a human, so it is worth alerting
