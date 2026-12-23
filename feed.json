@@ -20,6 +20,22 @@
       "external_url": "https://proofwork-desk.pages.dev/cut-pair/"
     },
     {
+      "id": "https://index.percall.dev/l/heroui-editor.html",
+      "url": "https://index.percall.dev/l/heroui-editor.html",
+      "title": "HeroUI Editor",
+      "content_text": "React 19 block editor for HeroUI v3 built on Lexical. MIT-licensed core published on npm as heroui-editor; HeroUI Editor Pro is an optional one-time purchase.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "other",
+        "rich-text-editor",
+        "react",
+        "heroui",
+        "lexical",
+        "mit"
+      ],
+      "external_url": "https://heroui-editor.tszones.com"
+    },
+    {
       "id": "https://index.percall.dev/l/ibanforge.html",
       "url": "https://index.percall.dev/l/ibanforge.html",
       "title": "IBANforge",
@@ -769,22 +785,6 @@
         "free-tools"
       ],
       "external_url": "https://fb.chuhaili.ai/tools"
-    },
-    {
-      "id": "https://index.percall.dev/l/chuhaili-desk.html",
-      "url": "https://index.percall.dev/l/chuhaili-desk.html",
-      "title": "Chuhaili Desk",
-      "content_text": "Ban-free white-label live chat SaaS for paid-media landing pages and DTC stores. Supports dual-CNAME custom domains with automated SSL, 1-line embedded chat widget, instant image sharing, pixel conversion callbacks, and 12-language real-time AI translation.",
-      "date_published": "2026-12-19T00:00:00Z",
-      "tags": [
-        "app",
-        "live-chat",
-        "customer-support",
-        "ai-translation",
-        "white-label",
-        "landing-page"
-      ],
-      "external_url": "https://desk.chuhaili.ai/"
     }
   ]
 }

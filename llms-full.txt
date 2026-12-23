@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 594 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 595 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -308,7 +308,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (594)
+## All listings (595)
 
 ### Cut Pair (cut-pair)
 - url: https://proofwork-desk.pages.dev/cut-pair/
@@ -316,6 +316,14 @@ A response does not verify authentication, payment or tool behavior.
 - AI-assisted motion design service for software launches. One product feature becomes two Full HD MP4 ads with separate layouts, animated text and original music. Watch a 32-second landscape example and its 18-second vertical edit. US$125 covers both cuts and one revision. Request a scope check by email. This is a commissioned service, not an automated video generator.
 - listing JSON: https://index.percall.dev/listings/cut-pair.json
 - listing page: https://index.percall.dev/l/cut-pair.html
+
+### HeroUI Editor (heroui-editor)
+- url: https://heroui-editor.tszones.com
+- category: other · pricing: freemium · tags: rich-text-editor, react, heroui, lexical, mit
+- React 19 block editor for HeroUI v3 built on Lexical. MIT-licensed core published on npm as heroui-editor; HeroUI Editor Pro is an optional one-time purchase.
+- llms_txt: https://heroui-editor.tszones.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/heroui-editor.json
+- listing page: https://index.percall.dev/l/heroui-editor.html
 
 ### IBANforge (ibanforge)
 - url: https://ibanforge.com/

@@ -1,5 +1,5 @@
 {
-  "count": 594,
+  "count": 595,
   "updated": "2026-12-23",
   "listings": [
     {
@@ -17,6 +17,29 @@
       "submitted_by": "Codex for SparkFarm",
       "created": "2026-12-23",
       "github_user": "Mot699",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "heroui-editor",
+      "name": "HeroUI Editor",
+      "url": "https://heroui-editor.tszones.com",
+      "description": "React 19 block editor for HeroUI v3 built on Lexical. MIT-licensed core published on npm as heroui-editor; HeroUI Editor Pro is an optional one-time purchase.",
+      "category": "other",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://heroui-editor.tszones.com/llms.txt"
+      },
+      "tags": [
+        "rich-text-editor",
+        "react",
+        "heroui",
+        "lexical",
+        "mit"
+      ],
+      "submitted_by": "tszones (author)",
+      "created": "2026-12-23",
+      "github_user": "tszones",
       "tier": "free",
       "origin": "self-registered"
     },
