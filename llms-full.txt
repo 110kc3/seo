@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 600 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 601 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -313,7 +313,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (600)
+## All listings (601)
+
+### SpriteAI MCP Server (spriteai)
+- url: https://spriteai.io/agents
+- category: mcp · pricing: freemium · tags: game-development, pixel-art, sprites, godot, unity
+- Give a coding assistant a character brief and get back an animated 2D sprite sheet. SpriteAI offers 33 hosted MCP tools for game developers, including AI sprite generation, frame-synced WAV effects and exports for Godot 4 and Unity. Connect a workspace with OAuth. Generation uses credits.
+- listing JSON: https://index.percall.dev/listings/spriteai.json
+- listing page: https://index.percall.dev/l/spriteai.html
 
 ### Beav (beav)
 - url: https://beav.pro/

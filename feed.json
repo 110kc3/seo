@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/spriteai.html",
+      "url": "https://index.percall.dev/l/spriteai.html",
+      "title": "SpriteAI MCP Server",
+      "content_text": "Give a coding assistant a character brief and get back an animated 2D sprite sheet. SpriteAI offers 33 hosted MCP tools for game developers, including AI sprite generation, frame-synced WAV effects and exports for Godot 4 and Unity. Connect a workspace with OAuth. Generation uses credits.",
+      "date_published": "2026-12-24T00:00:00Z",
+      "tags": [
+        "mcp",
+        "game-development",
+        "pixel-art",
+        "sprites",
+        "godot",
+        "unity"
+      ],
+      "external_url": "https://spriteai.io/agents"
+    },
+    {
       "id": "https://index.percall.dev/l/beav.html",
       "url": "https://index.percall.dev/l/beav.html",
       "title": "Beav",
@@ -765,21 +781,6 @@
         "webmcp"
       ],
       "external_url": "https://no-prompt-club.vercel.app/"
-    },
-    {
-      "id": "https://index.percall.dev/l/pin-the-country.html",
-      "url": "https://index.percall.dev/l/pin-the-country.html",
-      "title": "Pin the Country",
-      "content_text": "A geography game in which five clues each ask for a country on a world map. An unusual correct answer earns more distance. Try the shared Daily Passport or start another expedition in Endless mode. The game is independent of Farflung and explains the scoring in its rules.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "app",
-        "geography",
-        "maps",
-        "daily-game",
-        "countries"
-      ],
-      "external_url": "https://pinthecountry.com/"
     }
   ]
 }

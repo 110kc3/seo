@@ -1,0 +1,19 @@
+{
+  "slug": "spriteai",
+  "name": "SpriteAI MCP Server",
+  "url": "https://spriteai.io/agents",
+  "description": "Give a coding assistant a character brief and get back an animated 2D sprite sheet. SpriteAI offers 33 hosted MCP tools for game developers, including AI sprite generation, frame-synced WAV effects and exports for Godot 4 and Unity. Connect a workspace with OAuth. Generation uses credits.",
+  "category": "mcp",
+  "pricing": "freemium",
+  "tags": [
+    "game-development",
+    "pixel-art",
+    "sprites",
+    "godot",
+    "unity"
+  ],
+  "created": "2026-12-24",
+  "github_user": "dongan-beta",
+  "tier": "free",
+  "origin": "self-registered"
+}

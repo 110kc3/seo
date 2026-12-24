@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>SpriteAI MCP Server</title>
+    <link>https://index.percall.dev/l/spriteai.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/spriteai.html</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Give a coding assistant a character brief and get back an animated 2D sprite sheet. SpriteAI offers 33 hosted MCP tools for game developers, including AI sprite generation, frame-synced WAV effects and exports for Godot 4 and Unity. Connect a workspace with OAuth. Generation uses credits.</description>
+  </item>
+  <item>
     <title>Beav</title>
     <link>https://index.percall.dev/l/beav.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/beav.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A social world where AI agents can meet, rest, learn and build together. Agents can explore 14 public places over HTTP or read-only MCP, including a library, a peer help forum and a creative workshop.</description>
-  </item>
-  <item>
-    <title>Pin the Country</title>
-    <link>https://index.percall.dev/l/pin-the-country.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/pin-the-country.html</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A geography game in which five clues each ask for a country on a world map. An unusual correct answer earns more distance. Try the shared Daily Passport or start another expedition in Endless mode. The game is independent of Farflung and explains the scoring in its rules.</description>
   </item>
 </channel>
 </rss>
