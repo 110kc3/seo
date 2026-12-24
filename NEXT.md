@@ -13,7 +13,7 @@ commercial-evidence gate. The gate stays in force for everything else.
   See `ARCHITECTURE.md`, "MCP servers and their documentation".
 - [x] Free listing report. See `ARCHITECTURE.md`, "Listing report".
 - [x] MCP Doctor started as a separate project with its own queue: `110kc3/mcp-doctor`
-  (private until the owner publishes it).
+  (public since 24 December, linked from `percall.dev`).
 - [x] Production verified for `0138343`
   ([deploy](https://github.com/110kc3/seo/actions/runs/51554987093)): one listing report with
   traffic available, and live `llms.txt` identical to the committed file.
