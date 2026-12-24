@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 603 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 604 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -318,7 +318,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (603)
+## All listings (604)
+
+### Digital Agency – Chatbots e Automação com IA (digital-agency-automacao-ia)
+- url: https://digitalagency.com.br/servicos/inteligencia-artificial-e-automacao/
+- category: other · pricing: paid · tags: chatbots, automation, portuguese
+- Digital Agency builds custom AI chatbots and workflow automations for businesses in Brazil. Its assistants interpret customer messages, extract information from documents and consult authorized business systems. Teams set rules for actions such as booking appointments and route exceptions for human approval. Paid custom implementation, with examples in Brazilian Portuguese.
+- llms_txt: https://digitalagency.com.br/llms.txt
+- listing JSON: https://index.percall.dev/listings/digital-agency-automacao-ia.json
+- listing page: https://index.percall.dev/l/digital-agency-automacao-ia.html
 
 ### OVOV AI (ovov-ai)
 - url: https://ovov.ai/

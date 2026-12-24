@@ -1,7 +1,27 @@
 {
-  "count": 603,
+  "count": 604,
   "updated": "2026-12-24",
   "listings": [
+    {
+      "slug": "digital-agency-automacao-ia",
+      "name": "Digital Agency – Chatbots e Automação com IA",
+      "url": "https://digitalagency.com.br/servicos/inteligencia-artificial-e-automacao/",
+      "description": "Digital Agency builds custom AI chatbots and workflow automations for businesses in Brazil. Its assistants interpret customer messages, extract information from documents and consult authorized business systems. Teams set rules for actions such as booking appointments and route exceptions for human approval. Paid custom implementation, with examples in Brazilian Portuguese.",
+      "category": "other",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://digitalagency.com.br/llms.txt"
+      },
+      "tags": [
+        "chatbots",
+        "automation",
+        "portuguese"
+      ],
+      "created": "2026-12-24",
+      "github_user": "jhonydigital",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "ovov-ai",
       "name": "OVOV AI",

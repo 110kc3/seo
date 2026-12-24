@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Digital Agency – Chatbots e Automação com IA</title>
+    <link>https://index.percall.dev/l/digital-agency-automacao-ia.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/digital-agency-automacao-ia.html</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>Digital Agency builds custom AI chatbots and workflow automations for businesses in Brazil. Its assistants interpret customer messages, extract information from documents and consult authorized business systems. Teams set rules for actions such as booking appointments and route exceptions for human approval. Paid custom implementation, with examples in Brazilian Portuguese.</description>
+  </item>
+  <item>
     <title>OVOV AI</title>
     <link>https://index.percall.dev/l/ovov-ai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/ovov-ai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Flight search API and hosted MCP server for travel apps and AI assistants. Compare prices across up to 31 departure dates, search exact itineraries and request checkout links for the traveler’s chosen flights. The response identifies separate purchases. Travelers book with the seller. Each new account gets 1,000 free requests once, then usage-based pricing applies.</description>
-  </item>
-  <item>
-    <title>KINETIK DOCX Check and Word Repair</title>
-    <link>https://index.percall.dev/l/kinetik-docx-check.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/kinetik-docx-check.html</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Check a finished Word report for collapsed code lines, broken table property order and footnote separator markers. The offline browser and CLI tools are free. Agents can use check_repair_word over MCP with permission to upload a nonsensitive DOCX. Eligible repairs cost $1 per file with separate payment approval during the pilot ending January 1, 2027 at 13:30 UTC. Check availability before checkout.</description>
   </item>
 </channel>
 </rss>

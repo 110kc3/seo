@@ -6,6 +6,20 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/digital-agency-automacao-ia.html",
+      "url": "https://index.percall.dev/l/digital-agency-automacao-ia.html",
+      "title": "Digital Agency – Chatbots e Automação com IA",
+      "content_text": "Digital Agency builds custom AI chatbots and workflow automations for businesses in Brazil. Its assistants interpret customer messages, extract information from documents and consult authorized business systems. Teams set rules for actions such as booking appointments and route exceptions for human approval. Paid custom implementation, with examples in Brazilian Portuguese.",
+      "date_published": "2026-12-24T00:00:00Z",
+      "tags": [
+        "other",
+        "chatbots",
+        "automation",
+        "portuguese"
+      ],
+      "external_url": "https://digitalagency.com.br/servicos/inteligencia-artificial-e-automacao/"
+    },
+    {
       "id": "https://index.percall.dev/l/ovov-ai.html",
       "url": "https://index.percall.dev/l/ovov-ai.html",
       "title": "OVOV AI",
@@ -763,22 +777,6 @@
         "mcp"
       ],
       "external_url": "https://ignav.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/kinetik-docx-check.html",
-      "url": "https://index.percall.dev/l/kinetik-docx-check.html",
-      "title": "KINETIK DOCX Check and Word Repair",
-      "content_text": "Check a finished Word report for collapsed code lines, broken table property order and footnote separator markers. The offline browser and CLI tools are free. Agents can use check_repair_word over MCP with permission to upload a nonsensitive DOCX. Eligible repairs cost $1 per file with separate payment approval during the pilot ending January 1, 2027 at 13:30 UTC. Check availability before checkout.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "api",
-        "docx",
-        "word-repair",
-        "line-breaks",
-        "document-validation",
-        "mcp"
-      ],
-      "external_url": "https://github.com/sai-parivar/kinetik-docx-check"
     }
   ]
 }
