@@ -4772,7 +4772,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: api · pricing: free · tags: spend-cap, credits, rate-limit, agents, llm
 - Add a spend cap to your AI route. One consume() call before a model request. Default 20 units per user per day. Denied requests return HTTP 402. No Stripe, no dashboard, no plan builder.
 - llms_txt: https://cap-alpha-one.vercel.app/llms.txt
-- mcp: https://cap-alpha-one.vercel.app/mcp.json
+- mcp_docs: https://cap-alpha-one.vercel.app/mcp.json
 - listing JSON: https://index.percall.dev/listings/cap.json
 - listing page: https://index.percall.dev/l/cap.html
 

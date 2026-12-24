@@ -33,7 +33,8 @@ function runOwnerReport() {
       return;
     }
     add('p', `Current grade: ${report.score.letter} (${report.score.score}/100), checked ${report.score.checked}.`);
-    table(['Date', 'Grade', 'Score', 'Check set'],
+    if (!report.score_history_available) add('p', 'The score history is not available at the moment.');
+    else if (report.score_history.length) table(['Date', 'Grade', 'Score', 'Check set'],
       [...report.score_history].reverse().map((r) => [r.date, r.letter, r.score, r.check_set]));
     const next = add('p');
     link('See which checks fail now', report.failed_checks, next);
@@ -79,7 +80,7 @@ export function ownerReportPage({ base }) {
 <p class="lede">Score history, availability and page requests for one listing. Free, no account.</p>
 <form method="get">
   <label for="slug">Listing slug</label>
-  <input id="slug" name="slug" required minlength="3" maxlength="64" pattern="[a-z0-9][a-z0-9\\-]*[a-z0-9]">
+  <input id="slug" name="slug" required minlength="3" maxlength="64" pattern="[a-z0-9][a-z0-9\\-]*[a-z0-9]" title="3 to 64 lowercase letters, digits or hyphens" autocapitalize="none" spellcheck="false">
   <button type="submit">Show report</button>
 </form>
 <div id="report" aria-live="polite"></div>

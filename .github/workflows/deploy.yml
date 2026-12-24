@@ -182,7 +182,7 @@ jobs:
               summary="Your listing \`$slug\` is live at $target"
             fi
             for attempt in 1 2 3 4 5 6; do
-              status=$(curl -s -o /dev/null -w "%{http_code}" "$target" || true)
+              status=$(curl -s -A ai-product-index-registry -o /dev/null -w "%{http_code}" "$target" || true)
               [ "$status" = "$expected" ] && break
               sleep 10
             done

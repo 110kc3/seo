@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { validate } from './validate.mjs';
+import { isMcpPage } from './mcp-endpoint.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const LIMIT = Number(process.argv[process.argv.indexOf('--limit') + 1]) || 30;
@@ -67,7 +68,7 @@ candidates.sort((a, b) => b.description.length - a.description.length);
 console.log(`${catalog.servers.length} catalogued → ${candidates.length} meet the curation rules`);
 
 const written = [];
-const skipped = { slug: 0, duplicate: 0, dead: 0, invalid: 0 };
+const skipped = { slug: 0, duplicate: 0, dead: 0, notServer: 0, invalid: 0 };
 for (const c of candidates) {
   if (written.length >= LIMIT) break;
 
@@ -77,6 +78,7 @@ for (const c of candidates) {
   if (existingUrls.has(c.product.replace(/\/+$/, ''))) { skipped.duplicate += 1; continue; }
 
   if (!(await alive(c.product))) { skipped.dead += 1; continue; }
+  if (await isMcpPage(c.url)) { skipped.notServer += 1; continue; }
 
   const listing = {
     slug,
@@ -109,5 +111,5 @@ for (const c of candidates) {
 }
 
 console.log(`\n${DRY ? 'would write' : 'wrote'} ${written.length} listing(s)`);
-console.log(`skipped: ${skipped.duplicate} already listed · ${skipped.dead} URL not answering · ${skipped.slug} unusable slug · ${skipped.invalid} failed validation`);
+console.log(`skipped: ${skipped.duplicate} already listed · ${skipped.dead} URL not answering · ${skipped.notServer} without an MCP server · ${skipped.slug} unusable slug · ${skipped.invalid} failed validation`);
 if (!DRY) console.log('run `node scripts/build.mjs` to publish them');

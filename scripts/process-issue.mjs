@@ -157,6 +157,18 @@ function forgetSlugState(slug) {
   }
 }
 
+function pointsToAnotherSite(before, after) {
+  return new URL(before).hostname !== new URL(after).hostname;
+}
+
+function movedMcpNotice({ listing, moved }) {
+  if (!moved) return [];
+  const outcome = listing.machine_endpoints.mcp_docs === moved
+    ? 'so it is stored as `mcp_docs`'
+    : 'so it is not stored. Your `mcp_docs` URL is kept';
+  return ['', `The submitted \`mcp\` URL is a web page or file, not an MCP server, ${outcome}. If you have a server URL, send it as \`mcp\` in an \`[update]\` issue.`];
+}
+
 if (MODE === 'remove') {
   if (typeof obj !== 'object' || obj === null || Array.isArray(obj)) reject(['payload must be a JSON object like {"slug": "your-listing"}'], 'invalid');
   if (typeof obj.slug !== 'string' || !SLUG_RE.test(obj.slug)) reject(['slug: required, must match an existing listing'], 'invalid');
@@ -217,11 +229,13 @@ if (!res.ok) reject(res.errors);
 
 const target = safeTarget(obj.slug);
 let server;
+let previousUrl = obj.url;
 
 if (MODE === 'update') {
   if (!existsSync(target)) reject([`no such listing: ${obj.slug} — use [register] for new listings`], 'not_found');
   const existing = loadListing(obj.slug);
   assertOwnership(existing);
+  previousUrl = existing.url;
   server = {
     created: existing.created,
     github_user: existing.github_user,
@@ -252,6 +266,7 @@ await checkLiveness(obj.url);
 const separated = await separateMcpDocs(obj, process.env.SKIP_LIVENESS === '1' ? null : fetch);
 const listing = reconstruct(separated.listing, server);
 writeFileSync(target, JSON.stringify(listing, null, 2) + '\n');
+if (pointsToAnotherSite(previousUrl, listing.url)) forgetSlugState(listing.slug);
 
 const html = `${BASE}/l/${listing.slug}.html`;
 const json = `${BASE}/listings/${listing.slug}.json`;
@@ -264,7 +279,7 @@ writeFileSync(join(ROOT, 'result.md'), [
   `- Listing JSON: ${json}`,
   `- Registry: ${BASE}/api/index.json`,
   `- Free report (score history, availability, page requests): ${BASE}/owner-report.html?slug=${listing.slug}`,
-  ...(separated.moved ? ['', 'The submitted `mcp` URL is a web page, not an MCP server, so it is stored as `mcp_docs`. If you have a server URL, send it as `mcp` in an `[update]` issue.'] : []),
+  ...movedMcpNotice(separated),
   '',
   'Verified live in the AI Product Index.',
   '',

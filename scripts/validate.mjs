@@ -3,6 +3,7 @@ export const CATEGORIES = ['api', 'app', 'agent', 'mcp', 'other'];
 export const PRICING = ['free', 'freemium', 'paid'];
 export const ENDPOINT_KEYS = ['llms_txt', 'openapi', 'mcp', 'mcp_docs'];
 export const SLUG_RE = /^[a-z0-9][a-z0-9-]{1,62}[a-z0-9]$/;
+export const RESERVED_SLUGS = new Set(['constructor']);
 export const TAG_RE = /^[a-z0-9-]{1,30}$/;
 export const MAX_LISTINGS_PER_USER = 10;
 export const MAX_URL_LEN = 300;
@@ -24,6 +25,7 @@ function isPrivateIpv4(host) {
   if (!IPV4_RE.test(host)) return false;
   const [a, b] = host.split('.').map(Number);
   return a === 0 || a === 10 || a === 127
+    || (a === 100 && b >= 64 && b <= 127)
     || (a === 169 && b === 254)
     || (a === 172 && b >= 16 && b <= 31)
     || (a === 192 && b === 168);
@@ -35,7 +37,7 @@ export function urlError(value, field) {
   let u;
   try { u = new URL(value); } catch { return `${field}: not a valid absolute URL`; }
   if (u.protocol !== 'http:' && u.protocol !== 'https:') return `${field}: URL scheme must be http or https`;
-  const host = u.hostname.toLowerCase();
+  const host = u.hostname.toLowerCase().replace(/\.+$/, '');
   if (host.startsWith('[')) return `${field}: IPv6 literal hosts not allowed`;
   if (!host.includes('.') || host === 'localhost' || host.endsWith('.localhost')) return `${field}: host must be a public hostname`;
   if (isPrivateIpv4(host) || host.endsWith('.local') || host.endsWith('.internal')) return `${field}: private or local hosts not allowed`;
@@ -64,6 +66,8 @@ export function validate(obj) {
   }
   if (typeof obj.slug !== 'string' || !SLUG_RE.test(obj.slug)) {
     errors.push('slug: required; 3-64 chars of [a-z0-9-], starting and ending alphanumeric');
+  } else if (RESERVED_SLUGS.has(obj.slug)) {
+    errors.push(`slug: "${obj.slug}" is reserved`);
   }
   const nameErr = textError(obj.name, 'name', 1, 80);
   if (nameErr) errors.push(nameErr);

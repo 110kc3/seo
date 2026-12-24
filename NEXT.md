@@ -9,7 +9,7 @@ commercial-evidence gate. The gate stays in force for everything else.
   ([run](https://github.com/110kc3/seo/actions/runs/51554169720)). The preset threshold for
   selling listing traffic was not reached. Do not build paid placement on it. Figures are in
   the vault.
-- [x] Separate MCP servers from their documentation (`mcp_docs`); 29 listings corrected.
+- [x] Separate MCP servers from their documentation (`mcp_docs`); 30 listings corrected.
   See `ARCHITECTURE.md`, "MCP servers and their documentation".
 - [x] Free listing report. See `ARCHITECTURE.md`, "Listing report".
 - [x] MCP Doctor started as a separate project with its own queue: `110kc3/mcp-doctor`
@@ -17,6 +17,9 @@ commercial-evidence gate. The gate stays in force for everything else.
 - [x] Production verified for `0138343`
   ([deploy](https://github.com/110kc3/seo/actions/runs/51554987093)): one listing report with
   traffic available, and live `llms.txt` identical to the committed file.
+- [x] Bug check of the items above: slug `constructor` could stop the score run and block
+  deploys, temporary errors could move a working `mcp` URL, and smaller report faults. All
+  fixed with regression tests.
 - [ ] After 50 new registrations, count `owner_report` requests. Fewer than 5 means that
   owners do not want the report: keep it as it is and do not extend it.
 

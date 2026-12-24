@@ -3,6 +3,8 @@ import { SLUG_RE } from '../scripts/validate.mjs';
 export const TRAFFIC_SINCE = '2026-12-24';
 const CACHE_KEY = 'stats:listings:v1:30d';
 const CACHE_TTL_SECONDS = 3600;
+const FAILURE_TTL_SECONDS = 300;
+const SLUG_FORMAT = '3-64 lowercase letters, digits or hyphens, starting and ending with a letter or digit';
 const SQL = `
 SELECT blob8 AS slug, blob2 AS client_type, SUM(_sample_interval) AS requests
 FROM ai_product_index_requests
@@ -15,16 +17,25 @@ LIMIT 10000
 
 const TRAFFIC_NOTE = 'Requests for the listing page, not people. The client type comes from the self-reported user-agent. Most requests with a browser user-agent are automated.';
 
-const json = (body, status = 200) => new Response(JSON.stringify(body, null, 2) + '\n', {
+const json = (body, status = 200, headers = {}) => new Response(JSON.stringify(body, null, 2) + '\n', {
   status,
   headers: {
     'content-type': 'application/json; charset=utf-8',
     'cache-control': status === 200 ? 'public, max-age=300' : 'no-store',
+    ...headers,
   },
 });
 
+function decodedPath(pathname) {
+  try {
+    return decodeURIComponent(pathname);
+  } catch {
+    return pathname;
+  }
+}
+
 export function reportedSlug(url) {
-  const onListingPage = url.pathname.match(/^\/l\/([^/]+?)(?:\.html)?$/)?.[1];
+  const onListingPage = decodedPath(url.pathname).match(/^\/l\/([^/]+?)(?:\.html)?\/?$/)?.[1];
   const onReport = /^\/(owner-report(\.html)?|api\/listing-report)$/.test(url.pathname)
     ? url.searchParams.get('slug') : null;
   const slug = onListingPage ?? onReport ?? '';
@@ -34,7 +45,8 @@ export function reportedSlug(url) {
 export function shapeTraffic(rows) {
   const bySlug = {};
   for (const row of rows) {
-    const clients = (bySlug[row.slug] ??= {});
+    if (!Object.hasOwn(bySlug, row.slug)) bySlug[row.slug] = {};
+    const clients = bySlug[row.slug];
     clients[row.client_type] = (clients[row.client_type] ?? 0) + (Number(row.requests) || 0);
   }
   return bySlug;
@@ -51,14 +63,26 @@ async function queryTraffic(env) {
   return shapeTraffic(Array.isArray(data) ? data : []);
 }
 
+async function cacheTraffic(env, traffic, expirationTtl) {
+  await env.PAYMENTS.put(CACHE_KEY, JSON.stringify(traffic), { expirationTtl }).catch(() => {});
+}
+
+async function queryAndCacheTraffic(env) {
+  try {
+    const traffic = await queryTraffic(env);
+    await cacheTraffic(env, traffic, CACHE_TTL_SECONDS);
+    return traffic;
+  } catch {
+    await cacheTraffic(env, null, FAILURE_TTL_SECONDS);
+    return null;
+  }
+}
+
 async function loadTraffic(env) {
   if (!env.CF_ACCOUNT_ID || !env.CF_ANALYTICS_TOKEN) return null;
   try {
     const cached = await env.PAYMENTS.get(CACHE_KEY);
-    if (cached) return JSON.parse(cached);
-    const traffic = await queryTraffic(env);
-    await env.PAYMENTS.put(CACHE_KEY, JSON.stringify(traffic), { expirationTtl: CACHE_TTL_SECONDS }).catch(() => {});
-    return traffic;
+    return cached ? JSON.parse(cached) : await queryAndCacheTraffic(env);
   } catch {
     return null;
   }
@@ -85,12 +109,22 @@ function healthSection(health, slug) {
   };
 }
 
+function slugError(slug) {
+  if (!slug) return 'slug: required, e.g. ?slug=your-listing';
+  return SLUG_RE.test(slug) ? null : `slug: malformed; use ${SLUG_FORMAT}`;
+}
+
+export function refuseReportMethod() {
+  return json({ ok: false, code: 'method_not_allowed', error: 'use GET' }, 405, { allow: 'GET, HEAD' });
+}
+
 export async function handleListingReport(url, env, { listings, scores, health, loadHistory, base }) {
   const slug = url.searchParams.get('slug') ?? '';
-  if (!SLUG_RE.test(slug)) return json({ ok: false, code: 'invalid', error: 'slug: required, e.g. ?slug=your-listing' }, 400);
+  const invalid = slugError(slug);
+  if (invalid) return json({ ok: false, code: 'invalid', error: invalid }, 400);
   const listing = listings.find((candidate) => candidate.slug === slug);
   if (!listing) return json({ ok: false, code: 'not_found', error: 'no such listing' }, 404);
-  const [history, traffic] = await Promise.all([loadHistory().catch(() => ({})), loadTraffic(env)]);
+  const [history, traffic] = await Promise.all([loadHistory().catch(() => null), loadTraffic(env)]);
   return json({
     ok: true,
     slug,
@@ -99,7 +133,8 @@ export async function handleListingReport(url, env, { listings, scores, health, 
     listed: listing.created,
     listing_page: `${base}/l/${slug}.html`,
     score: Object.hasOwn(scores, slug) ? scores[slug] : null,
-    score_history: Object.hasOwn(history, slug) ? history[slug] : [],
+    score_history_available: history !== null,
+    score_history: history && Object.hasOwn(history, slug) ? history[slug] : [],
     failed_checks: `${base}/api/score?url=${encodeURIComponent(listing.url)}`,
     remedies: `${base}/checks/`,
     health: healthSection(health, slug),

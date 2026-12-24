@@ -1,8 +1,14 @@
 const PROBE_TIMEOUT_MS = 8000;
-const CODE_HOSTS = new Set(['github.com', 'www.github.com', 'gitlab.com', 'bitbucket.org']);
-const PROTECTED_STATUSES = new Set([401, 402, 403]);
+const CLIENT_NAME = 'ai-product-index-registry';
+const DOCUMENT_HOSTS = new Set([
+  'github.com', 'www.github.com', 'gist.github.com', 'raw.githubusercontent.com',
+  'gitlab.com', 'www.gitlab.com', 'bitbucket.org', 'codeberg.org',
+  'npmjs.com', 'www.npmjs.com',
+]);
+const GITLAB_API = /^https?:\/\/(www\.)?gitlab\.com\/api\//i;
 const MCP_TYPES = new Set(['application/json', 'text/event-stream']);
 const PAGE_TYPES = new Set(['text/html', 'text/markdown', 'application/xhtml+xml']);
+const FILE_TYPES = new Set([...PAGE_TYPES, 'text/plain', 'application/json']);
 
 const INITIALIZE = JSON.stringify({
   jsonrpc: '2.0',
@@ -11,7 +17,7 @@ const INITIALIZE = JSON.stringify({
   params: {
     protocolVersion: '2025-06-18',
     capabilities: {},
-    clientInfo: { name: 'ai-product-index-registry', version: '1.0.0' },
+    clientInfo: { name: CLIENT_NAME, version: '1.0.0' },
   },
 });
 
@@ -22,14 +28,18 @@ async function responseShape(fetchImpl, url, init) {
   return { status: response.status, type };
 }
 
-function mayBeServer({ status, type }) {
-  if (PROTECTED_STATUSES.has(status) || status >= 500) return true;
-  if (status === 405) return false;
-  return MCP_TYPES.has(type);
+function isDocumentHost(url) {
+  return DOCUMENT_HOSTS.has(new URL(url).hostname) && !GITLAB_API.test(url);
+}
+
+function documentTypesAfter({ status, type }) {
+  if (status === 405 || (status === 404 && !MCP_TYPES.has(type))) return FILE_TYPES;
+  if (status >= 200 && status < 300 && PAGE_TYPES.has(type)) return PAGE_TYPES;
+  return null;
 }
 
 export async function isMcpPage(url, fetchImpl = fetch) {
-  if (CODE_HOSTS.has(new URL(url).hostname)) return true;
+  if (isDocumentHost(url)) return true;
   if (!fetchImpl) return false;
   try {
     const handshake = await responseShape(fetchImpl, url, {
@@ -37,9 +47,10 @@ export async function isMcpPage(url, fetchImpl = fetch) {
       headers: { 'content-type': 'application/json', accept: 'application/json, text/event-stream' },
       body: INITIALIZE,
     });
-    if (mayBeServer(handshake)) return false;
+    const documentTypes = documentTypesAfter(handshake);
+    if (!documentTypes) return false;
     const page = await responseShape(fetchImpl, url, { headers: { accept: 'text/html,*/*' } });
-    return page.status < 400 && PAGE_TYPES.has(page.type);
+    return page.status < 400 && documentTypes.has(page.type);
   } catch {
     return false;
   }

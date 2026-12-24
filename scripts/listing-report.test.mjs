@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { handleListingReport, reportedSlug, shapeTraffic } from '../worker/listing-report.js';
-import { classifyPath } from '../worker/classify.js';
+import { classifyPath, classifyUserAgent } from '../worker/classify.js';
 import { appendReadings, historyJson, MAX_READINGS } from './score-history.mjs';
 import { ownerReportPage } from './owner-report-page.mjs';
 
@@ -43,11 +43,43 @@ test('missing analytics or history does not break the report or invent a zero', 
   assert.equal(body.traffic.available, false);
   assert.equal('requests' in body.traffic, false);
   assert.deepEqual(body.score_history, []);
+  assert.equal(body.score_history_available, false);
 });
 
 test('a failed analytics cache reports traffic as unavailable', async () => {
   const env = { ...envWith({}), PAYMENTS: { get: async () => { throw new Error('KV down'); } } };
   assert.equal((await report('my-tool', { env })).body.traffic.available, false);
+});
+
+test('a failed analytics query is cached briefly', async (t) => {
+  const stored = new Map();
+  let queries = 0;
+  t.mock.method(globalThis, 'fetch', async () => { queries += 1; return new Response('', { status: 429 }); });
+  const env = { ...envWith({}), PAYMENTS: {
+    get: async (key) => stored.get(key) ?? null,
+    put: async (key, value, { expirationTtl }) => { assert.equal(expirationTtl, 300); stored.set(key, value); },
+  } };
+  for (let i = 0; i < 3; i += 1) assert.equal((await report('my-tool', { env })).body.traffic.available, false);
+  assert.equal(queries, 1);
+});
+
+test('a missing slug and a malformed slug have different errors', async () => {
+  assert.match((await report('')).body.error, /required/);
+  assert.match((await report('My-Tool')).body.error, /malformed/);
+});
+
+test('state keyed by an inherited object name is handled as plain data', () => {
+  const named = { constructor: scores['my-tool'] };
+  assert.equal(appendReadings({}, named).constructor.length, 1);
+  assert.deepEqual(shapeTraffic([{ slug: 'constructor', client_type: 'browser', requests: '3' }]).constructor, { browser: 3 });
+});
+
+test('workflow publication checks identify as our own traffic', async () => {
+  for (const name of ['register', 'deploy']) {
+    const workflow = await readFile(new URL(`../.github/workflows/${name}.yml`, import.meta.url), 'utf8');
+    const agent = workflow.match(/curl [^\n]*-A (\S+)[^\n]*"\$target"/)?.[1];
+    assert.equal(classifyUserAgent(agent), 'own', name);
+  }
 });
 
 test('unknown and malformed slugs are refused', async () => {
@@ -60,6 +92,9 @@ test('only valid listing and report addresses record a slug', () => {
   const slugAt = (path) => reportedSlug(new URL(path, BASE));
   assert.equal(slugAt('/l/my-tool.html'), 'my-tool');
   assert.equal(slugAt('/l/my-tool'), 'my-tool');
+  assert.equal(slugAt('/l/my-tool/'), 'my-tool');
+  assert.equal(slugAt('/l/%6Dy-tool.html'), 'my-tool');
+  assert.equal(slugAt('/l/%E0%A4%A'), '');
   assert.equal(slugAt('/owner-report.html?slug=my-tool'), 'my-tool');
   assert.equal(slugAt('/api/listing-report?slug=my-tool'), 'my-tool');
   assert.equal(slugAt('/badge.svg?slug=my-tool'), '');

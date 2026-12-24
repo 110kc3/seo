@@ -152,9 +152,10 @@ async function main() {
   const result = await refreshScores({
     listings, previous, health, base: cfg.base, token: process.env.DASHBOARD_TOKEN, retryDelayMs: retryDelayFromEnv(),
   });
-  writeFileSync(path, JSON.stringify(result.scores, null, 2) + '\n');
   const historyPath = join(ROOT, 'score-history.json');
-  writeFileSync(historyPath, historyJson(appendReadings(readJson(historyPath, {}), result.scores)));
+  const history = historyJson(appendReadings(readJson(historyPath, {}), result.scores));
+  writeFileSync(path, JSON.stringify(result.scores, null, 2) + '\n');
+  writeFileSync(historyPath, history);
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT,
     `changed=${JSON.stringify(previous) !== JSON.stringify(result.scores)}\ncomplete=${result.complete}\nacceptable=${result.acceptable}\n`);
   const summary = scoreSummary(result);

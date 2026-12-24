@@ -99,6 +99,40 @@ test('a repository sent as the mcp endpoint is stored as documentation and expla
   assert.match(r.result, /owner-report\.html\?slug=test-product/);
 });
 
+test('a dropped mcp URL is not reported as stored', async () => {
+  const dir = await sandbox();
+  const endpoints = { mcp: 'https://github.com/owner/server', mcp_docs: 'https://docs.example.com/mcp' };
+  const r = await run(dir, issue(listing({ machine_endpoints: endpoints })));
+  assert.equal(r.code, 0);
+  const written = JSON.parse(await readFile(join(dir, 'listings', 'test-product.json'), 'utf8'));
+  assert.deepEqual(written.machine_endpoints, { mcp_docs: endpoints.mcp_docs });
+  assert.match(r.result, /not stored/);
+});
+
+test('the inherited object key constructor cannot be registered', async () => {
+  const r = await run(await sandbox(), issue(listing({ slug: 'constructor' })));
+  assert.equal(r.code, 1);
+  assert.match(rejection(r.result).errors.join(), /reserved/);
+});
+
+for (const [url, keepsHistory] of [
+  ['https://test-product.example.com/new-page', true],
+  ['https://other-site.example.org', false],
+]) {
+  test(`an update to ${url} ${keepsHistory ? 'keeps' : 'clears'} the site state`, async () => {
+    const dir = await sandbox({ 'test-product': stored() });
+    const files = ['scores.json', 'score-history.json', 'health.json', 'health-weeks.json'];
+    for (const file of files) await writeFile(join(dir, file), JSON.stringify({ 'test-product': [1], kept: [2] }));
+    const r = await run(dir, issue(listing({ url }), { ISSUE_TITLE: '[update] Test', ISSUE_USER: 'original-owner' }));
+    assert.equal(r.code, 0, r.result);
+    for (const file of files) {
+      const state = JSON.parse(await readFile(join(dir, file), 'utf8'));
+      assert.equal('test-product' in state, keepsHistory, file);
+      assert.ok('kept' in state, file);
+    }
+  });
+}
+
 test('update keeps the fields the submitter does not own', async () => {
   const dir = await sandbox({ 'test-product': stored({ tier: 'featured' }) });
   const r = await run(dir, issue(listing({ description: 'An updated description, still long enough for the schema.' }), {

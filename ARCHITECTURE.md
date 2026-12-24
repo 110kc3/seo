@@ -229,11 +229,16 @@ cache prefix is versioned separately from check sets to discard older projection
 `machine_endpoints.mcp` is the URL that MCP clients connect to. `mcp_docs` is the
 documentation or repository. Until 24 December one field held both, so a client could not
 tell them apart. Intake (`scripts/mcp-endpoint.mjs`) sends an `initialize` request to a
-submitted `mcp` URL. It moves the URL to `mcp_docs` only when the evidence is clear: a code
-host, or an address that does not answer as MCP and serves an HTML or Markdown page. A
-login or payment response, a 5xx response, a JSON error or a network failure leaves the URL
-in `mcp`. The submission is never rejected for this; the reply explains the move.
-The same rule moved 29 existing listings.
+submitted `mcp` URL. It moves the URL to `mcp_docs` only when the evidence is clear:
+
+- a code or package host, except the GitLab API, which has a real MCP server;
+- `initialize` gets a successful HTML or Markdown page, and a GET does too;
+- `initialize` gets 404 or 405, and a GET returns a page, a text file or a JSON file.
+
+Every other answer leaves the URL in `mcp`. This includes 429, other 4xx and 5xx statuses,
+a login or payment response, and a network failure. The submission is never rejected for
+this. The reply says if the URL moved, or if it was dropped because the submission already
+had `mcp_docs`. The rule moved 30 existing listings.
 
 ### Listing report — 2026-12-24
 
@@ -248,9 +253,14 @@ no thin page per listing is generated. The report is public, like the data behin
   Recording started on 24 December 2026; earlier traffic cannot be recovered.
 - Report views use their own path buckets, so opening a report does not raise the count that
   it shows.
+- An update that changes the hostname clears the score, history and health of the old site.
+- The slug `constructor` is reserved. It is an inherited key of every JavaScript object, so
+  state files keyed by slug cannot hold it safely.
+- Publication checks in the workflows send our own user-agent, so they are not counted.
 - Counts are requests, not people. Most requests with a browser user-agent are automated.
-- One hourly KV value caches the counts of all listings. Without analytics the report says
-  that traffic is unavailable and does not show zero.
+- One hourly KV value caches the counts of all listings. A failed query is cached for five
+  minutes. Without analytics the report says that traffic is unavailable and does not show
+  zero. `score_history_available` does the same for the history file.
 
 ### robots.txt evaluation — 2026-12-23
 

@@ -15,6 +15,13 @@ const cases = [
   ['a page that answers POST with HTML', { post: [200, 'text/html'], get: [200, 'text/html'] }, true],
   ['a page that refuses POST', { post: [405, 'application/json'], get: [200, 'text/html; charset=utf-8'] }, true],
   ['a Markdown document', { post: [405, 'text/markdown'], get: [200, 'text/markdown'] }, true],
+  ['a rate-limited server', { post: [429, 'text/plain'], get: [200, 'text/html'] }, false],
+  ['a server that rejects the request in text', { post: [400, 'text/plain'], get: [200, 'text/html'] }, false],
+  ['a server that refuses the accepted types', { post: [406, 'text/html'], get: [200, 'text/html'] }, false],
+  ['a server behind a bot check', { post: [403, 'text/html'], get: [200, 'text/html'] }, false],
+  ['a static JSON file', { post: [404, 'text/html'], get: [200, 'application/json'] }, true],
+  ['a static text file', { post: [405, 'text/plain'], get: [200, 'text/plain'] }, true],
+  ['a missing address', { post: [404, 'text/html'], get: [404, 'text/html'] }, false],
   ['a legacy server without a page', { post: [405, 'text/plain'], get: [200, 'text/event-stream'] }, false],
 ];
 
@@ -27,6 +34,15 @@ for (const [name, responses, expected] of cases) {
 test('a repository URL is documentation without a request', async () => {
   const refuse = async () => assert.fail('no request expected');
   assert.equal(await isMcpPage('https://github.com/owner/server', refuse), true);
+});
+
+test('package and repository hosts are documentation, but the GitLab API is probed', async () => {
+  const refuse = async () => assert.fail('no request expected');
+  for (const address of ['https://www.npmjs.com/package/x', 'https://codeberg.org/a/b', 'https://gitlab.com/a/b']) {
+    assert.equal(await isMcpPage(address, refuse), true, address);
+  }
+  const server = site({ post: [401, 'application/json'], get: [200, 'text/html'] });
+  assert.equal(await isMcpPage('https://gitlab.com/api/v4/mcp', server), false);
 });
 
 test('a network failure leaves the submitted URL alone', async () => {

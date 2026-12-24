@@ -154,7 +154,7 @@ jobs:
           echo "Verifying $target returns HTTP $EXPECTED_STATUS..."
           for i in $(seq 1 18); do
             sleep 10
-            status=$(curl -s -o /dev/null -w "%{http_code}" "$target" || true)
+            status=$(curl -s -A ai-product-index-registry -o /dev/null -w "%{http_code}" "$target" || true)
             if [ "$status" = "$EXPECTED_STATUS" ]; then
               echo "verified=true" >> "$GITHUB_OUTPUT"
               exit 0

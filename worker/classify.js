@@ -17,7 +17,12 @@ const AI_AGENTS = [
   'agentkit', 'x402', 'operator', 'computer-use', 'smithery', 'glama',
 ];
 
-const OWN = ['ai-product-index-mcp', 'ai-product-index-registry'];
+const OWN = [
+  'ai-product-index-mcp', 'ai-product-index-registry', 'ai-product-index-scorer',
+  'ai-product-index-health-check', 'ai-product-index-snapshot', 'ai-product-index-catalog',
+  'ai-product-index-liveness', 'ai-product-index-verify-rail', 'ai-product-index-auditor',
+  'ai-product-index-curator', 'ai-product-index-bazaar-check',
+];
 
 const CLASSIC_BOTS = [
   'googlebot', 'bingbot', 'slurp', 'duckduckbot', 'baiduspider', 'yandexbot',

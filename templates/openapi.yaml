@@ -163,7 +163,7 @@ paths:
         - name: slug
           in: query
           required: true
-          schema: { type: string }
+          schema: { type: string, pattern: "^[a-z0-9][a-z0-9-]{1,62}[a-z0-9]$" }
       responses:
         "200":
           description: The report.
@@ -171,18 +171,78 @@ paths:
             application/json:
               schema:
                 type: object
-                required: [ok, slug, score, score_history, health, traffic]
+                required: [ok, slug, score, score_history_available, score_history, health, traffic]
                 properties:
                   ok: { type: boolean }
                   slug: { type: string }
-                  score: { type: [object, "null"] }
-                  score_history: { type: array, items: { type: object } }
-                  health: { type: object }
-                  traffic: { type: object }
+                  name: { type: string }
+                  url: { type: string, format: uri }
+                  listed: { type: string, format: date }
+                  listing_page: { type: string, format: uri }
+                  score:
+                    type: [object, "null"]
+                    properties:
+                      letter: { type: string }
+                      score: { type: integer }
+                      passed: { type: integer }
+                      total: { type: integer }
+                      check_set: { type: string }
+                      checked: { type: string, format: date }
+                  score_history_available: { type: boolean, description: False when the history could not be read. }
+                  score_history:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        date: { type: string, format: date }
+                        score: { type: integer }
+                        letter: { type: string }
+                        check_set: { type: string }
+                  failed_checks: { type: string, format: uri }
+                  remedies: { type: string, format: uri }
+                  health:
+                    type: object
+                    properties:
+                      state: { type: string, enum: [failing, no_recorded_failure] }
+                      consecutive_weekly_failures: { type: integer }
+                      delisted_at: { type: integer }
+                  traffic:
+                    type: object
+                    required: [available, window, recorded_since, note]
+                    properties:
+                      available: { type: boolean }
+                      window: { type: string }
+                      recorded_since: { type: string, format: date }
+                      note: { type: string }
+                      requests: { type: integer, description: Absent when traffic is not available. }
+                      by_client_type:
+                        type: object
+                        description: Absent when traffic is not available.
+                        additionalProperties: { type: integer }
         "400":
           description: The slug is missing or malformed.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok, code, error]
+                properties:
+                  ok: { type: boolean }
+                  code: { type: string }
+                  error: { type: string }
         "404":
           description: No such listing.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok, code, error]
+                properties:
+                  ok: { type: boolean }
+                  code: { type: string }
+                  error: { type: string }
+        "405":
+          description: Only GET and HEAD are supported.
   /api/index.json:
     get:
       operationId: getRegistry

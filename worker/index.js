@@ -3,7 +3,7 @@ import cfg from '../site.config.json' with { type: 'json' };
 import registry from '../api/index.json' with { type: 'json' };
 import scores from '../scores.json' with { type: 'json' };
 import health from '../health.json' with { type: 'json' };
-import { handleListingReport, reportedSlug } from './listing-report.js';
+import { handleListingReport, refuseReportMethod, reportedSlug } from './listing-report.js';
 import { classifyUserAgent, classifyPath } from './classify.js';
 import { auditUrl, parseAuditRequest } from './audit.js';
 import { handleStats } from './stats.js';
@@ -73,6 +73,17 @@ const json = (body, status = 200, headers = {}) =>
     headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers },
   });
 
+
+const historyByEnv = new WeakMap();
+
+async function loadScoreHistory(env, origin) {
+  if (!historyByEnv.has(env)) {
+    const response = await fetchAsset(env, new URL('/score-history.json', origin), new Headers());
+    if (!response.ok) throw new Error(`score history HTTP ${response.status}`);
+    historyByEnv.set(env, await response.json());
+  }
+  return historyByEnv.get(env);
+}
 
 function record(env, request, url, clientType, status) {
   if (!env.ANALYTICS) return;
@@ -290,15 +301,12 @@ export default {
       } else if (url.pathname === '/api/stats.json') {
         response = await handleStats(env);
       } else if (url.pathname === '/api/listing-report') {
-        response = await handleListingReport(url, env, {
+        response = !['GET', 'HEAD'].includes(request.method) ? refuseReportMethod() : await handleListingReport(url, env, {
           listings: registry.listings ?? [],
           scores,
           health,
           base: BASE,
-          loadHistory: async () => {
-            const history = await fetchAsset(env, new URL('/score-history.json', url.origin), new Headers());
-            return history.ok ? history.json() : {};
-          },
+          loadHistory: () => loadScoreHistory(env, url.origin),
         });
       } else if (url.pathname === '/api/x402/info') {
         response = handleX402Info(cfg);
