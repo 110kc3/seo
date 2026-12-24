@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { withoutListingText } from './listing-text.mjs';
 import { readFile, readdir } from 'node:fs/promises';
 import { readCatalogEndpoints } from './catalog-parts.mjs';
 import { MAX_ASSET_BYTES } from './asset-sizes.mjs';
@@ -2165,7 +2166,7 @@ test('the umbrella is reachable — sitemap entry plus a link from the pages age
   const sitemap = await readFile(new URL('../sitemap.xml', import.meta.url), 'utf8');
   assert.ok(sitemap.includes(`<loc>${apex}</loc>`), 'the umbrella is in no sitemap');
 
-  const index = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  const index = withoutListingText(await readFile(new URL('../index.html', import.meta.url), 'utf8'));
   assert.ok(index.includes(`href="${apex}"`), 'index.html does not link to the umbrella');
 
   const llms = await readFile(new URL('../llms.txt', import.meta.url), 'utf8');
@@ -2214,7 +2215,7 @@ test('every generated page actually says something', async () => {
 
   for (const f of files) {
     const html = await readFile(new URL(`../${f}`, import.meta.url), 'utf8');
-    const body = html.slice(html.indexOf('<body>'));
+    const body = withoutListingText(html.slice(html.indexOf('<body>')));
     assert.doesNotMatch(body, /^\s*undefined\s*$/m, `${f}: renders a bare "undefined" as content`);
     assert.ok(!body.includes('[object Object]'), `${f}: renders "[object Object]"`);
     assert.match(body, /<h1[^>]*>[^<]/, `${f}: has no h1`);

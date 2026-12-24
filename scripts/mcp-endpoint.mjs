@@ -1,4 +1,8 @@
+import { urlError } from './validate.mjs';
+
 const PROBE_TIMEOUT_MS = 8000;
+const MAX_REDIRECTS = 5;
+const METHOD_KEEPING_REDIRECTS = new Set([301, 307, 308]);
 const CLIENT_NAME = 'ai-product-index-registry';
 const DOCUMENT_HOSTS = new Set([
   'github.com', 'www.github.com', 'gist.github.com', 'raw.githubusercontent.com',
@@ -22,10 +26,20 @@ const INITIALIZE = JSON.stringify({
 });
 
 async function responseShape(fetchImpl, url, init) {
-  const response = await fetchImpl(url, { ...init, signal: AbortSignal.timeout(PROBE_TIMEOUT_MS) });
-  await response.body?.cancel().catch(() => {});
-  const type = (response.headers.get('content-type') ?? '').split(';')[0].trim().toLowerCase();
-  return { status: response.status, type };
+  let target = url;
+  for (let hop = 0; hop <= MAX_REDIRECTS; hop += 1) {
+    const response = await fetchImpl(target, { ...init, redirect: 'manual', signal: AbortSignal.timeout(PROBE_TIMEOUT_MS) });
+    await response.body?.cancel().catch(() => {});
+    const location = response.headers.get('location');
+    if (!METHOD_KEEPING_REDIRECTS.has(response.status) || !location) {
+      const type = (response.headers.get('content-type') ?? '').split(';')[0].trim().toLowerCase();
+      return { status: response.status, type };
+    }
+    target = new URL(location, target).href;
+    const unsafe = urlError(target, 'redirect');
+    if (unsafe) throw new Error(unsafe);
+  }
+  throw new Error('too many redirects');
 }
 
 function isDocumentHost(url) {
@@ -49,8 +63,10 @@ export async function isMcpPage(url, fetchImpl = fetch) {
     });
     const documentTypes = documentTypesAfter(handshake);
     if (!documentTypes) return false;
+    const stream = await responseShape(fetchImpl, url, { headers: { accept: 'text/event-stream' } });
+    if (stream.type === 'text/event-stream') return false;
     const page = await responseShape(fetchImpl, url, { headers: { accept: 'text/html,*/*' } });
-    return page.status < 400 && documentTypes.has(page.type);
+    return page.status >= 200 && page.status < 300 && documentTypes.has(page.type);
   } catch {
     return false;
   }

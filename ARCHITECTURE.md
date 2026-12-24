@@ -235,10 +235,28 @@ submitted `mcp` URL. It moves the URL to `mcp_docs` only when the evidence is cl
 - `initialize` gets a successful HTML or Markdown page, and a GET does too;
 - `initialize` gets 404 or 405, and a GET returns a page, a text file or a JSON file.
 
+A GET that asks for an event stream comes first; a legacy SSE server that answers it stays in
+`mcp`. The probe follows only redirects that keep the method (301, 307, 308), and only to
+public hosts. A 302 or 303, such as a login redirect, leaves the URL in `mcp`.
+
 Every other answer leaves the URL in `mcp`. This includes 429, other 4xx and 5xx statuses,
 a login or payment response, and a network failure. The submission is never rejected for
 this. The reply says if the URL moved, or if it was dropped because the submission already
 had `mcp_docs`. The rule moved 30 existing listings.
+
+### Submitter text — 2026-12-24
+
+Listing text is untrusted in every output, and generated pages contain it.
+
+- A listing URL must not contain spaces, control or format characters, quotes, backticks,
+  backslashes or angle brackets. `new URL()` removes line breaks silently, so parsing alone
+  let a URL forge a separate entry in `llms-full.txt`.
+- Names and descriptions must not contain characters that XML forbids or extra line
+  separators. One such character broke `feed.xml` for every reader.
+- Bot replies show the listing name as code, so it cannot add links or mentions.
+- A test that searches a generated page for faults must first call `withoutListingText`
+  (`scripts/listing-text.mjs`). Otherwise one accepted description can fail the test and
+  block every deploy.
 
 ### Listing report — 2026-12-24
 
@@ -253,7 +271,7 @@ no thin page per listing is generated. The report is public, like the data behin
   Recording started on 24 December 2026; earlier traffic cannot be recovered.
 - Report views use their own path buckets, so opening a report does not raise the count that
   it shows.
-- An update that changes the hostname clears the score, history and health of the old site.
+- An update that changes the hostname (`www.` is ignored) clears the score, history and health of the old site.
 - The slug `constructor` is reserved. It is an inherited key of every JavaScript object, so
   state files keyed by slug cannot hold it safely.
 - Publication checks in the workflows send our own user-agent, so they are not counted.

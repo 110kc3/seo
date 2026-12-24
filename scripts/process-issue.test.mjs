@@ -109,6 +109,13 @@ test('a dropped mcp URL is not reported as stored', async () => {
   assert.match(r.result, /not stored/);
 });
 
+test('a listing name cannot add links or mentions to the reply', async () => {
+  const name = '@someone [click](https://phish.example.net) `x`';
+  const r = await run(await sandbox(), issue(listing({ name })));
+  assert.equal(r.code, 0);
+  assert.ok(r.result.includes("`@someone [click](https://phish.example.net) 'x'` is now in"));
+});
+
 test('the inherited object key constructor cannot be registered', async () => {
   const r = await run(await sandbox(), issue(listing({ slug: 'constructor' })));
   assert.equal(r.code, 1);
@@ -117,6 +124,7 @@ test('the inherited object key constructor cannot be registered', async () => {
 
 for (const [url, keepsHistory] of [
   ['https://test-product.example.com/new-page', true],
+  ['https://www.test-product.example.com', true],
   ['https://other-site.example.org', false],
 ]) {
   test(`an update to ${url} ${keepsHistory ? 'keeps' : 'clears'} the site state`, async () => {

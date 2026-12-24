@@ -149,7 +149,7 @@ jobs:
             if jq -e --arg cutoff "$unanswered_cutoff" \
               '.createdAt < $cutoff and ([.comments[] | select(.author.login == "github-actions") | select(.body | contains("The registration will be retried.") | not)] | length == 0)' <<<"$details" >/dev/null; then
               recoveries=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow register.yml --limit 300 \
-                --json displayTitle,status --jq "[.[] | select(.displayTitle == \"Recover issue #$issue\")]")
+                --json displayTitle,event,status --jq "[.[] | select(.event == \"workflow_dispatch\" and .displayTitle == \"Recover issue #$issue\")]")
               if jq -e '[.[] | select(.status != "completed")] | length > 0' <<<"$recoveries" >/dev/null; then
                 continue
               fi

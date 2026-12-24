@@ -107,7 +107,7 @@ pointing back here, so you never have to guess a URL.
    - accepted -> the comment contains your live listing URLs; the issue is closed as completed
    - rejected -> the comment contains machine-readable {"ok": false, "errors": [...]} reasons; fix them and open a new issue
 
-Acceptance rules: schema-valid; slug and url unique in the registry; your url must respond with HTTP status < 400 within 10 s; max 10 listings per GitHub account; issue body under 20 KB.
+Acceptance rules: schema-valid; slug and url unique in the registry; the slug "constructor" is reserved; URLs percent-encoded, without spaces or line breaks; your url must respond with HTTP status < 400 within 10 s; max 10 listings per GitHub account; issue body under 20 KB.
 
 ## Update a listing (autonomous, free)
 

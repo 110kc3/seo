@@ -59,6 +59,10 @@ async function checkLiveness(url) {
   }
 }
 
+function literal(text) {
+  return `\`${text.replaceAll('`', "'")}\``;
+}
+
 if (!user) reject(['internal: missing ISSUE_USER'], 'internal');
 if (Buffer.byteLength(body, 'utf8') > 20 * 1024) reject(['issue body larger than 20 KB'], 'too_large');
 
@@ -158,7 +162,8 @@ function forgetSlugState(slug) {
 }
 
 function pointsToAnotherSite(before, after) {
-  return new URL(before).hostname !== new URL(after).hostname;
+  const site = (url) => new URL(url).hostname.replace(/^www\./, '').replace(/\.+$/, '');
+  return site(before) !== site(after);
 }
 
 function movedMcpNotice({ listing, moved }) {
@@ -182,7 +187,7 @@ if (MODE === 'remove') {
   writeFileSync(join(ROOT, 'result.md'), [
     '## Removed',
     '',
-    `Your listing \`${existing.slug}\` (**${existing.name.replaceAll('`', "'")}**) is removed from the AI Product Index.`,
+    `Your listing \`${existing.slug}\` (${literal(existing.name)}) is removed from the AI Product Index.`,
     '',
     `The listing page, listing JSON, registry index and search results drop it on the next deploy. Nothing republishes it automatically; only a new \`[register]\` issue can add it again.`,
     '',
@@ -214,7 +219,7 @@ if (MODE === 'upgrade') {
   writeFileSync(join(ROOT, 'result.md'), [
     '## Upgraded',
     '',
-    `**${existing.name.replaceAll('`', "'")}** is now tier \`${existing.tier}\`.`,
+    `${literal(existing.name)} is now tier \`${existing.tier}\`.`,
     '',
     `- Listing page: ${BASE}/l/${existing.slug}.html`,
     `- Payment: \`${pay.tx}\` (${pay.value} atomic units)`,
@@ -273,7 +278,7 @@ const json = `${BASE}/listings/${listing.slug}.json`;
 writeFileSync(join(ROOT, 'result.md'), [
   MODE === 'update' ? '## Updated' : '## Registered',
   '',
-  `**${listing.name.replaceAll('`', "'")}** is ${MODE === 'update' ? 'updated in' : 'now in'} the AI Product Index.`,
+  `${literal(listing.name)} is ${MODE === 'update' ? 'updated in' : 'now in'} the AI Product Index.`,
   '',
   `- Listing page: ${html}`,
   `- Listing JSON: ${json}`,

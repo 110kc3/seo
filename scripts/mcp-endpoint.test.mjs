@@ -45,6 +45,40 @@ test('package and repository hosts are documentation, but the GitLab API is prob
   assert.equal(await isMcpPage('https://gitlab.com/api/v4/mcp', server), false);
 });
 
+test('a legacy SSE server that serves other content by default stays a server', async () => {
+  for (const type of ['application/json', 'text/html']) {
+    const server = async (url, { method, headers }) => {
+      if (method === 'POST') return reply(405, 'text/plain');
+      return reply(200, headers.accept.includes('event-stream') ? 'text/event-stream' : type);
+    };
+    assert.equal(await isMcpPage(URL_UNDER_TEST, server), false, type);
+  }
+});
+
+const redirectTo = (status, location) => new Response(null, { status, headers: { location } });
+
+test('a login redirect is not documentation', async () => {
+  const server = async (url) => (url.endsWith('/login') ? reply(200, 'text/html') : redirectTo(302, '/login'));
+  assert.equal(await isMcpPage(URL_UNDER_TEST, server), false);
+});
+
+test('a permanent redirect keeps the handshake', async () => {
+  const server = async (url, { method }) => {
+    if (!url.endsWith('/mcp/')) return redirectTo(301, '/mcp/');
+    return method === 'POST' ? reply(200, 'application/json') : reply(200, 'text/html');
+  };
+  assert.equal(await isMcpPage(URL_UNDER_TEST, server), false);
+  const docs = async (url) => (url.endsWith('/mcp/') ? reply(200, 'text/html') : redirectTo(308, '/mcp/'));
+  assert.equal(await isMcpPage(URL_UNDER_TEST, docs), true);
+});
+
+test('a redirect to a private address is not followed', async () => {
+  const requested = [];
+  const server = async (url) => { requested.push(url); return redirectTo(307, 'http://169.254.169.254/latest'); };
+  assert.equal(await isMcpPage(URL_UNDER_TEST, server), false);
+  assert.deepEqual(requested, [URL_UNDER_TEST]);
+});
+
 test('a network failure leaves the submitted URL alone', async () => {
   assert.equal(await isMcpPage(URL_UNDER_TEST, async () => { throw new TypeError('fetch failed'); }), false);
 });

@@ -20,6 +20,9 @@ commercial-evidence gate. The gate stays in force for everything else.
 - [x] Bug check of the items above: slug `constructor` could stop the score run and block
   deploys, temporary errors could move a working `mcp` URL, and smaller report faults. All
   fixed with regression tests.
+- [x] Second bug check: listing text could fail the tests and block deploys, and a URL with line
+  breaks could forge an entry in `llms-full.txt`. Fixed with regression tests. See
+  `ARCHITECTURE.md`, "Submitter text".
 - [ ] After 50 new registrations, count `owner_report` requests. Fewer than 5 means that
   owners do not want the report: keep it as it is and do not extend it.
 

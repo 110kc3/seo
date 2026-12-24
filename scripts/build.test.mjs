@@ -7,6 +7,7 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { validate, esc } from './validate.mjs';
+import { withoutListingText } from './listing-text.mjs';
 import { snippetFor } from '../worker/audit.js';
 
 const execFileAsync = promisify(execFile);
@@ -48,6 +49,21 @@ test('replacement patterns in a listing reach the homepage as literal text', asy
   assert.ok(html.includes(`<br>${esc(description)}</li>`));
   assert.ok(html.includes(`>${esc(name)}</a>`));
   assert.ok(!html.includes('{{LISTINGS_HTML}}'));
+});
+
+test('page checks ignore text that a submitter controls', async () => {
+  const traps = '[object Object] {{APEX}}\nundefined\nnull 7 checks';
+  const submission = listingWith({ name: '[object Object]', description: traps });
+  assert.equal(validate(submission).ok, true, 'the registration accepts this text');
+
+  const html = await buildHomepage(submission);
+  assert.ok(html.includes('[object Object]'));
+  const checked = withoutListingText(html);
+  assert.doesNotMatch(checked, /\[object Object\]|\{\{APEX\}\}|^\s*undefined\s*$/m);
+  assert.match(checked, /<h1[^>]*>[^<]/);
+
+  const row = '<td><a href="https://index.example.com/l/a.html">[object Object]</a></td>';
+  assert.equal(withoutListingText(row), '<td></td>');
 });
 
 test('a listing cannot multiply the homepage size', async () => {

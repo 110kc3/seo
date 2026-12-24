@@ -17,6 +17,11 @@
     "slug": {
       "type": "string",
       "pattern": "^[a-z0-9][a-z0-9-]{1,62}[a-z0-9]$",
+      "not": {
+        "enum": [
+          "constructor"
+        ]
+      },
       "description": "Unique id; becomes /listings/<slug>.json and /l/<slug>.html"
     },
     "name": {
@@ -28,7 +33,7 @@
       "type": "string",
       "format": "uri",
       "maxLength": 300,
-      "pattern": "^https?://",
+      "pattern": "^https?://[^\\s<>\"`\\\\]+$",
       "description": "Public URL of the product. Must respond with HTTP < 400 at registration; private/local hosts rejected."
     },
     "description": {
@@ -60,28 +65,28 @@
           "type": "string",
           "format": "uri",
           "maxLength": 300,
-          "pattern": "^https?://",
+          "pattern": "^https?://[^\\s<>\"`\\\\]+$",
           "description": "URL of your llms.txt"
         },
         "openapi": {
           "type": "string",
           "format": "uri",
           "maxLength": 300,
-          "pattern": "^https?://",
+          "pattern": "^https?://[^\\s<>\"`\\\\]+$",
           "description": "URL of your OpenAPI document"
         },
         "mcp": {
           "type": "string",
           "format": "uri",
           "maxLength": 300,
-          "pattern": "^https?://",
+          "pattern": "^https?://[^\\s<>\"`\\\\]+$",
           "description": "URL that MCP clients connect to. A documentation or repository URL belongs in mcp_docs; intake moves it there."
         },
         "mcp_docs": {
           "type": "string",
           "format": "uri",
           "maxLength": 300,
-          "pattern": "^https?://",
+          "pattern": "^https?://[^\\s<>\"`\\\\]+$",
           "description": "URL of the documentation or repository of your MCP server"
         }
       },

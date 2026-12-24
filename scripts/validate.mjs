@@ -19,6 +19,9 @@ export const DEFAULT_ORIGIN = 'self-registered';
 export const TIERS = ['free', 'verified', 'featured'];
 export const PAID_TIERS = ['verified', 'featured'];
 
+const LISTING_URL_UNSAFE = /[\p{C}\p{Z}<>"`\\]/u;
+const TEXT_UNSAFE = /[\x7f-\x9f\u2028\u2029\ufffe\uffff]|\p{Cs}/u;
+
 const IPV4_RE = /^\d{1,3}(\.\d{1,3}){3}$/;
 
 function isPrivateIpv4(host) {
@@ -44,13 +47,20 @@ export function urlError(value, field) {
   return null;
 }
 
+function listingUrlError(value, field) {
+  const error = urlError(value, field);
+  if (error) return error;
+  return LISTING_URL_UNSAFE.test(value)
+    ? `${field}: spaces, control characters, quotes, backticks, backslashes and angle brackets must be percent-encoded` : null;
+}
+
 function textError(v, field, min, max, { allowNewlines = false } = {}) {
   if (typeof v !== 'string') return `${field}: must be a string`;
   const t = v.trim();
   if (t.length < min) return `${field}: must be at least ${min} character(s)`;
   if (t.length > max) return `${field}: longer than ${max} chars`;
-  const ctrl = allowNewlines ? /[\x00-\x09\x0b-\x1f\x7f]/ : /[\x00-\x1f\x7f]/;
-  if (ctrl.test(v)) return `${field}: control characters not allowed`;
+  const ctrl = allowNewlines ? /[\x00-\x09\x0b-\x1f]/ : /[\x00-\x1f]/;
+  if (ctrl.test(v) || TEXT_UNSAFE.test(v)) return `${field}: control characters not allowed`;
   return null;
 }
 
@@ -71,7 +81,7 @@ export function validate(obj) {
   }
   const nameErr = textError(obj.name, 'name', 1, 80);
   if (nameErr) errors.push(nameErr);
-  const uErr = urlError(obj.url, 'url');
+  const uErr = listingUrlError(obj.url, 'url');
   if (uErr) errors.push(uErr);
   const descErr = textError(obj.description, 'description', 1, 500, { allowNewlines: true });
   if (descErr) errors.push(descErr);
@@ -86,7 +96,7 @@ export function validate(obj) {
           errors.push(`machine_endpoints.${String(k).slice(0, 60)}: unknown key (allowed: ${ENDPOINT_KEYS.join(', ')})`);
           continue;
         }
-        const e = urlError(obj.machine_endpoints[k], `machine_endpoints.${k}`);
+        const e = listingUrlError(obj.machine_endpoints[k], `machine_endpoints.${k}`);
         if (e) errors.push(e);
       }
     }
@@ -139,7 +149,7 @@ export function reconstruct(obj, { created, github_user, tier = 'free', updated,
 export function normalizeUrl(value) {
   const u = new URL(value);
   const path = u.pathname.replace(/\/+$/, '');
-  return `${u.protocol}//${u.hostname.toLowerCase()}${u.port ? ':' + u.port : ''}${path}${u.search}`;
+  return `${u.protocol}//${u.hostname.toLowerCase().replace(/\.+$/, '')}${u.port ? ':' + u.port : ''}${path}${u.search}`;
 }
 
 export function esc(s) {
@@ -157,7 +167,7 @@ export function jsonLd(obj) {
 
 export function schemaJson(base) {
   const urlSchema = (description) => ({
-    type: 'string', format: 'uri', maxLength: MAX_URL_LEN, pattern: '^https?://', description,
+    type: 'string', format: 'uri', maxLength: MAX_URL_LEN, pattern: '^https?://[^\\s<>"`\\\\]+$', description,
   });
   return {
     $schema: 'http://json-schema.org/draft-07/schema#',
@@ -168,7 +178,7 @@ export function schemaJson(base) {
     additionalProperties: false,
     required: ['slug', 'name', 'url', 'description', 'category', 'pricing'],
     properties: {
-      slug: { type: 'string', pattern: SLUG_RE.source, description: 'Unique id; becomes /listings/<slug>.json and /l/<slug>.html' },
+      slug: { type: 'string', pattern: SLUG_RE.source, not: { enum: [...RESERVED_SLUGS] }, description: 'Unique id; becomes /listings/<slug>.json and /l/<slug>.html' },
       name: { type: 'string', minLength: 1, maxLength: 80 },
       url: urlSchema('Public URL of the product. Must respond with HTTP < 400 at registration; private/local hosts rejected.'),
       description: { type: 'string', minLength: 1, maxLength: 500 },

@@ -156,6 +156,13 @@ test('title prefixes match in any letter case, like the job condition', async ()
   assert.equal(jq(removal, { title: '[Remove] Foo' }), 'true');
 });
 
+test('only real recovery runs count as recovery attempts', async () => {
+  const filter = (await workflow('deploy.yml')).match(/--json displayTitle,event,status --jq "(.*)"\)$/m)[1]
+    .replaceAll('\\"', '"').replace('$issue', '7');
+  const run = (event) => ({ displayTitle: 'Recover issue #7', event, status: 'completed' });
+  assert.equal(JSON.parse(jq(filter, [run('issues'), run('workflow_dispatch')])).length, 1);
+});
+
 test('a promised retry is picked up by the sweep and by the recovery run', async () => {
   const register = await workflow('register.yml');
   const promised = register.match(/echo "(Your listing [^"]*The registration will be retried\.)"/)[1];

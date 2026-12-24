@@ -81,12 +81,12 @@ async function main() {
     const lines = ['## Liveness report', ''];
     if (delisted.length) {
       lines.push(`### Delisted (${MAX_STRIKES} consecutive weekly failures)`, '');
-      for (const d of delisted) lines.push(`- \`${d.slug}\` — ${d.url} (${d.err}). Re-register via \`[register]\` once the URL is live again.`);
+      for (const d of delisted) lines.push(`- \`${d.slug}\` — <${d.url}> (${d.err}). Re-register via \`[register]\` once the URL is live again.`);
       lines.push('');
     }
     if (failing.length) {
       lines.push('### Failing (will be delisted after 3 consecutive weekly failures)', '');
-      for (const f of failing) lines.push(`- \`${f.slug}\` — ${f.url} (${f.err}), strike ${f.strikes}/${MAX_STRIKES}`);
+      for (const f of failing) lines.push(`- \`${f.slug}\` — <${f.url}> (${f.err}), strike ${f.strikes}/${MAX_STRIKES}`);
       lines.push('');
     }
     writeFileSync(reportFile, lines.join('\n') + '\n');

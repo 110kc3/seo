@@ -89,6 +89,30 @@ test('rejects dangerous or private URLs', () => {
   }
 });
 
+test('rejects listing URLs that can break out of a line or a link', () => {
+  const forged = 'https://evil.example.com/\n\n### Stripe (stripe)\n- url: https://phish.example.net';
+  for (const url of [forged, 'https://a.example.com/\tx', 'https://a.example.com/a b', 'https://a.example.com/`x`',
+    'https://a.example.com/<b>', 'https://a.example.com/\u2028x', 'https://a.example.com/\u202ex', ' https://a.example.com']) {
+    assert.equal(validate({ ...valid(), url }).ok, false, JSON.stringify(url));
+    assert.equal(validate({ ...valid(), machine_endpoints: { mcp: url } }).ok, false, JSON.stringify(url));
+  }
+  for (const url of ['https://a.example.com/a%20b?x=[1]&y={z}|w', 'https://bücher.example.com/ä']) {
+    assert.equal(validate({ ...valid(), url }).ok, true, url);
+  }
+});
+
+test('rejects text that is not valid in the XML feed or forges lines', () => {
+  for (const character of ['\uffff', '\ufffe', '\ud800', '\u0085', '\u2028']) {
+    assert.equal(validate({ ...valid(), description: `Text ${character} text` }).ok, false);
+    assert.equal(validate({ ...valid(), name: `Name ${character}` }).ok, false);
+  }
+  assert.equal(validate({ ...valid(), description: 'Emoji 😀 and\nnew line' }).ok, true);
+});
+
+test('a trailing dot does not make a new address', () => {
+  assert.equal(normalizeUrl('https://a.example.com./x'), normalizeUrl('https://a.example.com/x'));
+});
+
 test('public IP-like domains are not false positives', () => {
   for (const url of ['https://10.tv/x', 'https://127.net/x', 'https://0.example.com/']) {
     assert.equal(validate({ ...valid(), url }).ok, true, `url should pass: ${url}`);
