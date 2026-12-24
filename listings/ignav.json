@@ -8,7 +8,7 @@
   "machine_endpoints": {
     "llms_txt": "https://ignav.com/llms.txt",
     "openapi": "https://ignav.com/openapi.json",
-    "mcp": "https://ignav.com/docs/mcp"
+    "mcp_docs": "https://ignav.com/docs/mcp"
   },
   "tags": [
     "flight-search",

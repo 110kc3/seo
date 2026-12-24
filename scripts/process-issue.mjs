@@ -4,6 +4,8 @@ import { fileURLToPath } from 'node:url';
 import { validate, reconstruct, normalizeUrl, MAX_LISTINGS_PER_USER, SLUG_RE, PAID_TIERS, DEFAULT_ORIGIN } from './validate.mjs';
 import { verifyReceipt, tierPriceAtomic, TX_RE } from './x402-receipt.mjs';
 import { resolveX402 } from './x402-config.mjs';
+import { historyJson } from './score-history.mjs';
+import { separateMcpDocs } from './mcp-endpoint.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8'));
@@ -142,7 +144,7 @@ async function verifyPayment(rail, receipt, tier) {
   return { ok: true, tx, payer: res.payer, value: res.value };
 }
 
-const SLUG_KEYED_STATE = ['scores.json', 'health.json', 'health-weeks.json'];
+const SLUG_KEYED_STATE = ['scores.json', 'score-history.json', 'health.json', 'health-weeks.json'];
 
 function forgetSlugState(slug) {
   for (const name of SLUG_KEYED_STATE) {
@@ -151,7 +153,7 @@ function forgetSlugState(slug) {
     const state = JSON.parse(readFileSync(file, 'utf8'));
     if (!Object.hasOwn(state, slug)) continue;
     delete state[slug];
-    writeFileSync(file, JSON.stringify(state, null, 2) + '\n');
+    writeFileSync(file, name === 'score-history.json' ? historyJson(state) : JSON.stringify(state, null, 2) + '\n');
   }
 }
 
@@ -247,7 +249,8 @@ if (MODE === 'register' && mine >= MAX_LISTINGS_PER_USER) {
 
 await checkLiveness(obj.url);
 
-const listing = reconstruct(obj, server);
+const separated = await separateMcpDocs(obj, process.env.SKIP_LIVENESS === '1' ? null : fetch);
+const listing = reconstruct(separated.listing, server);
 writeFileSync(target, JSON.stringify(listing, null, 2) + '\n');
 
 const html = `${BASE}/l/${listing.slug}.html`;
@@ -260,6 +263,8 @@ writeFileSync(join(ROOT, 'result.md'), [
   `- Listing page: ${html}`,
   `- Listing JSON: ${json}`,
   `- Registry: ${BASE}/api/index.json`,
+  `- Free report (score history, availability, page requests): ${BASE}/owner-report.html?slug=${listing.slug}`,
+  ...(separated.moved ? ['', 'The submitted `mcp` URL is a web page, not an MCP server, so it is stored as `mcp_docs`. If you have a server URL, send it as `mcp` in an `[update]` issue.'] : []),
   '',
   'Verified live in the AI Product Index.',
   '',

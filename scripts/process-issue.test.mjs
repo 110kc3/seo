@@ -87,6 +87,18 @@ test('register writes the listing, the reply and the workflow outputs', async ()
   assert.match(r.output, /verb=Add/);
 });
 
+test('a repository sent as the mcp endpoint is stored as documentation and explained', async () => {
+  const dir = await sandbox();
+  const repository = 'https://github.com/owner/server';
+  const r = await run(dir, issue(listing({ machine_endpoints: { mcp: repository } })));
+
+  assert.equal(r.code, 0, `expected acceptance, got:\n${r.result}`);
+  const written = JSON.parse(await readFile(join(dir, 'listings', 'test-product.json'), 'utf8'));
+  assert.deepEqual(written.machine_endpoints, { mcp_docs: repository });
+  assert.match(r.result, /stored as `mcp_docs`/);
+  assert.match(r.result, /owner-report\.html\?slug=test-product/);
+});
+
 test('update keeps the fields the submitter does not own', async () => {
   const dir = await sandbox({ 'test-product': stored({ tier: 'featured' }) });
   const r = await run(dir, issue(listing({ description: 'An updated description, still long enough for the schema.' }), {
@@ -160,13 +172,13 @@ test('the original submitter can remove their own listing', async () => {
 test('removal also forgets the slug in public score and strike files', async () => {
   const dir = await sandbox({ 'test-product': stored() });
   const keep = { 'other-product': { score: 50 } };
-  for (const name of ['scores.json', 'health.json', 'health-weeks.json']) {
+  for (const name of ['scores.json', 'score-history.json', 'health.json', 'health-weeks.json']) {
     await writeFile(join(dir, name), JSON.stringify({ ...keep, 'test-product': { score: 1 } }, null, 2) + '\n');
   }
   const r = await run(dir, removal('test-product', 'original-owner'));
 
   assert.equal(r.code, 0, `expected acceptance, got:\n${r.result}`);
-  for (const name of ['scores.json', 'health.json', 'health-weeks.json']) {
+  for (const name of ['scores.json', 'score-history.json', 'health.json', 'health-weeks.json']) {
     assert.deepEqual(JSON.parse(await readFile(join(dir, name), 'utf8')), keep);
   }
 });

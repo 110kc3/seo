@@ -6,7 +6,7 @@
   "category": "app",
   "pricing": "paid",
   "machine_endpoints": {
-    "mcp": "https://app.repostit.io/claude-connector.html"
+    "mcp_docs": "https://app.repostit.io/claude-connector.html"
   },
   "tags": [
     "social-media",

@@ -7,7 +7,7 @@
   "pricing": "free",
   "machine_endpoints": {
     "llms_txt": "https://misty-flame-3nw3.here.now/llms.txt",
-    "mcp": "https://github.com/many77146-bot/dmt-receipts"
+    "mcp_docs": "https://github.com/many77146-bot/dmt-receipts"
   },
   "tags": [
     "mcp",

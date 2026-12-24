@@ -6,7 +6,7 @@
   "category": "app",
   "pricing": "freemium",
   "machine_endpoints": {
-    "mcp": "https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp"
+    "mcp_docs": "https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp"
   },
   "tags": [
     "memory",

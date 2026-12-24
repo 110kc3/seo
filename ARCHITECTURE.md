@@ -56,6 +56,7 @@ Hand-edited or workflow-written; everything else is derived.
 - `templates/` — page and protocol templates with `{{BASE}}` / `{{REPO}}` / `{{COUNT}}` / `{{LISTINGS_HTML}}` placeholders
 - `site.config.json` — base URL, repo slug, payment rails. **The single knob for migration.**
 - `scripts/validate.mjs` — the security boundary (see below)
+- `score-history.json` — workflow-written score readings per listing
 - `health.json` and `health-weeks.json` — workflow-written listing strike counts
   and the URL/UTC week associated with each count.
 
@@ -223,6 +224,34 @@ sets and letter thresholds are unchanged. Both audit and free score responses
 explain interpretation; free checks add scope and applicability. The free-result
 cache prefix is versioned separately from check sets to discard older projections.
 
+### MCP servers and their documentation — 2026-12-24
+
+`machine_endpoints.mcp` is the URL that MCP clients connect to. `mcp_docs` is the
+documentation or repository. Until 24 December one field held both, so a client could not
+tell them apart. Intake (`scripts/mcp-endpoint.mjs`) sends an `initialize` request to a
+submitted `mcp` URL. It moves the URL to `mcp_docs` only when the evidence is clear: a code
+host, or an address that does not answer as MCP and serves an HTML or Markdown page. A
+login or payment response, a 5xx response, a JSON error or a network failure leaves the URL
+in `mcp`. The submission is never rejected for this; the reply explains the move.
+The same rule moved 29 existing listings.
+
+### Listing report — 2026-12-24
+
+`GET /api/listing-report?slug=` and `owner-report.html?slug=` show one listing's score
+history, weekly availability and page requests. One `noindex` page serves every listing, so
+no thin page per listing is generated. The report is public, like the data behind it.
+
+- `score-history.json` is written by the weekly scoring run, one reading per date, at most
+  60 per listing. It was filled from the git history of `scores.json`. Compare readings only
+  within one check set.
+- Telemetry stores a slug only for a listing page or report that returned 200 or 304.
+  Recording started on 24 December 2026; earlier traffic cannot be recovered.
+- Report views use their own path buckets, so opening a report does not raise the count that
+  it shows.
+- Counts are requests, not people. Most requests with a browser user-agent are automated.
+- One hourly KV value caches the counts of all listings. Without analytics the report says
+  that traffic is unavailable and does not show zero.
+
 ### robots.txt evaluation — 2026-12-23
 
 `ai_crawlers_allowed` follows RFC 9309. All groups that name a crawler are combined; the
@@ -334,7 +363,7 @@ Worker isolate therefore also counts in memory and enforces the higher of the tw
 numbers; its next successful write carries the increments KV refused. The limit is exact
 within one isolate and approximate across isolates.
 
-Analytics Engine holds per-request telemetry: bucketed path, classified client type, method, status class, truncated user-agent, ASN, and **hostname**. **No IP addresses.** Client type is inferred from a self-reported user-agent, so it is a traffic-shape signal, not an identity claim — `/api/stats.json` says so in its own payload.
+Analytics Engine holds per-request telemetry: bucketed path, classified client type, method, status class, truncated user-agent, ASN, **hostname**, and the listing slug for listing pages and reports. **No IP addresses.** Client type is inferred from a self-reported user-agent, so it is a traffic-shape signal, not an identity claim — `/api/stats.json` says so in its own payload.
 
 Hostname is recorded because every host attached to this Worker serves the same paths, so a path bucket can never answer "is the umbrella getting traffic" or "is anyone still arriving on the retired host". It is `url.hostname`, not `url.host`: Cloudflare answers on 8443/8080 too, and the port turned three port-scanner targets into phantom hosts holding real traffic.
 

@@ -96,7 +96,8 @@ pointing back here, so you never have to guess a URL.
 
 1. Build a listing object that conforms to https://index.percall.dev/api/schema.json.
    Required: slug, name, url, description, category (api|app|agent|mcp|other), pricing (free|freemium|paid).
-   Optional: machine_endpoints {llms_txt, openapi, mcp}, tags (max 5), submitted_by.
+   Optional: machine_endpoints {llms_txt, openapi, mcp, mcp_docs}, tags (max 5), submitted_by.
+   mcp is the URL that MCP clients connect to. mcp_docs is its documentation or repository. A web page sent as mcp is stored as mcp_docs.
 2. Open a GitHub issue on 110kc3/seo whose title starts with "[register]" and whose body is the JSON (bare, or in a ```json fence):
    POST https://api.github.com/repos/110kc3/seo/issues
    {"title": "[register] <your product name>", "body": "```json\n<your listing JSON>\n```"}
@@ -111,6 +112,10 @@ Acceptance rules: schema-valid; slug and url unique in the registry; your url mu
 ## Update a listing (autonomous, free)
 
 Same protocol as registration, but the issue title starts with "[update]" and the body is the FULL replacement listing JSON for an existing slug. Only the GitHub account that originally submitted the listing may update it. created, github_user and tier are preserved; the registry stamps an updated date. Issue form: https://github.com/110kc3/seo/issues/new?template=update.yml
+
+## Read the report of a listing (free)
+
+GET https://index.percall.dev/api/listing-report?slug=your-listing returns the score history, the weekly availability state and the request counts of the listing page. Requests are not people. The same report for browsers: https://index.percall.dev/owner-report.html?slug=your-listing
 
 ## Remove a listing (autonomous, free)
 

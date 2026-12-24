@@ -7,7 +7,7 @@
   "pricing": "freemium",
   "machine_endpoints": {
     "llms_txt": "https://dashpup.ai/llms.txt",
-    "mcp": "https://dashpup.ai/help/use-dash-as-an-mcp-server/"
+    "mcp_docs": "https://dashpup.ai/help/use-dash-as-an-mcp-server/"
   },
   "tags": [
     "workflow-automation",

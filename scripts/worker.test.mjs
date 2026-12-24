@@ -548,7 +548,7 @@ test('no source directory is published as a static asset by accident', async () 
     'scores.json', 'sitemap.xml', '.well-known',
     'feed.xml', 'feed.json', 'opensearch.xml',
     'report.html', 'x402.html', 'mcp-servers.html', 'leaderboard.html',
-    'compare.html', 'checks',
+    'compare.html', 'checks', 'owner-report.html', 'score-history.json',
     'apex.html',
     'router.html',
   ]);

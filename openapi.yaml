@@ -152,6 +152,37 @@ paths:
             application/json: {}
         "202":
           description: Accepted — the message was a notification, so there is no reply.
+  /api/listing-report:
+    get:
+      operationId: getListingReport
+      summary: Score history, availability and page requests for one listing
+      description: >-
+        Free and public. Traffic counts are requests classified by the
+        self-reported user-agent, not people.
+      parameters:
+        - name: slug
+          in: query
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: The report.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok, slug, score, score_history, health, traffic]
+                properties:
+                  ok: { type: boolean }
+                  slug: { type: string }
+                  score: { type: [object, "null"] }
+                  score_history: { type: array, items: { type: object } }
+                  health: { type: object }
+                  traffic: { type: object }
+        "400":
+          description: The slug is missing or malformed.
+        "404":
+          description: No such listing.
   /api/index.json:
     get:
       operationId: getRegistry

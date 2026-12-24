@@ -1,7 +1,7 @@
 
 export const CATEGORIES = ['api', 'app', 'agent', 'mcp', 'other'];
 export const PRICING = ['free', 'freemium', 'paid'];
-export const ENDPOINT_KEYS = ['llms_txt', 'openapi', 'mcp'];
+export const ENDPOINT_KEYS = ['llms_txt', 'openapi', 'mcp', 'mcp_docs'];
 export const SLUG_RE = /^[a-z0-9][a-z0-9-]{1,62}[a-z0-9]$/;
 export const TAG_RE = /^[a-z0-9-]{1,30}$/;
 export const MAX_LISTINGS_PER_USER = 10;
@@ -176,7 +176,8 @@ export function schemaJson(base) {
         properties: {
           llms_txt: urlSchema('URL of your llms.txt'),
           openapi: urlSchema('URL of your OpenAPI document'),
-          mcp: urlSchema('URL of your MCP server or its docs'),
+          mcp: urlSchema('URL that MCP clients connect to. A documentation or repository URL belongs in mcp_docs; intake moves it there.'),
+          mcp_docs: urlSchema('URL of the documentation or repository of your MCP server'),
         },
         description: 'Machine-readable endpoints of the product',
       },

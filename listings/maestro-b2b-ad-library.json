@@ -8,7 +8,7 @@
   "machine_endpoints": {
     "llms_txt": "https://library.maestrogtm.com/llms.txt",
     "openapi": "https://library.maestrogtm.com/openapi.json",
-    "mcp": "https://maestrogtm.com/b2b-ad-library/connect/"
+    "mcp_docs": "https://maestrogtm.com/b2b-ad-library/connect/"
   },
   "tags": [
     "b2b",

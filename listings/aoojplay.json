@@ -7,7 +7,7 @@
   "pricing": "free",
   "machine_endpoints": {
     "llms_txt": "https://raw.githubusercontent.com/bjaooj-maker/aoojplay/main/llms.txt",
-    "mcp": "https://github.com/bjaooj-maker/aoojplay"
+    "mcp_docs": "https://github.com/bjaooj-maker/aoojplay"
   },
   "tags": [
     "ai-agents",

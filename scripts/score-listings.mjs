@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, readdirSync, appendFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { appendReadings, historyJson } from './score-history.mjs';
 import { letterGrade, CHECK_SETS } from '../worker/audit.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -152,6 +153,8 @@ async function main() {
     listings, previous, health, base: cfg.base, token: process.env.DASHBOARD_TOKEN, retryDelayMs: retryDelayFromEnv(),
   });
   writeFileSync(path, JSON.stringify(result.scores, null, 2) + '\n');
+  const historyPath = join(ROOT, 'score-history.json');
+  writeFileSync(historyPath, historyJson(appendReadings(readJson(historyPath, {}), result.scores)));
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT,
     `changed=${JSON.stringify(previous) !== JSON.stringify(result.scores)}\ncomplete=${result.complete}\nacceptable=${result.acceptable}\n`);
   const summary = scoreSummary(result);

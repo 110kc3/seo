@@ -6,7 +6,7 @@
   "category": "app",
   "pricing": "freemium",
   "machine_endpoints": {
-    "mcp": "https://launchry.dev/install/agent.md"
+    "mcp_docs": "https://launchry.dev/install/agent.md"
   },
   "tags": [
     "product-launch",

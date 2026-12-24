@@ -2,6 +2,8 @@
 import cfg from '../site.config.json' with { type: 'json' };
 import registry from '../api/index.json' with { type: 'json' };
 import scores from '../scores.json' with { type: 'json' };
+import health from '../health.json' with { type: 'json' };
+import { handleListingReport, reportedSlug } from './listing-report.js';
 import { classifyUserAgent, classifyPath } from './classify.js';
 import { auditUrl, parseAuditRequest } from './audit.js';
 import { handleStats } from './stats.js';
@@ -85,6 +87,7 @@ function record(env, request, url, clientType, status) {
         ua.slice(0, 200),
         request.cf?.asOrganization ?? 'unknown',
         url.hostname,
+        status === 200 || status === 304 ? reportedSlug(url) : '',
       ],
       doubles: [1, status, request.cf?.asn ?? 0],
       indexes: [clientType],
@@ -286,6 +289,17 @@ export default {
         });
       } else if (url.pathname === '/api/stats.json') {
         response = await handleStats(env);
+      } else if (url.pathname === '/api/listing-report') {
+        response = await handleListingReport(url, env, {
+          listings: registry.listings ?? [],
+          scores,
+          health,
+          base: BASE,
+          loadHistory: async () => {
+            const history = await fetchAsset(env, new URL('/score-history.json', url.origin), new Headers());
+            return history.ok ? history.json() : {};
+          },
+        });
       } else if (url.pathname === '/api/x402/info') {
         response = handleX402Info(cfg);
       } else if (url.pathname === '/api/revenue.json') {

@@ -7,7 +7,7 @@
   "pricing": "paid",
   "machine_endpoints": {
     "openapi": "https://www.agentseo.dev/openapi.yaml",
-    "mcp": "https://www.agentseo.dev/seo-mcp-server"
+    "mcp_docs": "https://www.agentseo.dev/seo-mcp-server"
   },
   "tags": [
     "seo-api",

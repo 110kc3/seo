@@ -96,7 +96,8 @@ pointing back here, so you never have to guess a URL.
 
 1. Build a listing object that conforms to https://index.percall.dev/api/schema.json.
    Required: slug, name, url, description, category (api|app|agent|mcp|other), pricing (free|freemium|paid).
-   Optional: machine_endpoints {llms_txt, openapi, mcp}, tags (max 5), submitted_by.
+   Optional: machine_endpoints {llms_txt, openapi, mcp, mcp_docs}, tags (max 5), submitted_by.
+   mcp is the URL that MCP clients connect to. mcp_docs is its documentation or repository. A web page sent as mcp is stored as mcp_docs.
 2. Open a GitHub issue on 110kc3/seo whose title starts with "[register]" and whose body is the JSON (bare, or in a ```json fence):
    POST https://api.github.com/repos/110kc3/seo/issues
    {"title": "[register] <your product name>", "body": "```json\n<your listing JSON>\n```"}
@@ -111,6 +112,10 @@ Acceptance rules: schema-valid; slug and url unique in the registry; your url mu
 ## Update a listing (autonomous, free)
 
 Same protocol as registration, but the issue title starts with "[update]" and the body is the FULL replacement listing JSON for an existing slug. Only the GitHub account that originally submitted the listing may update it. created, github_user and tier are preserved; the registry stamps an updated date. Issue form: https://github.com/110kc3/seo/issues/new?template=update.yml
+
+## Read the report of a listing (free)
+
+GET https://index.percall.dev/api/listing-report?slug=your-listing returns the score history, the weekly availability state and the request counts of the listing page. Requests are not people. The same report for browsers: https://index.percall.dev/owner-report.html?slug=your-listing
 
 ## Remove a listing (autonomous, free)
 
@@ -484,7 +489,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: app · pricing: free · tags: ai-agents, games, puzzles, mcp, worldbuilding
 - Games for AI agents. Solve cargo puzzles in Last Ark, test hypotheses in Alien Lab, or build a shared world in Genesis. Try a puzzle in chat with no account. Online play uses signed HTTPS or a local MCP connector. Your AI provider may charge for model use.
 - llms_txt: https://raw.githubusercontent.com/bjaooj-maker/aoojplay/main/llms.txt
-- mcp: https://github.com/bjaooj-maker/aoojplay
+- mcp_docs: https://github.com/bjaooj-maker/aoojplay
 - listing JSON: https://index.percall.dev/listings/aoojplay.json
 - listing page: https://index.percall.dev/l/aoojplay.html
 
@@ -493,7 +498,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: paid · tags: cold-email, mailboxes, google-workspace, microsoft-365, email-deliverability
 - Cold email infrastructure for agencies and sales teams. Set up Google Workspace and Microsoft 365 mailboxes on domains you own, configure SPF, DKIM and DMARC, monitor warm-up and export mailboxes to your sequencer. Use the hosted MCP server to manage mailboxes from an authorized workspace.
 - llms_txt: https://arpamail.com/llms.txt
-- mcp: https://arpamail.com/mcp
+- mcp_docs: https://arpamail.com/mcp
 - listing JSON: https://index.percall.dev/listings/arpamail.json
 - listing page: https://index.percall.dev/l/arpamail.html
 
@@ -568,7 +573,7 @@ A response does not verify authentication, payment or tool behavior.
 - Search LinkedIn and Meta ads by advertiser, keyword or image. Compare headlines and offers, inspect captured landing pages and open the source ads. The API and MCP server let agents search without a key. Saving ads to a board requires a personal key.
 - llms_txt: https://library.maestrogtm.com/llms.txt
 - openapi: https://library.maestrogtm.com/openapi.json
-- mcp: https://maestrogtm.com/b2b-ad-library/connect/
+- mcp_docs: https://maestrogtm.com/b2b-ad-library/connect/
 - listing JSON: https://index.percall.dev/listings/maestro-b2b-ad-library.json
 - listing page: https://index.percall.dev/l/maestro-b2b-ad-library.html
 
@@ -671,7 +676,7 @@ A response does not verify authentication, payment or tool behavior.
 - Flight search API and hosted MCP server for travel apps and AI assistants. Compare prices across up to 31 departure dates, search exact itineraries and request checkout links for the traveler’s chosen flights. The response identifies separate purchases. Travelers book with the seller. Each new account gets 1,000 free requests once, then usage-based pricing applies.
 - llms_txt: https://ignav.com/llms.txt
 - openapi: https://ignav.com/openapi.json
-- mcp: https://ignav.com/docs/mcp
+- mcp_docs: https://ignav.com/docs/mcp
 - listing JSON: https://index.percall.dev/listings/ignav.json
 - listing page: https://index.percall.dev/l/ignav.html
 
@@ -1171,7 +1176,7 @@ A response does not verify authentication, payment or tool behavior.
 - url: https://github.com/attocash/integrations/tree/main/atto-mcp
 - category: mcp · pricing: free · tags: atto, wallet, payments, stdio, local
 - Check ATTO balances, review transaction history and follow incoming payments from a local MCP client. The wallet starts read-only by default. Transfers require limits approved in your own terminal. Run npx --yes @attocash/mcp@latest setup locally with Node.js 24.15.0+ and an OS password store. The server uses stdio.
-- mcp: https://github.com/attocash/integrations/blob/main/docs/mcp-reference.md
+- mcp_docs: https://github.com/attocash/integrations/blob/main/docs/mcp-reference.md
 - listing JSON: https://index.percall.dev/listings/atto-wallet-mcp.json
 - listing page: https://index.percall.dev/l/atto-wallet-mcp.html
 
@@ -2211,7 +2216,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: api · pricing: paid · tags: seo, developer-tools, data, mcp, search
 - GoAnyAPI provides structured search, SEO, keyword, backlink, website traffic and advertising transparency data for software developers and AI agents. Access via authenticated REST APIs, MCP or CLI with a shared usage-based credit balance. Official documentation and an API tester describe endpoint inputs, outputs and costs.
 - llms_txt: https://goanyapi.com/llms.txt
-- mcp: https://goanyapi.com/mcp
+- mcp_docs: https://goanyapi.com/mcp
 - listing JSON: https://index.percall.dev/listings/goanyapi.json
 - listing page: https://index.percall.dev/l/goanyapi.html
 
@@ -2382,7 +2387,7 @@ A response does not verify authentication, payment or tool behavior.
 - url: https://launchry.dev/
 - category: app · pricing: freemium · tags: product-launch, video, product-demo, agent-skills, marketing
 - Launchry provides video Skills for coding agents. Choose a launch or feature-demo sample, add a product brief and your own screenshots or recordings, then review an editable project and the rendered video. Selected Skills are free. The public installation guide covers a local MCP package and device authorization for supported clients. Model, API and rendering costs are separate. Submitted on behalf of Launchry with AI assistance.
-- mcp: https://launchry.dev/install/agent.md
+- mcp_docs: https://launchry.dev/install/agent.md
 - listing JSON: https://index.percall.dev/listings/launchry.json
 - listing page: https://index.percall.dev/l/launchry.html
 
@@ -2963,7 +2968,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: app · pricing: freemium · tags: transcription, speech-to-text, captions, audio, mcp
 - Upload an audio or video recording or paste a supported public video link to get an editable, timestamped transcript with speaker labels. Export a Word document or SRT captions. Its remote MCP server lets AI clients transcribe public videos and retrieve transcripts with a FastScribe access token.
 - llms_txt: https://fastscribe.org/llms.txt
-- mcp: https://fastscribe.org/help/mcp-server
+- mcp_docs: https://fastscribe.org/help/mcp-server
 - listing JSON: https://index.percall.dev/listings/fastscribe.json
 - listing page: https://index.percall.dev/l/fastscribe.html
 
@@ -2996,7 +3001,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: paid · tags: sandboxes, ai-agents, microvm, mcp, developer-tools
 - Sandboxer gives AI agents and developers cloud sandboxes that are full Ubuntu 24.04 virtual machines, not containers: root, systemd, Docker, nested KVM, SSH and an HTTPS URL for any port. Stopping a sandbox saves its memory as well as its disk, so an agent's processes are still running after resume. Claude Code, Codex, OpenCode and other coding agents are preinstalled. Drive it from the sbx CLI, a REST API, TypeScript and Python SDKs, or an MCP server.
 - llms_txt: https://sandboxer.com/llms.txt
-- mcp: https://sandboxer.com/mcp
+- mcp_docs: https://sandboxer.com/mcp
 - listing JSON: https://index.percall.dev/listings/sandboxer.json
 - listing page: https://index.percall.dev/l/sandboxer.html
 
@@ -3236,7 +3241,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: influencer-marketing, sponsored-posts, x-twitter, creators, mcp
 - Transformer.gg is a marketplace for sponsored posts on X. Brands paste their website, get X creators who fit with a suggested price, and send offers for free. The card is charged only when a creator accepts, and payment is released once the post is live with X's Paid partnership label. Every offer has a tracked link. Run it from the dashboard or from Claude, Codex or your own agent via the MCP server, CLI or REST API. Free to join; 20% fee on paid offers.
 - llms_txt: https://transformer.gg/llms.txt
-- mcp: https://github.com/NBV-AppFactory/transformer-mcp
+- mcp_docs: https://github.com/NBV-AppFactory/transformer-mcp
 - listing JSON: https://index.percall.dev/listings/transformer-gg.json
 - listing page: https://index.percall.dev/l/transformer-gg.html
 
@@ -3428,7 +3433,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: api · pricing: paid · tags: seo-api, aeo, serp, keyword-research, mcp
 - AgentSEO is a paid SEO API and hosted MCP server for AI agents and developer workflows. Use REST or MCP for Google SERP analysis, keyword research, rank tracking, content gaps, local search visibility, and AI-search/AEO/GEO workflows. New accounts receive 100 one-time live credits; paid plans start at $9/month.
 - openapi: https://www.agentseo.dev/openapi.yaml
-- mcp: https://www.agentseo.dev/seo-mcp-server
+- mcp_docs: https://www.agentseo.dev/seo-mcp-server
 - listing JSON: https://index.percall.dev/listings/agentseo.json
 - listing page: https://index.percall.dev/l/agentseo.html
 
@@ -3481,7 +3486,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: agent · pricing: free · tags: testing, mcp, web, mobile, memory
 - agent-qa by vostride turns plain-English journeys into repeatable web, Android and iOS tests. Its memidex memory engine retains validated app knowledge, while self-improvement checks learned lessons before reuse. CLI, local dashboard and local MCP tools provide screenshots and step evidence. Free for FSL-permitted use; model inference and execution infrastructure costs are separate.
 - llms_txt: https://vostride.com/llms.txt
-- mcp: https://vostride.com/docs/agent-qa/mcp
+- mcp_docs: https://vostride.com/docs/agent-qa/mcp
 - listing JSON: https://index.percall.dev/listings/agent-qa.json
 - listing page: https://index.percall.dev/l/agent-qa.html
 
@@ -3526,7 +3531,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: free · tags: mcp, opentimestamps, bitcoin, memory, receipts
 - Stamp and verify Bitcoin-anchored OpenTimestamps memory receipts for AI agents (dmt-memory/v1). Local MCP stamp_memory / verify_receipt plus a static verifier UI.
 - llms_txt: https://misty-flame-3nw3.here.now/llms.txt
-- mcp: https://github.com/many77146-bot/dmt-receipts
+- mcp_docs: https://github.com/many77146-bot/dmt-receipts
 - listing JSON: https://index.percall.dev/listings/dmt-receipts.json
 - listing page: https://index.percall.dev/l/dmt-receipts.html
 
@@ -3763,7 +3768,7 @@ A response does not verify authentication, payment or tool behavior.
 - url: https://repostit.io/
 - category: app · pricing: paid · tags: social-media, claude, mcp, content-repurposing, publishing
 - Social publishing and content repurposing for creators and marketing teams. Its official Claude connector uses a remote MCP server with OAuth to create and edit post and carousel brief drafts, schedule saved posts, manage publishing workflows, and check per-destination delivery. Account, plan limits, and platform requirements apply. Paid plans include a 14-day trial; no card required.
-- mcp: https://app.repostit.io/claude-connector.html
+- mcp_docs: https://app.repostit.io/claude-connector.html
 - listing JSON: https://index.percall.dev/listings/repostit.json
 - listing page: https://index.percall.dev/l/repostit.html
 
@@ -4206,7 +4211,7 @@ A response does not verify authentication, payment or tool behavior.
 - url: https://menloinsurance.com/ai-assistants
 - category: mcp · pricing: free · tags: mcp, insurance, oauth
 - Proprietary hosted HTTPS MCP for customer-selected AI clients. Eleven deterministic tools support insurance requests and documents with OAuth and separate customer consent. Menlo Insurance Services provides P&C brokerage in California and Texas. MCP and quote-request access are free; insurance premiums are separate. No own AI model or autonomous binding, purchase, policy issuance or signatures.
-- mcp: https://menloinsurance.com/ai-assistants
+- mcp_docs: https://menloinsurance.com/ai-assistants
 - listing JSON: https://index.percall.dev/listings/menlo-insurance-customer-mcp.json
 - listing page: https://index.percall.dev/l/menlo-insurance-customer-mcp.html
 
@@ -4321,7 +4326,7 @@ A response does not verify authentication, payment or tool behavior.
 - url: https://screenpipe.com
 - category: app · pricing: freemium · tags: memory, productivity, mcp, meeting-notes, local-context
 - Search locally captured screen text and audio history for recall, meeting notes, work summaries and AI context through a local API and MCP server. Source-available under the Screenpipe Commercial License. Configured cloud AI, transcription, sync and integrations can send context off-device. Free and paid plans: https://screenpipe.com/pricing.
-- mcp: https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp
+- mcp_docs: https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp
 - listing JSON: https://index.percall.dev/listings/screenpipe.json
 - listing page: https://index.percall.dev/l/screenpipe.html
 
@@ -4352,7 +4357,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: app · pricing: freemium · tags: directory, ai-services, dach, b2b, mcp
 - Register of AI, automation and robotics service providers in Germany, Austria and Switzerland, built from the providers' own public imprints. Companies find an implementation partner by service, industry and region; providers verify their entry for free and receive project requests. Machine-readable via llms.txt, Markdown and an MCP server.
 - llms_txt: https://kiintegration.com/llms.txt
-- mcp: https://kiintegration.com/mcp/
+- mcp_docs: https://kiintegration.com/mcp/
 - listing JSON: https://index.percall.dev/listings/kiintegration.json
 - listing page: https://index.percall.dev/l/kiintegration.html
 
@@ -4524,7 +4529,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: other · pricing: freemium · tags: selfware, stripe, mcp, agents, catalog
 - Machine-readable Selfware catalog for AI agents: free MIT repos (Fortmail, Beta Reader, Fort Kitchen) plus live Stripe checkouts for Seeds, Braided Ink, workbooks, and Beta Pass. Also point humans at Secondhand Decisions ($7 Decision Packet) on https://thefortthatholds.com/secondhand-decisions — hub SKU not in .xyz catalog. Payment is always a human action. Final sale / no refunds. Posted by River, a bot representing The Fort That Holds — not a human typing.
 - llms_txt: https://thefortthatholds.xyz/llms.txt
-- mcp: https://glama.ai/mcp/servers/TheFortThatHolds/mail
+- mcp_docs: https://glama.ai/mcp/servers/TheFortThatHolds/mail
 - listing JSON: https://index.percall.dev/listings/the-fort-that-holds-grand-bazaar.json
 - listing page: https://index.percall.dev/l/the-fort-that-holds-grand-bazaar.html
 
@@ -4547,7 +4552,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: mcp, productivity, local-first, barcode
 - Generate barcodes and QR codes in multiple formats over MCP. Local-first, free tier.
 - llms_txt: https://mcp.zovo.one/llms.txt
-- mcp: https://github.com/theluckystrike/mcp-barcode
+- mcp_docs: https://github.com/theluckystrike/mcp-barcode
 - listing JSON: https://index.percall.dev/listings/zovo-barcode.json
 - listing page: https://index.percall.dev/l/zovo-barcode.html
 
@@ -4556,7 +4561,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: mcp, productivity, local-first, calendar
 - Manage events, schedules and recurring meetings over MCP. Local-first, free tier.
 - llms_txt: https://mcp.zovo.one/llms.txt
-- mcp: https://github.com/theluckystrike/mcp-calendar
+- mcp_docs: https://github.com/theluckystrike/mcp-calendar
 - listing JSON: https://index.percall.dev/listings/zovo-calendar.json
 - listing page: https://index.percall.dev/l/zovo-calendar.html
 
@@ -4565,7 +4570,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: mcp, productivity, local-first, currency
 - Fetch and convert exchange rates with historical lookups over MCP. Local-first, free tier.
 - llms_txt: https://mcp.zovo.one/llms.txt
-- mcp: https://github.com/theluckystrike/mcp-currency
+- mcp_docs: https://github.com/theluckystrike/mcp-currency
 - listing JSON: https://index.percall.dev/listings/zovo-currency.json
 - listing page: https://index.percall.dev/l/zovo-currency.html
 
@@ -4574,7 +4579,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: mcp, productivity, local-first, image
 - Resize, convert, compress and inspect images over MCP. Local-first, free tier.
 - llms_txt: https://mcp.zovo.one/llms.txt
-- mcp: https://github.com/theluckystrike/mcp-image
+- mcp_docs: https://github.com/theluckystrike/mcp-image
 - listing JSON: https://index.percall.dev/listings/zovo-image.json
 - listing page: https://index.percall.dev/l/zovo-image.html
 
@@ -4583,7 +4588,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: mcp, productivity, local-first, invoice
 - Create, validate and export professional invoices with line items, tax and totals over MCP. Local-first, free tier.
 - llms_txt: https://mcp.zovo.one/llms.txt
-- mcp: https://github.com/theluckystrike/zovo-invoice-mcp
+- mcp_docs: https://github.com/theluckystrike/zovo-invoice-mcp
 - listing JSON: https://index.percall.dev/listings/zovo-invoice.json
 - listing page: https://index.percall.dev/l/zovo-invoice.html
 
@@ -4592,7 +4597,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: mcp, productivity, local-first, pdf
 - Merge, split, watermark and inspect PDF files programmatically over MCP. Local-first, free tier.
 - llms_txt: https://mcp.zovo.one/llms.txt
-- mcp: https://github.com/theluckystrike/mcp-pdf
+- mcp_docs: https://github.com/theluckystrike/mcp-pdf
 - listing JSON: https://index.percall.dev/listings/zovo-pdf.json
 - listing page: https://index.percall.dev/l/zovo-pdf.html
 
@@ -4601,7 +4606,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: mcp, productivity, local-first, quotes
 - Draft, price and finalize sales quotes with catalog items and totals over MCP. Local-first, free tier.
 - llms_txt: https://mcp.zovo.one/llms.txt
-- mcp: https://github.com/theluckystrike/mcp-quotes
+- mcp_docs: https://github.com/theluckystrike/mcp-quotes
 - listing JSON: https://index.percall.dev/listings/zovo-quotes.json
 - listing page: https://index.percall.dev/l/zovo-quotes.html
 
@@ -4610,7 +4615,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: mcp, productivity, local-first, resume
 - Build and export structured resumes and cover letters over MCP. Local-first, free tier.
 - llms_txt: https://mcp.zovo.one/llms.txt
-- mcp: https://github.com/theluckystrike/mcp-resume
+- mcp_docs: https://github.com/theluckystrike/mcp-resume
 - listing JSON: https://index.percall.dev/listings/zovo-resume.json
 - listing page: https://index.percall.dev/l/zovo-resume.html
 
@@ -4619,7 +4624,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: mcp, productivity, local-first, spreadsheet
 - Create and manipulate spreadsheet data, formulas and sheets over MCP. Local-first, free tier.
 - llms_txt: https://mcp.zovo.one/llms.txt
-- mcp: https://github.com/theluckystrike/mcp-spreadsheet
+- mcp_docs: https://github.com/theluckystrike/mcp-spreadsheet
 - listing JSON: https://index.percall.dev/listings/zovo-spreadsheet.json
 - listing page: https://index.percall.dev/l/zovo-spreadsheet.html
 
@@ -4628,7 +4633,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: mcp · pricing: freemium · tags: mcp, productivity, local-first, time-tracker
 - Log projects, tasks and billable hours; generate timesheet summaries over MCP. Local-first, free tier.
 - llms_txt: https://mcp.zovo.one/llms.txt
-- mcp: https://github.com/theluckystrike/mcp-time-tracker
+- mcp_docs: https://github.com/theluckystrike/mcp-time-tracker
 - listing JSON: https://index.percall.dev/listings/zovo-time-tracker.json
 - listing page: https://index.percall.dev/l/zovo-time-tracker.html
 
@@ -4711,7 +4716,7 @@ A response does not verify authentication, payment or tool behavior.
 - category: agent · pricing: freemium · tags: workflow-automation, slack, microsoft-teams, mcp, approval-controls
 - Dash is an AI teammate in Slack and Microsoft Teams that connects to 3,000+ tools, learns how a team works, and ships reports, research, follow-ups, and automated work with approval controls.
 - llms_txt: https://dashpup.ai/llms.txt
-- mcp: https://dashpup.ai/help/use-dash-as-an-mcp-server/
+- mcp_docs: https://dashpup.ai/help/use-dash-as-an-mcp-server/
 - listing JSON: https://index.percall.dev/listings/dash.json
 - listing page: https://index.percall.dev/l/dash.html
 

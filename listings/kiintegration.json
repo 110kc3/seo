@@ -7,7 +7,7 @@
   "pricing": "freemium",
   "machine_endpoints": {
     "llms_txt": "https://kiintegration.com/llms.txt",
-    "mcp": "https://kiintegration.com/mcp/"
+    "mcp_docs": "https://kiintegration.com/mcp/"
   },
   "tags": [
     "directory",

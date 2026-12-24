@@ -183,6 +183,7 @@ test('CLI publishes partial scores and exits unsuccessfully unless liveness expl
   await cp(new URL('../site.config.json', import.meta.url), join(root, 'site.config.json'));
   await cp(new URL('../package.json', import.meta.url), join(root, 'package.json'));
   await cp(new URL('./validate.mjs', import.meta.url), join(root, 'scripts/validate.mjs'));
+  await cp(new URL('./score-history.mjs', import.meta.url), join(root, 'scripts/score-history.mjs'));
   await cp(new URL('./score-listings.mjs', import.meta.url), join(root, 'scripts/score-listings.mjs'));
   await writeFile(join(root, 'listings/old.json'), JSON.stringify(listings[0]));
   await writeFile(join(root, 'listings/new.json'), JSON.stringify(listings[1]));
@@ -195,6 +196,9 @@ test('CLI publishes partial scores and exits unsuccessfully unless liveness expl
   const scores = JSON.parse(await readFile(join(root, 'scores.json'), 'utf8'));
   assert.deepEqual(scores['site-000'], old);
   assert.equal(scores['site-001']?.score, 100, result.stdout + result.stderr);
+  const history = JSON.parse(await readFile(join(root, 'score-history.json'), 'utf8'));
+  assert.deepEqual(history['site-000'].map((reading) => reading.date), ['2026-09-21']);
+  assert.equal(history['site-001'].at(-1).score, 100);
   assert.match(await readFile(env.GITHUB_OUTPUT, 'utf8'), /complete=false\nacceptable=false/);
   assert.match(await readFile(env.GITHUB_STEP_SUMMARY, 'utf8'), /1\/2 refreshed \(0 on retry\); 1 previous grades retained/);
   await writeFile(join(root, 'health.json'), JSON.stringify({ 'site-000': 1 }));

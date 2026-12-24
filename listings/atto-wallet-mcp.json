@@ -6,7 +6,7 @@
   "category": "mcp",
   "pricing": "free",
   "machine_endpoints": {
-    "mcp": "https://github.com/attocash/integrations/blob/main/docs/mcp-reference.md"
+    "mcp_docs": "https://github.com/attocash/integrations/blob/main/docs/mcp-reference.md"
   },
   "tags": [
     "atto",

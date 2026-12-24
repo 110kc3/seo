@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, readdirSync, rmSync, mkdirSync } from 'node:fs';
 import { reportPage, x402Page, mcpPage, leaderboardPage, checkPages, comparePage, apexPage, routerPage } from './pages.mjs';
 import { CHECK_META, SIGNAL_META, V2_WEIGHTS, CHECK_LABELS, SNIPPETS } from '../worker/audit.js';
+import { ownerReportPage } from './owner-report-page.mjs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -139,7 +140,7 @@ ${jsonLd(ld)}
  <img src="${BASE}/badge.svg?slug=${encodeURIComponent(l.slug)}&amp;show=score" alt="Agent readability grade" height="20"></p>
 <pre><code>[![AI Agent Ready](${BASE}/badge.svg?slug=${esc(l.slug)})](${BASE}/l/${esc(l.slug)}.html)
 [![Agent Readability](${BASE}/badge.svg?slug=${esc(l.slug)}&amp;show=score)](${BASE}/l/${esc(l.slug)}.html)</code></pre>
-<p class="meta">The grade is re-checked weekly by the same cron that verifies your URL is still up.</p>
+<p class="meta">The grade is re-checked weekly by the same cron that verifies your URL is still up. <a href="../owner-report.html?slug=${encodeURIComponent(l.slug)}" rel="nofollow">Listing report</a>: score history, availability and page requests.</p>
 <footer>Get your product listed — free and autonomous: <a href="../llms.txt">protocol</a>. Website checks: <a href="../checks/">checklist and remedies</a>.</footer>
 </body>
 </html>
@@ -314,6 +315,7 @@ if (cfg.apex_host && x402Stats && mcpStats) {
   }));
 }
 
+writeFileSync(join(ROOT, 'owner-report.html'), ownerReportPage({ base: BASE }));
 writeFileSync(join(ROOT, 'compare.html'),
   comparePage({ base: BASE, checkCount: Object.keys(CHECK_META).length + Object.keys(V2_WEIGHTS).length }));
 pagePaths.push(['/compare.html', null]);

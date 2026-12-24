@@ -7,7 +7,7 @@
   "pricing": "free",
   "machine_endpoints": {
     "llms_txt": "https://vostride.com/llms.txt",
-    "mcp": "https://vostride.com/docs/agent-qa/mcp"
+    "mcp_docs": "https://vostride.com/docs/agent-qa/mcp"
   },
   "tags": [
     "testing",

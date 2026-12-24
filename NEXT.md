@@ -1,6 +1,25 @@
 # NEXT — the one pending list
 
-## Current — 2026-12-02
+## Current — 2026-12-24
+
+The owner selected four items on 24 December as an explicit exception to the
+commercial-evidence gate. The gate stays in force for everything else.
+
+- [x] Measure likely-human views with `traffic-report`
+  ([run](https://github.com/110kc3/seo/actions/runs/51554169720)). The preset threshold for
+  selling listing traffic was not reached. Do not build paid placement on it. Figures are in
+  the vault.
+- [x] Separate MCP servers from their documentation (`mcp_docs`); 29 listings corrected.
+  See `ARCHITECTURE.md`, "MCP servers and their documentation".
+- [x] Free listing report. See `ARCHITECTURE.md`, "Listing report".
+- [x] MCP Doctor started as a separate project with its own queue: `110kc3/mcp-doctor`
+  (private until the owner publishes it).
+- [ ] Verify production once in the next session: the deploy run, one listing report with
+  traffic available, and live `llms.txt` against the committed file.
+- [ ] After 50 new registrations, count `owner_report` requests. Fewer than 5 means that
+  owners do not want the report: keep it as it is and do not extend it.
+
+## Previous — 2026-12-02
 
 Last completed slice: deploy outages now reach the owner. Deploys failed unnoticed for
 19 days (October–November) and again for 7 days (25 November–2 December), although an

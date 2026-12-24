@@ -446,7 +446,7 @@
       "pricing": "free",
       "machine_endpoints": {
         "llms_txt": "https://raw.githubusercontent.com/bjaooj-maker/aoojplay/main/llms.txt",
-        "mcp": "https://github.com/bjaooj-maker/aoojplay"
+        "mcp_docs": "https://github.com/bjaooj-maker/aoojplay"
       },
       "tags": [
         "ai-agents",
@@ -469,7 +469,7 @@
       "pricing": "paid",
       "machine_endpoints": {
         "llms_txt": "https://arpamail.com/llms.txt",
-        "mcp": "https://arpamail.com/mcp"
+        "mcp_docs": "https://arpamail.com/mcp"
       },
       "tags": [
         "cold-email",
@@ -668,7 +668,7 @@
       "machine_endpoints": {
         "llms_txt": "https://library.maestrogtm.com/llms.txt",
         "openapi": "https://library.maestrogtm.com/openapi.json",
-        "mcp": "https://maestrogtm.com/b2b-ad-library/connect/"
+        "mcp_docs": "https://maestrogtm.com/b2b-ad-library/connect/"
       },
       "tags": [
         "b2b",
@@ -944,7 +944,7 @@
       "machine_endpoints": {
         "llms_txt": "https://ignav.com/llms.txt",
         "openapi": "https://ignav.com/openapi.json",
-        "mcp": "https://ignav.com/docs/mcp"
+        "mcp_docs": "https://ignav.com/docs/mcp"
       },
       "tags": [
         "flight-search",
@@ -2225,7 +2225,7 @@
       "category": "mcp",
       "pricing": "free",
       "machine_endpoints": {
-        "mcp": "https://github.com/attocash/integrations/blob/main/docs/mcp-reference.md"
+        "mcp_docs": "https://github.com/attocash/integrations/blob/main/docs/mcp-reference.md"
       },
       "tags": [
         "atto",
@@ -4927,7 +4927,7 @@
       "pricing": "paid",
       "machine_endpoints": {
         "llms_txt": "https://goanyapi.com/llms.txt",
-        "mcp": "https://goanyapi.com/mcp"
+        "mcp_docs": "https://goanyapi.com/mcp"
       },
       "tags": [
         "seo",
@@ -5352,7 +5352,7 @@
       "category": "app",
       "pricing": "freemium",
       "machine_endpoints": {
-        "mcp": "https://launchry.dev/install/agent.md"
+        "mcp_docs": "https://launchry.dev/install/agent.md"
       },
       "tags": [
         "product-launch",
@@ -6841,7 +6841,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://fastscribe.org/llms.txt",
-        "mcp": "https://fastscribe.org/help/mcp-server"
+        "mcp_docs": "https://fastscribe.org/help/mcp-server"
       },
       "tags": [
         "transcription",
@@ -6923,7 +6923,7 @@
       "pricing": "paid",
       "machine_endpoints": {
         "llms_txt": "https://sandboxer.com/llms.txt",
-        "mcp": "https://sandboxer.com/mcp"
+        "mcp_docs": "https://sandboxer.com/mcp"
       },
       "tags": [
         "sandboxes",
@@ -7539,7 +7539,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://transformer.gg/llms.txt",
-        "mcp": "https://github.com/NBV-AppFactory/transformer-mcp"
+        "mcp_docs": "https://github.com/NBV-AppFactory/transformer-mcp"
       },
       "tags": [
         "influencer-marketing",
@@ -8060,7 +8060,7 @@
       "pricing": "paid",
       "machine_endpoints": {
         "openapi": "https://www.agentseo.dev/openapi.yaml",
-        "mcp": "https://www.agentseo.dev/seo-mcp-server"
+        "mcp_docs": "https://www.agentseo.dev/seo-mcp-server"
       },
       "tags": [
         "seo-api",
@@ -8205,7 +8205,7 @@
       "pricing": "free",
       "machine_endpoints": {
         "llms_txt": "https://vostride.com/llms.txt",
-        "mcp": "https://vostride.com/docs/agent-qa/mcp"
+        "mcp_docs": "https://vostride.com/docs/agent-qa/mcp"
       },
       "tags": [
         "testing",
@@ -8322,7 +8322,7 @@
       "pricing": "free",
       "machine_endpoints": {
         "llms_txt": "https://misty-flame-3nw3.here.now/llms.txt",
-        "mcp": "https://github.com/many77146-bot/dmt-receipts"
+        "mcp_docs": "https://github.com/many77146-bot/dmt-receipts"
       },
       "tags": [
         "mcp",
@@ -8964,7 +8964,7 @@
       "category": "app",
       "pricing": "paid",
       "machine_endpoints": {
-        "mcp": "https://app.repostit.io/claude-connector.html"
+        "mcp_docs": "https://app.repostit.io/claude-connector.html"
       },
       "tags": [
         "social-media",
@@ -10155,7 +10155,7 @@
       "category": "mcp",
       "pricing": "free",
       "machine_endpoints": {
-        "mcp": "https://menloinsurance.com/ai-assistants"
+        "mcp_docs": "https://menloinsurance.com/ai-assistants"
       },
       "tags": [
         "mcp",
@@ -10475,7 +10475,7 @@
       "category": "app",
       "pricing": "freemium",
       "machine_endpoints": {
-        "mcp": "https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp"
+        "mcp_docs": "https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp"
       },
       "tags": [
         "memory",
@@ -10561,7 +10561,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://kiintegration.com/llms.txt",
-        "mcp": "https://kiintegration.com/mcp/"
+        "mcp_docs": "https://kiintegration.com/mcp/"
       },
       "tags": [
         "directory",
@@ -11020,7 +11020,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://thefortthatholds.xyz/llms.txt",
-        "mcp": "https://glama.ai/mcp/servers/TheFortThatHolds/mail"
+        "mcp_docs": "https://glama.ai/mcp/servers/TheFortThatHolds/mail"
       },
       "tags": [
         "selfware",
@@ -11085,7 +11085,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://mcp.zovo.one/llms.txt",
-        "mcp": "https://github.com/theluckystrike/mcp-barcode"
+        "mcp_docs": "https://github.com/theluckystrike/mcp-barcode"
       },
       "tags": [
         "mcp",
@@ -11108,7 +11108,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://mcp.zovo.one/llms.txt",
-        "mcp": "https://github.com/theluckystrike/mcp-calendar"
+        "mcp_docs": "https://github.com/theluckystrike/mcp-calendar"
       },
       "tags": [
         "mcp",
@@ -11131,7 +11131,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://mcp.zovo.one/llms.txt",
-        "mcp": "https://github.com/theluckystrike/mcp-currency"
+        "mcp_docs": "https://github.com/theluckystrike/mcp-currency"
       },
       "tags": [
         "mcp",
@@ -11154,7 +11154,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://mcp.zovo.one/llms.txt",
-        "mcp": "https://github.com/theluckystrike/mcp-image"
+        "mcp_docs": "https://github.com/theluckystrike/mcp-image"
       },
       "tags": [
         "mcp",
@@ -11177,7 +11177,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://mcp.zovo.one/llms.txt",
-        "mcp": "https://github.com/theluckystrike/zovo-invoice-mcp"
+        "mcp_docs": "https://github.com/theluckystrike/zovo-invoice-mcp"
       },
       "tags": [
         "mcp",
@@ -11200,7 +11200,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://mcp.zovo.one/llms.txt",
-        "mcp": "https://github.com/theluckystrike/mcp-pdf"
+        "mcp_docs": "https://github.com/theluckystrike/mcp-pdf"
       },
       "tags": [
         "mcp",
@@ -11223,7 +11223,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://mcp.zovo.one/llms.txt",
-        "mcp": "https://github.com/theluckystrike/mcp-quotes"
+        "mcp_docs": "https://github.com/theluckystrike/mcp-quotes"
       },
       "tags": [
         "mcp",
@@ -11246,7 +11246,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://mcp.zovo.one/llms.txt",
-        "mcp": "https://github.com/theluckystrike/mcp-resume"
+        "mcp_docs": "https://github.com/theluckystrike/mcp-resume"
       },
       "tags": [
         "mcp",
@@ -11269,7 +11269,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://mcp.zovo.one/llms.txt",
-        "mcp": "https://github.com/theluckystrike/mcp-spreadsheet"
+        "mcp_docs": "https://github.com/theluckystrike/mcp-spreadsheet"
       },
       "tags": [
         "mcp",
@@ -11292,7 +11292,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://mcp.zovo.one/llms.txt",
-        "mcp": "https://github.com/theluckystrike/mcp-time-tracker"
+        "mcp_docs": "https://github.com/theluckystrike/mcp-time-tracker"
       },
       "tags": [
         "mcp",
@@ -11501,7 +11501,7 @@
       "pricing": "freemium",
       "machine_endpoints": {
         "llms_txt": "https://dashpup.ai/llms.txt",
-        "mcp": "https://dashpup.ai/help/use-dash-as-an-mcp-server/"
+        "mcp_docs": "https://dashpup.ai/help/use-dash-as-an-mcp-server/"
       },
       "tags": [
         "workflow-automation",

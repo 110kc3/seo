@@ -7,7 +7,7 @@
   "pricing": "freemium",
   "machine_endpoints": {
     "llms_txt": "https://mcp.zovo.one/llms.txt",
-    "mcp": "https://github.com/theluckystrike/mcp-quotes"
+    "mcp_docs": "https://github.com/theluckystrike/mcp-quotes"
   },
   "tags": [
     "mcp",

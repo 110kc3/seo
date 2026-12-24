@@ -75,7 +75,14 @@
           "format": "uri",
           "maxLength": 300,
           "pattern": "^https?://",
-          "description": "URL of your MCP server or its docs"
+          "description": "URL that MCP clients connect to. A documentation or repository URL belongs in mcp_docs; intake moves it there."
+        },
+        "mcp_docs": {
+          "type": "string",
+          "format": "uri",
+          "maxLength": 300,
+          "pattern": "^https?://",
+          "description": "URL of the documentation or repository of your MCP server"
         }
       },
       "description": "Machine-readable endpoints of the product"
