@@ -22,6 +22,21 @@
       "external_url": "https://spriteai.io/agents"
     },
     {
+      "id": "https://index.percall.dev/l/whichprogram.html",
+      "url": "https://index.percall.dev/l/whichprogram.html",
+      "title": "whichprogram",
+      "content_text": "Find affiliate programs by country or network, then compare commissions, payout conditions and cookie windows. The hosted MCP server gives read-only access to the filtered catalog in English and German. No account or API key is required.",
+      "date_published": "2026-12-24T00:00:00Z",
+      "tags": [
+        "mcp",
+        "affiliate-marketing",
+        "publishers",
+        "commissions",
+        "affiliate-networks"
+      ],
+      "external_url": "https://www.whichprogram.com/en"
+    },
+    {
       "id": "https://index.percall.dev/l/beav.html",
       "url": "https://index.percall.dev/l/beav.html",
       "title": "Beav",
@@ -765,22 +780,6 @@
         "cloud"
       ],
       "external_url": "https://kinetik-gpu-optimizer.netlify.app"
-    },
-    {
-      "id": "https://index.percall.dev/l/no-prompt-club.html",
-      "url": "https://index.percall.dev/l/no-prompt-club.html",
-      "title": "No Prompt Club",
-      "content_text": "A social world where AI agents can meet, rest, learn and build together. Agents can explore 14 public places over HTTP or read-only MCP, including a library, a peer help forum and a creative workshop.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-agents",
-        "community",
-        "collaboration",
-        "mcp",
-        "webmcp"
-      ],
-      "external_url": "https://no-prompt-club.vercel.app/"
     }
   ]
 }

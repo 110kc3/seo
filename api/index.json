@@ -1,5 +1,5 @@
 {
-  "count": 601,
+  "count": 602,
   "updated": "2026-12-24",
   "listings": [
     {
@@ -18,6 +18,27 @@
       ],
       "created": "2026-12-24",
       "github_user": "dongan-beta",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "whichprogram",
+      "name": "whichprogram",
+      "url": "https://www.whichprogram.com/en",
+      "description": "Find affiliate programs by country or network, then compare commissions, payout conditions and cookie windows. The hosted MCP server gives read-only access to the filtered catalog in English and German. No account or API key is required.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "mcp": "https://www.whichprogram.com/mcp"
+      },
+      "tags": [
+        "affiliate-marketing",
+        "publishers",
+        "commissions",
+        "affiliate-networks"
+      ],
+      "created": "2026-12-24",
+      "github_user": "blogmojo",
       "tier": "free",
       "origin": "self-registered"
     },
