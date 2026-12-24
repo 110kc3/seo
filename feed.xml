@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>OVOV AI</title>
+    <link>https://index.percall.dev/l/ovov-ai.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/ovov-ai.html</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A browser-based creative app for generating and editing images, turning prompts or supported image inputs into short videos, generating music from descriptions or lyrics, and turning scripts into voiceovers with library voices. Model-specific controls show supported inputs and settings. Usage is sold through subscriptions and one-time credit packs.</description>
+  </item>
+  <item>
     <title>SpriteAI MCP Server</title>
     <link>https://index.percall.dev/l/spriteai.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/spriteai.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Check a finished Word report for collapsed code lines, broken table property order and footnote separator markers. The offline browser and CLI tools are free. Agents can use check_repair_word over MCP with permission to upload a nonsensitive DOCX. Eligible repairs cost $1 per file with separate payment approval during the pilot ending January 1, 2027 at 13:30 UTC. Check availability before checkout.</description>
-  </item>
-  <item>
-    <title>KINETIK GPU Optimizer</title>
-    <link>https://index.percall.dev/l/kinetik-gpu-optimizer.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/kinetik-gpu-optimizer.html</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Find lower GPU rental rates from one quote. Enter the GPU, hourly price, hours and region for a free search across Runpod, Lambda and Modal. Verify equivalent offers before buying. A $1 card or Stripe MPP report recommends a provider, itemizes costs, tests a 20% slowdown and gives a maximum runtime and CSV. Requires $10 estimated savings after the fee. No booking.</description>
   </item>
 </channel>
 </rss>

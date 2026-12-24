@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/ovov-ai.html",
+      "url": "https://index.percall.dev/l/ovov-ai.html",
+      "title": "OVOV AI",
+      "content_text": "A browser-based creative app for generating and editing images, turning prompts or supported image inputs into short videos, generating music from descriptions or lyrics, and turning scripts into voiceovers with library voices. Model-specific controls show supported inputs and settings. Usage is sold through subscriptions and one-time credit packs.",
+      "date_published": "2026-12-24T00:00:00Z",
+      "tags": [
+        "app",
+        "image-generation",
+        "video-generation",
+        "music-generation",
+        "voiceover"
+      ],
+      "external_url": "https://ovov.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/spriteai.html",
       "url": "https://index.percall.dev/l/spriteai.html",
       "title": "SpriteAI MCP Server",
@@ -764,22 +779,6 @@
         "mcp"
       ],
       "external_url": "https://github.com/sai-parivar/kinetik-docx-check"
-    },
-    {
-      "id": "https://index.percall.dev/l/kinetik-gpu-optimizer.html",
-      "url": "https://index.percall.dev/l/kinetik-gpu-optimizer.html",
-      "title": "KINETIK GPU Optimizer",
-      "content_text": "Find lower GPU rental rates from one quote. Enter the GPU, hourly price, hours and region for a free search across Runpod, Lambda and Modal. Verify equivalent offers before buying. A $1 card or Stripe MPP report recommends a provider, itemizes costs, tests a 20% slowdown and gives a maximum runtime and CSV. Requires $10 estimated savings after the fee. No booking.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "api",
-        "gpu",
-        "inference",
-        "training",
-        "mpp",
-        "cloud"
-      ],
-      "external_url": "https://kinetik-gpu-optimizer.netlify.app"
     }
   ]
 }

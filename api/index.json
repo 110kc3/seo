@@ -1,7 +1,25 @@
 {
-  "count": 602,
+  "count": 603,
   "updated": "2026-12-24",
   "listings": [
+    {
+      "slug": "ovov-ai",
+      "name": "OVOV AI",
+      "url": "https://ovov.ai/",
+      "description": "A browser-based creative app for generating and editing images, turning prompts or supported image inputs into short videos, generating music from descriptions or lyrics, and turning scripts into voiceovers with library voices. Model-specific controls show supported inputs and settings. Usage is sold through subscriptions and one-time credit packs.",
+      "category": "app",
+      "pricing": "paid",
+      "tags": [
+        "image-generation",
+        "video-generation",
+        "music-generation",
+        "voiceover"
+      ],
+      "created": "2026-12-24",
+      "github_user": "princehuang",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "spriteai",
       "name": "SpriteAI MCP Server",
