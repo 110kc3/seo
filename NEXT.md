@@ -27,7 +27,7 @@ commercial-evidence gate. The gate stays in force for everything else.
   owners do not want the report: keep it as it is and do not extend it.
 
 - [x] MCP Doctor web version at `/mcp-doctor.html`, selected by the owner on 25 December as a second
-  exception to the gate. See `ARCHITECTURE.md`, "MCP Doctor web version".
+  exception to the gate. Production verified for `d7a46d6`. See `ARCHITECTURE.md`, "MCP Doctor web version".
 - [ ] On or after 15 January 2027, read `by_path.mcp_check` in `/api/stats.json`. The decision rule is in
   `NEXT.md` of `110kc3/mcp-doctor`. Do not extend the web version before this.
 

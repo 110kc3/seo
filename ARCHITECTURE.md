@@ -311,6 +311,10 @@ The endpoint sends requests to a URL that a stranger supplies. These rules limit
 - **Secrets.** The URL is in the request body, not in the address, so it is not in request logs. It is not
   stored. The endpoint accepts no tokens, and the report hides query values.
 
+Measured in production on 25 December: 24 checks from one client in 3 seconds gave 11 results and 13 refusals.
+Thus the real limit is approximately two times the configured limit. Host names that resolve to `10.0.0.1`
+and `127.0.0.1` gave HTTP 530 from Cloudflare.
+
 Known limits: many clients in many locations can together exceed the limits. On the Workers Free plan, a request
 has 10 ms of CPU time, so a very large tool list can stop the check. The page then points to the command-line tool.
 
