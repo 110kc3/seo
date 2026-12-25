@@ -1,5 +1,5 @@
 {
-  "count": 605,
+  "count": 606,
   "updated": "2026-12-25",
   "listings": [
     {
@@ -17,6 +17,26 @@
       },
       "created": "2026-12-25",
       "github_user": "Marciola",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "war-room",
+      "name": "WAR ROOM",
+      "url": "https://getwarroom.vercel.app",
+      "description": "AI company operating system, ready and available now. One human CEO gives orders; an AI VP routes the work to AI departments. Spending, publishing and legal steps wait for CEO approval. Monthly: Solo $199/mo (AI VP + any 3 core departments (changeable 1× per billing cycle)), Command $799/mo, Enterprise $2,499/mo. We make WAR ROOM. AI-generated content. Site visuals: Simulated demo.",
+      "category": "agent",
+      "pricing": "paid",
+      "tags": [
+        "ai-agents",
+        "multi-agent",
+        "solo-founder",
+        "automation",
+        "operations"
+      ],
+      "submitted_by": "WAR ROOM team",
+      "created": "2026-12-25",
+      "github_user": "ASTRA-AI-SOLUTIONS",
       "tier": "free",
       "origin": "self-registered"
     },

@@ -17,6 +17,22 @@
       "external_url": "https://magentlab.com"
     },
     {
+      "id": "https://index.percall.dev/l/war-room.html",
+      "url": "https://index.percall.dev/l/war-room.html",
+      "title": "WAR ROOM",
+      "content_text": "AI company operating system, ready and available now. One human CEO gives orders; an AI VP routes the work to AI departments. Spending, publishing and legal steps wait for CEO approval. Monthly: Solo $199/mo (AI VP + any 3 core departments (changeable 1× per billing cycle)), Command $799/mo, Enterprise $2,499/mo. We make WAR ROOM. AI-generated content. Site visuals: Simulated demo.",
+      "date_published": "2026-12-25T00:00:00Z",
+      "tags": [
+        "agent",
+        "ai-agents",
+        "multi-agent",
+        "solo-founder",
+        "automation",
+        "operations"
+      ],
+      "external_url": "https://getwarroom.vercel.app"
+    },
+    {
       "id": "https://index.percall.dev/l/ai-health-export.html",
       "url": "https://index.percall.dev/l/ai-health-export.html",
       "title": "AI Health Export",
@@ -745,21 +761,6 @@
         "teacher-tools"
       ],
       "external_url": "https://bunnyshush.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/can-you-run-gta-6.html",
-      "url": "https://index.percall.dev/l/can-you-run-gta-6.html",
-      "title": "Can You Run GTA 6",
-      "content_text": "An independent PC planning calculator for Grand Theft Auto VI. Select a desktop processor, graphics card, RAM and storage to compare estimated frame ranges at 1080p, 1440p and 4K and see the likely bottleneck. A second GPU can be compared on the same build. Results are unofficial forecasts. This calculator does not run a benchmark or report official Rockstar specifications.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "app",
-        "pc-gaming",
-        "hardware",
-        "gta-6",
-        "calculator"
-      ],
-      "external_url": "https://canyourungta6.com/"
     }
   ]
 }
