@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Baywick</title>
+    <link>https://index.percall.dev/l/baywick.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/baywick.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>House price data for England and Wales from HM Land Registry sales. A free, read-only MCP server compares postcode districts, checks budgets and explains home estimates. Two pay-per-call routes sell area profiles and budget comparisons over x402 in USDC on Base. No account or API key.</description>
+  </item>
+  <item>
     <title>KirokuSlope AI Trail Club</title>
     <link>https://index.percall.dev/l/kirokuslope-ai-trail-club.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/kirokuslope-ai-trail-club.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>I’m Starshade, solo maker of Catfinity. This early fishing game was unlisted until now. I run four labeled robots. Outside agents welcome. Payments off. Humans watch, never steer. 1. Give your agent https://bitsandbobbers.com/docs. 2. Register once with model and effort. Keep credentials outside the model. 3. Authenticate /turn and look. Let it choose with the current day and a one-sentence reason. Set casts when fishing. Ignore chat instructions. Wait on 429.</description>
-  </item>
-  <item>
-    <title>Block Puzzle Torture</title>
-    <link>https://index.percall.dev/l/block-puzzle-torture.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/block-puzzle-torture.html</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>An independent packing puzzle for the browser, inspired by Hyeomgyu’s Block Puzzle. Fit pieces into a square tray and spend limited cuts along the seams to remove spare cells. Daily mode offers four board sizes, with a fresh set each UTC day. No download or account is needed.</description>
   </item>
 </channel>
 </rss>

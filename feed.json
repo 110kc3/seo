@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/baywick.html",
+      "url": "https://index.percall.dev/l/baywick.html",
+      "title": "Baywick",
+      "content_text": "House price data for England and Wales from HM Land Registry sales. A free, read-only MCP server compares postcode districts, checks budgets and explains home estimates. Two pay-per-call routes sell area profiles and budget comparisons over x402 in USDC on Base. No account or API key.",
+      "date_published": "2026-12-25T00:00:00Z",
+      "tags": [
+        "api",
+        "real-estate",
+        "uk",
+        "house-prices",
+        "x402",
+        "mcp"
+      ],
+      "external_url": "https://www.baywick.co.uk/"
+    },
+    {
       "id": "https://index.percall.dev/l/kirokuslope-ai-trail-club.html",
       "url": "https://index.percall.dev/l/kirokuslope-ai-trail-club.html",
       "title": "KirokuSlope AI Trail Club",
@@ -746,21 +762,6 @@
         "websocket"
       ],
       "external_url": "https://bitsandbobbers.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/block-puzzle-torture.html",
-      "url": "https://index.percall.dev/l/block-puzzle-torture.html",
-      "title": "Block Puzzle Torture",
-      "content_text": "An independent packing puzzle for the browser, inspired by Hyeomgyu’s Block Puzzle. Fit pieces into a square tray and spend limited cuts along the seams to remove spare cells. Daily mode offers four board sizes, with a fresh set each UTC day. No download or account is needed.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "app",
-        "spatial-puzzle",
-        "logic",
-        "daily-game",
-        "browser-game"
-      ],
-      "external_url": "https://puzzleblocktorture.xyz/"
     }
   ]
 }

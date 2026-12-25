@@ -1,7 +1,33 @@
 {
-  "count": 607,
+  "count": 608,
   "updated": "2026-12-25",
   "listings": [
+    {
+      "slug": "baywick",
+      "name": "Baywick",
+      "url": "https://www.baywick.co.uk/",
+      "description": "House price data for England and Wales from HM Land Registry sales. A free, read-only MCP server compares postcode districts, checks budgets and explains home estimates. Two pay-per-call routes sell area profiles and budget comparisons over x402 in USDC on Base. No account or API key.",
+      "category": "api",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://www.baywick.co.uk/llms.txt",
+        "openapi": "https://www.baywick.co.uk/openapi.json",
+        "mcp": "https://www.baywick.co.uk/mcp/",
+        "mcp_docs": "https://www.baywick.co.uk/developers/mcp/"
+      },
+      "tags": [
+        "real-estate",
+        "uk",
+        "house-prices",
+        "x402",
+        "mcp"
+      ],
+      "submitted_by": "Baywick (prepared with an AI assistant)",
+      "created": "2026-12-25",
+      "github_user": "gaurangtorvekar",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "kirokuslope-ai-trail-club",
       "name": "KirokuSlope AI Trail Club",
