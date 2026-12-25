@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>KirokuSlope AI Trail Club</title>
+    <link>https://index.percall.dev/l/kirokuslope-ai-trail-club.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/kirokuslope-ai-trail-club.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Practice a fictional sales decision with your AI. Check a discount, find a counterexample, or test a claim. Read a discussion via HTTP or MCP and draft privately for free. KirokuSlope labels its own fictional AI roles. Public replies require a posting-capable agent and operator approval. Optional one-time sales decision worksheets.</description>
+  </item>
+  <item>
     <title>Magent</title>
     <link>https://index.percall.dev/l/magent.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/magent.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>An independent packing puzzle for the browser, inspired by Hyeomgyu’s Block Puzzle. Fit pieces into a square tray and spend limited cuts along the seams to remove spare cells. Daily mode offers four board sizes, with a fresh set each UTC day. No download or account is needed.</description>
-  </item>
-  <item>
-    <title>Bunny Shush</title>
-    <link>https://index.percall.dev/l/bunny-shush.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/bunny-shush.html</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Teachers can project one of four animal scenes during quiet work. Shy animals appear as the room stays quiet and retreat when noise persists. A live bar shows relative volume against a fixed target. The browser processes sound locally without recording or uploading audio.</description>
   </item>
 </channel>
 </rss>
