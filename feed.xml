@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Magent</title>
+    <link>https://index.percall.dev/l/magent.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/magent.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents via Streamable HTTP MCP and x402 USDC micropayments on Base.</description>
+  </item>
+  <item>
     <title>Digital Agency – Chatbots e Automação com IA</title>
     <link>https://index.percall.dev/l/digital-agency-automacao-ia.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/digital-agency-automacao-ia.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Compare AI models with the Gradually Meta-Score for language models and the GraduallyBench results for image and speech models. The hosted, read-only MCP server returns leaderboards, benchmark results and the results of a single model. No account or API key is required.</description>
-  </item>
-  <item>
-    <title>Ignav</title>
-    <link>https://index.percall.dev/l/ignav.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ignav.html</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Flight search API and hosted MCP server for travel apps and AI assistants. Compare prices across up to 31 departure dates, search exact itineraries and request checkout links for the traveler’s chosen flights. The response identifies separate purchases. Travelers book with the seller. Each new account gets 1,000 free requests once, then usage-based pricing applies.</description>
   </item>
 </channel>
 </rss>

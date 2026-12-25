@@ -1,0 +1,18 @@
+{
+  "slug": "magent",
+  "name": "Magent",
+  "url": "https://magentlab.com",
+  "description": "Cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents via Streamable HTTP MCP and x402 USDC micropayments on Base.",
+  "category": "mcp",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://magentlab.com/llms.txt",
+    "openapi": "https://api.magentlab.com/openapi.json",
+    "mcp": "https://api.magentlab.com/mcp",
+    "mcp_docs": "https://magentlab.com/docs/mcp"
+  },
+  "created": "2026-12-25",
+  "github_user": "Marciola",
+  "tier": "free",
+  "origin": "self-registered"
+}

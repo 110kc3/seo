@@ -6,6 +6,17 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/magent.html",
+      "url": "https://index.percall.dev/l/magent.html",
+      "title": "Magent",
+      "content_text": "Cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents via Streamable HTTP MCP and x402 USDC micropayments on Base.",
+      "date_published": "2026-12-25T00:00:00Z",
+      "tags": [
+        "mcp"
+      ],
+      "external_url": "https://magentlab.com"
+    },
+    {
       "id": "https://index.percall.dev/l/digital-agency-automacao-ia.html",
       "url": "https://index.percall.dev/l/digital-agency-automacao-ia.html",
       "title": "Digital Agency – Chatbots e Automação com IA",
@@ -761,22 +772,6 @@
         "ai-models"
       ],
       "external_url": "https://www.gradually.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/ignav.html",
-      "url": "https://index.percall.dev/l/ignav.html",
-      "title": "Ignav",
-      "content_text": "Flight search API and hosted MCP server for travel apps and AI assistants. Compare prices across up to 31 departure dates, search exact itineraries and request checkout links for the traveler’s chosen flights. The response identifies separate purchases. Travelers book with the seller. Each new account gets 1,000 free requests once, then usage-based pricing applies.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "api",
-        "flight-search",
-        "airfare",
-        "travel",
-        "booking-links",
-        "mcp"
-      ],
-      "external_url": "https://ignav.com/"
     }
   ]
 }
