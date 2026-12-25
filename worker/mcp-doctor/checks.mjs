@@ -10,6 +10,7 @@ const PROTECTED_STATUSES = [401, 402, 403];
 const MODERN_ERROR_CODES = [-32020, -32021, -32022];
 const MODERN_RESULT_FIELDS = ['resultType', 'ttlMs', 'cacheScope'];
 const LIST_TOTAL_FINDINGS = ['tools-size', 'tools-size-large', 'parameters-undescribed-some', 'parameters-undescribed-most'];
+const ANSWER_TYPES = ['application/json', 'text/event-stream'];
 const VISIBLE_ASCII = /^[\x21-\x7e]+$/;
 
 const isProtected = (outcome) => PROTECTED_STATUSES.includes(outcome?.status);
@@ -34,7 +35,7 @@ function describeOutcome(outcome, clean) {
 
 function inspectContentType(outcome, clean) {
   if (!outcome.message || !hasSuccessStatus(outcome)) return [];
-  const isAllowed = ['application/json', 'text/event-stream'].includes(outcome.type);
+  const isAllowed = ANSWER_TYPES.includes(outcome.type);
   return isAllowed ? [] : [createFinding('content-type-wrong', clean(outcome.type) || 'no Content-Type')];
 }
 
@@ -62,9 +63,9 @@ function explainListFailure({ failedOutcome, pagesRead }, version, clean) {
     return createFinding('check-incomplete', `${version}: the tool list was not ${pagesRead ? `completed, pages read: ${pagesRead}` : 'read'}`);
   }
   if (pagesRead > 0) {
-    return createFinding(failedOutcome.limit ? 'tools-partial' : 'tools-page-failed', `${version}: pages read: ${pagesRead}. ${detail}`);
+    return createFinding(failedOutcome.limit ? 'tools-partial' : 'tools-page-failed', `${version}: pages read: ${pagesRead}. ${detail}`, failedOutcome.limit);
   }
-  return createFinding(failedOutcome.limit ? 'tools-list-unread' : 'tools-list-failed', detail);
+  return createFinding(failedOutcome.limit ? 'tools-list-unread' : 'tools-list-failed', detail, failedOutcome.limit);
 }
 
 async function inspectToolList(capabilities, requestPage, version, { limits, clean }) {
@@ -230,6 +231,11 @@ async function inspectRefusedPage(client, outcome, clean) {
   return isDocument ? [createFinding('page-behind-refusal', clean(page.type))] : [];
 }
 
+function isUnfinishedAnswer(outcome) {
+  const stoppedByTime = ['request-time', 'total-time'].includes(outcome.limit);
+  return stoppedByTime && hasSuccessStatus(outcome) && ANSWER_TYPES.includes(outcome.type);
+}
+
 async function explainFailure(client, outcomes, { url, clean }) {
   if (outcomes.every(({ failure }) => failure)) {
     return { status: 'unreachable', findings: [createFinding('unreachable', outcomes.at(-1).failure)] };
@@ -241,12 +247,17 @@ async function explainFailure(client, outcomes, { url, clean }) {
     return { status: 'redirect', findings: [createFinding('redirect', detail)] };
   }
   const lastOutcome = outcomes.at(-1);
-  if (!(lastOutcome.status >= 500) && !outcomes.some(speaksJsonRpc)) {
+  const unfinished = outcomes.findLast(isUnfinishedAnswer);
+  const hasClearFailure = lastOutcome.status >= 500 || outcomes.some(speaksJsonRpc);
+  if (!hasClearFailure) {
     const page = await client.lookAtPage();
     if (page.status === 200 && page.type === 'text/event-stream') {
       return { status: 'unsupported-transport', findings: [createFinding('http-sse-only')] };
     }
-    if (page.status === 200) return { status: 'page', findings: [createFinding('not-an-endpoint', clean(page.type))] };
+    if (page.status === 200 && !unfinished) return { status: 'page', findings: [createFinding('not-an-endpoint', clean(page.type))] };
+  }
+  if (unfinished && (!hasClearFailure || unfinished === lastOutcome)) {
+    return { status: 'broken', findings: [createFinding('handshake-too-slow', describeOutcome(unfinished, clean))] };
   }
   return { status: 'broken', findings: [createFinding('handshake-failed', describeOutcome(lastOutcome, clean))] };
 }

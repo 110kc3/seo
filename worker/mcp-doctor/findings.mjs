@@ -8,6 +8,7 @@ const CATALOG = {
   'not-an-endpoint': ['error', 'The URL is a web page or a document, not an MCP server.', 'Publish the MCP endpoint URL. Put the documentation URL in a separate field.'],
   'http-sse-only': ['error', 'The URL seems to use the deprecated HTTP+SSE transport.', 'Support Streamable HTTP at one MCP endpoint.'],
   'handshake-failed': ['error', 'The server did not complete an MCP exchange.', 'Accept a JSON-RPC POST request at this URL.'],
+  'handshake-too-slow': ['error', 'The server started an answer, but did not complete it in time.', 'Send the complete JSON-RPC answer in 10 seconds.'],
   'token-rejected': ['error', 'The server refused the supplied token.', 'Use a valid token for this server.'],
   'token-scope-insufficient': ['error', 'The supplied token does not have the necessary scope.', 'Use a token with the scope that the server needs.'],
   'token-access-refused': ['warning', 'The server refused access with HTTP 403. A token was supplied.', 'Check the token permissions, access rules and bot protection.'],
@@ -56,9 +57,9 @@ const CATALOG = {
   'tool-schema-invalid': ['error', 'A tool inputSchema is not a valid JSON Schema of type object.', 'Set "type" to "object". If you use "properties", make it an object.'],
 };
 
-export function createFinding(id, detail) {
+export function createFinding(id, detail, limit) {
   const [severity, message, remedy] = CATALOG[id];
-  return { id, severity, message, remedy, ...(detail ? { detail: cleanText(detail, 300) } : {}) };
+  return { id, severity, message, remedy, ...(detail ? { detail: cleanText(detail, 300) } : {}), ...(limit ? { limit } : {}) };
 }
 
 export const FINDING_IDS = Object.keys(CATALOG);

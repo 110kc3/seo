@@ -1,17 +1,18 @@
 {
   "repository": "https://github.com/110kc3/mcp-doctor",
-  "tag": "v0.1.0",
-  "commit": "2d718c9c59d09bcd64509b259763fd8537191aba",
+  "tag": "v0.1.1",
+  "commit": "7a27eb861ba0823fa560379db0e9dabfda91fc51",
   "sha256": {
-    "auth.mjs": "9c08be6faf7a8e238a50d08c7999fff261fca828f4be8a303d0037ff7befbe18",
+    "auth.mjs": "17059e7a6ea34d9bf1c7be3cae2a48919a007556958826ee0f3eecc50a806433",
     "bytes.mjs": "a4a2d12057d389e88cfbd7215007de36b057f879e4a07ff9984f5ab8f1f25f70",
-    "checks.mjs": "01089f67083ccdb0e4a70588b7528f477dd8645647eab83c127b24fbe81ee3a1",
-    "findings.mjs": "ff1175a578788f3ffb85609be59ab993d9b0da0bf8f605d5670d611aaafb0b3a",
-    "http.mjs": "7bada550e7dd367f0a10221f0c410c24b187441c93a73a2791d96e008c03e79c",
+    "checks.mjs": "ad1f0b06c283202564212b20ece58a3f279fa071ee0ba2679d9e56d2d80297da",
+    "findings.mjs": "a5c716063d47e86240e66748e0fb5ceef8be0e9e2baa2d00c3179b19438c333d",
+    "http.mjs": "12df832843962aca6bb497a305245fadb802bafb9cbc156df3811d8341cbc1f4",
     "json.mjs": "f97db11fac124454c9e2b555aeffef0c7bc9fe860dcdac6d47a74dfe4bc71eec",
-    "rpc.mjs": "ebae0368f399b4c7af21b1cc598e89c5c0dba960a4fe71f48a2fde289b35c150",
+    "rpc.mjs": "9bd1d3f0aeed4fecd49409b14d7903ccace44d2b5e36dd945edb45fd7a5af039",
     "text.mjs": "4e4dcb9c242bc0d339fc301802b19f6f23f646acc04b10fc32f1c7f9db501e2c",
-    "tools.mjs": "6c7442585141de1cfde3bbceaf5bfdbef02154a35304f2c2b74e668c182f1d0c",
-    "usability.mjs": "2b3039a1548aa74e1e88470c8bf5ce1c0cc3ecc653acff6ac7c921a4218d48ae"
+    "tools.mjs": "3f1b166813b76f4cae7001542c9247dd15f8f19788168a0910e8ab8026c5a2d7",
+    "usability.mjs": "2b3039a1548aa74e1e88470c8bf5ce1c0cc3ecc653acff6ac7c921a4218d48ae",
+    "version.mjs": "bdf01495f271f619f66d11a5e4c2b8b7e7c50ffb65bfd42fb08a3b36b13b22c2"
   }
 }

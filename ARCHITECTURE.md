@@ -287,7 +287,7 @@ The check itself is a copy of the portable core of `110kc3/mcp-doctor` in `worke
 edit the copy. `source.json` records its release tag and hashes, and a test compares them. To update it:
 
 ```bash
-node scripts/sync-mcp-doctor.mjs ../mcp-doctor v0.1.0
+node scripts/sync-mcp-doctor.mjs ../mcp-doctor v0.1.1
 ```
 
 The endpoint sends requests to a URL that a stranger supplies. These rules limit abuse:
@@ -314,6 +314,13 @@ The endpoint sends requests to a URL that a stranger supplies. These rules limit
 Measured in production on 25 December: 24 checks from one client in 3 seconds gave 11 results and 13 refusals.
 Thus the real limit is approximately two times the configured limit. Host names that resolve to `10.0.0.1`
 and `127.0.0.1` gave HTTP 530 from Cloudflare.
+
+`fetch` in a Worker does not fail for a wrong host name or a bad certificate. Cloudflare returns a status such as
+530 or 526. `guardedFetch` changes 521, 522, 523, 525, 526 and 530 to a connection failure, so the report says
+`unreachable`. A server behind Cloudflare that is offline gives the same statuses and the same result.
+
+The limits of this page are lower than those of the command-line tool, and they are not faults of the server. The core
+puts the cause in the `limit` field of a finding, and `hostedReport` then changes the text and severity.
 
 Known limits: many clients in many locations can together exceed the limits. On the Workers Free plan, a request
 has 10 ms of CPU time, so a very large tool list can stop the check. The page then points to the command-line tool.

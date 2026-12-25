@@ -2,6 +2,7 @@ import { createFinding } from './findings.mjs';
 import { CheckTimeError, discard, failureReason, parseJson, reachedLimit, readText, untilAborted } from './http.mjs';
 import { isObject } from './json.mjs';
 import { cleanText, displayUrl } from './text.mjs';
+import { USER_AGENT } from './version.mjs';
 
 const WELL_KNOWN = '/.well-known/oauth-protected-resource';
 const CHALLENGE_PARAMETER = /(?:^|[\s,])([\w!#$%&'*+.^`|~-]+)\s*=\s*(?:"((?:[^"\\]|\\.)*)"|([^\s,"]+))/g;
@@ -25,7 +26,7 @@ async function requestMetadata(address, { targetOrigin, limits, budget, fetchImp
   const signal = budget.signal();
   const url = await untilAborted(assertSafeUrl(address, targetOrigin), signal);
   const response = await fetchImpl(url, {
-    redirect: 'manual', signal, headers: { accept: 'application/json', 'user-agent': 'mcp-doctor/0.1.0' },
+    redirect: 'manual', signal, headers: { accept: 'application/json', 'user-agent': USER_AGENT },
   });
   const location = response.headers.get('location');
   if (response.status >= 300 && response.status < 400 && location) {

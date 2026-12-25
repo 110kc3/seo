@@ -81,8 +81,7 @@ function fieldValues(lines, field) {
   return lines.filter((line) => line.startsWith(`${field}:`)).map((line) => line.slice(field.length + 1).replace(/^ /, ''));
 }
 
-function messageData(block) {
-  const lines = block.split('\n');
+function messageData(lines) {
   const eventType = fieldValues(lines, 'event').at(-1) || 'message';
   return eventType === 'message' ? fieldValues(lines, 'data').join('\n') : '';
 }
@@ -98,13 +97,20 @@ async function* textWithPlainLineBreaks(response, maxBytes) {
 }
 
 export async function* serverSentData(response, maxBytes) {
-  let pending = '';
+  let openLine = '';
+  let eventLines = [];
   for await (const text of textWithPlainLineBreaks(response, maxBytes)) {
-    const blocks = (pending + text).split('\n\n');
-    pending = blocks.pop();
-    for (const block of blocks) {
-      const data = messageData(block);
-      if (data) yield data;
+    const [lineEnd, ...laterLines] = text.split('\n');
+    openLine += lineEnd;
+    for (const laterLine of laterLines) {
+      if (openLine) {
+        eventLines.push(openLine);
+      } else {
+        const data = messageData(eventLines);
+        eventLines = [];
+        if (data) yield data;
+      }
+      openLine = laterLine;
     }
   }
 }

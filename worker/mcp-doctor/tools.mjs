@@ -52,13 +52,20 @@ function toolsWithNewNames(candidates, tools) {
 
 const describeStop = (pagesRead, tools, bytes) => `pages read: ${pagesRead}, tools: ${tools.length}, bytes: ${bytes}`;
 
+function limitReached(pagesRead, tools, bytes, limits) {
+  if (pagesRead >= limits.toolPages) return 'tool-pages';
+  if (tools.length >= limits.toolCount) return 'tool-count';
+  return bytes >= limits.toolBytes ? 'tool-bytes' : undefined;
+}
+
 export async function listTools(requestPage, limits) {
   let tools = [];
   let bytes = 0;
   const seenCursors = new Set();
   let cursor;
   let page = 0;
-  while (page < limits.toolPages && tools.length < limits.toolCount && bytes < limits.toolBytes) {
+  let limit = limitReached(page, tools, bytes, limits);
+  while (!limit) {
     const outcome = await requestPage(cursor === undefined ? {} : { cursor });
     const result = outcome.message?.result;
     if (!Array.isArray(result?.tools)) return { tools, findings: [], pagesRead: page, failedOutcome: outcome };
@@ -71,6 +78,7 @@ export async function listTools(requestPage, limits) {
     seenCursors.add(cursor);
     bytes += jsonByteLength(result.tools);
     page++;
+    limit = limitReached(page, tools, bytes, limits);
   }
-  return { tools, isTruncated: true, findings: [createFinding('tools-truncated', describeStop(page, tools, bytes))] };
+  return { tools, isTruncated: true, findings: [createFinding('tools-truncated', describeStop(page, tools, bytes), limit)] };
 }

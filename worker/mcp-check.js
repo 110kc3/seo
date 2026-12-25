@@ -1,4 +1,5 @@
 import { checkServer } from './mcp-doctor/checks.mjs';
+import { USER_AGENT as CORE_USER_AGENT } from './mcp-doctor/version.mjs';
 
 export const CHECK_LIMITS = Object.freeze({
   requestMs: 10_000,
@@ -14,14 +15,34 @@ const LIMITER_BINDINGS = { client: 'MCP_CHECK_CLIENT_LIMIT', target: 'MCP_CHECK_
 const WINDOW_MS = 60_000;
 const MAX_BODY_BYTES = 4 * 1024;
 const MAX_URL_LENGTH = 2_048;
-const USER_AGENT = 'mcp-doctor/0.1.0 (+https://index.percall.dev/mcp-doctor.html)';
+const USER_AGENT = `${CORE_USER_AGENT} (+https://index.percall.dev/mcp-doctor.html)`;
 const CLI_COMMAND = 'npx github:110kc3/mcp-doctor <url>';
 const PRIVATE_NAME = /(^|\.)(localhost|local|localdomain|internal|intranet|lan|home|corp|private|test|invalid|onion|arpa)$/;
-const HOSTED_REMEDIES = {
-  'login-required': `This page accepts no tokens. To check the tools, run: MCP_DOCTOR_TOKEN=<token> ${CLI_COMMAND}`,
-  'tools-list-unread': `This page reads at most 1 MB in 10 seconds. For a larger list, run: ${CLI_COMMAND}`,
-  'tools-partial': `This page reads at most 1 MB in one answer. For the full list, run: ${CLI_COMMAND}`,
-  'tools-truncated': `This page reads at most 5 pages of tools. For the full list, run: ${CLI_COMMAND}`,
+const FULL_LIST_REMEDY = `For the full list, run: ${CLI_COMMAND}`;
+const UNREACHABLE_STATUSES = {
+  521: 'the server refused the connection',
+  522: 'the connection timed out',
+  523: 'there is no route to the server',
+  525: 'the TLS handshake failed',
+  526: 'the TLS certificate is not valid',
+  530: 'the host name does not resolve to a public server, or the server is offline',
+};
+const HOSTED_FINDINGS = {
+  'login-required': { remedy: `This page accepts no tokens. To check the tools, run: MCP_DOCTOR_TOKEN=<token> ${CLI_COMMAND}` },
+};
+const HOSTED_LIMIT_FINDINGS = {
+  'tools-list-unread': {
+    size: { severity: 'warning', message: 'The answer with the tool list is larger than 1 MB. This page did not read it.', remedy: FULL_LIST_REMEDY },
+    'request-time': { message: 'The tool list was not read, because the answer was too slow.', remedy: 'Answer in 10 seconds.' },
+  },
+  'tools-partial': {
+    size: { message: 'A later page of the tool list is larger than 1 MB. This page did not read it, so the results are partial.', remedy: FULL_LIST_REMEDY },
+  },
+  'tools-truncated': {
+    'tool-pages': { severity: 'info', message: `This page reads at most ${CHECK_LIMITS.toolPages} pages of tools. The results are partial.`, remedy: FULL_LIST_REMEDY },
+    'tool-count': { severity: 'info', message: `This page stops after ${CHECK_LIMITS.toolCount} tools. The results are partial.`, remedy: FULL_LIST_REMEDY },
+    'tool-bytes': { severity: 'info', message: 'This page stops after 1.5 MB of tool definitions. The results are partial.', remedy: FULL_LIST_REMEDY },
+  },
 };
 
 export class TargetError extends Error {}
@@ -60,6 +81,13 @@ function permittedTarget(value, cfg) {
   return { url, isOwnMcp };
 }
 
+async function rejectUnreachable(response) {
+  const reason = UNREACHABLE_STATUSES[response.status];
+  if (!reason) return response;
+  await response.body?.cancel().catch(() => {});
+  throw Object.assign(new Error(reason), { code: `${reason} (Cloudflare status ${response.status})` });
+}
+
 export function guardedFetch({ cfg, ownMcp, fetchImpl }) {
   let sent = 0;
   return async (address, init) => {
@@ -68,7 +96,7 @@ export function guardedFetch({ cfg, ownMcp, fetchImpl }) {
     const headers = new Headers(init.headers);
     headers.set('user-agent', USER_AGENT);
     const guarded = { ...init, headers, redirect: 'manual' };
-    return isOwnMcp ? ownMcp(new Request(url, guarded)) : fetchImpl(url.href, guarded);
+    return isOwnMcp ? ownMcp(new Request(url, guarded)) : rejectUnreachable(await fetchImpl(url.href, guarded));
   };
 }
 
@@ -123,8 +151,9 @@ async function readTarget(request, cfg) {
 }
 
 function hostedReport(report) {
-  const findings = report.findings.map((finding) =>
-    Object.hasOwn(HOSTED_REMEDIES, finding.id) ? { ...finding, remedy: HOSTED_REMEDIES[finding.id] } : finding);
+  const findings = report.findings.map((finding) => ({
+    ...finding, ...HOSTED_FINDINGS[finding.id], ...HOSTED_LIMIT_FINDINGS[finding.id]?.[finding.limit],
+  }));
   const counts = { error: 0, warning: 0, info: 0 };
   for (const { severity } of findings) counts[severity]++;
   return { ...report, findings, counts };

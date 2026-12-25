@@ -197,6 +197,10 @@ paths:
                         message: { type: string }
                         detail: { type: string }
                         remedy: { type: string }
+                        limit:
+                          type: string
+                          enum: [size, request-time, tool-pages, tool-count, tool-bytes]
+                          description: The limit of this check that caused the finding, if any.
                   counts:
                     type: object
                     properties:

@@ -205,3 +205,53 @@ test('the page script is valid and writes no HTML from data', () => {
   assert.equal(classifyPath('/api/mcp-check'), 'mcp_check');
   assert.equal(classifyPath('/mcp-doctor'), 'mcp_doctor');
 });
+
+const findingOf = (report, id) => report.findings.find((finding) => finding.id === id);
+
+test('a host that Cloudflare cannot reach is unreachable, and other server errors are not', async () => {
+  for (const [status, reason] of [[521, /refused/], [522, /timed out/], [523, /no route/], [525, /handshake/], [526, /certificate/], [530, /host name/]]) {
+    const fetchImpl = async () => new Response(`error code: ${status}`, { status });
+    const report = await (await check(post({ url: `https://s${status}.example.com/mcp` }), { fetchImpl })).json();
+    assert.equal(report.status, 'unreachable', String(status));
+    assert.match(findingOf(report, 'unreachable').detail, reason);
+  }
+  for (const status of [500, 502, 520, 524]) {
+    const fetchImpl = async () => new Response('', { status });
+    const report = await (await check(post({ url: `https://s${status}.example.com/mcp` }), { fetchImpl })).json();
+    assert.equal(report.status, 'broken', String(status));
+  }
+});
+
+function serverWithTools(listPage) {
+  const other = fakeServer();
+  return async (url, init) => {
+    const message = JSON.parse(init.body ?? '{}');
+    return message.method === 'tools/list' && !init.headers.get('mcp-method')
+      ? reply(message.id, listPage(Number(message.params.cursor ?? 0))) : other(url, init);
+  };
+}
+
+const tool = (name, description = 'Look.') => ({ name, description, inputSchema: { type: 'object' } });
+
+test('the lower limits of this page are not errors of the server', async () => {
+  const run = async (host, listPage) =>
+    (await check(post({ url: `https://${host}.example.com/mcp` }), { fetchImpl: serverWithTools(listPage) })).json();
+
+  const large = await run('large', () => ({ tools: [tool('big', 'x'.repeat(1_200_000))] }));
+  assert.equal(large.status, 'working');
+  assert.equal(large.counts.error, 0);
+  assert.equal(findingOf(large, 'tools-list-unread').severity, 'warning');
+  assert.match(findingOf(large, 'tools-list-unread').message, /larger than 1 MB/);
+
+  const pages = await run('pages', (index) => ({ tools: [tool(`t${index}`)], ...(index < 6 ? { nextCursor: String(index + 1) } : {}) }));
+  assert.deepEqual([pages.toolCount, pages.counts.error, pages.counts.warning], [5, 0, 0]);
+  assert.match(findingOf(pages, 'tools-truncated').message, /at most 5 pages/);
+
+  const many = await run('many', (index) => ({ tools: Array.from({ length: 1600 }, (_, item) => tool(`t${index}_${item}`)), nextCursor: String(index + 1) }));
+  assert.equal(findingOf(many, 'tools-truncated').severity, 'info');
+  assert.match(findingOf(many, 'tools-truncated').message, /3000 tools/);
+
+  const later = await run('later', (index) => ({ tools: [tool(`t${index}`, 'x'.repeat(index * 1_200_000))], nextCursor: String(index + 1) }));
+  assert.equal(findingOf(later, 'tools-partial').severity, 'warning');
+  assert.match(findingOf(later, 'tools-partial').remedy, /npx/);
+});
