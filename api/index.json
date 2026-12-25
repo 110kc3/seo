@@ -5062,14 +5062,15 @@
       "slug": "quicksinq",
       "name": "QuickSinq",
       "url": "https://quicksinq.com/",
-      "description": "QuickSinq prepares your PayPal sales and fees for Wave, keeps them separate, and lets you review the entries before they reach your books. AI can suggest eligible Wave accounts for uncategorized transactions. Plans start at $9/month.",
+      "description": "QuickSinq keeps PayPal Business sales and fees separate and lets you review entries before posting to Wave. Ongoing sync is $9/month or $90/year. Historical catch-up costs $25 per selected calendar year. The $149 Founding Lifetime offer is limited to 100 purchases. Wave Pro or Advisor is billed separately by Wave.",
       "category": "app",
       "pricing": "paid",
       "submitted_by": "Shifted Media Group",
       "created": "2026-12-04",
       "github_user": "smg-agent-ops[bot]",
       "tier": "free",
-      "origin": "self-registered"
+      "origin": "self-registered",
+      "updated": "2026-12-25"
     },
     {
       "slug": "take-dictation",

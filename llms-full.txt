@@ -2273,7 +2273,7 @@ A response does not verify authentication, payment or tool behavior.
 ### QuickSinq (quicksinq)
 - url: https://quicksinq.com/
 - category: app · pricing: paid
-- QuickSinq prepares your PayPal sales and fees for Wave, keeps them separate, and lets you review the entries before they reach your books. AI can suggest eligible Wave accounts for uncategorized transactions. Plans start at $9/month.
+- QuickSinq keeps PayPal Business sales and fees separate and lets you review entries before posting to Wave. Ongoing sync is $9/month or $90/year. Historical catch-up costs $25 per selected calendar year. The $149 Founding Lifetime offer is limited to 100 purchases. Wave Pro or Advisor is billed separately by Wave.
 - listing JSON: https://index.percall.dev/listings/quicksinq.json
 - listing page: https://index.percall.dev/l/quicksinq.html
 
