@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, readdirSync, rmSync, mkdirSync } from 'nod
 import { reportPage, x402Page, mcpPage, leaderboardPage, checkPages, comparePage, apexPage, routerPage } from './pages.mjs';
 import { CHECK_META, SIGNAL_META, V2_WEIGHTS, CHECK_LABELS, SNIPPETS } from '../worker/audit.js';
 import { ownerReportPage } from './owner-report-page.mjs';
+import { mcpDoctorPage } from './mcp-doctor-page.mjs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -319,6 +320,8 @@ writeFileSync(join(ROOT, 'owner-report.html'), ownerReportPage({ base: BASE }));
 writeFileSync(join(ROOT, 'compare.html'),
   comparePage({ base: BASE, checkCount: Object.keys(CHECK_META).length + Object.keys(V2_WEIGHTS).length }));
 pagePaths.push(['/compare.html', null]);
+writeFileSync(join(ROOT, 'mcp-doctor.html'), mcpDoctorPage({ base: BASE }));
+pagePaths.push(['/mcp-doctor.html', null]);
 
 const smUrls = [
   `  <url><loc>${BASE}/</loc></url>`,

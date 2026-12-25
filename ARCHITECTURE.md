@@ -280,6 +280,40 @@ no thin page per listing is generated. The report is public, like the data behin
   minutes. Without analytics the report says that traffic is unavailable and does not show
   zero. `score_history_available` does the same for the history file.
 
+### MCP Doctor web version — 2026-12-25
+
+`/mcp-doctor.html` sends a URL to `POST /api/mcp-check`, and `worker/mcp-check.js` runs the check.
+The check itself is a copy of the portable core of `110kc3/mcp-doctor` in `worker/mcp-doctor/`. Do not
+edit the copy. `source.json` records its release tag and hashes, and a test compares them. To update it:
+
+```bash
+node scripts/sync-mcp-doctor.mjs ../mcp-doctor v0.1.0
+```
+
+The endpoint sends requests to a URL that a stranger supplies. These rules limit abuse:
+
+- **Addresses.** Only `https`, port 443 and a public host name. The same rule applies to each request, also to
+  an address that the checked server supplies. Redirects of MCP requests are never followed.
+- **DNS changes.** A name can resolve to a private address after a check of the name. The Worker does no
+  separate DNS check. Cloudflare
+  [refuses private and loopback targets](https://developers.cloudflare.com/workers/runtime-apis/fetch/#outbound-fetch-ip-protections)
+  when it sends the request, and the Worker has no private network. This protection comes from the platform: do
+  not move this endpoint to another host without a replacement.
+- **This site.** Only `/mcp` can be checked, and the Worker answers it directly. Thus a check cannot start another
+  check or use other endpoints of this site.
+- **Number of checks.** 5 for each client, 6 for each checked host and 60 in total, for each minute. An IPv6 `/64`
+  network counts as one client. Cloudflare counts per location and approximately. The documentation does not say
+  if the Free plan enforces the limits, so each Worker instance also counts. If the bindings are missing, the
+  endpoint returns 503. The limits do not use KV, because payment replay protection needs its write quota.
+- **Size of a check.** 40 requests, 30 seconds, 1 MB in one answer and 5 pages of tools.
+- **Other websites.** The endpoint needs `content-type: application/json` and sends no CORS headers, so another
+  website cannot use its visitors to start checks.
+- **Secrets.** The URL is in the request body, not in the address, so it is not in request logs. It is not
+  stored. The endpoint accepts no tokens, and the report hides query values.
+
+Known limits: many clients in many locations can together exceed the limits. On the Workers Free plan, a request
+has 10 ms of CPU time, so a very large tool list can stop the check. The page then points to the command-line tool.
+
 ### robots.txt evaluation — 2026-12-23
 
 `ai_crawlers_allowed` follows RFC 9309. All groups that name a crawler are combined; the

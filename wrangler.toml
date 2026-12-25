@@ -66,5 +66,20 @@ id = "abdc346d8f1c428ead3a38f3b2a9e744"
 binding = "ANALYTICS"
 dataset = "ai_product_index_requests"
 
+[[ratelimits]]
+name = "MCP_CHECK_CLIENT_LIMIT"
+namespace_id = "41001"
+simple = { limit = 5, period = 60 }
+
+[[ratelimits]]
+name = "MCP_CHECK_TARGET_LIMIT"
+namespace_id = "41002"
+simple = { limit = 6, period = 60 }
+
+[[ratelimits]]
+name = "MCP_CHECK_TOTAL_LIMIT"
+namespace_id = "41003"
+simple = { limit = 60, period = 60 }
+
 [observability]
 enabled = true

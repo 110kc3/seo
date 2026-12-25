@@ -66,6 +66,8 @@ export function classifyPath(pathname, { apex = false } = {}) {
   if (pathname === '/api/stats.json') return 'stats';
   if (pathname === '/api/listing-report') return 'listing_report';
   if (pathname === '/owner-report.html' || pathname === '/owner-report') return 'owner_report';
+  if (pathname === '/api/mcp-check') return 'mcp_check';
+  if (pathname === '/mcp-doctor.html' || pathname === '/mcp-doctor') return 'mcp_doctor';
   if (pathname === '/api/x402/info') return 'x402_info';
   if (pathname === '/api/revenue.json') return 'revenue';
   if (pathname === '/dashboard.html' || pathname === '/dashboard') return 'dashboard';

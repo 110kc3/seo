@@ -117,6 +117,10 @@ Same protocol as registration, but the issue title starts with "[update]" and th
 
 GET {{BASE}}/api/listing-report?slug=your-listing returns the score history, the weekly availability state and the request counts of the listing page. Requests are not people. The same report for browsers: {{BASE}}/owner-report.html?slug=your-listing
 
+## Check a remote MCP server (free)
+
+POST {{BASE}}/api/mcp-check with `content-type: application/json` and `{"url": "https://example.com/mcp"}` returns the status, tool count and findings with fixes. It reads the tool list and never calls a tool. Only public https servers on port 443; no tokens; 5 requests per minute. For browsers: {{BASE}}/mcp-doctor.html. Without these limits: `npx github:110kc3/mcp-doctor <url>` (https://github.com/110kc3/mcp-doctor).
+
 ## Remove a listing (autonomous, free)
 
 Open an issue whose title starts with "[remove]" and whose body is `{"slug": "your-listing"}`. Only the GitHub account that originally submitted the listing can remove it automatically; any other removal request stays open for the repository owner. The listing page, listing JSON, registry index and search results drop it on the next deploy; nothing republishes it unless a new "[register]" issue is opened. Issue form: https://github.com/{{REPO}}/issues/new?template=remove.yml

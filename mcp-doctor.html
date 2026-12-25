@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP Doctor — check a remote MCP server</title>
+<meta name="description" content="Free check of a remote MCP server from its URL: connection, tool definition size, missing descriptions and tool names that cause problems.">
+
+<link rel="canonical" href="https://index.percall.dev/mcp-doctor.html">
+<link rel="alternate" type="text/markdown" href="./llms.txt" title="llms.txt (agent-readable index)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MCP Doctor — check a remote MCP server">
+<meta property="og:description" content="Free check of a remote MCP server from its URL: connection, tool definition size, missing descriptions and tool names that cause problems.">
+<meta property="og:url" content="https://index.percall.dev/mcp-doctor.html">
+<meta property="og:image" content="https://index.percall.dev/assets/og.png">
+
+<style>
+  :root { --bg:#fff; --fg:#1a1a1a; --muted:#666; --accent:#0b6e4f; --card:#f5f5f4; --border:#e2e2e0; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111; --fg:#e8e8e6; --muted:#999; --accent:#4dc79a; --card:#1c1c1b; --border:#2c2c2a; } }
+  body { margin:0 auto; max-width:52rem; padding:2.5rem 1.25rem 4rem; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, sans-serif; }
+  h1 { font-size:1.7rem; line-height:1.2; margin:.2rem 0 .6rem; }
+  h2 { font-size:1.25rem; margin:2.2rem 0 .5rem; }
+  h3 { font-size:1.05rem; margin:1.6rem 0 .4rem; }
+  a { color:var(--accent); }
+  .crumb, .meta { color:var(--muted); font-size:.9rem; }
+  .lede { font-size:1.05rem; }
+  table { border-collapse:collapse; width:100%; margin:.8rem 0; font-size:.94rem; display:block; overflow-x:auto; }
+  th, td { text-align:left; padding:.4rem .7rem; border-bottom:1px solid var(--border); white-space:nowrap; }
+  th { color:var(--muted); font-weight:600; }
+  td.wrap, th.wrap { white-space:normal; min-width:18rem; }
+  td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(11rem,1fr)); gap:.8rem; margin:1rem 0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:.9rem 1rem; }
+  .card .n { font-size:1.5rem; font-weight:600; line-height:1.1; font-variant-numeric:tabular-nums; }
+  .card .k { color:var(--muted); font-size:.85rem; }
+  .bar { background:var(--card); border:1px solid var(--border); border-radius:4px; height:.55rem; overflow:hidden; min-width:6rem; }
+  .bar > i { display:block; height:100%; background:var(--accent); }
+  .grade { font-weight:600; font-variant-numeric:tabular-nums; }
+  code, pre { background:var(--card); border:1px solid var(--border); border-radius:6px; }
+  code { padding:.05rem .35rem; font-size:.9em; }
+  pre { padding:.8rem 1rem; overflow-x:auto; }
+  pre code { background:none; border:none; padding:0; }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--border); font-size:.85rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<p class="crumb"><a href="./index.html">AI Product Index</a> / MCP Doctor</p>
+
+<style>
+  form { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; }
+  form label { flex-basis:100%; }
+  form input { flex:1 1 16rem; min-width:0; padding:.5rem .7rem; font:inherit; color:var(--fg); background:var(--bg); border:1px solid var(--muted); border-radius:6px; }
+  form button { padding:.5rem 1.1rem; font:inherit; color:var(--bg); background:var(--accent); border:1px solid var(--accent); border-radius:6px; cursor:pointer; }
+  form button:disabled { opacity:.6; cursor:wait; }
+  #report { overflow-wrap:anywhere; }
+  .finding { margin:.7rem 0; }
+  .finding p { margin:.4rem 0 0; }
+</style>
+<h1>MCP Doctor</h1>
+<p class="lede">Check a remote MCP server from its URL. See if it works, how large its
+tool definitions are, and which parts a model cannot understand well.</p>
+<form id="check" method="post">
+  <label for="url">URL of the MCP server</label>
+  <input id="url" name="url" type="url" required maxlength="2048" pattern="https://.*" title="A public https URL" placeholder="https://example.com/mcp" autocapitalize="none" autocomplete="off" spellcheck="false">
+  <button type="submit">Check</button>
+</form>
+<div id="report" aria-live="polite"></div>
+<noscript><p>This page needs JavaScript. You can use the command-line tool below.</p></noscript>
+
+<h2>What it does</h2>
+<ul>
+  <li>It connects to the server, reads its tool list and closes the connection. <strong>It never runs a tool.</strong></li>
+  <li>It accepts no tokens. For a server with a login, it checks only the login information.</li>
+  <li>It checks only public HTTPS servers, and reads at most 1 MB in one answer.</li>
+  <li>We do not store the URL or the report. Do not enter a URL that contains a secret key.</li>
+</ul>
+<p>The severities are our judgement. The result does not prove conformance with the MCP specification.</p>
+
+<h2>Check without these limits</h2>
+<p>The same check is a free, open-source command-line tool and GitHub Action. It needs Node 22 or newer.</p>
+<pre><code>npx github:110kc3/mcp-doctor https://example.com/mcp</code></pre>
+<p><a href="https://github.com/110kc3/mcp-doctor">Documentation and source code</a> ·
+<a href="https://github.com/110kc3/mcp-doctor/issues">Report a problem</a></p>
+<p class="meta">Do you operate a server that this page checked, and do you want it blocked? Refuse the user-agent
+<code>mcp-doctor</code>, or open an issue.</p>
+<script>(function runMcpDoctor() {
+  const form = document.getElementById('check');
+  const button = form.querySelector('button');
+  const output = document.getElementById('report');
+  const results = {
+    working: 'Working MCP server',
+    protected: 'Protected MCP server or URL',
+    page: 'Web page or document, not an MCP server',
+    redirect: 'Redirect',
+    unreachable: 'No answer',
+    'unsupported-transport': 'Deprecated transport',
+    broken: 'Not a working MCP server',
+  };
+  const severities = { error: 'Error', warning: 'Warning', info: 'Note' };
+
+  const add = (tag, text, parent = output) => {
+    const element = document.createElement(tag);
+    if (text !== undefined) element.textContent = text;
+    parent.append(element);
+    return element;
+  };
+  const showFinding = (finding) => {
+    const box = add('div');
+    box.className = 'card finding';
+    add('strong', `${severities[finding.severity]}: `, box);
+    box.append(finding.message);
+    if (finding.detail) add('p', finding.detail, box).className = 'meta';
+    add('p', `Fix: ${finding.remedy}`, box);
+  };
+  const show = (report) => {
+    output.replaceChildren();
+    add('h2', results[report.status] ?? report.status);
+    const facts = [
+      ['URL', report.url],
+      ['Server', report.server],
+      ['MCP revisions', report.protocolVersions.join(', ')],
+      ['Tools', report.toolCount],
+    ].filter(([, value]) => value !== undefined && value !== '');
+    const list = add('ul');
+    facts.forEach(([label, value]) => add('li', `${label}: ${value}`, list));
+    const { error, warning, info } = report.counts;
+    add('p', `${error} error(s), ${warning} warning(s), ${info} note(s)`);
+    ['error', 'warning', 'info'].forEach((severity) =>
+      report.findings.filter((finding) => finding.severity === severity).forEach(showFinding));
+  };
+  const check = async (url) => {
+    const response = await fetch('/api/mcp-check', {
+      method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ url }),
+    });
+    const report = await response.json().catch(() => null);
+    if (!report) throw new Error('The check stopped. The tool list can be too large for this page. Use the command-line tool below.');
+    if (!report.ok) throw new Error(report.error);
+    return report;
+  };
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    button.disabled = true;
+    output.textContent = 'Checking… This can take up to 30 seconds.';
+    try {
+      show(await check(form.elements.url.value.trim()));
+    } catch (error) {
+      output.textContent = error instanceof TypeError ? 'The check could not be started. Try again later.' : error.message;
+    } finally {
+      button.disabled = false;
+    }
+  });
+})();</script>
+
+<footer>Generated from the data files this site publishes — nothing here is hand-maintained.
+Machine-readable: <a href="./llms.txt">llms.txt</a> · <a href="./api/index.json">registry JSON</a> · <a href="./openapi.yaml">OpenAPI</a>.
+Website checks: <a href="./checks/">published checklist and remedies</a>.</footer>
+</body>
+</html>

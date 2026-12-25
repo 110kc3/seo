@@ -152,6 +152,90 @@ paths:
             application/json: {}
         "202":
           description: Accepted — the message was a notification, so there is no reply.
+  /api/mcp-check:
+    post:
+      operationId: checkMcpServer
+      summary: Read-only check of a remote MCP server
+      description: >-
+        Free. Reads the tool list of a public https MCP server and never calls a
+        tool. Accepts no tokens. The severities are our judgement and do not
+        prove conformance with the MCP specification.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [url]
+              properties:
+                url: { type: string, format: uri, maxLength: 2048 }
+            example: { url: "https://example.com/mcp" }
+      responses:
+        "200":
+          description: The report. A server with faults also gives 200.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok, url, status, protocolVersions, findings, counts]
+                properties:
+                  ok: { type: boolean }
+                  url: { type: string }
+                  status: { type: string, enum: [working, protected, page, redirect, unreachable, unsupported-transport, broken] }
+                  server: { type: string }
+                  protocolVersions:
+                    type: array
+                    items: { type: string }
+                  toolCount: { type: integer }
+                  findings:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id: { type: string }
+                        severity: { type: string, enum: [error, warning, info] }
+                        message: { type: string }
+                        detail: { type: string }
+                        remedy: { type: string }
+                  counts:
+                    type: object
+                    properties:
+                      error: { type: integer }
+                      warning: { type: integer }
+                      info: { type: integer }
+        "400":
+          description: The body or URL is not permitted.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok, code, error]
+                properties:
+                  ok: { type: boolean }
+                  code: { type: string }
+                  error: { type: string }
+        "429":
+          description: Too many checks. Wait one minute.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok, code, error]
+                properties:
+                  ok: { type: boolean }
+                  code: { type: string }
+                  error: { type: string }
+        "503":
+          description: The check is not available.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok, code, error]
+                properties:
+                  ok: { type: boolean }
+                  code: { type: string }
+                  error: { type: string }
   /api/listing-report:
     get:
       operationId: getListingReport

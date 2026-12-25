@@ -19,6 +19,7 @@ import { handleSearch, handleAsk, handleMcp, handleCatalogSearch, CATALOGS } fro
 import { probe } from './route.js';
 import { RETIRED_API_PATHS } from './retired.js';
 import { handleSweep } from './watch.js';
+import { handleMcpCheck } from './mcp-check.js';
 
 const BASE = cfg.base.replace(/\/+$/, '');
 const CANONICAL_HOST = new URL(BASE).host;
@@ -180,6 +181,19 @@ async function handleAudit(request, env, cfgObj) {
 }
 
 
+function answerMcp(request, env) {
+  const scoreUrl = async (target) => {
+    const proxied = new Request(`${BASE}/api/score?url=${encodeURIComponent(target)}`, { headers: request.headers });
+    return (await handleScore(proxied, env, cfg, resolveX402(cfg))).json();
+  };
+  return handleMcp(request, {
+    listings: registry.listings ?? [],
+    base: BASE,
+    scoreUrl,
+    catalogSearch: (key, searchUrl) => handleCatalogSearch(key, searchUrl, env, BASE),
+  });
+}
+
 function handleX402Info(cfgObj) {
   const rail = resolveX402(cfgObj);
   if (!rail) {
@@ -288,16 +302,9 @@ export default {
       } else if (CATALOG_SEARCH[url.pathname]) {
         response = await handleCatalogSearch(CATALOG_SEARCH[url.pathname], url, env, BASE);
       } else if (url.pathname === '/mcp') {
-        const scoreUrl = async (target) => {
-          const proxied = new Request(`${BASE}/api/score?url=${encodeURIComponent(target)}`, { headers: request.headers });
-          return (await handleScore(proxied, env, cfg, resolveX402(cfg))).json();
-        };
-        response = await handleMcp(request, {
-          listings: registry.listings ?? [],
-          base: BASE,
-          scoreUrl,
-          catalogSearch: (key, searchUrl) => handleCatalogSearch(key, searchUrl, env, BASE),
-        });
+        response = await answerMcp(request, env);
+      } else if (url.pathname === '/api/mcp-check') {
+        response = await handleMcpCheck(request, env, { cfg, ownMcp: (own) => answerMcp(own, env) });
       } else if (url.pathname === '/api/stats.json') {
         response = await handleStats(env);
       } else if (url.pathname === '/api/listing-report') {
