@@ -17,6 +17,17 @@
       "external_url": "https://magentlab.com"
     },
     {
+      "id": "https://index.percall.dev/l/ai-health-export.html",
+      "url": "https://index.percall.dev/l/ai-health-export.html",
+      "title": "AI Health Export",
+      "content_text": "AI Health Export turns Apple Health data into CSV files on iPhone and iPad. Free Basic exports up to 20 metrics from the most recent seven days. The $14.99 Lifetime Export unlocks all available export history and 172 metrics. Optional AI Health Chat costs $14.99 monthly or $149.99 annually.",
+      "date_published": "2026-12-25T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://aihealthexport.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/take-dictation.html",
       "url": "https://index.percall.dev/l/take-dictation.html",
       "title": "Take Dictation",
@@ -754,20 +765,6 @@
         "podcasting"
       ],
       "external_url": "https://clippingai.co"
-    },
-    {
-      "id": "https://index.percall.dev/l/eraser-magic-eraser.html",
-      "url": "https://index.percall.dev/l/eraser-magic-eraser.html",
-      "title": "Magic Eraser",
-      "content_text": "A browser-based photo editor that uses AI to fill in selected areas of an image. Brush over a stray object, a passerby or a date stamp, review the result and download the edited photo. Supports JPG, PNG and WebP files up to 8 MB. Free daily edits and paid credits are available.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "app",
-        "image-editing",
-        "object-removal",
-        "photo-cleanup"
-      ],
-      "external_url": "https://erasermagiceraser.com/"
     }
   ]
 }

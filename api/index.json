@@ -5004,14 +5004,15 @@
       "slug": "ai-health-export",
       "name": "AI Health Export",
       "url": "https://aihealthexport.com/",
-      "description": "Chat with your Apple Health data and connected medical records in the app, or export a CSV to use in a spreadsheet or AI tool. Recently redesigned for Duo.",
+      "description": "AI Health Export turns Apple Health data into CSV files on iPhone and iPad. Free Basic exports up to 20 metrics from the most recent seven days. The $14.99 Lifetime Export unlocks all available export history and 172 metrics. Optional AI Health Chat costs $14.99 monthly or $149.99 annually.",
       "category": "app",
       "pricing": "freemium",
       "submitted_by": "Shifted Media Group",
       "created": "2026-12-04",
       "github_user": "smg-agent-ops[bot]",
       "tier": "free",
-      "origin": "self-registered"
+      "origin": "self-registered",
+      "updated": "2026-12-25"
     },
     {
       "slug": "emisar",
