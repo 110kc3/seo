@@ -15,6 +15,14 @@
     <description>Cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents via Streamable HTTP MCP and x402 USDC micropayments on Base.</description>
   </item>
   <item>
+    <title>Take Dictation</title>
+    <link>https://index.percall.dev/l/take-dictation.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/take-dictation.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Take Dictation turns spoken English into text at your cursor. Recognition and cleanup run locally on Apple silicon Macs with macOS 26 or later. Try it for 14 days without a card. Monthly costs $9 for one Mac. Lifetime covers up to three Macs and costs $29 through Dec 31, 2026, $39 from Jan 1, 2027, and $49 from Feb 1, 2027.</description>
+  </item>
+  <item>
     <title>Digital Agency – Chatbots e Automação com IA</title>
     <link>https://index.percall.dev/l/digital-agency-automacao-ia.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/digital-agency-automacao-ia.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A browser-based photo editor that uses AI to fill in selected areas of an image. Brush over a stray object, a passerby or a date stamp, review the result and download the edited photo. Supports JPG, PNG and WebP files up to 8 MB. Free daily edits and paid credits are available.</description>
-  </item>
-  <item>
-    <title>Gradually AI Benchmarks</title>
-    <link>https://index.percall.dev/l/gradually-ai-benchmarks.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/gradually-ai-benchmarks.html</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Compare AI models with the Gradually Meta-Score for language models and the GraduallyBench results for image and speech models. The hosted, read-only MCP server returns leaderboards, benchmark results and the results of a single model. No account or API key is required.</description>
   </item>
 </channel>
 </rss>

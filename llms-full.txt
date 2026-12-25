@@ -2280,7 +2280,7 @@ A response does not verify authentication, payment or tool behavior.
 ### Take Dictation (take-dictation)
 - url: https://takedictation.com/
 - category: app · pricing: paid
-- Fast, private dictation. Your words where you want them on your Mac. Speech recognition and cleanup happen on your Mac. A full 14-day trial and a one-time household licence.
+- Take Dictation turns spoken English into text at your cursor. Recognition and cleanup run locally on Apple silicon Macs with macOS 26 or later. Try it for 14 days without a card. Monthly costs $9 for one Mac. Lifetime covers up to three Macs and costs $29 through Dec 31, 2026, $39 from Jan 1, 2027, and $49 from Feb 1, 2027.
 - listing JSON: https://index.percall.dev/listings/take-dictation.json
 - listing page: https://index.percall.dev/l/take-dictation.html
 

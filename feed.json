@@ -17,6 +17,17 @@
       "external_url": "https://magentlab.com"
     },
     {
+      "id": "https://index.percall.dev/l/take-dictation.html",
+      "url": "https://index.percall.dev/l/take-dictation.html",
+      "title": "Take Dictation",
+      "content_text": "Take Dictation turns spoken English into text at your cursor. Recognition and cleanup run locally on Apple silicon Macs with macOS 26 or later. Try it for 14 days without a card. Monthly costs $9 for one Mac. Lifetime covers up to three Macs and costs $29 through Dec 31, 2026, $39 from Jan 1, 2027, and $49 from Feb 1, 2027.",
+      "date_published": "2026-12-25T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://takedictation.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/digital-agency-automacao-ia.html",
       "url": "https://index.percall.dev/l/digital-agency-automacao-ia.html",
       "title": "Digital Agency – Chatbots e Automação com IA",
@@ -757,21 +768,6 @@
         "photo-cleanup"
       ],
       "external_url": "https://erasermagiceraser.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/gradually-ai-benchmarks.html",
-      "url": "https://index.percall.dev/l/gradually-ai-benchmarks.html",
-      "title": "Gradually AI Benchmarks",
-      "content_text": "Compare AI models with the Gradually Meta-Score for language models and the GraduallyBench results for image and speech models. The hosted, read-only MCP server returns leaderboards, benchmark results and the results of a single model. No account or API key is required.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "mcp",
-        "benchmarks",
-        "llm",
-        "leaderboard",
-        "ai-models"
-      ],
-      "external_url": "https://www.gradually.ai/"
     }
   ]
 }

@@ -2,12 +2,13 @@
   "slug": "take-dictation",
   "name": "Take Dictation",
   "url": "https://takedictation.com/",
-  "description": "Fast, private dictation. Your words where you want them on your Mac. Speech recognition and cleanup happen on your Mac. A full 14-day trial and a one-time household licence.",
+  "description": "Take Dictation turns spoken English into text at your cursor. Recognition and cleanup run locally on Apple silicon Macs with macOS 26 or later. Try it for 14 days without a card. Monthly costs $9 for one Mac. Lifetime covers up to three Macs and costs $29 through Dec 31, 2026, $39 from Jan 1, 2027, and $49 from Feb 1, 2027.",
   "category": "app",
   "pricing": "paid",
   "submitted_by": "Shifted Media Group",
   "created": "2026-12-04",
   "github_user": "smg-agent-ops[bot]",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2026-12-25"
 }
