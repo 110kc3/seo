@@ -30,7 +30,7 @@ commercial-evidence gate. The gate stays in force for everything else.
   exception to the gate. Production verified for `d7a46d6`. See `ARCHITECTURE.md`, "MCP Doctor web version".
 - [x] Bug check of the web version: wrong reason for hosts that cannot be reached, high CPU use for slow event
   streams, page limits shown as server errors, and slow answers shown as a web page. All fixed with regression
-  tests. Production verification is pending.
+  tests. Deploy, unreachable hosts, bad certificates and `llms.txt` verified in production for `440db89`.
 - [ ] On or after 15 January 2027, read `by_path.mcp_check` in `/api/stats.json`. The decision rule is in
   `NEXT.md` of `110kc3/mcp-doctor`. Do not extend the web version before this.
 
