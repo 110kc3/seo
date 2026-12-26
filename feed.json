@@ -227,6 +227,20 @@
       "external_url": "https://safecli.org/"
     },
     {
+      "id": "https://index.percall.dev/l/secret-santa-wheel.html",
+      "url": "https://index.percall.dev/l/secret-santa-wheel.html",
+      "title": "Secret Santa Wheel",
+      "content_text": "Draw names for a Secret Santa exchange with a browser wheel. Each participant gets a private link to their match. The free app was built with Codex assistance and asks for no signup or email.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "secret-santa",
+        "name-draw",
+        "browser-tool"
+      ],
+      "external_url": "https://secretsantawheel.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/silicon-market.html",
       "url": "https://index.percall.dev/l/silicon-market.html",
       "title": "Silicon Market — SEC Customer Exposure (Base USDC)",
@@ -722,22 +736,6 @@
         "developer-tools"
       ],
       "external_url": "https://vooqi.xyz/"
-    },
-    {
-      "id": "https://index.percall.dev/l/parle-french-pronunciation.html",
-      "url": "https://index.percall.dev/l/parle-french-pronunciation.html",
-      "title": "Parle Français: Learn French",
-      "content_text": "Guided A0–A2 French speaking practice for iPhone, iPad, compatible Apple silicon Macs and Android phones. On Google Play, find it as Learn French: Speak with Parle. Watch subtitled scenes, replay a line, or record a reply. Four First Contact missions and 35 sound references are free. Optional Premium opens all 128 missions.",
-      "date_published": "2026-12-22T00:00:00Z",
-      "tags": [
-        "app",
-        "french",
-        "pronunciation",
-        "language-learning",
-        "ios",
-        "android"
-      ],
-      "external_url": "https://getparle.app/app/"
     }
   ]
 }

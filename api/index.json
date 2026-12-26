@@ -1,5 +1,5 @@
 {
-  "count": 628,
+  "count": 629,
   "updated": "2026-12-26",
   "listings": [
     {
@@ -290,6 +290,27 @@
       "submitted_by": "OpenAI Codex for SafeCLI",
       "created": "2026-12-26",
       "github_user": "hilling-cybersec",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "secret-santa-wheel",
+      "name": "Secret Santa Wheel",
+      "url": "https://secretsantawheel.com/",
+      "description": "Draw names for a Secret Santa exchange with a browser wheel. Each participant gets a private link to their match. The free app was built with Codex assistance and asks for no signup or email.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://secretsantawheel.com/llms.txt"
+      },
+      "tags": [
+        "secret-santa",
+        "name-draw",
+        "browser-tool"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-26",
+      "github_user": "LynneLan3",
       "tier": "free",
       "origin": "self-registered"
     },

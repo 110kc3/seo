@@ -127,6 +127,14 @@
     <description>Ask your agent to check public DNS, HTTPS and visible customer links after a deploy. SafeCLI returns the observation time, the next action and who owns it. Public website checks need no key. Daily monitoring requires a paid plan and verification of your hostname.</description>
   </item>
   <item>
+    <title>Secret Santa Wheel</title>
+    <link>https://index.percall.dev/l/secret-santa-wheel.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/secret-santa-wheel.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Draw names for a Secret Santa exchange with a browser wheel. Each participant gets a private link to their match. The free app was built with Codex assistance and asks for no signup or email.</description>
+  </item>
+  <item>
     <title>Silicon Market — SEC Customer Exposure (Base USDC)</title>
     <link>https://index.percall.dev/l/silicon-market.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/silicon-market.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Vooqi (伍六七API) is an AI API relay service with a public model and pricing catalogue and an integration guide. The service uses prepaid, usage-based billing. The operator offers WeChat, Alipay and USDT payments. Contact: QQ 2156941059; email 2156941059@qq.com.</description>
-  </item>
-  <item>
-    <title>Parle Français: Learn French</title>
-    <link>https://index.percall.dev/l/parle-french-pronunciation.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/parle-french-pronunciation.html</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Guided A0–A2 French speaking practice for iPhone, iPad, compatible Apple silicon Macs and Android phones. On Google Play, find it as Learn French: Speak with Parle. Watch subtitled scenes, replay a line, or record a reply. Four First Contact missions and 35 sound references are free. Optional Premium opens all 128 missions.</description>
   </item>
 </channel>
 </rss>
