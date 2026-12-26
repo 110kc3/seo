@@ -23,6 +23,14 @@
     <description>Compare two profile photos and see which framing or lighting cues to change on a retake. The browser report shows facial landmarks, pose and symmetry measurements alongside a score range. Built-in example portraits let readers try it without an account or a personal photo. Submitted on behalf of Face Scorecard.</description>
   </item>
   <item>
+    <title>Folio Slip</title>
+    <link>https://index.percall.dev/l/folio-slip.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/folio-slip.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Make an artwork label and a separate personal record in your browser. Try example, put Drawer 8 in Storage location, then save both files. The display card shows S-014 and the print number 4/30 but omits the drawer and cost. Check the front photo and visible fields before sharing. Files are unencrypted. One work is free. The US$8 offline desktop Chrome edition saves up to 30 works per file with distinct IDs, even for prints with the same title. Built with AI assistance.</description>
+  </item>
+  <item>
     <title>I Code Easy (ICE)</title>
     <link>https://index.percall.dev/l/icodeeasy.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/icodeeasy.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Convert XML Schema definitions into JSON Schema for data validation or structured output workflows. Choose a schema draft, map elements and attributes and review how repeated values become arrays. Conversion runs in the browser. Check the resulting constraints before using them in an application.</description>
-  </item>
-  <item>
-    <title>FreeAIGenerator.ai</title>
-    <link>https://index.percall.dev/l/freeaigenerator-ai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/freeaigenerator-ai.html</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>FreeAIGenerator.ai is a browser-based studio for people who want to try AI image generation without an account or a subscription. Write a prompt and generate an image straight in the browser. Every browser gets one free AI image per 30 days with no sign-up. To edit an existing picture, switch to Image to Image and upload a JPEG, PNG or WebP up to 10 MiB. The same workspace trims MP4 files locally and exports them with or without sound, so nothing is uploaded to a server.</description>
   </item>
 </channel>
 </rss>

@@ -37,6 +37,21 @@
       "external_url": "https://facescorecard.com/"
     },
     {
+      "id": "https://index.percall.dev/l/folio-slip.html",
+      "url": "https://index.percall.dev/l/folio-slip.html",
+      "title": "Folio Slip",
+      "content_text": "Make an artwork label and a separate personal record in your browser. Try example, put Drawer 8 in Storage location, then save both files. The display card shows S-014 and the print number 4/30 but omits the drawer and cost. Check the front photo and visible fields before sharing. Files are unencrypted. One work is free. The US$8 offline desktop Chrome edition saves up to 30 works per file with distinct IDs, even for prints with the same title. Built with AI assistance.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "art-collection",
+        "printmaking",
+        "art-inventory",
+        "display-cards"
+      ],
+      "external_url": "https://proofwork-desk.pages.dev/folio-slip/"
+    },
+    {
       "id": "https://index.percall.dev/l/icodeeasy.html",
       "url": "https://index.percall.dev/l/icodeeasy.html",
       "title": "I Code Easy (ICE)",
@@ -733,22 +748,6 @@
         "developer-tools"
       ],
       "external_url": "https://feutex.com/tools/online-xsd-to-json-schema-converter.html"
-    },
-    {
-      "id": "https://index.percall.dev/l/freeaigenerator-ai.html",
-      "url": "https://index.percall.dev/l/freeaigenerator-ai.html",
-      "title": "FreeAIGenerator.ai",
-      "content_text": "FreeAIGenerator.ai is a browser-based studio for people who want to try AI image generation without an account or a subscription. Write a prompt and generate an image straight in the browser. Every browser gets one free AI image per 30 days with no sign-up. To edit an existing picture, switch to Image to Image and upload a JPEG, PNG or WebP up to 10 MiB. The same workspace trims MP4 files locally and exports them with or without sound, so nothing is uploaded to a server.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-image-generator",
-        "text-to-image",
-        "no-signup",
-        "mp4-trimmer",
-        "free-ai-tools"
-      ],
-      "external_url": "https://freeaigenerator.ai/ai-image-generator-no-signup/"
     }
   ]
 }
