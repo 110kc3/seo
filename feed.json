@@ -106,6 +106,21 @@
       "external_url": "https://playretrohub.com/"
     },
     {
+      "id": "https://index.percall.dev/l/psl-reader.html",
+      "url": "https://index.percall.dev/l/psl-reader.html",
+      "title": "PSL Reader",
+      "content_text": "A 5 out of 8 and a 5 out of 10 can mean different things on informal PSL charts. Compare the same number across five scales, explore a sample report, or use your own photo for an on-device report if you are 18 or older. Submitted on behalf of PSL Reader.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "psl-scale",
+        "photo-analysis",
+        "face-geometry",
+        "comparison"
+      ],
+      "external_url": "https://pslreader.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/reply-ribbon.html",
       "url": "https://index.percall.dev/l/reply-ribbon.html",
       "title": "Reply Ribbon",
@@ -731,22 +746,6 @@
         "local-processing"
       ],
       "external_url": "https://feutex.com/tools/online-text-converter-from-image.html"
-    },
-    {
-      "id": "https://index.percall.dev/l/feutex-test-case-generator.html",
-      "url": "https://index.percall.dev/l/feutex-test-case-generator.html",
-      "title": "FeuTex Test Case Generator",
-      "content_text": "Turn requirements or acceptance criteria into a draft test plan with positive, negative and boundary cases. Export Markdown, CSV or JSON in the browser. For agent workflows, the FeuTex MCP server also runs the default generator using the tool ID legacy-test-case-generator-online.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "app",
-        "software-testing",
-        "test-cases",
-        "qa",
-        "developer-tools",
-        "mcp"
-      ],
-      "external_url": "https://feutex.com/tools/test-case-generator-online.html"
     }
   ]
 }
