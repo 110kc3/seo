@@ -169,7 +169,7 @@ export async function handleScore(request, env, cfg, rail, listings = []) {
     if (!authorizeOperationsBearer(request, env)) {
       return json({ ok: false, code: 'unauthorized', error: 'registry scoring requires an operations bearer' }, 401);
     }
-    const registered = listings.some((listing) => parseAuditRequest({ url: listing.url }).url === parsed.url);
+    const registered = listings.some((listing) => listing.url === parsed.url);
     if (!registered) {
       return json({ ok: false, code: 'not_registered', error: 'registry scoring is limited to registered URLs' }, 403);
     }

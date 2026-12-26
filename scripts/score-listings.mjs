@@ -27,12 +27,23 @@ function isValidScore(body) {
     && CHECK_SETS.includes(body.check_set);
 }
 
-async function failureCode(resp) {
+function platformErrorCode(text) {
+  const code = text.match(/(?:error code:\s*|cf-error-code">\s*|\berror\s+)(1\d{3})\b/i)?.[1];
+  return code ? ` cloudflare error ${code}` : '';
+}
+
+function targetFailure({ code, error }) {
+  if (code !== 'audit_failed' || typeof error !== 'string') return '';
+  return `: ${error.split(': ').at(-1).slice(0, 60)}`;
+}
+
+async function failureDetail(resp) {
+  const text = await resp.text().catch(() => '');
   try {
-    const body = await resp.json();
-    return typeof body?.code === 'string' ? ` ${body.code.slice(0, 40)}` : '';
+    const body = JSON.parse(text);
+    return typeof body?.code === 'string' ? ` ${body.code.slice(0, 40)}${targetFailure(body)}` : '';
   } catch {
-    return '';
+    return platformErrorCode(text);
   }
 }
 
@@ -50,7 +61,7 @@ async function scoreListing({ listing, endpoint, base, token, fetchImpl, now }) 
         'x-registry-score': '1', 'user-agent': `ai-product-index-scorer (+${base})`,
       },
     });
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}${await failureCode(resp)}`);
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}${await failureDetail(resp)}`);
     const body = await resp.json();
     if (!body.ok) throw new Error('audit did not succeed');
     if (!isValidScore(body)) throw new Error('invalid score response');

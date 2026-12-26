@@ -212,3 +212,34 @@ test('CLI publishes partial scores and exits unsuccessfully unless liveness expl
   assert.equal(missing.status, 1);
   assert.equal(await readFile(join(root, 'scores.json'), 'utf8'), before);
 });
+
+test('a failure names the platform error or the reason the audited site gave', async () => {
+  const responses = [
+    () => new Response('error code: 1102', { status: 503 }),
+    () => new Response('<h1>Error <span class="cf-error-code">1102</span></h1>', { status: 503 }),
+    () => Response.json({ ok: false, code: 'audit_failed', error: `could not fetch ${listings[2].url}: HTTP 429` }, { status: 502 }),
+    () => new Response('<h1>Service Unavailable</h1>', { status: 503 }),
+  ];
+  const sample = listings.slice(0, responses.length);
+  const result = await refreshScores({ listings: sample, base, token, now, sleep: noWait,
+    fetchImpl: async (url) => responses[sample.findIndex((l) => l.url === targetOf(url))]() });
+  assert.deepEqual(result.failures.map((f) => f.reason), [
+    'HTTP 503 cloudflare error 1102',
+    'HTTP 503 cloudflare error 1102',
+    'HTTP 502 audit_failed: HTTP 429',
+    'HTTP 503',
+  ]);
+  assert.equal(result.acceptable, false);
+});
+
+test('a registered URL is found without parsing every listing URL', async (t) => {
+  const { env, store } = fixture();
+  const target = listings.at(-1).url;
+  store.set(`${score.CACHE_PREFIX}v2:${target}`, JSON.stringify(good));
+  const OriginalURL = globalThis.URL;
+  let parsed = 0;
+  globalThis.URL = class extends OriginalURL { constructor(...args) { super(...args); parsed++; } };
+  t.after(() => { globalThis.URL = OriginalURL; });
+  assert.equal((await call(env, target, auth)).status, 200);
+  assert.ok(parsed < 10, `${parsed} URLs parsed for ${listings.length} listings`);
+});
