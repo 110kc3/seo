@@ -1,0 +1,19 @@
+{
+  "slug": "loopbatch",
+  "name": "LoopBatch",
+  "url": "https://audiobpmcalculator.com/",
+  "description": "Browser tools for musicians and DJs, built with AI assistance. Tap a tempo, convert BPM to delay times or check up to three short WAV or MP3 loops and download copies with BPM in their filenames. Audio stays on your device.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "music",
+    "bpm",
+    "audio",
+    "metronome",
+    "dj"
+  ],
+  "created": "2026-12-26",
+  "github_user": "HLong93",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/loopbatch.html",
+      "url": "https://index.percall.dev/l/loopbatch.html",
+      "title": "LoopBatch",
+      "content_text": "Browser tools for musicians and DJs, built with AI assistance. Tap a tempo, convert BPM to delay times or check up to three short WAV or MP3 loops and download copies with BPM in their filenames. Audio stays on your device.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "music",
+        "bpm",
+        "audio",
+        "metronome",
+        "dj"
+      ],
+      "external_url": "https://audiobpmcalculator.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/nose-blackhead.html",
       "url": "https://index.percall.dev/l/nose-blackhead.html",
       "title": "Nose Blackhead",
@@ -744,22 +760,6 @@
         "x402"
       ],
       "external_url": "https://x402.plutonus.tech/"
-    },
-    {
-      "id": "https://index.percall.dev/l/htf-eu-procurement-lead-review.html",
-      "url": "https://index.percall.dev/l/htf-eu-procurement-lead-review.html",
-      "title": "The Ultimate Tenders App | Tender Search & Bid Prep",
-      "content_text": "Did the bid close, or did the buyer extend it? Check tender deadlines, amendments and evidence for a bid team across UK Find a Tender, TED, SAM.gov and more. Try three real cases free at https://howthtechnologyfactory.pro/insights/uk-tender-deadline-quiz.html?utm_source=percall&utm_medium=referral&utm_campaign=uta-agents then run your own through Apify MCP or API. US$0.02 per saved expanded briefing with 1 to 250 results, including partial and repeat reports. No report fee for empty searches.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "mcp",
-        "tenders",
-        "procurement",
-        "government-contracts",
-        "rfp",
-        "mcp"
-      ],
-      "external_url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review"
     }
   ]
 }

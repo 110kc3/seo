@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>LoopBatch</title>
+    <link>https://index.percall.dev/l/loopbatch.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/loopbatch.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Browser tools for musicians and DJs, built with AI assistance. Tap a tempo, convert BPM to delay times or check up to three short WAV or MP3 loops and download copies with BPM in their filenames. Audio stays on your device.</description>
+  </item>
+  <item>
     <title>Nose Blackhead</title>
     <link>https://index.percall.dev/l/nose-blackhead.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/nose-blackhead.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Search public Douyin videos and image posts across up to 20 keywords. See which keywords matched each post in deduplicated JSON. Add creator profiles, research reports, image downloads and watermark-free MP4s when available. Get an unsigned quote, then pay 0.0025 USDC per billable result plus 0.0005 USDC per billable MP4 on Base via x402 v2 upto with Permit2. Retrieve results asynchronously.</description>
-  </item>
-  <item>
-    <title>The Ultimate Tenders App | Tender Search &amp; Bid Prep</title>
-    <link>https://index.percall.dev/l/htf-eu-procurement-lead-review.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/htf-eu-procurement-lead-review.html</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Did the bid close, or did the buyer extend it? Check tender deadlines, amendments and evidence for a bid team across UK Find a Tender, TED, SAM.gov and more. Try three real cases free at https://howthtechnologyfactory.pro/insights/uk-tender-deadline-quiz.html?utm_source=percall&amp;utm_medium=referral&amp;utm_campaign=uta-agents then run your own through Apify MCP or API. US$0.02 per saved expanded briefing with 1 to 250 results, including partial and repeat reports. No report fee for empty searches.</description>
   </item>
 </channel>
 </rss>
