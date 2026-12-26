@@ -1,7 +1,25 @@
 {
-  "count": 611,
+  "count": 612,
   "updated": "2026-12-26",
   "listings": [
+    {
+      "slug": "face-scorecard",
+      "name": "Face Scorecard",
+      "url": "https://facescorecard.com/",
+      "description": "Compare two profile photos and see which framing or lighting cues to change on a retake. The browser report shows facial landmarks, pose and symmetry measurements alongside a score range. Built-in example portraits let readers try it without an account or a personal photo. Submitted on behalf of Face Scorecard.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "photography",
+        "profile-photo",
+        "face-shape",
+        "computer-vision"
+      ],
+      "created": "2026-12-26",
+      "github_user": "franklinjobs617-jpg",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "loopbatch",
       "name": "LoopBatch",

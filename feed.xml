@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Face Scorecard</title>
+    <link>https://index.percall.dev/l/face-scorecard.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/face-scorecard.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Compare two profile photos and see which framing or lighting cues to change on a retake. The browser report shows facial landmarks, pose and symmetry measurements alongside a score range. Built-in example portraits let readers try it without an account or a personal photo. Submitted on behalf of Face Scorecard.</description>
+  </item>
+  <item>
     <title>LoopBatch</title>
     <link>https://index.percall.dev/l/loopbatch.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/loopbatch.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>码愿 WishToApp 多模型 API 中转：GPT、Claude、Grok、DeepSeek、Kimi、MiniMax与图像生成，分组计费，自助接入。</description>
-  </item>
-  <item>
-    <title>Plutonus Douyin Scraper API</title>
-    <link>https://index.percall.dev/l/plutonus-douyin-search-api.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/plutonus-douyin-search-api.html</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Search public Douyin videos and image posts across up to 20 keywords. See which keywords matched each post in deduplicated JSON. Add creator profiles, research reports, image downloads and watermark-free MP4s when available. Get an unsigned quote, then pay 0.0025 USDC per billable result plus 0.0005 USDC per billable MP4 on Base via x402 v2 upto with Permit2. Retrieve results asynchronously.</description>
   </item>
 </channel>
 </rss>

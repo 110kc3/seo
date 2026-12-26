@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/face-scorecard.html",
+      "url": "https://index.percall.dev/l/face-scorecard.html",
+      "title": "Face Scorecard",
+      "content_text": "Compare two profile photos and see which framing or lighting cues to change on a retake. The browser report shows facial landmarks, pose and symmetry measurements alongside a score range. Built-in example portraits let readers try it without an account or a personal photo. Submitted on behalf of Face Scorecard.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "photography",
+        "profile-photo",
+        "face-shape",
+        "computer-vision"
+      ],
+      "external_url": "https://facescorecard.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/loopbatch.html",
       "url": "https://index.percall.dev/l/loopbatch.html",
       "title": "LoopBatch",
@@ -744,22 +759,6 @@
         "deepseek"
       ],
       "external_url": "https://sub2api.wishtoapp.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/plutonus-douyin-search-api.html",
-      "url": "https://index.percall.dev/l/plutonus-douyin-search-api.html",
-      "title": "Plutonus Douyin Scraper API",
-      "content_text": "Search public Douyin videos and image posts across up to 20 keywords. See which keywords matched each post in deduplicated JSON. Add creator profiles, research reports, image downloads and watermark-free MP4s when available. Get an unsigned quote, then pay 0.0025 USDC per billable result plus 0.0005 USDC per billable MP4 on Base via x402 v2 upto with Permit2. Retrieve results asynchronously.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "api",
-        "douyin",
-        "keyword-search",
-        "social-media",
-        "creator-research",
-        "x402"
-      ],
-      "external_url": "https://x402.plutonus.tech/"
     }
   ]
 }

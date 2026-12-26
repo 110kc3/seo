@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 611 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 612 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (611)
+## All listings (612)
+
+### Face Scorecard (face-scorecard)
+- url: https://facescorecard.com/
+- category: app · pricing: free · tags: photography, profile-photo, face-shape, computer-vision
+- Compare two profile photos and see which framing or lighting cues to change on a retake. The browser report shows facial landmarks, pose and symmetry measurements alongside a score range. Built-in example portraits let readers try it without an account or a personal photo. Submitted on behalf of Face Scorecard.
+- listing JSON: https://index.percall.dev/listings/face-scorecard.json
+- listing page: https://index.percall.dev/l/face-scorecard.html
 
 ### LoopBatch (loopbatch)
 - url: https://audiobpmcalculator.com/
