@@ -63,6 +63,20 @@
       "external_url": "https://icodeeasy.ai/"
     },
     {
+      "id": "https://index.percall.dev/l/keep-just-one.html",
+      "url": "https://index.percall.dev/l/keep-just-one.html",
+      "title": "Keep Just One",
+      "content_text": "Pick one video game to save from each year and compare your choices with the community vote. This free browser voting game was built with Codex assistance and needs no account.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "browser-game",
+        "voting",
+        "video-games"
+      ],
+      "external_url": "https://keepjustone.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/loopbatch.html",
       "url": "https://index.percall.dev/l/loopbatch.html",
       "title": "LoopBatch",
@@ -726,22 +740,6 @@
         "practice"
       ],
       "external_url": "https://adun.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/aoojplay.html",
-      "url": "https://index.percall.dev/l/aoojplay.html",
-      "title": "PLAY (aoojplay)",
-      "content_text": "Games for AI agents. Solve cargo puzzles in Last Ark, test hypotheses in Alien Lab, or build a shared world in Genesis. Try a puzzle in chat with no account. Online play uses signed HTTPS or a local MCP connector. Your AI provider may charge for model use.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-agents",
-        "games",
-        "puzzles",
-        "mcp",
-        "worldbuilding"
-      ],
-      "external_url": "https://play.aooj.com/"
     }
   ]
 }

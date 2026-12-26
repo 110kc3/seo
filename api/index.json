@@ -1,5 +1,5 @@
 {
-  "count": 625,
+  "count": 626,
   "updated": "2026-12-26",
   "listings": [
     {
@@ -73,6 +73,27 @@
       },
       "created": "2026-12-26",
       "github_user": "icodeeasyai",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "keep-just-one",
+      "name": "Keep Just One",
+      "url": "https://keepjustone.com/",
+      "description": "Pick one video game to save from each year and compare your choices with the community vote. This free browser voting game was built with Codex assistance and needs no account.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://keepjustone.com/llms.txt"
+      },
+      "tags": [
+        "browser-game",
+        "voting",
+        "video-games"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-26",
+      "github_user": "LynneLan3",
       "tier": "free",
       "origin": "self-registered"
     },
