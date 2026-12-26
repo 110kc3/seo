@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 608 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 609 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (608)
+## All listings (609)
+
+### Reply Ribbon (reply-ribbon)
+- url: https://proofwork-desk.pages.dev/reply-ribbon/?ref=demo
+- category: other · pricing: freemium · tags: wedding-planning, vendor-tracking, customization
+- AI-assisted customization service for couples tracking wedding supplier replies. Try four fictional suppliers in the free browser worksheet. Check who needs an answer today, record what a quote includes and save a local backup. The US$12 commission delivers one offline HTML tracker with up to three extra text fields, a printable shortlist and one revision. Send field names only after arranging a reply. No supplier list, automatic messages or live AI processing.
+- listing JSON: https://index.percall.dev/listings/reply-ribbon.json
+- listing page: https://index.percall.dev/l/reply-ribbon.html
 
 ### Baywick (baywick)
 - url: https://www.baywick.co.uk/
