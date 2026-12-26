@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 629 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 630 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (629)
+## All listings (630)
 
 ### Aelunae (aelunae)
 - url: https://aelunae.com/
@@ -470,6 +470,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://tiertool.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/tiertool.json
 - listing page: https://index.percall.dev/l/tiertool.html
+
+### Vicelet (vicelet)
+- url: https://vicelet.com/
+- category: app · pricing: free · tags: quiz, self-reflection, browser-app
+- Take a free self-reflection quiz about the seven deadly sins. Answer 21 original statements, compare seven scores and save an illustrated result card. The browser app was built with Codex assistance.
+- llms_txt: https://vicelet.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/vicelet.json
+- listing page: https://index.percall.dev/l/vicelet.html
 
 ### Wide Table Proof (wide-table-proof)
 - url: https://proofwork-desk.pages.dev/wide-table/?ref=demo

@@ -283,6 +283,20 @@
       "external_url": "https://tiertool.com/"
     },
     {
+      "id": "https://index.percall.dev/l/vicelet.html",
+      "url": "https://index.percall.dev/l/vicelet.html",
+      "title": "Vicelet",
+      "content_text": "Take a free self-reflection quiz about the seven deadly sins. Answer 21 original statements, compare seven scores and save an illustrated result card. The browser app was built with Codex assistance.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "quiz",
+        "self-reflection",
+        "browser-app"
+      ],
+      "external_url": "https://vicelet.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/wide-table-proof.html",
       "url": "https://index.percall.dev/l/wide-table-proof.html",
       "title": "Wide Table Proof",
@@ -721,21 +735,6 @@
         "mcp"
       ],
       "external_url": "https://overdrivelab.com/agents"
-    },
-    {
-      "id": "https://index.percall.dev/l/vooqi.html",
-      "url": "https://index.percall.dev/l/vooqi.html",
-      "title": "Vooqi / 伍六七API",
-      "content_text": "Vooqi (伍六七API) is an AI API relay service with a public model and pricing catalogue and an integration guide. The service uses prepaid, usage-based billing. The operator offers WeChat, Alipay and USDT payments. Contact: QQ 2156941059; email 2156941059@qq.com.",
-      "date_published": "2026-12-22T00:00:00Z",
-      "tags": [
-        "api",
-        "ai-api",
-        "api-gateway",
-        "llm",
-        "developer-tools"
-      ],
-      "external_url": "https://vooqi.xyz/"
     }
   ]
 }

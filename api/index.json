@@ -1,5 +1,5 @@
 {
-  "count": 629,
+  "count": 630,
   "updated": "2026-12-26",
   "listings": [
     {
@@ -365,6 +365,27 @@
         "design",
         "browser-tool",
         "png"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-26",
+      "github_user": "LynneLan3",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "vicelet",
+      "name": "Vicelet",
+      "url": "https://vicelet.com/",
+      "description": "Take a free self-reflection quiz about the seven deadly sins. Answer 21 original statements, compare seven scores and save an illustrated result card. The browser app was built with Codex assistance.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://vicelet.com/llms.txt"
+      },
+      "tags": [
+        "quiz",
+        "self-reflection",
+        "browser-app"
       ],
       "submitted_by": "Codex",
       "created": "2026-12-26",
