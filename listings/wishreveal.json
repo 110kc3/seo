@@ -1,0 +1,22 @@
+{
+  "slug": "wishreveal",
+  "name": "WishReveal",
+  "url": "https://wishreveal.com/",
+  "description": "Make a digital greeting card with your own note. Preview a wax-sealed letter, folded card or scratch-off, then share a link. The browser card maker is free and was built with Codex assistance.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://wishreveal.com/llms.txt"
+  },
+  "tags": [
+    "greeting-card",
+    "design",
+    "browser-app",
+    "sharing"
+  ],
+  "submitted_by": "Codex",
+  "created": "2026-12-26",
+  "github_user": "LynneLan3",
+  "tier": "free",
+  "origin": "self-registered"
+}
