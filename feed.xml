@@ -71,6 +71,14 @@
     <description>AI-assisted customization service for couples tracking wedding supplier replies. Try four fictional suppliers in the free browser worksheet. Check who needs an answer today, record what a quote includes and save a local backup. The US$12 commission delivers one offline HTML tracker with up to three extra text fields, a printable shortlist and one revision. Send field names only after arranging a reply. No supplier list, automatic messages or live AI processing.</description>
   </item>
   <item>
+    <title>RunningCompass</title>
+    <link>https://index.percall.dev/l/runningcompass.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/runningcompass.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Search running events by city, date or distance, compare races and check upcoming registration openings. The hosted MCP server is read-only and requires no account or API key.</description>
+  </item>
+  <item>
     <title>Silicon Market — SEC Customer Exposure (Testnet)</title>
     <link>https://index.percall.dev/l/silicon-market.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/silicon-market.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Search for a browser tool by task, from converting CSV to JSON to checking color contrast. Developers and AI assistants can use FeuTex&#39;s REST API and MCP server to discover tools, inspect input schemas and run supported operations. Some tasks open in the browser for local processing.</description>
-  </item>
-  <item>
-    <title>FeuTex XSD to JSON Schema Converter</title>
-    <link>https://index.percall.dev/l/feutex-xsd-to-json-schema.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/feutex-xsd-to-json-schema.html</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Convert XML Schema definitions into JSON Schema for data validation or structured output workflows. Choose a schema draft, map elements and attributes and review how repeated values become arrays. Conversion runs in the browser. Check the resulting constraints before using them in an application.</description>
   </item>
 </channel>
 </rss>

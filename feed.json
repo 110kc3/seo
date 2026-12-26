@@ -120,6 +120,21 @@
       "external_url": "https://proofwork-desk.pages.dev/reply-ribbon/?ref=demo"
     },
     {
+      "id": "https://index.percall.dev/l/runningcompass.html",
+      "url": "https://index.percall.dev/l/runningcompass.html",
+      "title": "RunningCompass",
+      "content_text": "Search running events by city, date or distance, compare races and check upcoming registration openings. The hosted MCP server is read-only and requires no account or API key.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "mcp",
+        "running",
+        "sports",
+        "events",
+        "race-calendar"
+      ],
+      "external_url": "https://www.runningcompass.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/silicon-market.html",
       "url": "https://index.percall.dev/l/silicon-market.html",
       "title": "Silicon Market — SEC Customer Exposure (Testnet)",
@@ -732,22 +747,6 @@
         "text-processing"
       ],
       "external_url": "https://feutex.com/tools/"
-    },
-    {
-      "id": "https://index.percall.dev/l/feutex-xsd-to-json-schema.html",
-      "url": "https://index.percall.dev/l/feutex-xsd-to-json-schema.html",
-      "title": "FeuTex XSD to JSON Schema Converter",
-      "content_text": "Convert XML Schema definitions into JSON Schema for data validation or structured output workflows. Choose a schema draft, map elements and attributes and review how repeated values become arrays. Conversion runs in the browser. Check the resulting constraints before using them in an application.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "app",
-        "json-schema",
-        "xml",
-        "xsd",
-        "structured-output",
-        "developer-tools"
-      ],
-      "external_url": "https://feutex.com/tools/online-xsd-to-json-schema-converter.html"
     }
   ]
 }

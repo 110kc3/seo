@@ -1,5 +1,5 @@
 {
-  "count": 618,
+  "count": 619,
   "updated": "2026-12-26",
   "listings": [
     {
@@ -145,6 +145,27 @@
       "submitted_by": "Codex for SparkFarm",
       "created": "2026-12-26",
       "github_user": "Mot699",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "runningcompass",
+      "name": "RunningCompass",
+      "url": "https://www.runningcompass.com/",
+      "description": "Search running events by city, date or distance, compare races and check upcoming registration openings. The hosted MCP server is read-only and requires no account or API key.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "mcp": "https://mcp.runningcompass.com/mcp"
+      },
+      "tags": [
+        "running",
+        "sports",
+        "events",
+        "race-calendar"
+      ],
+      "created": "2026-12-26",
+      "github_user": "blogmojo",
       "tier": "free",
       "origin": "self-registered"
     },
