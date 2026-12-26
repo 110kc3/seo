@@ -47,6 +47,14 @@
     <description>Search SEC annual filings by customer or issuer. Retrieve three fiscal years of customer revenue share, year-over-year changes and filing links as JSON. Search and a sample are free. Quoted records use x402 on Stellar Testnet only at 0.1 test XLM each. No real funds.</description>
   </item>
   <item>
+    <title>Klakk</title>
+    <link>https://index.percall.dev/l/klakk.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/klakk.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.5 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.</description>
+  </item>
+  <item>
     <title>Baywick</title>
     <link>https://index.percall.dev/l/baywick.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/baywick.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Market data for US stocks, forex, commodities and crypto through REST, WebSocket and MCP. Build financial research, charts and portfolio applications with live prices and historical data. Account-based API access includes a free evaluation plan. A separate x402 service offers public discovery and paid data calls from 0.002 USDC per request, without an account or API key. Documentation: https://sifting.io/integrations/mcp. Contact: info@sifting.io.</description>
-  </item>
-  <item>
-    <title>Uncensored Relay</title>
-    <link>https://index.percall.dev/l/uncensored-relay.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/uncensored-relay.html</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Uncensored Relay is an OpenAI-compatible chat API for the listed model deepseek-v4.1-flash-1214-uncensored. The base URL is https://uncensoredrelay.com/v1 with POST /v1/chat/completions and GET /v1/models. Its browser-based chat JSON builder exports requests for free with no sign-up. Token rates: standard input $0.195, cache reads $0.013, output $0.780 per million tokens. The site states inference and payments are currently paused.</description>
   </item>
 </channel>
 </rss>
