@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/aelunae.html",
+      "url": "https://index.percall.dev/l/aelunae.html",
+      "title": "Aelunae",
+      "content_text": "A desktop AI you can redirect by voice. Choose a window, correct an action as it runs, or name several files in one reply. Keep chatting while background tasks run and review tracked edits file by file. Free test builds for Windows (unsigned), Apple silicon Mac (unnotarized) and Linux. Multi-select voice replies need Windows or Mac R3 and a local speech model. Bring your own local model or provider. Provider fees may apply.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "desktop-assistant",
+        "voice-control",
+        "computer-use",
+        "productivity",
+        "local-models"
+      ],
+      "external_url": "https://jiuyue0820.github.io/Aelunae/"
+    },
+    {
       "id": "https://index.percall.dev/l/face-scorecard.html",
       "url": "https://index.percall.dev/l/face-scorecard.html",
       "title": "Face Scorecard",
@@ -743,22 +759,6 @@
         "face-analysis"
       ],
       "external_url": "https://mypslscale.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/siftingio.html",
-      "url": "https://index.percall.dev/l/siftingio.html",
-      "title": "SiftingIO Market Data API",
-      "content_text": "Market data for US stocks, forex, commodities and crypto through REST, WebSocket and MCP. Build financial research, charts and portfolio applications with live prices and historical data. Account-based API access includes a free evaluation plan. A separate x402 service offers public discovery and paid data calls from 0.002 USDC per request, without an account or API key. Documentation: https://sifting.io/integrations/mcp. Contact: info@sifting.io.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "api",
-        "market-data",
-        "finance",
-        "x402",
-        "mcp",
-        "historical-data"
-      ],
-      "external_url": "https://sifting.io"
     }
   ]
 }
