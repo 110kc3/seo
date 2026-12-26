@@ -67,6 +67,22 @@
       "external_url": "https://proofwork-desk.pages.dev/reply-ribbon/?ref=demo"
     },
     {
+      "id": "https://index.percall.dev/l/silicon-market.html",
+      "url": "https://index.percall.dev/l/silicon-market.html",
+      "title": "Silicon Market — SEC Customer Exposure (Testnet)",
+      "content_text": "Search SEC annual filings by customer or issuer. Retrieve three fiscal years of customer revenue share, year-over-year changes and filing links as JSON. Search and a sample are free. Quoted records use x402 on Stellar Testnet only at 0.1 test XLM each. No real funds.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "api",
+        "sec-filings",
+        "x402",
+        "stellar-testnet",
+        "financial-data",
+        "customer-exposure"
+      ],
+      "external_url": "https://api.siliconmkt.com/agents"
+    },
+    {
       "id": "https://index.percall.dev/l/baywick.html",
       "url": "https://index.percall.dev/l/baywick.html",
       "title": "Baywick",
@@ -743,22 +759,6 @@
         "uncensored"
       ],
       "external_url": "https://uncensoredrelay.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/wishtoapp.html",
-      "url": "https://index.percall.dev/l/wishtoapp.html",
-      "title": "码愿 WishToApp",
-      "content_text": "码愿 WishToApp 多模型 API 中转：GPT、Claude、Grok、DeepSeek、Kimi、MiniMax与图像生成，分组计费，自助接入。",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "api",
-        "llm",
-        "api-gateway",
-        "openai-compatible",
-        "claude",
-        "deepseek"
-      ],
-      "external_url": "https://sub2api.wishtoapp.com"
     }
   ]
 }

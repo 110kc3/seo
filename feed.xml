@@ -39,6 +39,14 @@
     <description>AI-assisted customization service for couples tracking wedding supplier replies. Try four fictional suppliers in the free browser worksheet. Check who needs an answer today, record what a quote includes and save a local backup. The US$12 commission delivers one offline HTML tracker with up to three extra text fields, a printable shortlist and one revision. Send field names only after arranging a reply. No supplier list, automatic messages or live AI processing.</description>
   </item>
   <item>
+    <title>Silicon Market — SEC Customer Exposure (Testnet)</title>
+    <link>https://index.percall.dev/l/silicon-market.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/silicon-market.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Search SEC annual filings by customer or issuer. Retrieve three fiscal years of customer revenue share, year-over-year changes and filing links as JSON. Search and a sample are free. Quoted records use x402 on Stellar Testnet only at 0.1 test XLM each. No real funds.</description>
+  </item>
+  <item>
     <title>Baywick</title>
     <link>https://index.percall.dev/l/baywick.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/baywick.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Uncensored Relay is an OpenAI-compatible chat API for the listed model deepseek-v4.1-flash-1214-uncensored. The base URL is https://uncensoredrelay.com/v1 with POST /v1/chat/completions and GET /v1/models. Its browser-based chat JSON builder exports requests for free with no sign-up. Token rates: standard input $0.195, cache reads $0.013, output $0.780 per million tokens. The site states inference and payments are currently paused.</description>
-  </item>
-  <item>
-    <title>码愿 WishToApp</title>
-    <link>https://index.percall.dev/l/wishtoapp.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/wishtoapp.html</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>码愿 WishToApp 多模型 API 中转：GPT、Claude、Grok、DeepSeek、Kimi、MiniMax与图像生成，分组计费，自助接入。</description>
   </item>
 </channel>
 </rss>

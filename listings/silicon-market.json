@@ -1,0 +1,23 @@
+{
+  "slug": "silicon-market",
+  "name": "Silicon Market — SEC Customer Exposure (Testnet)",
+  "url": "https://api.siliconmkt.com/agents",
+  "description": "Search SEC annual filings by customer or issuer. Retrieve three fiscal years of customer revenue share, year-over-year changes and filing links as JSON. Search and a sample are free. Quoted records use x402 on Stellar Testnet only at 0.1 test XLM each. No real funds.",
+  "category": "api",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://api.siliconmkt.com/llms.txt",
+    "openapi": "https://api.siliconmkt.com/openapi.json"
+  },
+  "tags": [
+    "sec-filings",
+    "x402",
+    "stellar-testnet",
+    "financial-data",
+    "customer-exposure"
+  ],
+  "created": "2026-12-26",
+  "github_user": "bythesound-rgb",
+  "tier": "free",
+  "origin": "self-registered"
+}
