@@ -135,6 +135,21 @@
       "external_url": "https://proofwork-desk.pages.dev/reply-ribbon/?ref=demo"
     },
     {
+      "id": "https://index.percall.dev/l/retypeimage.html",
+      "url": "https://index.percall.dev/l/retypeimage.html",
+      "title": "RetypeImage",
+      "content_text": "Change text in a finished screenshot or product label without the original design file. Select a detected line or draw a box, type the replacement and compare it with the original before exporting a full-size PNG. Try the coffee bag example without uploading a file. Submitted on behalf of RetypeImage.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "image-editing",
+        "ocr",
+        "screenshots",
+        "typography"
+      ],
+      "external_url": "https://retypeimage.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/runningcompass.html",
       "url": "https://index.percall.dev/l/runningcompass.html",
       "title": "RunningCompass",
@@ -731,21 +746,6 @@
         "offline"
       ],
       "external_url": "https://feutex.com/tools/calculator-tool-for-llm.html"
-    },
-    {
-      "id": "https://index.percall.dev/l/feutex-image-to-text-ocr.html",
-      "url": "https://index.percall.dev/l/feutex-image-to-text-ocr.html",
-      "title": "FeuTex Image to Text OCR",
-      "content_text": "Extract printed English text from a PNG, JPEG or WebP image to use in a document or an AI prompt. Recognition runs on the device with a bundled OCR engine. Open the tool locally to select the image and review the result.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "app",
-        "ocr",
-        "image-to-text",
-        "document-processing",
-        "local-processing"
-      ],
-      "external_url": "https://feutex.com/tools/online-text-converter-from-image.html"
     }
   ]
 }

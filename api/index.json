@@ -1,5 +1,5 @@
 {
-  "count": 621,
+  "count": 622,
   "updated": "2026-12-26",
   "listings": [
     {
@@ -163,6 +163,24 @@
       "submitted_by": "Codex for SparkFarm",
       "created": "2026-12-26",
       "github_user": "Mot699",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "retypeimage",
+      "name": "RetypeImage",
+      "url": "https://retypeimage.com/",
+      "description": "Change text in a finished screenshot or product label without the original design file. Select a detected line or draw a box, type the replacement and compare it with the original before exporting a full-size PNG. Try the coffee bag example without uploading a file. Submitted on behalf of RetypeImage.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "image-editing",
+        "ocr",
+        "screenshots",
+        "typography"
+      ],
+      "created": "2026-12-26",
+      "github_user": "franklinjobs617-jpg",
       "tier": "free",
       "origin": "self-registered"
     },

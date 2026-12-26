@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 621 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 622 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (621)
+## All listings (622)
 
 ### Aelunae (aelunae)
 - url: https://aelunae.com/
@@ -389,6 +389,13 @@ A response does not verify authentication, payment or tool behavior.
 - AI-assisted customization service for couples tracking wedding supplier replies. Try four fictional suppliers in the free browser worksheet. Check who needs an answer today, record what a quote includes and save a local backup. The US$12 commission delivers one offline HTML tracker with up to three extra text fields, a printable shortlist and one revision. Send field names only after arranging a reply. No supplier list, automatic messages or live AI processing.
 - listing JSON: https://index.percall.dev/listings/reply-ribbon.json
 - listing page: https://index.percall.dev/l/reply-ribbon.html
+
+### RetypeImage (retypeimage)
+- url: https://retypeimage.com/
+- category: app · pricing: free · tags: image-editing, ocr, screenshots, typography
+- Change text in a finished screenshot or product label without the original design file. Select a detected line or draw a box, type the replacement and compare it with the original before exporting a full-size PNG. Try the coffee bag example without uploading a file. Submitted on behalf of RetypeImage.
+- listing JSON: https://index.percall.dev/listings/retypeimage.json
+- listing page: https://index.percall.dev/l/retypeimage.html
 
 ### RunningCompass (runningcompass)
 - url: https://www.runningcompass.com/
