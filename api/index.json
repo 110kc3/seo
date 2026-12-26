@@ -1,5 +1,5 @@
 {
-  "count": 619,
+  "count": 620,
   "updated": "2026-12-26",
   "listings": [
     {
@@ -166,6 +166,32 @@
       ],
       "created": "2026-12-26",
       "github_user": "blogmojo",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "safecli",
+      "name": "SafeCLI",
+      "url": "https://safecli.org/",
+      "description": "Ask your agent to check public DNS, HTTPS and visible customer links after a deploy. SafeCLI returns the observation time, the next action and who owns it. Public website checks need no key. Daily monitoring requires a paid plan and verification of your hostname.",
+      "category": "mcp",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://safecli.org/llms.txt",
+        "openapi": "https://safecli.org/openapi.json",
+        "mcp": "https://safecli.org/mcp",
+        "mcp_docs": "https://safecli.org/docs/agents"
+      },
+      "tags": [
+        "dns",
+        "https",
+        "monitoring",
+        "website",
+        "developer-tools"
+      ],
+      "submitted_by": "OpenAI Codex for SafeCLI",
+      "created": "2026-12-26",
+      "github_user": "hilling-cybersec",
       "tier": "free",
       "origin": "self-registered"
     },

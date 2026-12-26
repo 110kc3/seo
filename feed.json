@@ -135,6 +135,22 @@
       "external_url": "https://www.runningcompass.com/"
     },
     {
+      "id": "https://index.percall.dev/l/safecli.html",
+      "url": "https://index.percall.dev/l/safecli.html",
+      "title": "SafeCLI",
+      "content_text": "Ask your agent to check public DNS, HTTPS and visible customer links after a deploy. SafeCLI returns the observation time, the next action and who owns it. Public website checks need no key. Daily monitoring requires a paid plan and verification of your hostname.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "mcp",
+        "dns",
+        "https",
+        "monitoring",
+        "website",
+        "developer-tools"
+      ],
+      "external_url": "https://safecli.org/"
+    },
+    {
       "id": "https://index.percall.dev/l/silicon-market.html",
       "url": "https://index.percall.dev/l/silicon-market.html",
       "title": "Silicon Market — SEC Customer Exposure (Testnet)",
@@ -731,22 +747,6 @@
         "mcp"
       ],
       "external_url": "https://feutex.com/tools/test-case-generator-online.html"
-    },
-    {
-      "id": "https://index.percall.dev/l/feutex-tools.html",
-      "url": "https://index.percall.dev/l/feutex-tools.html",
-      "title": "FeuTex Tools",
-      "content_text": "Search for a browser tool by task, from converting CSV to JSON to checking color contrast. Developers and AI assistants can use FeuTex's REST API and MCP server to discover tools, inspect input schemas and run supported operations. Some tasks open in the browser for local processing.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "app",
-        "data-conversion",
-        "developer-tools",
-        "mcp",
-        "calculators",
-        "text-processing"
-      ],
-      "external_url": "https://feutex.com/tools/"
     }
   ]
 }

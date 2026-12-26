@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 619 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 620 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (619)
+## All listings (620)
 
 ### Aelunae (aelunae)
 - url: https://aelunae.com/
@@ -390,6 +390,17 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mcp.runningcompass.com/mcp
 - listing JSON: https://index.percall.dev/listings/runningcompass.json
 - listing page: https://index.percall.dev/l/runningcompass.html
+
+### SafeCLI (safecli)
+- url: https://safecli.org/
+- category: mcp · pricing: freemium · tags: dns, https, monitoring, website, developer-tools
+- Ask your agent to check public DNS, HTTPS and visible customer links after a deploy. SafeCLI returns the observation time, the next action and who owns it. Public website checks need no key. Daily monitoring requires a paid plan and verification of your hostname.
+- llms_txt: https://safecli.org/llms.txt
+- openapi: https://safecli.org/openapi.json
+- mcp: https://safecli.org/mcp
+- mcp_docs: https://safecli.org/docs/agents
+- listing JSON: https://index.percall.dev/listings/safecli.json
+- listing page: https://index.percall.dev/l/safecli.html
 
 ### Silicon Market — SEC Customer Exposure (Testnet) (silicon-market)
 - url: https://api.siliconmkt.com/agents
