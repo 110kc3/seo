@@ -229,6 +229,17 @@
       "external_url": "https://api.siliconmkt.com/agents"
     },
     {
+      "id": "https://index.percall.dev/l/tech-meridian-data-api.html",
+      "url": "https://index.percall.dev/l/tech-meridian-data-api.html",
+      "title": "Tech Meridian Data API",
+      "content_text": "Compare token prices across AI models and retrieve current pricing data in JSON without an API key. Pro adds historical exports.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "api"
+      ],
+      "external_url": "https://techmeridian.news/models/data-api"
+    },
+    {
       "id": "https://index.percall.dev/l/wide-table-proof.html",
       "url": "https://index.percall.dev/l/wide-table-proof.html",
       "title": "Wide Table Proof",
@@ -731,22 +742,6 @@
         "worldbuilding"
       ],
       "external_url": "https://play.aooj.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/arpamail.html",
-      "url": "https://index.percall.dev/l/arpamail.html",
-      "title": "Arpamail",
-      "content_text": "Cold email infrastructure for agencies and sales teams. Set up Google Workspace and Microsoft 365 mailboxes on domains you own, configure SPF, DKIM and DMARC, monitor warm-up and export mailboxes to your sequencer. Use the hosted MCP server to manage mailboxes from an authorized workspace.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "mcp",
-        "cold-email",
-        "mailboxes",
-        "google-workspace",
-        "microsoft-365",
-        "email-deliverability"
-      ],
-      "external_url": "https://arpamail.com/"
     }
   ]
 }

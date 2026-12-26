@@ -1,0 +1,12 @@
+{
+  "slug": "tech-meridian-data-api",
+  "name": "Tech Meridian Data API",
+  "url": "https://techmeridian.news/models/data-api",
+  "description": "Compare token prices across AI models and retrieve current pricing data in JSON without an API key. Pro adds historical exports.",
+  "category": "api",
+  "pricing": "freemium",
+  "created": "2026-12-26",
+  "github_user": "mreshetov",
+  "tier": "free",
+  "origin": "self-registered"
+}

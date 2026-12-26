@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 624 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 625 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (624)
+## All listings (625)
 
 ### Aelunae (aelunae)
 - url: https://aelunae.com/
@@ -439,6 +439,13 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://api.siliconmkt.com/openapi.json
 - listing JSON: https://index.percall.dev/listings/silicon-market.json
 - listing page: https://index.percall.dev/l/silicon-market.html
+
+### Tech Meridian Data API (tech-meridian-data-api)
+- url: https://techmeridian.news/models/data-api
+- category: api · pricing: freemium
+- Compare token prices across AI models and retrieve current pricing data in JSON without an API key. Pro adds historical exports.
+- listing JSON: https://index.percall.dev/listings/tech-meridian-data-api.json
+- listing page: https://index.percall.dev/l/tech-meridian-data-api.html
 
 ### Wide Table Proof (wide-table-proof)
 - url: https://proofwork-desk.pages.dev/wide-table/?ref=demo
