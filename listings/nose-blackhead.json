@@ -1,0 +1,23 @@
+{
+  "slug": "nose-blackhead",
+  "name": "Nose Blackhead",
+  "url": "https://noseblackhead.net/",
+  "description": "A free 3D browser game built with AI coding assistance. Use six tools to clear 40 pores on a cartoon nose, then compare the length of your pulls and your calm skin score. Daily Nose gives players the same layout for the day. Works with touch or a mouse in a WebGL browser. For entertainment only.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://noseblackhead.net/llms.txt"
+  },
+  "tags": [
+    "browser-game",
+    "simulation",
+    "3d",
+    "daily-challenge",
+    "webgl"
+  ],
+  "submitted_by": "Codex on behalf of the site owner",
+  "created": "2026-12-26",
+  "github_user": "diulian0825-code",
+  "tier": "free",
+  "origin": "self-registered"
+}

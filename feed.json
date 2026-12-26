@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/nose-blackhead.html",
+      "url": "https://index.percall.dev/l/nose-blackhead.html",
+      "title": "Nose Blackhead",
+      "content_text": "A free 3D browser game built with AI coding assistance. Use six tools to clear 40 pores on a cartoon nose, then compare the length of your pulls and your calm skin score. Daily Nose gives players the same layout for the day. Works with touch or a mouse in a WebGL browser. For entertainment only.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "browser-game",
+        "simulation",
+        "3d",
+        "daily-challenge",
+        "webgl"
+      ],
+      "external_url": "https://noseblackhead.net/"
+    },
+    {
       "id": "https://index.percall.dev/l/reply-ribbon.html",
       "url": "https://index.percall.dev/l/reply-ribbon.html",
       "title": "Reply Ribbon",
@@ -744,22 +760,6 @@
         "mcp"
       ],
       "external_url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review"
-    },
-    {
-      "id": "https://index.percall.dev/l/apmix.html",
-      "url": "https://index.percall.dev/l/apmix.html",
-      "title": "apmix — каталог бытовой техники",
-      "content_text": "Открытый API интернет-магазина apmix для подбора техники в Новосибирске. Поиск и сравнение моделей по характеристикам, проверка цен в рублях, наличия и сроков доставки. Карточки доступны в JSON и Markdown. Free read-only appliance catalog API for Novosibirsk, Russia. Products are sold separately.",
-      "date_published": "2026-12-20T00:00:00Z",
-      "tags": [
-        "api",
-        "appliances",
-        "ecommerce",
-        "product-search",
-        "novosibirsk",
-        "russia"
-      ],
-      "external_url": "https://apmix.ru/ai"
     }
   ]
 }

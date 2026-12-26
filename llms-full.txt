@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 609 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 610 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (609)
+## All listings (610)
+
+### Nose Blackhead (nose-blackhead)
+- url: https://noseblackhead.net/
+- category: app · pricing: free · tags: browser-game, simulation, 3d, daily-challenge, webgl
+- A free 3D browser game built with AI coding assistance. Use six tools to clear 40 pores on a cartoon nose, then compare the length of your pulls and your calm skin score. Daily Nose gives players the same layout for the day. Works with touch or a mouse in a WebGL browser. For entertainment only.
+- llms_txt: https://noseblackhead.net/llms.txt
+- listing JSON: https://index.percall.dev/listings/nose-blackhead.json
+- listing page: https://index.percall.dev/l/nose-blackhead.html
 
 ### Reply Ribbon (reply-ribbon)
 - url: https://proofwork-desk.pages.dev/reply-ribbon/?ref=demo
