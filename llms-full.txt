@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 622 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 623 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (622)
+## All listings (623)
 
 ### Aelunae (aelunae)
 - url: https://aelunae.com/
@@ -368,6 +368,13 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://noseblackhead.net/llms.txt
 - listing JSON: https://index.percall.dev/listings/nose-blackhead.json
 - listing page: https://index.percall.dev/l/nose-blackhead.html
+
+### Pixel Grid Works (pixel-grid-works)
+- url: https://pixelgridworks.com/
+- category: app · pricing: free · tags: pixel-art, drawing-grid, image-processing, printable-patterns, fuse-beads
+- Turn a photo into a drawing reference or a printable pixel art pattern. Overlay a numbered grid on the original, or reduce it to a limited palette and edit individual cells. Export a PDF for A4 or US Letter with a scale check for printing at actual size. Images stay in the browser. Submitted on behalf of Pixel Grid Works.
+- listing JSON: https://index.percall.dev/listings/pixel-grid-works.json
+- listing page: https://index.percall.dev/l/pixel-grid-works.html
 
 ### PlayRetroHub (playretrohub)
 - url: https://playretrohub.com/

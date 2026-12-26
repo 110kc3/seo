@@ -55,6 +55,14 @@
     <description>A free 3D browser game built with AI coding assistance. Use six tools to clear 40 pores on a cartoon nose, then compare the length of your pulls and your calm skin score. Daily Nose gives players the same layout for the day. Works with touch or a mouse in a WebGL browser. For entertainment only.</description>
   </item>
   <item>
+    <title>Pixel Grid Works</title>
+    <link>https://index.percall.dev/l/pixel-grid-works.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/pixel-grid-works.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Turn a photo into a drawing reference or a printable pixel art pattern. Overlay a numbered grid on the original, or reduce it to a limited palette and edit individual cells. Export a PDF for A4 or US Letter with a scale check for printing at actual size. Images stay in the browser. Submitted on behalf of Pixel Grid Works.</description>
+  </item>
+  <item>
     <title>PlayRetroHub</title>
     <link>https://index.percall.dev/l/playretrohub.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/playretrohub.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Search B2B creators, newsletters and podcasts by topic. Use the read-only MCP server to compare published work, check past brand partnerships and build a sponsorship shortlist. No API key required.</description>
-  </item>
-  <item>
-    <title>FeuTex Calculator Tool for LLM</title>
-    <link>https://index.percall.dev/l/feutex-calculator-for-llm.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/feutex-calculator-for-llm.html</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Evaluate several expressions locally before putting the results into an AI prompt. The calculator supports arithmetic and functions, and lets you copy results as plain text or JSON. Use Copy for LLM to include the calculations in a prompt without relying on the model to perform the arithmetic.</description>
   </item>
 </channel>
 </rss>
