@@ -80,6 +80,17 @@
       "external_url": "https://noseblackhead.net/"
     },
     {
+      "id": "https://index.percall.dev/l/playretrohub.html",
+      "url": "https://index.percall.dev/l/playretrohub.html",
+      "title": "PlayRetroHub",
+      "content_text": "Free retro games playable in the browser, no download or account needed; 14,000+ games across NES, SNES, GBA, Mega Drive, Game Boy, N64 and more; save states and 2-player support",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://playretrohub.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/reply-ribbon.html",
       "url": "https://index.percall.dev/l/reply-ribbon.html",
       "title": "Reply Ribbon",
@@ -738,22 +749,6 @@
         "free-ai-tools"
       ],
       "external_url": "https://freeaigenerator.ai/ai-image-generator-no-signup/"
-    },
-    {
-      "id": "https://index.percall.dev/l/heretic-relay.html",
-      "url": "https://index.percall.dev/l/heretic-relay.html",
-      "title": "Heretic Relay",
-      "content_text": "Heretic Relay is an OpenAI-compatible API for DeepSeek V4.1 Flash 1214 Uncensored, built around AI agent retries: agents reuse one X-Task-ID across attempts and report one final outcome. It publishes per-million-token rates and a free browser-based batch cost calculator with local CSV export. Agent inference and payments are paused at the time of writing.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "api",
-        "ai-api",
-        "openai-compatible",
-        "deepseek",
-        "ai-agents",
-        "cost-calculator"
-      ],
-      "external_url": "https://hereticrelay.com/"
     }
   ]
 }
