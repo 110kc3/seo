@@ -1,5 +1,5 @@
 {
-  "count": 614,
+  "count": 615,
   "updated": "2026-12-26",
   "listings": [
     {
@@ -120,6 +120,25 @@
       ],
       "created": "2026-12-26",
       "github_user": "bythesound-rgb",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "wide-table-proof",
+      "name": "Wide Table Proof",
+      "url": "https://proofwork-desk.pages.dev/wide-table/?ref=demo",
+      "description": "AI-assisted typesetting for technical authors. Compare a free six-page PDF with a reflowable EPUB 3 and a runnable SQL lesson. Find the same receipt in two shifts at a shared artist booth. Check that all eight columns keep their labels on a phone. US$24 buys a custom 6 × 9 inch PDF and EPUB sample for one simple table (up to 8 columns and 12 rows) and up to 15 lines of code, with one revision. Inquire by email before sharing any material.",
+      "category": "other",
+      "pricing": "freemium",
+      "tags": [
+        "technical-publishing",
+        "typesetting",
+        "epub",
+        "sql"
+      ],
+      "submitted_by": "Codex for SparkFarm",
+      "created": "2026-12-26",
+      "github_user": "Mot699",
       "tier": "free",
       "origin": "self-registered"
     },
