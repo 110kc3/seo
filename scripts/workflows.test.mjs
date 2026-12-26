@@ -144,7 +144,7 @@ test('a health push retry keeps the traffic reading and the probe results', asyn
 
 const jq = (filter, input, ...args) => execFileSync('jq', [...args, filter], { input: JSON.stringify(input) }).toString().trim();
 
-test('title prefixes match in any letter case, like the job condition', async () => {
+test('title prefixes match in any letter case', async () => {
   const load = (await workflow('register.yml')).match(/jq -e '([^']*\.title \| test[^']*)'/)[1];
   const sweep = (await workflow('deploy.yml')).match(/--jq '([^']*\.title \| test[^']*\.number)'/)[1];
   const removal = (await workflow('deploy.yml')).match(/jq -e '(\.title \| test\("\^\\\\\[remove[^']*)'/)[1];
@@ -178,4 +178,68 @@ test('a promised retry is picked up by the sweep and by the recovery run', async
   const bot = (body) => ({ user: { login: 'github-actions[bot]' }, body });
   assert.equal(jq(replies, [bot(promised)]), '0');
   assert.equal(jq(replies, [bot(promised), bot('## Registered')]), '1');
+});
+
+async function runLoadStep(t, issue, { event = 'issues', comments = [] } = {}) {
+  const root = await mkdtemp(join(tmpdir(), 'load-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const bin = join(root, 'bin');
+  await put(root, 'issue.json', JSON.stringify({ number: 7, user: 'someone', state: 'open', created: '2026-01-01T00:00:00Z', pull: false, body: '', ...issue }));
+  await put(root, 'comments.json', JSON.stringify(comments));
+  await put(bin, 'gh', `#!/bin/bash
+echo "$*" >> "${root}/calls"
+case "$*" in
+  *"/comments --paginate"*) jq "\${@: -1}" "${root}/comments.json" ;;
+  "api repos/o/r/issues/7 "*) cat "${root}/issue.json" ;;
+  "issue comment"*) cat "\${@: -1}" > "${root}/reply.md" ;;
+esac
+`);
+  await chmod(join(bin, 'gh'), 0o755);
+  const script = runBlock(await workflow('register.yml'), 'Load issue');
+  const result = await runStep({ cwd: root, bin, root }, script, { GITHUB_REPOSITORY: 'o/r', ISSUE_NUMBER: '7', EVENT_NAME: event });
+  const calls = (await readFile(join(root, 'calls'), 'utf8')).trim().split('\n');
+  return { ...result, calls, reply: await readFile(join(root, 'reply.md'), 'utf8').catch(() => null) };
+}
+
+const formBody = `### Listing JSON\r\n\r\n\`\`\`json\r\n${JSON.stringify(LISTING, null, 2)}\r\n\`\`\``;
+
+test('listing JSON without a title prefix gets an answer instead of silence', async (t) => {
+  for (const [title, body] of [['Register: Race', formBody], ['Register Race', formBody], ['Race', JSON.stringify(LISTING)]]) {
+    const { code, output, reply, calls } = await runLoadStep(t, { title, body });
+    assert.equal(code, 0, title);
+    assert.match(output, /^skip=true$/m, title);
+    assert.match(reply, /title does not start with `\[register\]`/, title);
+    assert.ok(calls.some((call) => call.startsWith('issue close 7')), title);
+  }
+});
+
+test('an unprefixed submission is answered only once', async (t) => {
+  const comments = [{ user: { login: 'github-actions[bot]' }, body: '## Not registered' }];
+  const { reply, output } = await runLoadStep(t, { title: 'Register: Race', body: formBody }, { event: 'workflow_dispatch', comments });
+  assert.equal(reply, null);
+  assert.match(output, /^skip=true$/m);
+});
+
+test('issues that are not submissions get no automatic reply', async (t) => {
+  for (const issue of [
+    { title: 'Register page is broken', body: 'The form does not open.' },
+    { title: 'Wrong rejection', body: `This was rejected:\n${formBody}` },
+    { title: '[hire] Work', body: formBody },
+    { title: 'Register: Race', body: formBody, state: 'closed' },
+    { title: 'Register: Race', body: formBody, pull: true },
+    { title: 'Register: Race', body: '```json\n[1]\n```' },
+  ]) {
+    const { code, output, reply } = await runLoadStep(t, issue);
+    assert.equal(code, 0, issue.title);
+    assert.match(output, /^skip=true$/m, issue.title);
+    assert.equal(reply, null, issue.title);
+  }
+});
+
+test('a prefixed submission is still handed to processing unchanged', async (t) => {
+  const { code, output, reply } = await runLoadStep(t, { title: '[Register] Race', body: formBody });
+  assert.equal(code, 0);
+  assert.match(output, /^skip=false$/m);
+  assert.equal(JSON.parse(output.match(/^json=(.*)$/m)[1]).body, formBody);
+  assert.equal(reply, null);
 });

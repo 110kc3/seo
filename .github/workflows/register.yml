@@ -22,7 +22,6 @@ concurrency:
 
 jobs:
   load:
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, '[register]') || startsWith(github.event.issue.title, '[update]') || startsWith(github.event.issue.title, '[upgrade]') || startsWith(github.event.issue.title, '[remove]')
     runs-on: ubuntu-latest
     outputs:
       json: ${{ steps.issue.outputs.json }}
@@ -38,11 +37,31 @@ jobs:
           skip() { echo "::notice::#$ISSUE_NUMBER: $1"; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; }
           issue=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER" \
             --jq '{number, title, body: (.body // ""), user: .user.login, state, created: .created_at, pull: has("pull_request")}')
-          jq -e '.state == "open" and (.pull | not) and (.title | test("^\\[(register|update|upgrade|remove)\\]"; "i"))' <<<"$issue" >/dev/null \
-            || skip "not an open registration issue"
+          bot_replies() {
+            gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/comments" --paginate \
+              --jq '[.[] | select(.user.login == "github-actions[bot]") | select(.body | contains("The registration will be retried.") | not)] | length' | awk '{ total += $1 } END { print total + 0 }'
+          }
+          if ! jq -e '.state == "open" and (.pull | not) and (.title | test("^\\[(register|update|upgrade|remove)\\]"; "i"))' <<<"$issue" >/dev/null; then
+            if jq -e '.state == "open" and (.pull | not) and (.title | test("^\\s*\\[") | not) and ([.body | gsub("\r"; "") | sub("^\\s*### Listing JSON\\s*"; "") | (capture("^\\s*```(json)?[ \\t]*\\n(?<listing>[^`]*)```\\s*$").listing // .) | fromjson? | type == "object" and (.slug | type) == "string" and (.url | type) == "string"] | any)' <<<"$issue" >/dev/null; then
+              replies=$(bot_replies)
+              [ "$replies" -eq 0 ] || skip "already answered"
+              {
+                echo "## Not registered: the title prefix is missing"
+                echo
+                echo "This issue contains listing JSON, but its title does not start with \`[register]\`, so the listing was not checked or published."
+                echo
+                echo "Open a new issue with the JSON and a title such as \`[register] My Product\`. To replace a listing that you own, use \`[update]\`."
+                echo
+                echo "Schema: https://index.percall.dev/api/schema.json · protocol: https://index.percall.dev/llms.txt"
+              } > /tmp/missing-prefix.md
+              gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file /tmp/missing-prefix.md
+              gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --reason "not planned"
+              skip "listing JSON without a title prefix"
+            fi
+            skip "not an open registration issue"
+          fi
           if [ "$EVENT_NAME" = workflow_dispatch ]; then
-            replies=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/comments" --paginate \
-              --jq '[.[] | select(.user.login == "github-actions[bot]") | select(.body | contains("The registration will be retried.") | not)] | length' | awk '{ total += $1 } END { print total + 0 }')
+            replies=$(bot_replies)
             [ "$replies" -eq 0 ] || skip "already answered"
             created=$(jq -r .created <<<"$issue")
             commit=$(gh api "repos/$GITHUB_REPOSITORY/commits?sha=main&since=$created&per_page=100" --paginate \

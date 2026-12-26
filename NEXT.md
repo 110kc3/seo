@@ -149,6 +149,10 @@ posts a "deployment pending" comment if it still fails, so deploys close such is
   was unexplained on 21 December: `health-vietnam` (HTTP 502 `audit_failed`),
   `hyperconsciousness`, `moltskin-browser`, `partyroomgames`, `photo-tool-shed` and
   `scrapingrabbit-mcp` (HTTP 503).
+  All six scored at the first attempt on 26 December through the public endpoint. If the
+  summary shows `cloudflare error 1102`, the Worker CPU limit is the cause.
+- [ ] Answer the five registration issues that have no title prefix (#770, #776, #794, #795,
+  #797): dispatch `register.yml` once for each number after this change is on `main`.
 
 ### Health runs — recorded 2026-12-02
 

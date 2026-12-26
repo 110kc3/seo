@@ -398,6 +398,14 @@ points to a problem on our side rather than on the targets. The job summary alwa
 lists every remaining failure with its HTTP status and the Worker's error `code`, and
 `GITHUB_OUTPUT` reports both `complete` and `acceptable`.
 
+Each failure line also names the cause since 26 December. For `audit_failed` it gives the
+error of the audited site, for example `HTTP 502 audit_failed: HTTP 429`. For an answer that
+did not come from the Worker code it gives the Cloudflare error number, for example
+`HTTP 503 cloudflare error 1102` (Worker resource limit). Every 503 that the Worker code
+returns has a JSON `code`, so a 503 without one comes from the platform. The registry check
+in `/api/score` compares stored URLs as text. It parsed every listing URL before, which used
+CPU time that grew with the registry.
+
 ### x402 catalog parts — 2026-12-22
 
 Cloudflare rejects static assets over 25 MiB. The x402 Bazaar mirror reached 27.2 MB
@@ -495,7 +503,14 @@ accepts `workflow_dispatch` with an `issue_number`, loads that issue from the AP
 processes it exactly like an opened event. The deploy sweep dispatches it for any open
 registration issue older than 30 minutes with no bot comment. The "will be retried" comment,
 posted when ten pushes failed, does not count as an answer, so the sweep keeps that promise.
-Title prefixes match in any letter case, as the job's own `startsWith` condition does.
+Title prefixes match in any letter case.
+
+An issue without a title prefix is never registered. When its body is only listing JSON
+(bare or in the issue form layout), the `load` job replies that the prefix is missing and
+closes the issue as "not planned". Before 26 December such issues stayed open with no
+answer (#770, #776, #794, #795, #797). Any other issue without a prefix gets no reply. The
+deploy sweep does not look for unprefixed issues. To answer an old one, dispatch
+`register.yml` with its number.
 
 The push loop re-runs `process-issue.mjs` on fresh `main`. If that run rejects the request
 (for example, another issue took the slug first), the step sets `rejected=true` and the
