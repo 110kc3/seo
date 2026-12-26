@@ -87,12 +87,12 @@
     <description>Ask your agent to check public DNS, HTTPS and visible customer links after a deploy. SafeCLI returns the observation time, the next action and who owns it. Public website checks need no key. Daily monitoring requires a paid plan and verification of your hostname.</description>
   </item>
   <item>
-    <title>Silicon Market — SEC Customer Exposure (Testnet)</title>
+    <title>Silicon Market — SEC Customer Exposure (Base USDC)</title>
     <link>https://index.percall.dev/l/silicon-market.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/silicon-market.html</guid>
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
-    <description>Search SEC annual filings by customer or issuer. Retrieve three fiscal years of customer revenue share, year-over-year changes and filing links as JSON. Search and a sample are free. Quoted records use x402 on Stellar Testnet only at 0.1 test XLM each. No real funds.</description>
+    <description>Search SEC annual filings by customer or issuer. Get three fiscal years of customer revenue share, percentage-point changes and source links as JSON. Search and a sample are free. Each paid version costs 0.10 USDC via x402 v2 on Base mainnet. Use the purchase_url returned by search.</description>
   </item>
   <item>
     <title>Wide Table Proof</title>

@@ -1,8 +1,8 @@
 {
   "slug": "silicon-market",
-  "name": "Silicon Market — SEC Customer Exposure (Testnet)",
+  "name": "Silicon Market — SEC Customer Exposure (Base USDC)",
   "url": "https://api.siliconmkt.com/agents",
-  "description": "Search SEC annual filings by customer or issuer. Retrieve three fiscal years of customer revenue share, year-over-year changes and filing links as JSON. Search and a sample are free. Quoted records use x402 on Stellar Testnet only at 0.1 test XLM each. No real funds.",
+  "description": "Search SEC annual filings by customer or issuer. Get three fiscal years of customer revenue share, percentage-point changes and source links as JSON. Search and a sample are free. Each paid version costs 0.10 USDC via x402 v2 on Base mainnet. Use the purchase_url returned by search.",
   "category": "api",
   "pricing": "freemium",
   "machine_endpoints": {
@@ -12,12 +12,13 @@
   "tags": [
     "sec-filings",
     "x402",
-    "stellar-testnet",
+    "base-usdc",
     "financial-data",
     "customer-exposure"
   ],
   "created": "2026-12-26",
   "github_user": "bythesound-rgb",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2026-12-26"
 }
