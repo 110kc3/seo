@@ -1,0 +1,22 @@
+{
+  "slug": "map-of-dishes",
+  "name": "Map of Dishes",
+  "url": "https://mapofdishes.com/",
+  "description": "A free atlas of 3,218 regional dishes. Browse by country, main ingredient or taste, look up local names and food history, and follow publisher sources. The llms.txt index links to country guides.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://mapofdishes.com/llms.txt"
+  },
+  "tags": [
+    "food",
+    "travel",
+    "maps",
+    "geography",
+    "reference"
+  ],
+  "created": "2026-12-26",
+  "github_user": "Jamailar",
+  "tier": "free",
+  "origin": "self-registered"
+}

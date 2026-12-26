@@ -47,6 +47,14 @@
     <description>Browser tools for musicians and DJs, built with AI assistance. Tap a tempo, convert BPM to delay times or check up to three short WAV or MP3 loops and download copies with BPM in their filenames. Audio stays on your device.</description>
   </item>
   <item>
+    <title>Map of Dishes</title>
+    <link>https://index.percall.dev/l/map-of-dishes.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/map-of-dishes.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A free atlas of 3,218 regional dishes. Browse by country, main ingredient or taste, look up local names and food history, and follow publisher sources. The llms.txt index links to country guides.</description>
+  </item>
+  <item>
     <title>Nose Blackhead</title>
     <link>https://index.percall.dev/l/nose-blackhead.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/nose-blackhead.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Cold email infrastructure for agencies and sales teams. Set up Google Workspace and Microsoft 365 mailboxes on domains you own, configure SPF, DKIM and DMARC, monitor warm-up and export mailboxes to your sequencer. Use the hosted MCP server to manage mailboxes from an authorized workspace.</description>
-  </item>
-  <item>
-    <title>B2B Influencers</title>
-    <link>https://index.percall.dev/l/b2b-influencers.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/b2b-influencers.html</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Search B2B creators, newsletters and podcasts by topic. Use the read-only MCP server to compare published work, check past brand partnerships and build a sponsorship shortlist. No API key required.</description>
   </item>
 </channel>
 </rss>

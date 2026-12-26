@@ -79,6 +79,22 @@
       "external_url": "https://audiobpmcalculator.com/"
     },
     {
+      "id": "https://index.percall.dev/l/map-of-dishes.html",
+      "url": "https://index.percall.dev/l/map-of-dishes.html",
+      "title": "Map of Dishes",
+      "content_text": "A free atlas of 3,218 regional dishes. Browse by country, main ingredient or taste, look up local names and food history, and follow publisher sources. The llms.txt index links to country guides.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "food",
+        "travel",
+        "maps",
+        "geography",
+        "reference"
+      ],
+      "external_url": "https://mapofdishes.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/nose-blackhead.html",
       "url": "https://index.percall.dev/l/nose-blackhead.html",
       "title": "Nose Blackhead",
@@ -731,22 +747,6 @@
         "email-deliverability"
       ],
       "external_url": "https://arpamail.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/b2b-influencers.html",
-      "url": "https://index.percall.dev/l/b2b-influencers.html",
-      "title": "B2B Influencers",
-      "content_text": "Search B2B creators, newsletters and podcasts by topic. Use the read-only MCP server to compare published work, check past brand partnerships and build a sponsorship shortlist. No API key required.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "mcp",
-        "b2b",
-        "creators",
-        "newsletters",
-        "podcasts",
-        "sponsorships"
-      ],
-      "external_url": "https://b2binfluencer.marketing/"
     }
   ]
 }

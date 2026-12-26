@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 623 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 624 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (623)
+## All listings (624)
 
 ### Aelunae (aelunae)
 - url: https://aelunae.com/
@@ -360,6 +360,14 @@ A response does not verify authentication, payment or tool behavior.
 - Browser tools for musicians and DJs, built with AI assistance. Tap a tempo, convert BPM to delay times or check up to three short WAV or MP3 loops and download copies with BPM in their filenames. Audio stays on your device.
 - listing JSON: https://index.percall.dev/listings/loopbatch.json
 - listing page: https://index.percall.dev/l/loopbatch.html
+
+### Map of Dishes (map-of-dishes)
+- url: https://mapofdishes.com/
+- category: app · pricing: free · tags: food, travel, maps, geography, reference
+- A free atlas of 3,218 regional dishes. Browse by country, main ingredient or taste, look up local names and food history, and follow publisher sources. The llms.txt index links to country guides.
+- llms_txt: https://mapofdishes.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/map-of-dishes.json
+- listing page: https://index.percall.dev/l/map-of-dishes.html
 
 ### Nose Blackhead (nose-blackhead)
 - url: https://noseblackhead.net/
