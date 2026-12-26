@@ -23,6 +23,14 @@
     <description>Compare two profile photos and see which framing or lighting cues to change on a retake. The browser report shows facial landmarks, pose and symmetry measurements alongside a score range. Built-in example portraits let readers try it without an account or a personal photo. Submitted on behalf of Face Scorecard.</description>
   </item>
   <item>
+    <title>I Code Easy (ICE)</title>
+    <link>https://index.percall.dev/l/icodeeasy.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/icodeeasy.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>I Code Easy is a prepaid API gateway for developers using text, image, video, audio and 3D models. Developers can compare prices in CNY and review usage and costs for each request.</description>
+  </item>
+  <item>
     <title>LoopBatch</title>
     <link>https://index.percall.dev/l/loopbatch.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/loopbatch.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Heretic Relay is an OpenAI-compatible API for DeepSeek V4.1 Flash 1214 Uncensored, built around AI agent retries: agents reuse one X-Task-ID across attempts and report one final outcome. It publishes per-million-token rates and a free browser-based batch cost calculator with local CSV export. Agent inference and payments are paused at the time of writing.</description>
-  </item>
-  <item>
-    <title>Maestro B2B Ad Library</title>
-    <link>https://index.percall.dev/l/maestro-b2b-ad-library.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/maestro-b2b-ad-library.html</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Search LinkedIn and Meta ads by advertiser, keyword or image. Compare headlines and offers, inspect captured landing pages and open the source ads. The API and MCP server let agents search without a key. Saving ads to a board requires a personal key.</description>
   </item>
 </channel>
 </rss>

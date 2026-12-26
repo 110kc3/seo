@@ -1,5 +1,5 @@
 {
-  "count": 615,
+  "count": 616,
   "updated": "2026-12-26",
   "listings": [
     {
@@ -38,6 +38,22 @@
       ],
       "created": "2026-12-26",
       "github_user": "franklinjobs617-jpg",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "icodeeasy",
+      "name": "I Code Easy (ICE)",
+      "url": "https://icodeeasy.ai/",
+      "description": "I Code Easy is a prepaid API gateway for developers using text, image, video, audio and 3D models. Developers can compare prices in CNY and review usage and costs for each request.",
+      "category": "api",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://icodeeasy.ai/llms.txt",
+        "openapi": "https://icodeeasy.ai/openapi.json"
+      },
+      "created": "2026-12-26",
+      "github_user": "icodeeasyai",
       "tier": "free",
       "origin": "self-registered"
     },

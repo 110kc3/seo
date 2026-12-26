@@ -37,6 +37,17 @@
       "external_url": "https://facescorecard.com/"
     },
     {
+      "id": "https://index.percall.dev/l/icodeeasy.html",
+      "url": "https://index.percall.dev/l/icodeeasy.html",
+      "title": "I Code Easy (ICE)",
+      "content_text": "I Code Easy is a prepaid API gateway for developers using text, image, video, audio and 3D models. Developers can compare prices in CNY and review usage and costs for each request.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "api"
+      ],
+      "external_url": "https://icodeeasy.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/loopbatch.html",
       "url": "https://index.percall.dev/l/loopbatch.html",
       "title": "LoopBatch",
@@ -743,22 +754,6 @@
         "cost-calculator"
       ],
       "external_url": "https://hereticrelay.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/maestro-b2b-ad-library.html",
-      "url": "https://index.percall.dev/l/maestro-b2b-ad-library.html",
-      "title": "Maestro B2B Ad Library",
-      "content_text": "Search LinkedIn and Meta ads by advertiser, keyword or image. Compare headlines and offers, inspect captured landing pages and open the source ads. The API and MCP server let agents search without a key. Saving ads to a board requires a personal key.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "app",
-        "b2b",
-        "advertising",
-        "linkedin",
-        "meta",
-        "ad-research"
-      ],
-      "external_url": "https://maestrogtm.com/b2b-ad-library/"
     }
   ]
 }
