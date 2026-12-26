@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 626 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 627 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (626)
+## All listings (627)
 
 ### Aelunae (aelunae)
 - url: https://aelunae.com/
@@ -454,6 +454,14 @@ A response does not verify authentication, payment or tool behavior.
 - Compare token prices across AI models and retrieve current pricing data in JSON without an API key. Pro adds historical exports.
 - listing JSON: https://index.percall.dev/listings/tech-meridian-data-api.json
 - listing page: https://index.percall.dev/l/tech-meridian-data-api.html
+
+### TierTool (tiertool)
+- url: https://tiertool.com/
+- category: app · pricing: free · tags: ranking, design, browser-tool, png
+- Arrange images or text into S–F tiers, rename the tiers and export a PNG. TierTool is a free browser app built with Codex assistance. It offers preset boards and lets you rank your own items.
+- llms_txt: https://tiertool.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/tiertool.json
+- listing page: https://index.percall.dev/l/tiertool.html
 
 ### Wide Table Proof (wide-table-proof)
 - url: https://proofwork-desk.pages.dev/wide-table/?ref=demo

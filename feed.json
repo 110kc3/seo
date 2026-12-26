@@ -254,6 +254,21 @@
       "external_url": "https://techmeridian.news/models/data-api"
     },
     {
+      "id": "https://index.percall.dev/l/tiertool.html",
+      "url": "https://index.percall.dev/l/tiertool.html",
+      "title": "TierTool",
+      "content_text": "Arrange images or text into S–F tiers, rename the tiers and export a PNG. TierTool is a free browser app built with Codex assistance. It offers preset boards and lets you rank your own items.",
+      "date_published": "2026-12-26T00:00:00Z",
+      "tags": [
+        "app",
+        "ranking",
+        "design",
+        "browser-tool",
+        "png"
+      ],
+      "external_url": "https://tiertool.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/wide-table-proof.html",
       "url": "https://index.percall.dev/l/wide-table-proof.html",
       "title": "Wide Table Proof",
@@ -724,22 +739,6 @@
         "uncensored"
       ],
       "external_url": "https://abliteratedrelay.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/adun.html",
-      "url": "https://index.percall.dev/l/adun.html",
-      "title": "Adun",
-      "content_text": "Adun is a personal AI tutor for self-study on the web and desktop. It plans lessons around your goal and level, checks your reasoning and gives you a new problem to try. Register and sign in on the web for four free messages per account. Pay $9 once for 7 days. Subscriptions cost $19 for 30 days or $193.80 for 365 days and renew automatically by card until canceled. Paid lessons require a separate AI model connection.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-tutor",
-        "education",
-        "self-study",
-        "reasoning",
-        "practice"
-      ],
-      "external_url": "https://adun.dev/"
     }
   ]
 }

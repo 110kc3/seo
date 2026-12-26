@@ -1,5 +1,5 @@
 {
-  "count": 626,
+  "count": 627,
   "updated": "2026-12-26",
   "listings": [
     {
@@ -326,6 +326,28 @@
       "pricing": "freemium",
       "created": "2026-12-26",
       "github_user": "mreshetov",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "tiertool",
+      "name": "TierTool",
+      "url": "https://tiertool.com/",
+      "description": "Arrange images or text into S–F tiers, rename the tiers and export a PNG. TierTool is a free browser app built with Codex assistance. It offers preset boards and lets you rank your own items.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://tiertool.com/llms.txt"
+      },
+      "tags": [
+        "ranking",
+        "design",
+        "browser-tool",
+        "png"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-26",
+      "github_user": "LynneLan3",
       "tier": "free",
       "origin": "self-registered"
     },
