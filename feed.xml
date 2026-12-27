@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Silicon Market — SEC Filings, Earnings and Form 4 API</title>
+    <link>https://index.percall.dev/l/silicon-market.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/silicon-market.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Search SEC filings for 24 US tech stocks. Get 8-K events, Form 4 notices, earnings changes, net income comparisons and risk flags in one JSON report. Check dates and versions free. Annual customer concentration reports also available. Each report costs 0.10 USDC via x402 on Base.</description>
+  </item>
+  <item>
     <title>Aelunae</title>
     <link>https://index.percall.dev/l/aelunae.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aelunae.html</guid>
@@ -133,14 +141,6 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Draw names for a Secret Santa exchange with a browser wheel. Each participant gets a private link to their match. The free app was built with Codex assistance and asks for no signup or email.</description>
-  </item>
-  <item>
-    <title>Silicon Market — SEC Customer Exposure (Base USDC)</title>
-    <link>https://index.percall.dev/l/silicon-market.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/silicon-market.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Search SEC annual filings by customer or issuer. Get three fiscal years of customer revenue share, percentage-point changes and source links as JSON. Search and a sample are free. Each paid version costs 0.10 USDC via x402 v2 on Base mainnet. Use the purchase_url returned by search.</description>
   </item>
   <item>
     <title>Tech Meridian Data API</title>

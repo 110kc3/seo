@@ -1,8 +1,8 @@
 {
   "slug": "silicon-market",
-  "name": "Silicon Market — SEC Customer Exposure (Base USDC)",
+  "name": "Silicon Market — SEC Filings, Earnings and Form 4 API",
   "url": "https://api.siliconmkt.com/agents",
-  "description": "Search SEC annual filings by customer or issuer. Get three fiscal years of customer revenue share, percentage-point changes and source links as JSON. Search and a sample are free. Each paid version costs 0.10 USDC via x402 v2 on Base mainnet. Use the purchase_url returned by search.",
+  "description": "Search SEC filings for 24 US tech stocks. Get 8-K events, Form 4 notices, earnings changes, net income comparisons and risk flags in one JSON report. Check dates and versions free. Annual customer concentration reports also available. Each report costs 0.10 USDC via x402 on Base.",
   "category": "api",
   "pricing": "freemium",
   "machine_endpoints": {
@@ -11,14 +11,14 @@
   },
   "tags": [
     "sec-filings",
+    "earnings",
+    "form-4",
     "x402",
-    "base-usdc",
-    "financial-data",
-    "customer-exposure"
+    "financial-data"
   ],
   "created": "2026-12-26",
   "github_user": "bythesound-rgb",
   "tier": "free",
   "origin": "self-registered",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }
