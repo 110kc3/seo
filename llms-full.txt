@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 640 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 641 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (640)
+## All listings (641)
 
 ### AceChange (acechange)
 - url: https://www.acechange.io/ai-agents/
@@ -358,6 +358,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://cbtcbook.com/mcp/
 - listing JSON: https://index.percall.dev/listings/cbtc-engineering-tools.json
 - listing page: https://index.percall.dev/l/cbtc-engineering-tools.html
+
+### HAR File Viewer (har-file-viewer)
+- url: https://harfileviewer.com/
+- category: app · pricing: free · tags: developer-tools, har, privacy
+- Open a HAR archive, inspect requests and timing, and export a separate redacted copy entirely in your browser.
+- llms_txt: https://harfileviewer.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/har-file-viewer.json
+- listing page: https://index.percall.dev/l/har-file-viewer.html
 
 ### HeadBop (headbop)
 - url: https://headbopper.com/

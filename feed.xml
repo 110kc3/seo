@@ -39,6 +39,14 @@
     <description>Read-only MCP server for metro engineering classes and research. Compare signalling projects, trace reported contract prices to public sources and estimate passenger capacity. Try comparing New York’s L and 7 lines, then check which project milestones the sources actually document. Five tools cover 151 projects, 92 public price records and simplified headway and capacity calculations. No API key required.</description>
   </item>
   <item>
+    <title>HAR File Viewer</title>
+    <link>https://index.percall.dev/l/har-file-viewer.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/har-file-viewer.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Open a HAR archive, inspect requests and timing, and export a separate redacted copy entirely in your browser.</description>
+  </item>
+  <item>
     <title>HeadBop</title>
     <link>https://index.percall.dev/l/headbop.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/headbop.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>React 19 block editor for HeroUI v3 built on Lexical. MIT-licensed core published on npm as heroui-editor; HeroUI Editor Pro is an optional one-time purchase.</description>
-  </item>
-  <item>
-    <title>IBANforge</title>
-    <link>https://index.percall.dev/l/ibanforge.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ibanforge.html</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Validate IBAN structure and checksums, look up bank codes and BICs with sources where available, and check Swiss QR bills and payment references. Free format checks and a limited keyless trial for full validation. No account ownership verification or payment initiation.</description>
   </item>
 </channel>
 </rss>

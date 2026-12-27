@@ -68,6 +68,20 @@
       "external_url": "https://cbtcbook.com/mcp/"
     },
     {
+      "id": "https://index.percall.dev/l/har-file-viewer.html",
+      "url": "https://index.percall.dev/l/har-file-viewer.html",
+      "title": "HAR File Viewer",
+      "content_text": "Open a HAR archive, inspect requests and timing, and export a separate redacted copy entirely in your browser.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "developer-tools",
+        "har",
+        "privacy"
+      ],
+      "external_url": "https://harfileviewer.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/headbop.html",
       "url": "https://index.percall.dev/l/headbop.html",
       "title": "HeadBop",
@@ -716,22 +730,6 @@
         "mit"
       ],
       "external_url": "https://heroui-editor.tszones.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/ibanforge.html",
-      "url": "https://index.percall.dev/l/ibanforge.html",
-      "title": "IBANforge",
-      "content_text": "Validate IBAN structure and checksums, look up bank codes and BICs with sources where available, and check Swiss QR bills and payment references. Free format checks and a limited keyless trial for full validation. No account ownership verification or payment initiation.",
-      "date_published": "2026-12-23T00:00:00Z",
-      "tags": [
-        "api",
-        "iban",
-        "bic",
-        "sepa",
-        "swiss-qr-bill",
-        "bank-data"
-      ],
-      "external_url": "https://ibanforge.com/"
     }
   ]
 }

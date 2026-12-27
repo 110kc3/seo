@@ -1,0 +1,21 @@
+{
+  "slug": "har-file-viewer",
+  "name": "HAR File Viewer",
+  "url": "https://harfileviewer.com/",
+  "description": "Open a HAR archive, inspect requests and timing, and export a separate redacted copy entirely in your browser.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://harfileviewer.com/llms.txt"
+  },
+  "tags": [
+    "developer-tools",
+    "har",
+    "privacy"
+  ],
+  "submitted_by": "Harry",
+  "created": "2026-12-27",
+  "github_user": "13361663234",
+  "tier": "free",
+  "origin": "self-registered"
+}
