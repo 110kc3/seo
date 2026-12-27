@@ -66,6 +66,22 @@
       "external_url": "https://apihot.ai/r/FNnnYkRrXTSZDek"
     },
     {
+      "id": "https://index.percall.dev/l/baseslip-payment-replay.html",
+      "url": "https://index.percall.dev/l/baseslip-payment-replay.html",
+      "title": "BaseSlip Payment Replay Cases",
+      "content_text": "Test a payment webhook handler against duplicate deliveries, early refunds, split payments and reused event IDs. Compare the balance after each event using synthetic JSON and a local Python checker. Start with four free cases. An x402 v2 GET on Base quotes 0.05 USDC for eight refund scenarios at your amounts or 1 USDC for 36 fixed cases with 116 expected states. No customer data needed.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "api",
+        "webhooks",
+        "testing",
+        "payments",
+        "refunds",
+        "x402"
+      ],
+      "external_url": "https://cholab.kr/make/replay/en/"
+    },
+    {
       "id": "https://index.percall.dev/l/block-puzzle-torture-fyi.html",
       "url": "https://index.percall.dev/l/block-puzzle-torture-fyi.html",
       "title": "Block Puzzle Torture",
@@ -710,21 +726,6 @@
         "portuguese"
       ],
       "external_url": "https://digitalagency.com.br/servicos/inteligencia-artificial-e-automacao/"
-    },
-    {
-      "id": "https://index.percall.dev/l/ovov-ai.html",
-      "url": "https://index.percall.dev/l/ovov-ai.html",
-      "title": "OVOV AI",
-      "content_text": "A browser-based creative app for generating and editing images, turning prompts or supported image inputs into short videos, generating music from descriptions or lyrics, and turning scripts into voiceovers with library voices. Model-specific controls show supported inputs and settings. Usage is sold through subscriptions and one-time credit packs.",
-      "date_published": "2026-12-24T00:00:00Z",
-      "tags": [
-        "app",
-        "image-generation",
-        "video-generation",
-        "music-generation",
-        "voiceover"
-      ],
-      "external_url": "https://ovov.ai/"
     }
   ]
 }

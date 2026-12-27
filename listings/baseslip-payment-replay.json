@@ -1,0 +1,24 @@
+{
+  "slug": "baseslip-payment-replay",
+  "name": "BaseSlip Payment Replay Cases",
+  "url": "https://cholab.kr/make/replay/en/",
+  "description": "Test a payment webhook handler against duplicate deliveries, early refunds, split payments and reused event IDs. Compare the balance after each event using synthetic JSON and a local Python checker. Start with four free cases. An x402 v2 GET on Base quotes 0.05 USDC for eight refund scenarios at your amounts or 1 USDC for 36 fixed cases with 116 expected states. No customer data needed.",
+  "category": "api",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://cholab.kr/llms.txt",
+    "openapi": "https://cholab.kr/openapi.json"
+  },
+  "tags": [
+    "webhooks",
+    "testing",
+    "payments",
+    "refunds",
+    "x402"
+  ],
+  "submitted_by": "BaseSlip",
+  "created": "2026-12-27",
+  "github_user": "choterry77777-ux",
+  "tier": "free",
+  "origin": "self-registered"
+}

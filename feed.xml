@@ -39,6 +39,14 @@
     <description>APIHot provides usage-based REST access to Seedance video generation and Nano Banana image generation. Submit a video job, then poll its task ID for the result. Documentation: https://apihot.ai/en/docs | Pricing: https://apihot.ai/en/pricing | The product URL is a referral link supplied by APIHot.</description>
   </item>
   <item>
+    <title>BaseSlip Payment Replay Cases</title>
+    <link>https://index.percall.dev/l/baseslip-payment-replay.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/baseslip-payment-replay.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Test a payment webhook handler against duplicate deliveries, early refunds, split payments and reused event IDs. Compare the balance after each event using synthetic JSON and a local Python checker. Start with four free cases. An x402 v2 GET on Base quotes 0.05 USDC for eight refund scenarios at your amounts or 1 USDC for 36 fixed cases with 116 expected states. No customer data needed.</description>
+  </item>
+  <item>
     <title>Block Puzzle Torture</title>
     <link>https://index.percall.dev/l/block-puzzle-torture-fyi.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/block-puzzle-torture-fyi.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>Digital Agency builds custom AI chatbots and workflow automations for businesses in Brazil. Its assistants interpret customer messages, extract information from documents and consult authorized business systems. Teams set rules for actions such as booking appointments and route exceptions for human approval. Paid custom implementation, with examples in Brazilian Portuguese.</description>
-  </item>
-  <item>
-    <title>OVOV AI</title>
-    <link>https://index.percall.dev/l/ovov-ai.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ovov-ai.html</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A browser-based creative app for generating and editing images, turning prompts or supported image inputs into short videos, generating music from descriptions or lyrics, and turning scripts into voiceovers with library voices. Model-specific controls show supported inputs and settings. Usage is sold through subscriptions and one-time credit packs.</description>
   </item>
 </channel>
 </rss>
