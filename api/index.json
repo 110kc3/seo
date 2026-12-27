@@ -1,7 +1,27 @@
 {
-  "count": 634,
+  "count": 635,
   "updated": "2026-12-27",
   "listings": [
+    {
+      "slug": "apihot",
+      "name": "APIHot",
+      "url": "https://apihot.ai/r/FNnnYkRrXTSZDek",
+      "description": "APIHot provides usage-based REST access to Seedance video generation and Nano Banana image generation. Submit a video job, then poll its task ID for the result. Documentation: https://apihot.ai/en/docs | Pricing: https://apihot.ai/en/pricing | The product URL is a referral link supplied by APIHot.",
+      "category": "api",
+      "pricing": "paid",
+      "tags": [
+        "video-generation",
+        "image-generation",
+        "seedance",
+        "nano-banana",
+        "rest-api"
+      ],
+      "submitted_by": "Codex on behalf of APIHot",
+      "created": "2026-12-27",
+      "github_user": "APIHot-DevRel",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "cbtc-engineering-tools",
       "name": "CBTC Engineering Tools",

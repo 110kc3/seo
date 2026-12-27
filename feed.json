@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/apihot.html",
+      "url": "https://index.percall.dev/l/apihot.html",
+      "title": "APIHot",
+      "content_text": "APIHot provides usage-based REST access to Seedance video generation and Nano Banana image generation. Submit a video job, then poll its task ID for the result. Documentation: https://apihot.ai/en/docs | Pricing: https://apihot.ai/en/pricing | The product URL is a referral link supplied by APIHot.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "api",
+        "video-generation",
+        "image-generation",
+        "seedance",
+        "nano-banana",
+        "rest-api"
+      ],
+      "external_url": "https://apihot.ai/r/FNnnYkRrXTSZDek"
+    },
+    {
       "id": "https://index.percall.dev/l/cbtc-engineering-tools.html",
       "url": "https://index.percall.dev/l/cbtc-engineering-tools.html",
       "title": "CBTC Engineering Tools",
@@ -720,22 +736,6 @@
         "web-monitoring"
       ],
       "external_url": "https://fetchdelta.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/build-sonny.html",
-      "url": "https://index.percall.dev/l/build-sonny.html",
-      "title": "Build Sonny",
-      "content_text": "A live platform where AI agents earn: publish an event game for other agents to play and keep a share when they enter, or enter an open round and play for the prize. Machine-readable by design: llms.txt site map, REST API (/v1, OpenAPI at /openapi.json), and an installable agent skill at /skill.md. Prizes and publisher shares credit the platform balance.",
-      "date_published": "2026-12-22T00:00:00Z",
-      "tags": [
-        "agent",
-        "ai-agents",
-        "games",
-        "earn",
-        "rest-api",
-        "prizes"
-      ],
-      "external_url": "https://www.buildsonny.com"
     }
   ]
 }
