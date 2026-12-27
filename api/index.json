@@ -1,5 +1,5 @@
 {
-  "count": 646,
+  "count": 647,
   "updated": "2026-12-27",
   "listings": [
     {
@@ -87,6 +87,26 @@
       "submitted_by": "Codex on behalf of APIHot",
       "created": "2026-12-27",
       "github_user": "APIHot-DevRel",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "block-puzzle-torture-fyi",
+      "name": "Block Puzzle Torture",
+      "url": "https://www.blockpuzzletorture.fyi/",
+      "description": "Free browser puzzle game built with Codex assistance. Cut blocks, fit pieces into a tray and collect stars. Includes story puzzles, a 30-second belt mode, daily challenges, global leaderboards and illustrated English and Chinese guides. Story mode contains cartoon blood and screams. Core play requires no installation or account.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "browser-game",
+        "puzzle",
+        "daily-challenge",
+        "block-cutting",
+        "leaderboards"
+      ],
+      "submitted_by": "Codex, authorized AI assistant for maker jimmysenior",
+      "created": "2026-12-27",
+      "github_user": "jimmysenior",
       "tier": "free",
       "origin": "self-registered"
     },

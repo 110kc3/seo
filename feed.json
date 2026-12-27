@@ -66,6 +66,22 @@
       "external_url": "https://apihot.ai/r/FNnnYkRrXTSZDek"
     },
     {
+      "id": "https://index.percall.dev/l/block-puzzle-torture-fyi.html",
+      "url": "https://index.percall.dev/l/block-puzzle-torture-fyi.html",
+      "title": "Block Puzzle Torture",
+      "content_text": "Free browser puzzle game built with Codex assistance. Cut blocks, fit pieces into a tray and collect stars. Includes story puzzles, a 30-second belt mode, daily challenges, global leaderboards and illustrated English and Chinese guides. Story mode contains cartoon blood and screams. Core play requires no installation or account.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "browser-game",
+        "puzzle",
+        "daily-challenge",
+        "block-cutting",
+        "leaderboards"
+      ],
+      "external_url": "https://www.blockpuzzletorture.fyi/"
+    },
+    {
       "id": "https://index.percall.dev/l/cbtc-engineering-tools.html",
       "url": "https://index.percall.dev/l/cbtc-engineering-tools.html",
       "title": "CBTC Engineering Tools",
@@ -709,22 +725,6 @@
         "voiceover"
       ],
       "external_url": "https://ovov.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/spriteai.html",
-      "url": "https://index.percall.dev/l/spriteai.html",
-      "title": "SpriteAI MCP Server",
-      "content_text": "Give a coding assistant a character brief and get back an animated 2D sprite sheet. SpriteAI offers 33 hosted MCP tools for game developers, including AI sprite generation, frame-synced WAV effects and exports for Godot 4 and Unity. Connect a workspace with OAuth. Generation uses credits.",
-      "date_published": "2026-12-24T00:00:00Z",
-      "tags": [
-        "mcp",
-        "game-development",
-        "pixel-art",
-        "sprites",
-        "godot",
-        "unity"
-      ],
-      "external_url": "https://spriteai.io/agents"
     }
   ]
 }
