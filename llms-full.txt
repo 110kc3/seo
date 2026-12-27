@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 636 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 637 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (636)
+## All listings (637)
 
 ### AceChange (acechange)
 - url: https://www.acechange.io/ai-agents/
@@ -358,6 +358,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://putmeinphoto.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/put-me-in-photo.json
 - listing page: https://index.percall.dev/l/put-me-in-photo.html
+
+### Rolo8 (rolo8)
+- url: https://rolo8.com/
+- category: app · pricing: free · tags: game, decision, browser
+- Browser decision toy with classic, yes/no, and custom-list choices. Free without an account.
+- llms_txt: https://rolo8.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/rolo8.json
+- listing page: https://index.percall.dev/l/rolo8.html
 
 ### Shared Table Check (shared-table-check)
 - url: https://proofwork-desk.pages.dev/shared-table/

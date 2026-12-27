@@ -68,6 +68,20 @@
       "external_url": "https://putmeinphoto.com/"
     },
     {
+      "id": "https://index.percall.dev/l/rolo8.html",
+      "url": "https://index.percall.dev/l/rolo8.html",
+      "title": "Rolo8",
+      "content_text": "Browser decision toy with classic, yes/no, and custom-list choices. Free without an account.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "game",
+        "decision",
+        "browser"
+      ],
+      "external_url": "https://rolo8.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/shared-table-check.html",
       "url": "https://index.percall.dev/l/shared-table-check.html",
       "title": "Shared Table Check",
@@ -722,20 +736,6 @@
         "pdf"
       ],
       "external_url": "https://edupilot.online/"
-    },
-    {
-      "id": "https://index.percall.dev/l/tarotai.html",
-      "url": "https://index.percall.dev/l/tarotai.html",
-      "title": "TarotAI",
-      "content_text": "TarotAI is an AI tarot platform for free online readings you can chat with, plus custom tarot card generation. Pick a spread, draw cards, ask follow-up questions, or design a consistent 78-card deck from your own style reference.",
-      "date_published": "2026-12-23T00:00:00Z",
-      "tags": [
-        "app",
-        "tarot",
-        "ai",
-        "cards"
-      ],
-      "external_url": "https://tarotai.art/"
     }
   ]
 }

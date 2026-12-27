@@ -1,5 +1,5 @@
 {
-  "count": 636,
+  "count": 637,
   "updated": "2026-12-27",
   "listings": [
     {
@@ -89,6 +89,27 @@
       "submitted_by": "Codex",
       "created": "2026-12-27",
       "github_user": "LynneLan3",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "rolo8",
+      "name": "Rolo8",
+      "url": "https://rolo8.com/",
+      "description": "Browser decision toy with classic, yes/no, and custom-list choices. Free without an account.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://rolo8.com/llms.txt"
+      },
+      "tags": [
+        "game",
+        "decision",
+        "browser"
+      ],
+      "submitted_by": "Harry",
+      "created": "2026-12-27",
+      "github_user": "13361663234",
       "tier": "free",
       "origin": "self-registered"
     },
