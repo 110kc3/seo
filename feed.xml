@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>PutMeInPhoto</title>
+    <link>https://index.percall.dev/l/put-me-in-photo.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/put-me-in-photo.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Add a missing person to a group photo using AI and a separate portrait. Preview the edit for free without signing up. An optional HD download is paid.</description>
+  </item>
+  <item>
     <title>Shared Table Check</title>
     <link>https://index.percall.dev/l/shared-table-check.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/shared-table-check.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Free browser app for cafés and small businesses to draft editable customer-review replies. Quick local template and optional AI generation; the AI option sends review text to the existing service. No account or automatic posting. Users review and copy drafts manually.</description>
-  </item>
-  <item>
-    <title>Exkora</title>
-    <link>https://index.percall.dev/l/exkora.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/exkora.html</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>7 MIT Agent Skills and a Streamable HTTP MCP server for checking SaaS pricing, paywall cutoffs, and launch gates. Try a design preview without a key.</description>
   </item>
 </channel>
 </rss>

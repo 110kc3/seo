@@ -6,6 +6,20 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/put-me-in-photo.html",
+      "url": "https://index.percall.dev/l/put-me-in-photo.html",
+      "title": "PutMeInPhoto",
+      "content_text": "Add a missing person to a group photo using AI and a separate portrait. Preview the edit for free without signing up. An optional HD download is paid.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "photo-editing",
+        "image-editing",
+        "group-photos"
+      ],
+      "external_url": "https://putmeinphoto.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/shared-table-check.html",
       "url": "https://index.percall.dev/l/shared-table-check.html",
       "title": "Shared Table Check",
@@ -720,22 +734,6 @@
         "review-replies"
       ],
       "external_url": "https://elvinling.com/tool"
-    },
-    {
-      "id": "https://index.percall.dev/l/exkora.html",
-      "url": "https://index.percall.dev/l/exkora.html",
-      "title": "Exkora",
-      "content_text": "7 MIT Agent Skills and a Streamable HTTP MCP server for checking SaaS pricing, paywall cutoffs, and launch gates. Try a design preview without a key.",
-      "date_published": "2026-12-22T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp-server",
-        "product-management",
-        "saas-pricing",
-        "paywall",
-        "indie-hackers"
-      ],
-      "external_url": "https://exkora.com/mcp-server"
     }
   ]
 }

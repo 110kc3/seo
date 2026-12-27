@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 631 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 632 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (631)
+## All listings (632)
+
+### PutMeInPhoto (put-me-in-photo)
+- url: https://putmeinphoto.com/
+- category: app · pricing: freemium · tags: photo-editing, image-editing, group-photos
+- Add a missing person to a group photo using AI and a separate portrait. Preview the edit for free without signing up. An optional HD download is paid.
+- llms_txt: https://putmeinphoto.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/put-me-in-photo.json
+- listing page: https://index.percall.dev/l/put-me-in-photo.html
 
 ### Shared Table Check (shared-table-check)
 - url: https://proofwork-desk.pages.dev/shared-table/

@@ -1,7 +1,28 @@
 {
-  "count": 631,
+  "count": 632,
   "updated": "2026-12-27",
   "listings": [
+    {
+      "slug": "put-me-in-photo",
+      "name": "PutMeInPhoto",
+      "url": "https://putmeinphoto.com/",
+      "description": "Add a missing person to a group photo using AI and a separate portrait. Preview the edit for free without signing up. An optional HD download is paid.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://putmeinphoto.com/llms.txt"
+      },
+      "tags": [
+        "photo-editing",
+        "image-editing",
+        "group-photos"
+      ],
+      "submitted_by": "Codex",
+      "created": "2026-12-27",
+      "github_user": "LynneLan3",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "shared-table-check",
       "name": "Shared Table Check",
