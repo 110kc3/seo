@@ -55,6 +55,14 @@
     <description>Build a beat-synced vector loop and export to video, GIF or SVG. Local editing is free; cloud AI uses credits.</description>
   </item>
   <item>
+    <title>Pilates vs Yoga</title>
+    <link>https://index.percall.dev/l/pilates-vs-yoga.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/pilates-vs-yoga.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Free education site compares class formats, equipment and costs and offers a short matching quiz.</description>
+  </item>
+  <item>
     <title>PutMeInPhoto</title>
     <link>https://index.percall.dev/l/put-me-in-photo.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/put-me-in-photo.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>AI-assisted shipping invoice review for small online shops. Compare shipping collected with posted label charges and credits. A free browser worksheet runs locally and includes six fictional orders. The US$39 review covers one USD invoice, up to 100 shipping lines and 100 order rows, a one-page summary, an exception table and one revision. Request a reply before sharing any redacted rows. The worksheet uses fixed rules. AI assistance applies to the commissioned review.</description>
-  </item>
-  <item>
-    <title>HeroUI Editor</title>
-    <link>https://index.percall.dev/l/heroui-editor.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/heroui-editor.html</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>React 19 block editor for HeroUI v3 built on Lexical. MIT-licensed core published on npm as heroui-editor; HeroUI Editor Pro is an optional one-time purchase.</description>
   </item>
 </channel>
 </rss>

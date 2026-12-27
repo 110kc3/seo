@@ -96,6 +96,20 @@
       "external_url": "https://headbopper.com/"
     },
     {
+      "id": "https://index.percall.dev/l/pilates-vs-yoga.html",
+      "url": "https://index.percall.dev/l/pilates-vs-yoga.html",
+      "title": "Pilates vs Yoga",
+      "content_text": "Free education site compares class formats, equipment and costs and offers a short matching quiz.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "fitness",
+        "quiz",
+        "education"
+      ],
+      "external_url": "https://pilatesvsyoga.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/put-me-in-photo.html",
       "url": "https://index.percall.dev/l/put-me-in-photo.html",
       "title": "PutMeInPhoto",
@@ -714,22 +728,6 @@
         "invoice-review"
       ],
       "external_url": "https://proofwork-desk.pages.dev/freight-gap/?ref=demo"
-    },
-    {
-      "id": "https://index.percall.dev/l/heroui-editor.html",
-      "url": "https://index.percall.dev/l/heroui-editor.html",
-      "title": "HeroUI Editor",
-      "content_text": "React 19 block editor for HeroUI v3 built on Lexical. MIT-licensed core published on npm as heroui-editor; HeroUI Editor Pro is an optional one-time purchase.",
-      "date_published": "2026-12-23T00:00:00Z",
-      "tags": [
-        "other",
-        "rich-text-editor",
-        "react",
-        "heroui",
-        "lexical",
-        "mit"
-      ],
-      "external_url": "https://heroui-editor.tszones.com"
     }
   ]
 }

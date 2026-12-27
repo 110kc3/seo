@@ -1,0 +1,21 @@
+{
+  "slug": "pilates-vs-yoga",
+  "name": "Pilates vs Yoga",
+  "url": "https://pilatesvsyoga.com/",
+  "description": "Free education site compares class formats, equipment and costs and offers a short matching quiz.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://pilatesvsyoga.com/llms.txt"
+  },
+  "tags": [
+    "fitness",
+    "quiz",
+    "education"
+  ],
+  "submitted_by": "Harry",
+  "created": "2026-12-27",
+  "github_user": "13361663234",
+  "tier": "free",
+  "origin": "self-registered"
+}
