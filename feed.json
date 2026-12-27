@@ -35,6 +35,22 @@
       "external_url": "https://proofwork-desk.pages.dev/shared-table/"
     },
     {
+      "id": "https://index.percall.dev/l/x402-weather-agent.html",
+      "url": "https://index.percall.dev/l/x402-weather-agent.html",
+      "title": "x402 Weather Agent",
+      "content_text": "Weather and Polymarket temperature-market data for AI agents: free settlement checker and any-city forecasts, paid briefings over x402 (USDC on Base/Celo).",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "api",
+        "weather",
+        "polymarket",
+        "prediction-markets",
+        "x402",
+        "payments"
+      ],
+      "external_url": "https://x402-weather-agent.onrender.com"
+    },
+    {
       "id": "https://index.percall.dev/l/silicon-market.html",
       "url": "https://index.percall.dev/l/silicon-market.html",
       "title": "Silicon Market — SEC Filings, Earnings and Form 4 API",
@@ -719,21 +735,6 @@
         "prompt-security"
       ],
       "external_url": "https://dataveilai.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/elvin-ai-review-reply-tool.html",
-      "url": "https://index.percall.dev/l/elvin-ai-review-reply-tool.html",
-      "title": "Elvin Ai Review Reply Tool",
-      "content_text": "Free browser app for cafés and small businesses to draft editable customer-review replies. Quick local template and optional AI generation; the AI option sends review text to the existing service. No account or automatic posting. Users review and copy drafts manually.",
-      "date_published": "2026-12-22T00:00:00Z",
-      "tags": [
-        "app",
-        "customer-support",
-        "writing",
-        "small-business",
-        "review-replies"
-      ],
-      "external_url": "https://elvinling.com/tool"
     }
   ]
 }

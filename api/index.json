@@ -1,5 +1,5 @@
 {
-  "count": 632,
+  "count": 633,
   "updated": "2026-12-27",
   "listings": [
     {
@@ -39,6 +39,30 @@
       "submitted_by": "Codex for SparkFarm",
       "created": "2026-12-27",
       "github_user": "Mot699",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "x402-weather-agent",
+      "name": "x402 Weather Agent",
+      "url": "https://x402-weather-agent.onrender.com",
+      "description": "Weather and Polymarket temperature-market data for AI agents: free settlement checker and any-city forecasts, paid briefings over x402 (USDC on Base/Celo).",
+      "category": "api",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "openapi": "https://x402-weather-agent.onrender.com/openapi.json",
+        "mcp": "https://x402-weather-agent.onrender.com/mcp",
+        "mcp_docs": "https://github.com/pedieth/x402-weather-agent"
+      },
+      "tags": [
+        "weather",
+        "polymarket",
+        "prediction-markets",
+        "x402",
+        "payments"
+      ],
+      "created": "2026-12-27",
+      "github_user": "pedieth",
       "tier": "free",
       "origin": "self-registered"
     },

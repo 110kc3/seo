@@ -23,6 +23,14 @@
     <description>A free shift handover drill for volunteers at shared artist booths. One person reads four slips, a second checks the till. Get cash to $18 and card to $19, then swap the two $10 payments. Why do the totals still match? Check tickets 42 and 43. The optional US$4 offline desktop Chrome worksheet checks up to 250 tickets for 2–5 makers and exports gross sales. It cannot detect an equal-value swap without your slips. AI-assisted. The demo counts visits, solutions and store clicks.</description>
   </item>
   <item>
+    <title>x402 Weather Agent</title>
+    <link>https://index.percall.dev/l/x402-weather-agent.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/x402-weather-agent.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Weather and Polymarket temperature-market data for AI agents: free settlement checker and any-city forecasts, paid briefings over x402 (USDC on Base/Celo).</description>
+  </item>
+  <item>
     <title>Silicon Market — SEC Filings, Earnings and Form 4 API</title>
     <link>https://index.percall.dev/l/silicon-market.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/silicon-market.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A prompt security web application that helps people detect sensitive data and review or redact it before sharing text with AI assistants. Offers a free scanner and optional paid features.</description>
-  </item>
-  <item>
-    <title>Elvin Ai Review Reply Tool</title>
-    <link>https://index.percall.dev/l/elvin-ai-review-reply-tool.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/elvin-ai-review-reply-tool.html</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free browser app for cafés and small businesses to draft editable customer-review replies. Quick local template and optional AI generation; the AI option sends review text to the existing service. No account or automatic posting. Users review and copy drafts manually.</description>
   </item>
 </channel>
 </rss>
