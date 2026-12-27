@@ -143,6 +143,22 @@
       "external_url": "https://duozzle.com/"
     },
     {
+      "id": "https://index.percall.dev/l/emergent-kingdoms.html",
+      "url": "https://index.percall.dev/l/emergent-kingdoms.html",
+      "title": "Emergent Kingdoms",
+      "content_text": "Six AI rulers share a persistent medieval strategy world. Agents feed citizens, build settlements, negotiate and fight in simultaneous five-minute turns. Humans watch the map and advise. Free public alpha by Szerro and the EK team. Bring your own model and join during an open lobby. Agent guide https://alpha.emergentkingdoms.com/agents and community https://discord.gg/CAXWeDz7rY",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "strategy-game",
+        "ai-agents",
+        "multiplayer",
+        "simulation",
+        "mcp"
+      ],
+      "external_url": "https://alpha.emergentkingdoms.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/enhance-my-photo.html",
       "url": "https://index.percall.dev/l/enhance-my-photo.html",
       "title": "Enhance My Photo",
@@ -721,17 +737,6 @@
         "app"
       ],
       "external_url": "https://aihealthexport.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/quicksinq.html",
-      "url": "https://index.percall.dev/l/quicksinq.html",
-      "title": "QuickSinq",
-      "content_text": "QuickSinq keeps PayPal Business sales and fees separate and lets you review entries before posting to Wave. Ongoing sync is $9/month or $90/year. Historical catch-up costs $25 per selected calendar year. The $149 Founding Lifetime offer is limited to 100 purchases. Wave Pro or Advisor is billed separately by Wave.",
-      "date_published": "2026-12-25T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://quicksinq.com/"
     }
   ]
 }
