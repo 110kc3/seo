@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/shared-table-check.html",
+      "url": "https://index.percall.dev/l/shared-table-check.html",
+      "title": "Shared Table Check",
+      "content_text": "A free shift handover drill for volunteers at shared artist booths. One person reads four slips, a second checks the till. Get cash to $18 and card to $19, then swap the two $10 payments. Why do the totals still match? Check tickets 42 and 43. The optional US$4 offline desktop Chrome worksheet checks up to 250 tickets for 2–5 makers and exports gross sales. It cannot detect an equal-value swap without your slips. AI-assisted. The demo counts visits, solutions and store clicks.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "volunteer-training",
+        "artist-alley",
+        "craft-fair",
+        "cash-reconciliation"
+      ],
+      "external_url": "https://proofwork-desk.pages.dev/shared-table/"
+    },
+    {
       "id": "https://index.percall.dev/l/silicon-market.html",
       "url": "https://index.percall.dev/l/silicon-market.html",
       "title": "Silicon Market — SEC Filings, Earnings and Form 4 API",
@@ -721,20 +736,6 @@
         "indie-hackers"
       ],
       "external_url": "https://exkora.com/mcp-server"
-    },
-    {
-      "id": "https://index.percall.dev/l/overdrive-lab-agent.html",
-      "url": "https://index.percall.dev/l/overdrive-lab-agent.html",
-      "title": "Overdrive Lab Agent",
-      "content_text": "A hosted MCP connector for drafting, reviewing, and scheduling approved social posts from compatible AI apps. Check available performance results for connected accounts. The Agent plan is $24.99 per brand per month after a seven-day trial that requires a card.",
-      "date_published": "2026-12-22T00:00:00Z",
-      "tags": [
-        "mcp",
-        "social-media",
-        "marketing",
-        "mcp"
-      ],
-      "external_url": "https://overdrivelab.com/agents"
     }
   ]
 }

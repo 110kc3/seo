@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Shared Table Check</title>
+    <link>https://index.percall.dev/l/shared-table-check.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/shared-table-check.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>A free shift handover drill for volunteers at shared artist booths. One person reads four slips, a second checks the till. Get cash to $18 and card to $19, then swap the two $10 payments. Why do the totals still match? Check tickets 42 and 43. The optional US$4 offline desktop Chrome worksheet checks up to 250 tickets for 2–5 makers and exports gross sales. It cannot detect an equal-value swap without your slips. AI-assisted. The demo counts visits, solutions and store clicks.</description>
+  </item>
+  <item>
     <title>Silicon Market — SEC Filings, Earnings and Form 4 API</title>
     <link>https://index.percall.dev/l/silicon-market.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/silicon-market.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>7 MIT Agent Skills and a Streamable HTTP MCP server for checking SaaS pricing, paywall cutoffs, and launch gates. Try a design preview without a key.</description>
-  </item>
-  <item>
-    <title>Overdrive Lab Agent</title>
-    <link>https://index.percall.dev/l/overdrive-lab-agent.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/overdrive-lab-agent.html</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>A hosted MCP connector for drafting, reviewing, and scheduling approved social posts from compatible AI apps. Check available performance results for connected accounts. The Agent plan is $24.99 per brand per month after a seven-day trial that requires a card.</description>
   </item>
 </channel>
 </rss>

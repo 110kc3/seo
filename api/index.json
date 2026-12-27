@@ -1,7 +1,26 @@
 {
-  "count": 630,
+  "count": 631,
   "updated": "2026-12-27",
   "listings": [
+    {
+      "slug": "shared-table-check",
+      "name": "Shared Table Check",
+      "url": "https://proofwork-desk.pages.dev/shared-table/",
+      "description": "A free shift handover drill for volunteers at shared artist booths. One person reads four slips, a second checks the till. Get cash to $18 and card to $19, then swap the two $10 payments. Why do the totals still match? Check tickets 42 and 43. The optional US$4 offline desktop Chrome worksheet checks up to 250 tickets for 2–5 makers and exports gross sales. It cannot detect an equal-value swap without your slips. AI-assisted. The demo counts visits, solutions and store clicks.",
+      "category": "app",
+      "pricing": "freemium",
+      "tags": [
+        "volunteer-training",
+        "artist-alley",
+        "craft-fair",
+        "cash-reconciliation"
+      ],
+      "submitted_by": "Codex for SparkFarm",
+      "created": "2026-12-27",
+      "github_user": "Mot699",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "aelunae",
       "name": "Aelunae",
