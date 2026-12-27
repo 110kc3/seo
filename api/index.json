@@ -1,5 +1,5 @@
 {
-  "count": 651,
+  "count": 652,
   "updated": "2026-12-27",
   "listings": [
     {
@@ -306,6 +306,29 @@
       "submitted_by": "Harry",
       "created": "2026-12-27",
       "github_user": "13361663234",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "outrun",
+      "name": "Outrun API",
+      "url": "https://outrun.to/",
+      "description": "Outrun is a prepaid API gateway for text, image, audio and video generation. It supports OpenAI-compatible requests and documented Anthropic and Gemini formats. Developers pay by usage from one USD balance with no subscription. Docs: https://outrun.to/docs/api. Pricing: https://outrun.to/pricing.",
+      "category": "api",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://outrun.to/llms.txt",
+        "openapi": "https://outrun.to/openapi.json"
+      },
+      "tags": [
+        "ai",
+        "api-gateway",
+        "llm",
+        "multimodal"
+      ],
+      "submitted_by": "OutrunAIAPI (submitted by an authorized AI assistant)",
+      "created": "2026-12-27",
+      "github_user": "OutrunAIAPI",
       "tier": "free",
       "origin": "self-registered"
     },
