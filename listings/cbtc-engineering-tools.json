@@ -1,0 +1,23 @@
+{
+  "slug": "cbtc-engineering-tools",
+  "name": "CBTC Engineering Tools",
+  "url": "https://cbtcbook.com/mcp/",
+  "description": "Read-only MCP server for metro engineering classes and research. Compare signalling projects, trace reported contract prices to public sources and estimate passenger capacity. Try comparing New York’s L and 7 lines, then check which project milestones the sources actually document. Five tools cover 151 projects, 92 public price records and simplified headway and capacity calculations. No API key required.",
+  "category": "mcp",
+  "pricing": "free",
+  "machine_endpoints": {
+    "mcp": "https://mcp.cbtcbook.com/mcp",
+    "mcp_docs": "https://cbtcbook.com/mcp/"
+  },
+  "tags": [
+    "railway",
+    "public-transit",
+    "engineering",
+    "education",
+    "transportation-data"
+  ],
+  "created": "2026-12-27",
+  "github_user": "fracicsowang",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/cbtc-engineering-tools.html",
+      "url": "https://index.percall.dev/l/cbtc-engineering-tools.html",
+      "title": "CBTC Engineering Tools",
+      "content_text": "Read-only MCP server for metro engineering classes and research. Compare signalling projects, trace reported contract prices to public sources and estimate passenger capacity. Try comparing New York’s L and 7 lines, then check which project milestones the sources actually document. Five tools cover 151 projects, 92 public price records and simplified headway and capacity calculations. No API key required.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "mcp",
+        "railway",
+        "public-transit",
+        "engineering",
+        "education",
+        "transportation-data"
+      ],
+      "external_url": "https://cbtcbook.com/mcp/"
+    },
+    {
       "id": "https://index.percall.dev/l/put-me-in-photo.html",
       "url": "https://index.percall.dev/l/put-me-in-photo.html",
       "title": "PutMeInPhoto",
@@ -720,21 +736,6 @@
         "prizes"
       ],
       "external_url": "https://www.buildsonny.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/dataveilai.html",
-      "url": "https://index.percall.dev/l/dataveilai.html",
-      "title": "DataVeilAI",
-      "content_text": "A prompt security web application that helps people detect sensitive data and review or redact it before sharing text with AI assistants. Offers a free scanner and optional paid features.",
-      "date_published": "2026-12-22T00:00:00Z",
-      "tags": [
-        "app",
-        "ai-security",
-        "privacy",
-        "data-protection",
-        "prompt-security"
-      ],
-      "external_url": "https://dataveilai.com/"
     }
   ]
 }
