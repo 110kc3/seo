@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 639 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 640 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (639)
+## All listings (640)
 
 ### AceChange (acechange)
 - url: https://www.acechange.io/ai-agents/
@@ -399,6 +399,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://github.com/pedieth/x402-weather-agent
 - listing JSON: https://index.percall.dev/listings/x402-weather-agent.json
 - listing page: https://index.percall.dev/l/x402-weather-agent.html
+
+### Xmas Backgrounds (xmas-backgrounds)
+- url: https://xmasbackgrounds.com/
+- category: app · pricing: free · tags: design, video, holiday
+- Download seasonal backgrounds for Zoom, Teams or Meet, or add a logo locally with the free browser editor.
+- llms_txt: https://xmasbackgrounds.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/xmas-backgrounds.json
+- listing page: https://index.percall.dev/l/xmas-backgrounds.html
 
 ### Aelunae (aelunae)
 - url: https://aelunae.com/

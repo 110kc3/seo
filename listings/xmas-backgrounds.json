@@ -1,0 +1,21 @@
+{
+  "slug": "xmas-backgrounds",
+  "name": "Xmas Backgrounds",
+  "url": "https://xmasbackgrounds.com/",
+  "description": "Download seasonal backgrounds for Zoom, Teams or Meet, or add a logo locally with the free browser editor.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://xmasbackgrounds.com/llms.txt"
+  },
+  "tags": [
+    "design",
+    "video",
+    "holiday"
+  ],
+  "submitted_by": "Harry",
+  "created": "2026-12-27",
+  "github_user": "13361663234",
+  "tier": "free",
+  "origin": "self-registered"
+}

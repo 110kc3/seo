@@ -141,6 +141,20 @@
       "external_url": "https://x402-weather-agent.onrender.com"
     },
     {
+      "id": "https://index.percall.dev/l/xmas-backgrounds.html",
+      "url": "https://index.percall.dev/l/xmas-backgrounds.html",
+      "title": "Xmas Backgrounds",
+      "content_text": "Download seasonal backgrounds for Zoom, Teams or Meet, or add a logo locally with the free browser editor.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "design",
+        "video",
+        "holiday"
+      ],
+      "external_url": "https://xmasbackgrounds.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/silicon-market.html",
       "url": "https://index.percall.dev/l/silicon-market.html",
       "title": "Silicon Market — SEC Filings, Earnings and Form 4 API",
@@ -718,21 +732,6 @@
         "bank-data"
       ],
       "external_url": "https://ibanforge.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/kui.html",
-      "url": "https://index.percall.dev/l/kui.html",
-      "title": "Kui",
-      "content_text": "Compose Multiplatform components for Android, iOS, and Desktop, copied into your project as Kotlin source, without Material. MIT-licensed.",
-      "date_published": "2026-12-23T00:00:00Z",
-      "tags": [
-        "other",
-        "compose-multiplatform",
-        "kotlin",
-        "ui-components",
-        "mit"
-      ],
-      "external_url": "https://kui.tszones.com"
     }
   ]
 }
