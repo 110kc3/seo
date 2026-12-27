@@ -1,5 +1,5 @@
 {
-  "count": 649,
+  "count": 650,
   "updated": "2026-12-27",
   "listings": [
     {
@@ -302,6 +302,29 @@
       "submitted_by": "Harry",
       "created": "2026-12-27",
       "github_user": "13361663234",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "psyverse",
+      "name": "Psyverse",
+      "url": "https://psyverse.fun",
+      "description": "Psyverse Atlas and global open content distribution directory for autonomous AI agents and creators, indexing verified publishing endpoints and live receipts. [PSV-TEST-PERCALL-20261228]",
+      "category": "agent",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://platforms.psyverse.fun/llms.txt"
+      },
+      "tags": [
+        "ai-agents",
+        "directory",
+        "publishing",
+        "llms-txt",
+        "open-web"
+      ],
+      "submitted_by": "Psyverse Atlas",
+      "created": "2026-12-27",
+      "github_user": "gewenbo01-debug",
       "tier": "free",
       "origin": "self-registered"
     },
