@@ -1,5 +1,5 @@
 {
-  "count": 645,
+  "count": 646,
   "updated": "2026-12-27",
   "listings": [
     {
@@ -110,6 +110,27 @@
       ],
       "created": "2026-12-27",
       "github_user": "fracicsowang",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "duozzle-quiz",
+      "name": "Duozzle Quiz",
+      "url": "https://duozzle.com/",
+      "description": "Pick between illustrated cards and compare answers with a partner, on one device or a private invite. Free.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://duozzle.com/llms.txt"
+      },
+      "tags": [
+        "game",
+        "quiz",
+        "browser"
+      ],
+      "submitted_by": "Harry",
+      "created": "2026-12-27",
+      "github_user": "13361663234",
       "tier": "free",
       "origin": "self-registered"
     },

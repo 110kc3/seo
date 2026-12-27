@@ -47,6 +47,14 @@
     <description>Read-only MCP server for metro engineering classes and research. Compare signalling projects, trace reported contract prices to public sources and estimate passenger capacity. Try comparing New York’s L and 7 lines, then check which project milestones the sources actually document. Five tools cover 151 projects, 92 public price records and simplified headway and capacity calculations. No API key required.</description>
   </item>
   <item>
+    <title>Duozzle Quiz</title>
+    <link>https://index.percall.dev/l/duozzle-quiz.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/duozzle-quiz.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Pick between illustrated cards and compare answers with a partner, on one device or a private invite. Free.</description>
+  </item>
+  <item>
     <title>Enhance My Photo</title>
     <link>https://index.percall.dev/l/enhance-my-photo.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/enhance-my-photo.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Give a coding assistant a character brief and get back an animated 2D sprite sheet. SpriteAI offers 33 hosted MCP tools for game developers, including AI sprite generation, frame-synced WAV effects and exports for Godot 4 and Unity. Connect a workspace with OAuth. Generation uses credits.</description>
-  </item>
-  <item>
-    <title>whichprogram</title>
-    <link>https://index.percall.dev/l/whichprogram.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/whichprogram.html</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Find affiliate programs by country or network, then compare commissions, payout conditions and cookie windows. The hosted MCP server gives read-only access to the filtered catalog in English and German. No account or API key is required.</description>
   </item>
 </channel>
 </rss>

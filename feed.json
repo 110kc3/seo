@@ -82,6 +82,20 @@
       "external_url": "https://cbtcbook.com/mcp/"
     },
     {
+      "id": "https://index.percall.dev/l/duozzle-quiz.html",
+      "url": "https://index.percall.dev/l/duozzle-quiz.html",
+      "title": "Duozzle Quiz",
+      "content_text": "Pick between illustrated cards and compare answers with a partner, on one device or a private invite. Free.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "game",
+        "quiz",
+        "browser"
+      ],
+      "external_url": "https://duozzle.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/enhance-my-photo.html",
       "url": "https://index.percall.dev/l/enhance-my-photo.html",
       "title": "Enhance My Photo",
@@ -711,21 +725,6 @@
         "unity"
       ],
       "external_url": "https://spriteai.io/agents"
-    },
-    {
-      "id": "https://index.percall.dev/l/whichprogram.html",
-      "url": "https://index.percall.dev/l/whichprogram.html",
-      "title": "whichprogram",
-      "content_text": "Find affiliate programs by country or network, then compare commissions, payout conditions and cookie windows. The hosted MCP server gives read-only access to the filtered catalog in English and German. No account or API key is required.",
-      "date_published": "2026-12-24T00:00:00Z",
-      "tags": [
-        "mcp",
-        "affiliate-marketing",
-        "publishers",
-        "commissions",
-        "affiliate-networks"
-      ],
-      "external_url": "https://www.whichprogram.com/en"
     }
   ]
 }
