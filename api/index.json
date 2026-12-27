@@ -1,5 +1,5 @@
 {
-  "count": 644,
+  "count": 645,
   "updated": "2026-12-27",
   "listings": [
     {
@@ -42,6 +42,27 @@
         "photography",
         "image",
         "holiday"
+      ],
+      "submitted_by": "Harry",
+      "created": "2026-12-27",
+      "github_user": "13361663234",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "ai-rap",
+      "name": "AI RAP",
+      "url": "https://ai-rap.org/",
+      "description": "Create a short rap duet video from two portraits. Generation uses paid credits starting at $8.99 for ten.",
+      "category": "app",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://ai-rap.org/llms.txt"
+      },
+      "tags": [
+        "video",
+        "music",
+        "image"
       ],
       "submitted_by": "Harry",
       "created": "2026-12-27",

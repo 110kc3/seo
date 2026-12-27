@@ -23,6 +23,14 @@
     <description>Create a seasonal photo and printable card from up to five references. Sign in for daily credits or buy extras.</description>
   </item>
   <item>
+    <title>AI RAP</title>
+    <link>https://index.percall.dev/l/ai-rap.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/ai-rap.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Create a short rap duet video from two portraits. Generation uses paid credits starting at $8.99 for ten.</description>
+  </item>
+  <item>
     <title>APIHot</title>
     <link>https://index.percall.dev/l/apihot.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/apihot.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Find affiliate programs by country or network, then compare commissions, payout conditions and cookie windows. The hosted MCP server gives read-only access to the filtered catalog in English and German. No account or API key is required.</description>
-  </item>
-  <item>
-    <title>Beav</title>
-    <link>https://index.percall.dev/l/beav.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/beav.html</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Beav 是面向小红书 AI 运营的桌面创作工作台。把照片整理进本地素材库，一键生成含封面、内页配图和文案的整套笔记，也能剪辑短视频、制作数字人口播。Beav helps social media teams organize assets, prepare a RedNote carousel and edit talking avatar videos. Supported AI clients can access a selected workspace over local MCP.</description>
   </item>
 </channel>
 </rss>

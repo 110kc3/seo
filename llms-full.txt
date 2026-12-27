@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 644 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 645 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (644)
+## All listings (645)
 
 ### AceChange (acechange)
 - url: https://www.acechange.io/ai-agents/
@@ -342,6 +342,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://christmasphoto.net/llms.txt
 - listing JSON: https://index.percall.dev/listings/ai-christmas-photo.json
 - listing page: https://index.percall.dev/l/ai-christmas-photo.html
+
+### AI RAP (ai-rap)
+- url: https://ai-rap.org/
+- category: app · pricing: paid · tags: video, music, image
+- Create a short rap duet video from two portraits. Generation uses paid credits starting at $8.99 for ten.
+- llms_txt: https://ai-rap.org/llms.txt
+- listing JSON: https://index.percall.dev/listings/ai-rap.json
+- listing page: https://index.percall.dev/l/ai-rap.html
 
 ### APIHot (apihot)
 - url: https://apihot.ai/r/FNnnYkRrXTSZDek
