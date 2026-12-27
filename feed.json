@@ -22,6 +22,21 @@
       "external_url": "https://api.siliconmkt.com/agents"
     },
     {
+      "id": "https://index.percall.dev/l/toolfront.html",
+      "url": "https://index.percall.dev/l/toolfront.html",
+      "title": "Toolfront",
+      "content_text": "Toolfront is a free, read-only directory for finding and comparing tools for agents by task and price. Each listing says how you pay: x402 or the seller's own checkout. The public JSON catalog and OpenAPI require no account or API key. Toolfront does not execute tools or collect payments; sellers set their own terms.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "api",
+        "x402",
+        "api-discovery",
+        "api-directory",
+        "agent-tools"
+      ],
+      "external_url": "https://toolfront.t6y11a.workers.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/aelunae.html",
       "url": "https://index.percall.dev/l/aelunae.html",
       "title": "Aelunae",
@@ -628,21 +643,6 @@
         "cards"
       ],
       "external_url": "https://tarotai.art/"
-    },
-    {
-      "id": "https://index.percall.dev/l/toolfront.html",
-      "url": "https://index.percall.dev/l/toolfront.html",
-      "title": "Toolfront",
-      "content_text": "Toolfront is a free, read-only directory for finding and comparing x402 pay-per-call APIs by task and price. The public JSON catalog and OpenAPI require no account or API key. Toolfront does not execute tools or collect payments; sellers set their own terms.",
-      "date_published": "2026-12-23T00:00:00Z",
-      "tags": [
-        "api",
-        "x402",
-        "api-discovery",
-        "api-directory",
-        "pay-per-call"
-      ],
-      "external_url": "https://toolfront.t6y11a.workers.dev/"
     },
     {
       "id": "https://index.percall.dev/l/fetchdelta.html",

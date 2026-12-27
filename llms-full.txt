@@ -635,8 +635,8 @@ A response does not verify authentication, payment or tool behavior.
 
 ### Toolfront (toolfront)
 - url: https://toolfront.t6y11a.workers.dev/
-- category: api · pricing: free · tags: x402, api-discovery, api-directory, pay-per-call
-- Toolfront is a free, read-only directory for finding and comparing x402 pay-per-call APIs by task and price. The public JSON catalog and OpenAPI require no account or API key. Toolfront does not execute tools or collect payments; sellers set their own terms.
+- category: api · pricing: free · tags: x402, api-discovery, api-directory, agent-tools
+- Toolfront is a free, read-only directory for finding and comparing tools for agents by task and price. Each listing says how you pay: x402 or the seller's own checkout. The public JSON catalog and OpenAPI require no account or API key. Toolfront does not execute tools or collect payments; sellers set their own terms.
 - llms_txt: https://toolfront.t6y11a.workers.dev/llms.txt
 - openapi: https://toolfront.t6y11a.workers.dev/openapi.json
 - listing JSON: https://index.percall.dev/listings/toolfront.json

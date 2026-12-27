@@ -15,6 +15,14 @@
     <description>Search SEC filings for 24 US tech stocks. Get 8-K events, Form 4 notices, earnings changes, net income comparisons and risk flags in one JSON report. Check dates and versions free. Annual customer concentration reports also available. Each report costs 0.10 USDC via x402 on Base.</description>
   </item>
   <item>
+    <title>Toolfront</title>
+    <link>https://index.percall.dev/l/toolfront.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/toolfront.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Toolfront is a free, read-only directory for finding and comparing tools for agents by task and price. Each listing says how you pay: x402 or the seller&#39;s own checkout. The public JSON catalog and OpenAPI require no account or API key. Toolfront does not execute tools or collect payments; sellers set their own terms.</description>
+  </item>
+  <item>
     <title>Aelunae</title>
     <link>https://index.percall.dev/l/aelunae.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aelunae.html</guid>
@@ -349,14 +357,6 @@
     <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>TarotAI is an AI tarot platform for free online readings you can chat with, plus custom tarot card generation. Pick a spread, draw cards, ask follow-up questions, or design a consistent 78-card deck from your own style reference.</description>
-  </item>
-  <item>
-    <title>Toolfront</title>
-    <link>https://index.percall.dev/l/toolfront.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/toolfront.html</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Toolfront is a free, read-only directory for finding and comparing x402 pay-per-call APIs by task and price. The public JSON catalog and OpenAPI require no account or API key. Toolfront does not execute tools or collect payments; sellers set their own terms.</description>
   </item>
   <item>
     <title>FetchDelta</title>
