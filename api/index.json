@@ -1,7 +1,33 @@
 {
-  "count": 635,
+  "count": 636,
   "updated": "2026-12-27",
   "listings": [
+    {
+      "slug": "acechange",
+      "name": "AceChange",
+      "url": "https://www.acechange.io/ai-agents/",
+      "description": "Anonymous wallet-to-wallet crypto swaps and crypto payments for AI agents. An agent creates its own API key, gets a quote and swaps between 1,900+ cryptocurrencies, or accepts payments with checkouts, invoices and payment links. The agent keeps its own wallet and signs its own transactions. Available as a remote MCP server and a REST API. No subscription; the swap fee is included in the quoted rate.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://www.acechange.io/llms.txt",
+        "openapi": "https://www.acechange.io/wp-json/acechange-agent/v1/openapi.json",
+        "mcp": "https://www.acechange.io/wp-json/acechange-agent/v1/mcp",
+        "mcp_docs": "https://www.acechange.io/ai-agent-docs/"
+      },
+      "tags": [
+        "crypto-swap",
+        "anonymous",
+        "non-custodial",
+        "payments",
+        "mcp"
+      ],
+      "submitted_by": "AceChange team",
+      "created": "2026-12-27",
+      "github_user": "cryptotrust1",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "apihot",
       "name": "APIHot",

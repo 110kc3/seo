@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 635 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 636 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,18 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (635)
+## All listings (636)
+
+### AceChange (acechange)
+- url: https://www.acechange.io/ai-agents/
+- category: mcp · pricing: free · tags: crypto-swap, anonymous, non-custodial, payments, mcp
+- Anonymous wallet-to-wallet crypto swaps and crypto payments for AI agents. An agent creates its own API key, gets a quote and swaps between 1,900+ cryptocurrencies, or accepts payments with checkouts, invoices and payment links. The agent keeps its own wallet and signs its own transactions. Available as a remote MCP server and a REST API. No subscription; the swap fee is included in the quoted rate.
+- llms_txt: https://www.acechange.io/llms.txt
+- openapi: https://www.acechange.io/wp-json/acechange-agent/v1/openapi.json
+- mcp: https://www.acechange.io/wp-json/acechange-agent/v1/mcp
+- mcp_docs: https://www.acechange.io/ai-agent-docs/
+- listing JSON: https://index.percall.dev/listings/acechange.json
+- listing page: https://index.percall.dev/l/acechange.html
 
 ### APIHot (apihot)
 - url: https://apihot.ai/r/FNnnYkRrXTSZDek
