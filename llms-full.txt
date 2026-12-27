@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 643 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 644 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (643)
+## All listings (644)
 
 ### AceChange (acechange)
 - url: https://www.acechange.io/ai-agents/
@@ -358,6 +358,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://cbtcbook.com/mcp/
 - listing JSON: https://index.percall.dev/listings/cbtc-engineering-tools.json
 - listing page: https://index.percall.dev/l/cbtc-engineering-tools.html
+
+### Enhance My Photo (enhance-my-photo)
+- url: https://enhancemyphoto.net/
+- category: app · pricing: freemium · tags: photography, image, enhancement
+- Use AI to enhance an existing photo, compare changes and download the result. Free daily credits or paid plans.
+- llms_txt: https://enhancemyphoto.net/llms.txt
+- listing JSON: https://index.percall.dev/listings/enhance-my-photo.json
+- listing page: https://index.percall.dev/l/enhance-my-photo.html
 
 ### Gym Dues Compare (gym-dues-compare)
 - url: https://gymduescompare.com/

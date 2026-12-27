@@ -1,0 +1,21 @@
+{
+  "slug": "enhance-my-photo",
+  "name": "Enhance My Photo",
+  "url": "https://enhancemyphoto.net/",
+  "description": "Use AI to enhance an existing photo, compare changes and download the result. Free daily credits or paid plans.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://enhancemyphoto.net/llms.txt"
+  },
+  "tags": [
+    "photography",
+    "image",
+    "enhancement"
+  ],
+  "submitted_by": "Harry",
+  "created": "2026-12-27",
+  "github_user": "13361663234",
+  "tier": "free",
+  "origin": "self-registered"
+}
