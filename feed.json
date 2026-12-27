@@ -54,6 +54,20 @@
       "external_url": "https://cbtcbook.com/mcp/"
     },
     {
+      "id": "https://index.percall.dev/l/headbop.html",
+      "url": "https://index.percall.dev/l/headbop.html",
+      "title": "HeadBop",
+      "content_text": "Build a beat-synced vector loop and export to video, GIF or SVG. Local editing is free; cloud AI uses credits.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "design",
+        "animation",
+        "video"
+      ],
+      "external_url": "https://headbopper.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/put-me-in-photo.html",
       "url": "https://index.percall.dev/l/put-me-in-photo.html",
       "title": "PutMeInPhoto",
@@ -721,21 +735,6 @@
         "performance"
       ],
       "external_url": "https://leanfps.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/orikite.html",
-      "url": "https://index.percall.dev/l/orikite.html",
-      "title": "Orikite",
-      "content_text": "Study lecture notes one section at a time and check your understanding with quizzes. The browser includes 13 bilingual courses and a limited AI tutor trial. On Windows and macOS, learners can import PDFs and practice Python locally without a model key.",
-      "date_published": "2026-12-23T00:00:00Z",
-      "tags": [
-        "app",
-        "education",
-        "python",
-        "learning",
-        "pdf"
-      ],
-      "external_url": "https://edupilot.online/"
     }
   ]
 }

@@ -31,6 +31,14 @@
     <description>Read-only MCP server for metro engineering classes and research. Compare signalling projects, trace reported contract prices to public sources and estimate passenger capacity. Try comparing New York’s L and 7 lines, then check which project milestones the sources actually document. Five tools cover 151 projects, 92 public price records and simplified headway and capacity calculations. No API key required.</description>
   </item>
   <item>
+    <title>HeadBop</title>
+    <link>https://index.percall.dev/l/headbop.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/headbop.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Build a beat-synced vector loop and export to video, GIF or SVG. Local editing is free; cloud AI uses credits.</description>
+  </item>
+  <item>
     <title>PutMeInPhoto</title>
     <link>https://index.percall.dev/l/put-me-in-photo.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/put-me-in-photo.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A Windows 10/11 x64 utility for comparing frame times, average FPS, 1% lows and stutter events between game sessions. The website also has two free browser tools for interpreting FPS limits and comparing a lower-resolution run before a GPU upgrade. The linked llms.txt gives support assistants the test conditions, limits and links to the original documentation. Recording is free. Pro is optional.</description>
-  </item>
-  <item>
-    <title>Orikite</title>
-    <link>https://index.percall.dev/l/orikite.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/orikite.html</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Study lecture notes one section at a time and check your understanding with quizzes. The browser includes 13 bilingual courses and a limited AI tutor trial. On Windows and macOS, learners can import PDFs and practice Python locally without a model key.</description>
   </item>
 </channel>
 </rss>

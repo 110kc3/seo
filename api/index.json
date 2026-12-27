@@ -1,5 +1,5 @@
 {
-  "count": 637,
+  "count": 638,
   "updated": "2026-12-27",
   "listings": [
     {
@@ -68,6 +68,27 @@
       ],
       "created": "2026-12-27",
       "github_user": "fracicsowang",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "headbop",
+      "name": "HeadBop",
+      "url": "https://headbopper.com/",
+      "description": "Build a beat-synced vector loop and export to video, GIF or SVG. Local editing is free; cloud AI uses credits.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://headbopper.com/llms.txt"
+      },
+      "tags": [
+        "design",
+        "animation",
+        "video"
+      ],
+      "submitted_by": "Harry",
+      "created": "2026-12-27",
+      "github_user": "13361663234",
       "tier": "free",
       "origin": "self-registered"
     },
