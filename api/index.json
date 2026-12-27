@@ -1,5 +1,5 @@
 {
-  "count": 638,
+  "count": 639,
   "updated": "2026-12-27",
   "listings": [
     {
@@ -25,6 +25,27 @@
       "submitted_by": "AceChange team",
       "created": "2026-12-27",
       "github_user": "cryptotrust1",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "ai-christmas-photo",
+      "name": "AI Christmas Photo",
+      "url": "https://christmasphoto.net/",
+      "description": "Create a seasonal photo and printable card from up to five references. Sign in for daily credits or buy extras.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://christmasphoto.net/llms.txt"
+      },
+      "tags": [
+        "photography",
+        "image",
+        "holiday"
+      ],
+      "submitted_by": "Harry",
+      "created": "2026-12-27",
+      "github_user": "13361663234",
       "tier": "free",
       "origin": "self-registered"
     },

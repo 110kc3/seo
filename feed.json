@@ -22,6 +22,20 @@
       "external_url": "https://www.acechange.io/ai-agents/"
     },
     {
+      "id": "https://index.percall.dev/l/ai-christmas-photo.html",
+      "url": "https://index.percall.dev/l/ai-christmas-photo.html",
+      "title": "AI Christmas Photo",
+      "content_text": "Create a seasonal photo and printable card from up to five references. Sign in for daily credits or buy extras.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "photography",
+        "image",
+        "holiday"
+      ],
+      "external_url": "https://christmasphoto.net/"
+    },
+    {
       "id": "https://index.percall.dev/l/apihot.html",
       "url": "https://index.percall.dev/l/apihot.html",
       "title": "APIHot",
@@ -719,22 +733,6 @@
         "mit"
       ],
       "external_url": "https://kui.tszones.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/leanfps.html",
-      "url": "https://index.percall.dev/l/leanfps.html",
-      "title": "LeanFPS",
-      "content_text": "A Windows 10/11 x64 utility for comparing frame times, average FPS, 1% lows and stutter events between game sessions. The website also has two free browser tools for interpreting FPS limits and comparing a lower-resolution run before a GPU upgrade. The linked llms.txt gives support assistants the test conditions, limits and links to the original documentation. Recording is free. Pro is optional.",
-      "date_published": "2026-12-23T00:00:00Z",
-      "tags": [
-        "app",
-        "windows",
-        "pc-gaming",
-        "fps",
-        "frame-time",
-        "performance"
-      ],
-      "external_url": "https://leanfps.com/"
     }
   ]
 }

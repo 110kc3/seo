@@ -15,6 +15,14 @@
     <description>Anonymous wallet-to-wallet crypto swaps and crypto payments for AI agents. An agent creates its own API key, gets a quote and swaps between 1,900+ cryptocurrencies, or accepts payments with checkouts, invoices and payment links. The agent keeps its own wallet and signs its own transactions. Available as a remote MCP server and a REST API. No subscription; the swap fee is included in the quoted rate.</description>
   </item>
   <item>
+    <title>AI Christmas Photo</title>
+    <link>https://index.percall.dev/l/ai-christmas-photo.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/ai-christmas-photo.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Create a seasonal photo and printable card from up to five references. Sign in for daily credits or buy extras.</description>
+  </item>
+  <item>
     <title>APIHot</title>
     <link>https://index.percall.dev/l/apihot.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/apihot.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>Compose Multiplatform components for Android, iOS, and Desktop, copied into your project as Kotlin source, without Material. MIT-licensed.</description>
-  </item>
-  <item>
-    <title>LeanFPS</title>
-    <link>https://index.percall.dev/l/leanfps.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/leanfps.html</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A Windows 10/11 x64 utility for comparing frame times, average FPS, 1% lows and stutter events between game sessions. The website also has two free browser tools for interpreting FPS limits and comparing a lower-resolution run before a GPU upgrade. The linked llms.txt gives support assistants the test conditions, limits and links to the original documentation. Recording is free. Pro is optional.</description>
   </item>
 </channel>
 </rss>
