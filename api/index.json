@@ -1,5 +1,5 @@
 {
-  "count": 642,
+  "count": 643,
   "updated": "2026-12-27",
   "listings": [
     {
@@ -89,6 +89,27 @@
       ],
       "created": "2026-12-27",
       "github_user": "fracicsowang",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "gym-dues-compare",
+      "name": "Gym Dues Compare",
+      "url": "https://gymduescompare.com/",
+      "description": "Enter two gym quotes to compare enrollment, recurring fees and first-year costs with a free local calculator.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://gymduescompare.com/llms.txt"
+      },
+      "tags": [
+        "fitness",
+        "calculator",
+        "comparison"
+      ],
+      "submitted_by": "Harry",
+      "created": "2026-12-27",
+      "github_user": "13361663234",
       "tier": "free",
       "origin": "self-registered"
     },

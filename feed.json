@@ -68,6 +68,20 @@
       "external_url": "https://cbtcbook.com/mcp/"
     },
     {
+      "id": "https://index.percall.dev/l/gym-dues-compare.html",
+      "url": "https://index.percall.dev/l/gym-dues-compare.html",
+      "title": "Gym Dues Compare",
+      "content_text": "Enter two gym quotes to compare enrollment, recurring fees and first-year costs with a free local calculator.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "app",
+        "fitness",
+        "calculator",
+        "comparison"
+      ],
+      "external_url": "https://gymduescompare.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/har-file-viewer.html",
       "url": "https://index.percall.dev/l/har-file-viewer.html",
       "title": "HAR File Viewer",
@@ -714,20 +728,6 @@
         "software-demo"
       ],
       "external_url": "https://proofwork-desk.pages.dev/cut-pair/"
-    },
-    {
-      "id": "https://index.percall.dev/l/freight-gap.html",
-      "url": "https://index.percall.dev/l/freight-gap.html",
-      "title": "Freight Gap",
-      "content_text": "AI-assisted shipping invoice review for small online shops. Compare shipping collected with posted label charges and credits. A free browser worksheet runs locally and includes six fictional orders. The US$39 review covers one USD invoice, up to 100 shipping lines and 100 order rows, a one-page summary, an exception table and one revision. Request a reply before sharing any redacted rows. The worksheet uses fixed rules. AI assistance applies to the commissioned review.",
-      "date_published": "2026-12-23T00:00:00Z",
-      "tags": [
-        "other",
-        "shipping",
-        "ecommerce",
-        "invoice-review"
-      ],
-      "external_url": "https://proofwork-desk.pages.dev/freight-gap/?ref=demo"
     }
   ]
 }
