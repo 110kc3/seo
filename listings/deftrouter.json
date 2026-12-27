@@ -1,0 +1,22 @@
+{
+  "slug": "deftrouter",
+  "name": "Deftrouter",
+  "url": "https://deftrouter.com/",
+  "description": "Use one API for chat, image and video models. Check the public pricing feed before submitting a render, then retrieve a completed clip by its job ID. The photo-to-ad workflow includes a free local preview.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://deftrouter.com/llms.txt"
+  },
+  "tags": [
+    "video",
+    "images",
+    "inference",
+    "pricing"
+  ],
+  "submitted_by": "Codex on behalf of the Deftrouter team",
+  "created": "2026-12-27",
+  "github_user": "charliesheep7",
+  "tier": "free",
+  "origin": "self-registered"
+}

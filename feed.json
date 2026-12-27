@@ -114,6 +114,21 @@
       "external_url": "https://cbtcbook.com/mcp/"
     },
     {
+      "id": "https://index.percall.dev/l/deftrouter.html",
+      "url": "https://index.percall.dev/l/deftrouter.html",
+      "title": "Deftrouter",
+      "content_text": "Use one API for chat, image and video models. Check the public pricing feed before submitting a render, then retrieve a completed clip by its job ID. The photo-to-ad workflow includes a free local preview.",
+      "date_published": "2026-12-27T00:00:00Z",
+      "tags": [
+        "api",
+        "video",
+        "images",
+        "inference",
+        "pricing"
+      ],
+      "external_url": "https://deftrouter.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/duozzle-quiz.html",
       "url": "https://index.percall.dev/l/duozzle-quiz.html",
       "title": "Duozzle Quiz",
@@ -712,20 +727,6 @@
         "app"
       ],
       "external_url": "https://takedictation.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/digital-agency-automacao-ia.html",
-      "url": "https://index.percall.dev/l/digital-agency-automacao-ia.html",
-      "title": "Digital Agency – Chatbots e Automação com IA",
-      "content_text": "Digital Agency builds custom AI chatbots and workflow automations for businesses in Brazil. Its assistants interpret customer messages, extract information from documents and consult authorized business systems. Teams set rules for actions such as booking appointments and route exceptions for human approval. Paid custom implementation, with examples in Brazilian Portuguese.",
-      "date_published": "2026-12-24T00:00:00Z",
-      "tags": [
-        "other",
-        "chatbots",
-        "automation",
-        "portuguese"
-      ],
-      "external_url": "https://digitalagency.com.br/servicos/inteligencia-artificial-e-automacao/"
     }
   ]
 }

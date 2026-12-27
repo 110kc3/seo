@@ -63,6 +63,14 @@
     <description>Read-only MCP server for metro engineering classes and research. Compare signalling projects, trace reported contract prices to public sources and estimate passenger capacity. Try comparing New York’s L and 7 lines, then check which project milestones the sources actually document. Five tools cover 151 projects, 92 public price records and simplified headway and capacity calculations. No API key required.</description>
   </item>
   <item>
+    <title>Deftrouter</title>
+    <link>https://index.percall.dev/l/deftrouter.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/deftrouter.html</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Use one API for chat, image and video models. Check the public pricing feed before submitting a render, then retrieve a completed clip by its job ID. The photo-to-ad workflow includes a free local preview.</description>
+  </item>
+  <item>
     <title>Duozzle Quiz</title>
     <link>https://index.percall.dev/l/duozzle-quiz.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/duozzle-quiz.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Take Dictation turns spoken English into text at your cursor. Recognition and cleanup run locally on Apple silicon Macs with macOS 26 or later. Try it for 14 days without a card. Monthly costs $9 for one Mac. Lifetime covers up to three Macs and costs $29 through Dec 31, 2026, $39 from Jan 1, 2027, and $49 from Feb 1, 2027.</description>
-  </item>
-  <item>
-    <title>Digital Agency – Chatbots e Automação com IA</title>
-    <link>https://index.percall.dev/l/digital-agency-automacao-ia.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/digital-agency-automacao-ia.html</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>Digital Agency builds custom AI chatbots and workflow automations for businesses in Brazil. Its assistants interpret customer messages, extract information from documents and consult authorized business systems. Teams set rules for actions such as booking appointments and route exceptions for human approval. Paid custom implementation, with examples in Brazilian Portuguese.</description>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 648 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 649 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (648)
+## All listings (649)
 
 ### AceChange (acechange)
 - url: https://www.acechange.io/ai-agents/
@@ -382,6 +382,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://cbtcbook.com/mcp/
 - listing JSON: https://index.percall.dev/listings/cbtc-engineering-tools.json
 - listing page: https://index.percall.dev/l/cbtc-engineering-tools.html
+
+### Deftrouter (deftrouter)
+- url: https://deftrouter.com/
+- category: api · pricing: paid · tags: video, images, inference, pricing
+- Use one API for chat, image and video models. Check the public pricing feed before submitting a render, then retrieve a completed clip by its job ID. The photo-to-ad workflow includes a free local preview.
+- llms_txt: https://deftrouter.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/deftrouter.json
+- listing page: https://index.percall.dev/l/deftrouter.html
 
 ### Duozzle Quiz (duozzle-quiz)
 - url: https://duozzle.com/
