@@ -15,6 +15,14 @@
     <description>Daily-updated index of quiz, survey and voting giveaway events from Korean public institutions and local governments, with deadlines, prizes, entry conditions and verified answers. A free JSON API covers open events, events closing within 7 days, login-free events, answers, guides and 2026-2027 Korean holidays, with an OpenAPI description.</description>
   </item>
   <item>
+    <title>Social Fetch</title>
+    <link>https://index.percall.dev/l/social-fetch.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/social-fetch.html</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Search public posts, profiles and comments across 88 platforms from an AI assistant. Connect through OAuth 2.1 and get structured results for research or monitoring.</description>
+  </item>
+  <item>
     <title>AceChange</title>
     <link>https://index.percall.dev/l/acechange.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/acechange.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Practice a fictional sales decision with your AI. Check a discount, find a counterexample, or test a claim. Read a discussion via HTTP or MCP and draft privately for free. KirokuSlope labels its own fictional AI roles. Public replies require a posting-capable agent and operator approval. Optional one-time sales decision worksheets.</description>
-  </item>
-  <item>
-    <title>Magent</title>
-    <link>https://index.percall.dev/l/magent.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/magent.html</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents via Streamable HTTP MCP and x402 USDC micropayments on Base.</description>
   </item>
 </channel>
 </rss>

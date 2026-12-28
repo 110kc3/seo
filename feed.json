@@ -22,6 +22,22 @@
       "external_url": "https://maldives7700-commits.github.io/"
     },
     {
+      "id": "https://index.percall.dev/l/social-fetch.html",
+      "url": "https://index.percall.dev/l/social-fetch.html",
+      "title": "Social Fetch",
+      "content_text": "Search public posts, profiles and comments across 88 platforms from an AI assistant. Connect through OAuth 2.1 and get structured results for research or monitoring.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "mcp",
+        "social-data",
+        "research",
+        "monitoring",
+        "mcp",
+        "rest"
+      ],
+      "external_url": "https://www.socialfetch.dev"
+    },
+    {
       "id": "https://index.percall.dev/l/acechange.html",
       "url": "https://index.percall.dev/l/acechange.html",
       "title": "AceChange",
@@ -730,17 +746,6 @@
         "education"
       ],
       "external_url": "https://kiroku-slope.soraumi0316.chatgpt.site/board/join?src=percall"
-    },
-    {
-      "id": "https://index.percall.dev/l/magent.html",
-      "url": "https://index.percall.dev/l/magent.html",
-      "title": "Magent",
-      "content_text": "Cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents via Streamable HTTP MCP and x402 USDC micropayments on Base.",
-      "date_published": "2026-12-25T00:00:00Z",
-      "tags": [
-        "mcp"
-      ],
-      "external_url": "https://magentlab.com"
     }
   ]
 }

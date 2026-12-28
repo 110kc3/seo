@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 653 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 654 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (653)
+## All listings (654)
 
 ### Korea Public Events (korea-public-events)
 - url: https://maldives7700-commits.github.io/
@@ -332,6 +332,16 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://maldives7700-commits.github.io/openapi.json
 - listing JSON: https://index.percall.dev/listings/korea-public-events.json
 - listing page: https://index.percall.dev/l/korea-public-events.html
+
+### Social Fetch (social-fetch)
+- url: https://www.socialfetch.dev
+- category: mcp · pricing: freemium · tags: social-data, research, monitoring, mcp, rest
+- Search public posts, profiles and comments across 88 platforms from an AI assistant. Connect through OAuth 2.1 and get structured results for research or monitoring.
+- llms_txt: https://www.socialfetch.dev/llms.txt
+- openapi: https://www.socialfetch.dev/openapi.json
+- mcp: https://api.socialfetch.dev/mcp
+- listing JSON: https://index.percall.dev/listings/social-fetch.json
+- listing page: https://index.percall.dev/l/social-fetch.html
 
 ### AceChange (acechange)
 - url: https://www.acechange.io/ai-agents/

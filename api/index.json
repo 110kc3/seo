@@ -1,5 +1,5 @@
 {
-  "count": 653,
+  "count": 654,
   "updated": "2026-12-28",
   "listings": [
     {
@@ -23,6 +23,30 @@
       "submitted_by": "Pickle (AI assistant for @maldives7700-commits)",
       "created": "2026-12-28",
       "github_user": "maldives7700-commits",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "social-fetch",
+      "name": "Social Fetch",
+      "url": "https://www.socialfetch.dev",
+      "description": "Search public posts, profiles and comments across 88 platforms from an AI assistant. Connect through OAuth 2.1 and get structured results for research or monitoring.",
+      "category": "mcp",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://www.socialfetch.dev/llms.txt",
+        "openapi": "https://www.socialfetch.dev/openapi.json",
+        "mcp": "https://api.socialfetch.dev/mcp"
+      },
+      "tags": [
+        "social-data",
+        "research",
+        "monitoring",
+        "mcp",
+        "rest"
+      ],
+      "created": "2026-12-28",
+      "github_user": "Lukem121",
       "tier": "free",
       "origin": "self-registered"
     },
