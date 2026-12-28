@@ -69,6 +69,22 @@
       "external_url": "https://www.shortsmonkey.com/en/youtube-mcp"
     },
     {
+      "id": "https://index.percall.dev/l/sidehop.html",
+      "url": "https://index.percall.dev/l/sidehop.html",
+      "title": "Sidehop",
+      "content_text": "OpenAI-compatible API for 40+ open models, including 16 uncensored ones, plus GPUs and sandboxes billed by the second.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "api",
+        "llm-api",
+        "uncensored",
+        "openai-compatible",
+        "gpu",
+        "sandbox"
+      ],
+      "external_url": "https://sidehop.com"
+    },
+    {
       "id": "https://index.percall.dev/l/social-fetch.html",
       "url": "https://index.percall.dev/l/social-fetch.html",
       "title": "Social Fetch",
@@ -731,21 +747,6 @@
         "browser-app"
       ],
       "external_url": "https://vicelet.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/wide-table-proof.html",
-      "url": "https://index.percall.dev/l/wide-table-proof.html",
-      "title": "Wide Table Proof",
-      "content_text": "AI-assisted typesetting for technical authors. Compare a free six-page PDF with a reflowable EPUB 3 and a runnable SQL lesson. Find the same receipt in two shifts at a shared artist booth. Check that all eight columns keep their labels on a phone. US$24 buys a custom 6 × 9 inch PDF and EPUB sample for one simple table (up to 8 columns and 12 rows) and up to 15 lines of code, with one revision. Inquire by email before sharing any material.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "other",
-        "technical-publishing",
-        "typesetting",
-        "epub",
-        "sql"
-      ],
-      "external_url": "https://proofwork-desk.pages.dev/wide-table/?ref=demo"
     }
   ]
 }

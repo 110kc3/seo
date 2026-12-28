@@ -39,6 +39,14 @@
     <description>Read-only YouTube research for AI assistants. Search by keyword and views per subscriber, retrieve regional Shorts rankings, and inspect a video URL. The hosted server uses a ShortsMonkey account token.</description>
   </item>
   <item>
+    <title>Sidehop</title>
+    <link>https://index.percall.dev/l/sidehop.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/sidehop.html</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>OpenAI-compatible API for 40+ open models, including 16 uncensored ones, plus GPUs and sandboxes billed by the second.</description>
+  </item>
+  <item>
     <title>Social Fetch</title>
     <link>https://index.percall.dev/l/social-fetch.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/social-fetch.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Take a free self-reflection quiz about the seven deadly sins. Answer 21 original statements, compare seven scores and save an illustrated result card. The browser app was built with Codex assistance.</description>
-  </item>
-  <item>
-    <title>Wide Table Proof</title>
-    <link>https://index.percall.dev/l/wide-table-proof.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/wide-table-proof.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>other</category>
-    <description>AI-assisted typesetting for technical authors. Compare a free six-page PDF with a reflowable EPUB 3 and a runnable SQL lesson. Find the same receipt in two shifts at a shared artist booth. Check that all eight columns keep their labels on a phone. US$24 buys a custom 6 × 9 inch PDF and EPUB sample for one simple table (up to 8 columns and 12 rows) and up to 15 lines of code, with one revision. Inquire by email before sharing any material.</description>
   </item>
 </channel>
 </rss>

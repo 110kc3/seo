@@ -1,0 +1,24 @@
+{
+  "slug": "sidehop",
+  "name": "Sidehop",
+  "url": "https://sidehop.com",
+  "description": "OpenAI-compatible API for 40+ open models, including 16 uncensored ones, plus GPUs and sandboxes billed by the second.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://sidehop.com/llms.txt",
+    "mcp": "https://api.sidehop.com/mcp",
+    "mcp_docs": "https://sidehop.com/docs/mcp/"
+  },
+  "tags": [
+    "llm-api",
+    "uncensored",
+    "openai-compatible",
+    "gpu",
+    "sandbox"
+  ],
+  "created": "2026-12-28",
+  "github_user": "hotairbag",
+  "tier": "free",
+  "origin": "self-registered"
+}
