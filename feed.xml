@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Korea Public Events</title>
+    <link>https://index.percall.dev/l/korea-public-events.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/korea-public-events.html</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Daily-updated index of quiz, survey and voting giveaway events from Korean public institutions and local governments, with deadlines, prizes, entry conditions and verified answers. A free JSON API covers open events, events closing within 7 days, login-free events, answers, guides and 2026-2027 Korean holidays, with an OpenAPI description.</description>
+  </item>
+  <item>
     <title>AceChange</title>
     <link>https://index.percall.dev/l/acechange.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/acechange.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents via Streamable HTTP MCP and x402 USDC micropayments on Base.</description>
-  </item>
-  <item>
-    <title>WAR ROOM</title>
-    <link>https://index.percall.dev/l/war-room.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/war-room.html</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>agent</category>
-    <description>AI company operating system, ready and available now. One human CEO gives orders; an AI VP routes the work to AI departments. Spending, publishing and legal steps wait for CEO approval. Monthly: Solo $199/mo (AI VP + any 3 core departments (changeable 1× per billing cycle)), Command $799/mo, Enterprise $2,499/mo. We make WAR ROOM. AI-generated content. Site visuals: Simulated demo.</description>
   </item>
 </channel>
 </rss>

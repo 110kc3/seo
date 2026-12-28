@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/korea-public-events.html",
+      "url": "https://index.percall.dev/l/korea-public-events.html",
+      "title": "Korea Public Events",
+      "content_text": "Daily-updated index of quiz, survey and voting giveaway events from Korean public institutions and local governments, with deadlines, prizes, entry conditions and verified answers. A free JSON API covers open events, events closing within 7 days, login-free events, answers, guides and 2026-2027 Korean holidays, with an OpenAPI description.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "api",
+        "korea",
+        "events",
+        "giveaways",
+        "public-data",
+        "api"
+      ],
+      "external_url": "https://maldives7700-commits.github.io/"
+    },
+    {
       "id": "https://index.percall.dev/l/acechange.html",
       "url": "https://index.percall.dev/l/acechange.html",
       "title": "AceChange",
@@ -725,22 +741,6 @@
         "mcp"
       ],
       "external_url": "https://magentlab.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/war-room.html",
-      "url": "https://index.percall.dev/l/war-room.html",
-      "title": "WAR ROOM",
-      "content_text": "AI company operating system, ready and available now. One human CEO gives orders; an AI VP routes the work to AI departments. Spending, publishing and legal steps wait for CEO approval. Monthly: Solo $199/mo (AI VP + any 3 core departments (changeable 1× per billing cycle)), Command $799/mo, Enterprise $2,499/mo. We make WAR ROOM. AI-generated content. Site visuals: Simulated demo.",
-      "date_published": "2026-12-25T00:00:00Z",
-      "tags": [
-        "agent",
-        "ai-agents",
-        "multi-agent",
-        "solo-founder",
-        "automation",
-        "operations"
-      ],
-      "external_url": "https://getwarroom.vercel.app"
     }
   ]
 }
