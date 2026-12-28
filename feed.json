@@ -22,6 +22,21 @@
       "external_url": "https://maldives7700-commits.github.io/"
     },
     {
+      "id": "https://index.percall.dev/l/shortsmonkey-mcp.html",
+      "url": "https://index.percall.dev/l/shortsmonkey-mcp.html",
+      "title": "ShortsMonkey MCP",
+      "content_text": "Read-only YouTube research for AI assistants. Search by keyword and views per subscriber, retrieve regional Shorts rankings, and inspect a video URL. The hosted server uses a ShortsMonkey account token.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "mcp",
+        "youtube",
+        "research",
+        "shorts",
+        "analytics"
+      ],
+      "external_url": "https://www.shortsmonkey.com/en/youtube-mcp"
+    },
+    {
       "id": "https://index.percall.dev/l/social-fetch.html",
       "url": "https://index.percall.dev/l/social-fetch.html",
       "title": "Social Fetch",
@@ -730,22 +745,6 @@
         "trial"
       ],
       "external_url": "https://tryklakk.com/en/windows/?utm_source=ai_product_index&utm_medium=referral&utm_campaign=windows_directory#website-windows"
-    },
-    {
-      "id": "https://index.percall.dev/l/baywick.html",
-      "url": "https://index.percall.dev/l/baywick.html",
-      "title": "Baywick",
-      "content_text": "House price data for England and Wales from HM Land Registry sales. A free, read-only MCP server compares postcode districts, checks budgets and explains home estimates. Two pay-per-call routes sell area profiles and budget comparisons over x402 in USDC on Base. No account or API key.",
-      "date_published": "2026-12-25T00:00:00Z",
-      "tags": [
-        "api",
-        "real-estate",
-        "uk",
-        "house-prices",
-        "x402",
-        "mcp"
-      ],
-      "external_url": "https://www.baywick.co.uk/"
     }
   ]
 }

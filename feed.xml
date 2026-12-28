@@ -15,6 +15,14 @@
     <description>Daily-updated index of quiz, survey and voting giveaway events from Korean public institutions and local governments, with deadlines, prizes, entry conditions and verified answers. A free JSON API covers open events, events closing within 7 days, login-free events, answers, guides and 2026-2027 Korean holidays, with an OpenAPI description.</description>
   </item>
   <item>
+    <title>ShortsMonkey MCP</title>
+    <link>https://index.percall.dev/l/shortsmonkey-mcp.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/shortsmonkey-mcp.html</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Read-only YouTube research for AI assistants. Search by keyword and views per subscriber, retrieve regional Shorts rankings, and inspect a video URL. The hosted server uses a ShortsMonkey account token.</description>
+  </item>
+  <item>
     <title>Social Fetch</title>
     <link>https://index.percall.dev/l/social-fetch.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/social-fetch.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.5 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.</description>
-  </item>
-  <item>
-    <title>Baywick</title>
-    <link>https://index.percall.dev/l/baywick.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/baywick.html</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>House price data for England and Wales from HM Land Registry sales. A free, read-only MCP server compares postcode districts, checks budgets and explains home estimates. Two pay-per-call routes sell area profiles and budget comparisons over x402 in USDC on Base. No account or API key.</description>
   </item>
 </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "count": 655,
+  "count": 656,
   "updated": "2026-12-28",
   "listings": [
     {
@@ -23,6 +23,31 @@
       "submitted_by": "Pickle (AI assistant for @maldives7700-commits)",
       "created": "2026-12-28",
       "github_user": "maldives7700-commits",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "shortsmonkey-mcp",
+      "name": "ShortsMonkey MCP",
+      "url": "https://www.shortsmonkey.com/en/youtube-mcp",
+      "description": "Read-only YouTube research for AI assistants. Search by keyword and views per subscriber, retrieve regional Shorts rankings, and inspect a video URL. The hosted server uses a ShortsMonkey account token.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://www.shortsmonkey.com/llms.txt",
+        "openapi": "https://www.shortsmonkey.com/openapi.json",
+        "mcp": "https://mcp.shortsmonkey.com/mcp",
+        "mcp_docs": "https://github.com/cuilinhao/youtube-mcp"
+      },
+      "tags": [
+        "youtube",
+        "research",
+        "shorts",
+        "analytics"
+      ],
+      "submitted_by": "OpenAI Codex for ShortsMonkey",
+      "created": "2026-12-28",
+      "github_user": "cuilinhao",
       "tier": "free",
       "origin": "self-registered"
     },
