@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 654 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 655 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (654)
+## All listings (655)
 
 ### Korea Public Events (korea-public-events)
 - url: https://maldives7700-commits.github.io/
@@ -342,6 +342,16 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://api.socialfetch.dev/mcp
 - listing JSON: https://index.percall.dev/listings/social-fetch.json
 - listing page: https://index.percall.dev/l/social-fetch.html
+
+### Sofia (sofia-post)
+- url: https://www.sofia-post.com/en
+- category: app · pricing: freemium · tags: social-media, scheduling, whatsapp, mcp
+- Draft social captions from photos sent through WhatsApp, review the publishing calendar and schedule approved posts for a small business. A hosted MCP server connects compatible assistants via OAuth.
+- llms_txt: https://www.sofia-post.com/llms.txt
+- mcp: https://mcp.sofia-post.com
+- mcp_docs: https://docs.sofia-post.com/en/developers/mcp-clients
+- listing JSON: https://index.percall.dev/listings/sofia-post.json
+- listing page: https://index.percall.dev/l/sofia-post.html
 
 ### AceChange (acechange)
 - url: https://www.acechange.io/ai-agents/

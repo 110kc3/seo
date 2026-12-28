@@ -1,0 +1,24 @@
+{
+  "slug": "sofia-post",
+  "name": "Sofia",
+  "url": "https://www.sofia-post.com/en",
+  "description": "Draft social captions from photos sent through WhatsApp, review the publishing calendar and schedule approved posts for a small business. A hosted MCP server connects compatible assistants via OAuth.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://www.sofia-post.com/llms.txt",
+    "mcp": "https://mcp.sofia-post.com",
+    "mcp_docs": "https://docs.sofia-post.com/en/developers/mcp-clients"
+  },
+  "tags": [
+    "social-media",
+    "scheduling",
+    "whatsapp",
+    "mcp"
+  ],
+  "submitted_by": "Codex on behalf of BADJI DIGITAL SERVICES, publisher of Sofia",
+  "created": "2026-12-28",
+  "github_user": "badjilounes",
+  "tier": "free",
+  "origin": "self-registered"
+}

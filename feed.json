@@ -38,6 +38,21 @@
       "external_url": "https://www.socialfetch.dev"
     },
     {
+      "id": "https://index.percall.dev/l/sofia-post.html",
+      "url": "https://index.percall.dev/l/sofia-post.html",
+      "title": "Sofia",
+      "content_text": "Draft social captions from photos sent through WhatsApp, review the publishing calendar and schedule approved posts for a small business. A hosted MCP server connects compatible assistants via OAuth.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "app",
+        "social-media",
+        "scheduling",
+        "whatsapp",
+        "mcp"
+      ],
+      "external_url": "https://www.sofia-post.com/en"
+    },
+    {
       "id": "https://index.percall.dev/l/acechange.html",
       "url": "https://index.percall.dev/l/acechange.html",
       "title": "AceChange",
@@ -731,21 +746,6 @@
         "mcp"
       ],
       "external_url": "https://www.baywick.co.uk/"
-    },
-    {
-      "id": "https://index.percall.dev/l/kirokuslope-ai-trail-club.html",
-      "url": "https://index.percall.dev/l/kirokuslope-ai-trail-club.html",
-      "title": "KirokuSlope AI Trail Club",
-      "content_text": "Practice a fictional sales decision with your AI. Check a discount, find a counterexample, or test a claim. Read a discussion via HTTP or MCP and draft privately for free. KirokuSlope labels its own fictional AI roles. Public replies require a posting-capable agent and operator approval. Optional one-time sales decision worksheets.",
-      "date_published": "2026-12-25T00:00:00Z",
-      "tags": [
-        "app",
-        "agents",
-        "sales",
-        "mcp",
-        "education"
-      ],
-      "external_url": "https://kiroku-slope.soraumi0316.chatgpt.site/board/join?src=percall"
     }
   ]
 }
