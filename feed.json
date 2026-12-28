@@ -22,6 +22,22 @@
       "external_url": "https://maldives7700-commits.github.io/"
     },
     {
+      "id": "https://index.percall.dev/l/omniakey.html",
+      "url": "https://index.percall.dev/l/omniakey.html",
+      "title": "OmniaKey",
+      "content_text": "OmniaKey gives apps and coding agents access to text, image, video and audio models with one prepaid key. Use an OpenAI-compatible client for chat, or connect through MCP to list models, inspect request formats and check the progress of media jobs. Prices and billing units are published per model.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "api",
+        "ai-api",
+        "mcp",
+        "llm",
+        "image-generation",
+        "video-generation"
+      ],
+      "external_url": "https://omniakey.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/shortsmonkey-mcp.html",
       "url": "https://index.percall.dev/l/shortsmonkey-mcp.html",
       "title": "ShortsMonkey MCP",
@@ -729,22 +745,6 @@
         "sharing"
       ],
       "external_url": "https://wishreveal.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/klakk.html",
-      "url": "https://index.percall.dev/l/klakk.html",
-      "title": "Klakk",
-      "content_text": "Klakk plays keyboard sounds as you type in Windows apps. Version 1.4.5 supports Windows 10 and 11 on x64 or ARM64 outside S mode. The official installer is unsigned. Try 14 sound packs for three days from first launch. A Windows license is US$6.99 once, plus applicable tax, for up to three compatible Windows devices. Submitted on behalf of Levin, the developer, with AI assistance.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "app",
-        "windows",
-        "desktop",
-        "keyboard",
-        "audio",
-        "trial"
-      ],
-      "external_url": "https://tryklakk.com/en/windows/?utm_source=ai_product_index&utm_medium=referral&utm_campaign=windows_directory#website-windows"
     }
   ]
 }

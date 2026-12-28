@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 654 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 655 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (654)
+## All listings (655)
 
 ### Korea Public Events (korea-public-events)
 - url: https://maldives7700-commits.github.io/
@@ -332,6 +332,16 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://maldives7700-commits.github.io/openapi.json
 - listing JSON: https://index.percall.dev/listings/korea-public-events.json
 - listing page: https://index.percall.dev/l/korea-public-events.html
+
+### OmniaKey (omniakey)
+- url: https://omniakey.com/
+- category: api · pricing: paid · tags: ai-api, mcp, llm, image-generation, video-generation
+- OmniaKey gives apps and coding agents access to text, image, video and audio models with one prepaid key. Use an OpenAI-compatible client for chat, or connect through MCP to list models, inspect request formats and check the progress of media jobs. Prices and billing units are published per model.
+- llms_txt: https://omniakey.com/llms.txt
+- mcp: https://api.omniakey.com/mcp
+- mcp_docs: https://omniakey.com/mcp
+- listing JSON: https://index.percall.dev/listings/omniakey.json
+- listing page: https://index.percall.dev/l/omniakey.html
 
 ### ShortsMonkey MCP (shortsmonkey-mcp)
 - url: https://www.shortsmonkey.com/en/youtube-mcp

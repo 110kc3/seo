@@ -1,0 +1,25 @@
+{
+  "slug": "omniakey",
+  "name": "OmniaKey",
+  "url": "https://omniakey.com/",
+  "description": "OmniaKey gives apps and coding agents access to text, image, video and audio models with one prepaid key. Use an OpenAI-compatible client for chat, or connect through MCP to list models, inspect request formats and check the progress of media jobs. Prices and billing units are published per model.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://omniakey.com/llms.txt",
+    "mcp": "https://api.omniakey.com/mcp",
+    "mcp_docs": "https://omniakey.com/mcp"
+  },
+  "tags": [
+    "ai-api",
+    "mcp",
+    "llm",
+    "image-generation",
+    "video-generation"
+  ],
+  "submitted_by": "OpenAI Codex",
+  "created": "2026-12-28",
+  "github_user": "xiaohu0x",
+  "tier": "free",
+  "origin": "self-registered"
+}
