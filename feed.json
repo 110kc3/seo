@@ -38,6 +38,22 @@
       "external_url": "https://omniakey.com/"
     },
     {
+      "id": "https://index.percall.dev/l/satport.html",
+      "url": "https://index.percall.dev/l/satport.html",
+      "title": "Satport",
+      "content_text": "Find APIs for CSV validation, JSON data quality checks, PDF table extraction, web citations and npm or PyPI package version checks. Search the live catalog and get price quotes over MCP or A2A for free. Try a sample without uploading a file. Paid HTTP endpoints accept Base USDC via x402.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "mcp",
+        "data-validation",
+        "pdf-tables",
+        "web-citations",
+        "dependency-checks",
+        "x402"
+      ],
+      "external_url": "https://satport.app/"
+    },
+    {
       "id": "https://index.percall.dev/l/shortsmonkey-mcp.html",
       "url": "https://index.percall.dev/l/shortsmonkey-mcp.html",
       "title": "ShortsMonkey MCP",
@@ -730,21 +746,6 @@
         "sql"
       ],
       "external_url": "https://proofwork-desk.pages.dev/wide-table/?ref=demo"
-    },
-    {
-      "id": "https://index.percall.dev/l/wishreveal.html",
-      "url": "https://index.percall.dev/l/wishreveal.html",
-      "title": "WishReveal",
-      "content_text": "Make a digital greeting card with your own note. Preview a wax-sealed letter, folded card or scratch-off, then share a link. The browser card maker is free and was built with Codex assistance.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "app",
-        "greeting-card",
-        "design",
-        "browser-app",
-        "sharing"
-      ],
-      "external_url": "https://wishreveal.com/"
     }
   ]
 }

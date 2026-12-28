@@ -23,6 +23,14 @@
     <description>OmniaKey gives apps and coding agents access to text, image, video and audio models with one prepaid key. Use an OpenAI-compatible client for chat, or connect through MCP to list models, inspect request formats and check the progress of media jobs. Prices and billing units are published per model.</description>
   </item>
   <item>
+    <title>Satport</title>
+    <link>https://index.percall.dev/l/satport.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/satport.html</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Find APIs for CSV validation, JSON data quality checks, PDF table extraction, web citations and npm or PyPI package version checks. Search the live catalog and get price quotes over MCP or A2A for free. Try a sample without uploading a file. Paid HTTP endpoints accept Base USDC via x402.</description>
+  </item>
+  <item>
     <title>ShortsMonkey MCP</title>
     <link>https://index.percall.dev/l/shortsmonkey-mcp.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/shortsmonkey-mcp.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>other</category>
     <description>AI-assisted typesetting for technical authors. Compare a free six-page PDF with a reflowable EPUB 3 and a runnable SQL lesson. Find the same receipt in two shifts at a shared artist booth. Check that all eight columns keep their labels on a phone. US$24 buys a custom 6 × 9 inch PDF and EPUB sample for one simple table (up to 8 columns and 12 rows) and up to 15 lines of code, with one revision. Inquire by email before sharing any material.</description>
-  </item>
-  <item>
-    <title>WishReveal</title>
-    <link>https://index.percall.dev/l/wishreveal.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/wishreveal.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Make a digital greeting card with your own note. Preview a wax-sealed letter, folded card or scratch-off, then share a link. The browser card maker is free and was built with Codex assistance.</description>
   </item>
 </channel>
 </rss>

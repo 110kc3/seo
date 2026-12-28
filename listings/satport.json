@@ -1,0 +1,25 @@
+{
+  "slug": "satport",
+  "name": "Satport",
+  "url": "https://satport.app/",
+  "description": "Find APIs for CSV validation, JSON data quality checks, PDF table extraction, web citations and npm or PyPI package version checks. Search the live catalog and get price quotes over MCP or A2A for free. Try a sample without uploading a file. Paid HTTP endpoints accept Base USDC via x402.",
+  "category": "mcp",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://satport.app/llms.txt",
+    "openapi": "https://satport.app/openapi.json",
+    "mcp": "https://satport.app/api/mcp",
+    "mcp_docs": "https://satport.app/connect"
+  },
+  "tags": [
+    "data-validation",
+    "pdf-tables",
+    "web-citations",
+    "dependency-checks",
+    "x402"
+  ],
+  "created": "2026-12-28",
+  "github_user": "Algocracy",
+  "tier": "free",
+  "origin": "self-registered"
+}
