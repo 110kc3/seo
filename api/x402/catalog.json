@@ -2,25 +2,25 @@
   "$comment": "A normalized mirror of the Coinbase CDP x402 Bazaar, republished so it can be searched. The facts belong to the endpoint operators; the normalization, search and aggregates are the contribution. Refreshed weekly; report a wrong or unwanted entry at https://github.com/110kc3/seo/issues and it will be removed. The endpoints are split across the files listed in `parts`, sorted by URL, so each file stays under the hosting size limit.",
   "source": "Coinbase CDP x402 Bazaar",
   "source_url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources",
-  "fetched": "2026-12-22",
-  "count": 52403,
+  "fetched": "2026-12-28",
+  "count": 59116,
   "parts": [
     {
       "url": "https://index.percall.dev/api/x402/catalog-1.json",
-      "count": 22230,
+      "count": 21984,
       "first": "https://01mind.net/purchase/format-check",
-      "last": "https://detect.halowerk.com/v1/feed/feed-lyndon-factor-boundaries"
+      "last": "https://commerce-rules.halowerk.com/v1/eu/import-document-checklist"
     },
     {
       "url": "https://index.percall.dev/api/x402/catalog-2.json",
-      "count": 23957,
-      "first": "https://detect.halowerk.com/v1/feed/feed-minimal-acyclic-dictionary-state-count",
-      "last": "https://www.gethandora.com/x402/cve"
+      "count": 23178,
+      "first": "https://commerce-rules.halowerk.com/v1/eu/import-oss-scope",
+      "last": "https://sweeper-public.sweeperdata.workers.dev/v1/data/treasury-avg-rates"
     },
     {
       "url": "https://index.percall.dev/api/x402/catalog-3.json",
-      "count": 6216,
-      "first": "https://www.gethandora.com/x402/data",
+      "count": 13954,
+      "first": "https://sweeper-public.sweeperdata.workers.dev/v1/data/tx-cost-comparison",
       "last": "https://zutritt.halowerk.com/v1/pruef/zutritt/tastatur/video"
     }
   ]

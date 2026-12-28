@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 656 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 654 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -27,11 +27,11 @@ finds declared remote endpoints; setup, credentials and task-level behavior stil
 
 ## Find a paid API you can call (the x402 catalog)
 
-52,403 x402-payable HTTP endpoints, normalized from the Coinbase CDP Bazaar so
+59,116 x402-payable HTTP endpoints, normalized from the Coinbase CDP Bazaar so
 they can actually be searched — upstream offers offset paging and no query.
 
 - Search: https://index.percall.dev/api/x402/search?q=weather&max_price=0.01 — filters: `chain`, `method`, `host`, `max_price`, `limit`. Ranked by relevance, then cheapest first.
-- Full catalog (JSON, 52,403 entries): https://index.percall.dev/api/x402/catalog.json is a manifest; download every file listed in its `parts`, each sorted by URL and under 25 MiB.
+- Full catalog (JSON, 59,116 entries): https://index.percall.dev/api/x402/catalog.json is a manifest; download every file listed in its `parts`, each sorted by URL and under 25 MiB.
 - Ecosystem aggregates — price percentiles, chains, host concentration: https://index.percall.dev/api/x402/stats.json
 - Liveness of a weekly rotating sample: https://index.percall.dev/api/x402/health.json
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (656)
+## All listings (654)
 
 ### Korea Public Events (korea-public-events)
 - url: https://maldives7700-commits.github.io/
@@ -3416,13 +3416,6 @@ A response does not verify authentication, payment or tool behavior.
 - listing JSON: https://index.percall.dev/listings/fastscribe.json
 - listing page: https://index.percall.dev/l/fastscribe.html
 
-### ModuMath (modumath)
-- url: https://math.hjinlabs.com/
-- category: app · pricing: free
-- ModuMath helps middle and high school students work through a math problem they type or photograph. Students open the explanation at the step where they got stuck, then try a similar problem with new numbers before revealing its answer. The pilot provides a limited number of free credits at signup. The interface supports Korean, English and Simplified Chinese.
-- listing JSON: https://index.percall.dev/listings/modumath.json
-- listing page: https://index.percall.dev/l/modumath.html
-
 ### PDF Fan (pdf-fan)
 - url: https://pdf.fan/es/insertar-paginas-pdf/
 - category: app · pricing: freemium · tags: pdf, browser, documents, spanish
@@ -5219,14 +5212,6 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://mcp.100hires.com/mcp
 - listing JSON: https://index.percall.dev/listings/100hires-ai-ats-recruitment-software.json
 - listing page: https://index.percall.dev/l/100hires-ai-ats-recruitment-software.html
-
-### AI Visibility Checker (ai-visibility-checker)
-- url: https://aivisibility.agentexchange.work
-- category: mcp · pricing: free · tags: mcp, remote
-- Free, no signup. Check if ChatGPT, Perplexity & Google AI recommend a brand in 15 markets (GEO/AEO).
-- mcp: https://aivisibility.agentexchange.work/mcp
-- listing JSON: https://index.percall.dev/listings/ai-visibility-checker.json
-- listing page: https://index.percall.dev/l/ai-visibility-checker.html
 
 ### Arcadia Finance (arcadia-finance)
 - url: https://arcadia.finance

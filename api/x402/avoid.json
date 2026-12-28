@@ -1,8 +1,8 @@
 {
   "$comment": "Endpoints that failed a liveness probe. Evidence, not proof: the probe is a rotating weekly sample taken from one network path, so an entry may be firewalling us specifically or may have been down for an hour. Nothing is removed from the catalog on the strength of it — search still returns these, flagged. Operators: to be corrected or removed, open an issue on the repo; no justification needed.",
   "source": "Coinbase CDP x402 Bazaar",
-  "probed_at": "2026-12-21",
-  "catalog_size": 46921,
+  "probed_at": "2026-12-28",
+  "catalog_size": 59116,
   "confidence": {
     "confirmed": "failed at least two consecutive probes",
     "suspected": "failed its most recent probe, once",
@@ -12,8 +12,8 @@
   "free": true,
   "counts": {
     "confirmed": 1,
-    "suspected": 36,
-    "tracked": 37
+    "suspected": 21,
+    "tracked": 22
   },
   "endpoints": [
     {
@@ -47,13 +47,6 @@
       "last_checked": "2026-08-10"
     },
     {
-      "url": "https://straits.live/api/premium/brief",
-      "reason": "HTTP 500",
-      "misses": 1,
-      "since": "2026-08-10",
-      "last_checked": "2026-08-10"
-    },
-    {
       "url": "https://api.craigmbrown.com/v1/services/oracle.cross-chain-prices",
       "reason": "HTTP 503",
       "misses": 1,
@@ -66,27 +59,6 @@
       "misses": 1,
       "since": "2026-08-24",
       "last_checked": "2026-08-24"
-    },
-    {
-      "url": "https://vibesprings.net/api/exchange",
-      "reason": "ETIMEDOUT",
-      "misses": 1,
-      "since": "2026-08-24",
-      "last_checked": "2026-08-24"
-    },
-    {
-      "url": "https://api.brazilayer.com/v1/desmatamento/municipio/:ibge",
-      "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-09-14",
-      "last_checked": "2026-09-14"
-    },
-    {
-      "url": "https://api.brazilayer.com/v1/fundos/carteira/:cnpj",
-      "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-09-21",
-      "last_checked": "2026-09-21"
     },
     {
       "url": "https://x402.sniperx.fun/api/v1/token/activities/smarttraders_kol",
@@ -110,13 +82,6 @@
       "last_checked": "2026-10-19"
     },
     {
-      "url": "https://apexfaucet.xyz/api/x402/place-conditions",
-      "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-10-19",
-      "last_checked": "2026-10-19"
-    },
-    {
       "url": "https://api.maxwellinternational.ai/v1/gov/at/legislation",
       "reason": "timeout after 8000ms",
       "misses": 1,
@@ -124,32 +89,11 @@
       "last_checked": "2026-10-19"
     },
     {
-      "url": "https://x402-v2-mint-rag-chunker.vercel.app/v1/rag-chunk",
-      "reason": "HTTP 503",
-      "misses": 1,
-      "since": "2026-11-02",
-      "last_checked": "2026-11-02"
-    },
-    {
-      "url": "https://deepcounterfeit.com/v1/x402/prebuy/:mint",
-      "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
-      "misses": 1,
-      "since": "2026-11-16",
-      "last_checked": "2026-11-16"
-    },
-    {
       "url": "https://api.liquidagent.ai/v1/gas",
       "reason": "UND_ERR_HEADERS_OVERFLOW",
       "misses": 1,
       "since": "2026-11-23",
       "last_checked": "2026-11-23"
-    },
-    {
-      "url": "https://api.brazilayer.com/v1/cnpj/empresa/:cnpj",
-      "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-11-30",
-      "last_checked": "2026-11-30"
     },
     {
       "url": "https://toolsmith-api.dassad10.workers.dev/t/crypto/gas",
@@ -166,13 +110,6 @@
       "last_checked": "2026-11-30"
     },
     {
-      "url": "https://x402-seller-m8nx.onrender.com/email-validate",
-      "reason": "HTTP 503",
-      "misses": 1,
-      "since": "2026-12-07",
-      "last_checked": "2026-12-07"
-    },
-    {
       "url": "https://x402.sumeria.ar/v1/base/perfil/:direccion",
       "reason": "HTTP 530",
       "misses": 1,
@@ -182,13 +119,6 @@
     {
       "url": "https://api.brazilayer.com/v1/cnpj/situacao/:cnpj",
       "reason": "timeout after 8000ms",
-      "misses": 1,
-      "since": "2026-12-14",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "url": "https://carry.genexxis.com/convert",
-      "reason": "ENOTFOUND",
       "misses": 1,
       "since": "2026-12-14",
       "last_checked": "2026-12-14"
@@ -222,60 +152,25 @@
       "last_checked": "2026-12-14"
     },
     {
-      "url": "https://health-evidence-x402.onrender.com/health-evidence",
-      "reason": "HTTP 503",
-      "misses": 1,
-      "since": "2026-12-14",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "url": "https://syntalium.com/m2m/regime",
+      "url": "https://api.agentpaywire.com/v1/digest",
       "reason": "timeout after 8000ms",
       "misses": 1,
-      "since": "2026-12-14",
-      "last_checked": "2026-12-14"
+      "since": "2026-12-28",
+      "last_checked": "2026-12-28"
     },
     {
-      "url": "https://x402-seller-m8nx.onrender.com/extract-links",
+      "url": "https://porte-lmj7.onrender.com/verifier",
       "reason": "HTTP 503",
       "misses": 1,
-      "since": "2026-12-14",
-      "last_checked": "2026-12-14"
+      "since": "2026-12-28",
+      "last_checked": "2026-12-28"
     },
     {
-      "url": "https://dev.gavedu.com/x402/candles",
-      "reason": "HTTP 502",
-      "misses": 1,
-      "since": "2026-12-21",
-      "last_checked": "2026-12-21"
-    },
-    {
-      "url": "https://health-evidence-x402.onrender.com/nih-factsheet",
-      "reason": "HTTP 503",
-      "misses": 1,
-      "since": "2026-12-21",
-      "last_checked": "2026-12-21"
-    },
-    {
-      "url": "https://interai-x402.intellaisolution.com/v1/chat/completions",
+      "url": "https://verify.micropay.kr/v1/paid/x402/check",
       "reason": "timeout after 8000ms",
       "misses": 1,
-      "since": "2026-12-21",
-      "last_checked": "2026-12-21"
-    },
-    {
-      "url": "https://x402-seller-m8nx.onrender.com/extract-tables",
-      "reason": "HTTP 503",
-      "misses": 1,
-      "since": "2026-12-21",
-      "last_checked": "2026-12-21"
-    },
-    {
-      "url": "https://x402atlas.xyz/api/feargreed",
-      "reason": "HTTP 503",
-      "misses": 1,
-      "since": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "since": "2026-12-28",
+      "last_checked": "2026-12-28"
     }
   ]
 }

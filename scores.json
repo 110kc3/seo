@@ -5,7 +5,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "1zheai": {
     "letter": "C",
@@ -13,7 +13,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "3dprintedcarpart": {
     "letter": "C",
@@ -21,7 +21,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "402cron": {
     "letter": "C",
@@ -29,7 +29,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "402post": {
     "letter": "B",
@@ -37,7 +37,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "402registry": {
     "letter": "C",
@@ -45,7 +45,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "abliterated-relay": {
     "letter": "E",
@@ -53,7 +53,15 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "acechange": {
+    "letter": "C",
+    "score": 78,
+    "passed": 12,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "adhdreading": {
     "letter": "C",
@@ -61,7 +69,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "adun": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "aegis-by-100monkeys": {
     "letter": "C",
@@ -69,7 +85,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "aelunae": {
+    "letter": "F",
+    "score": 39,
+    "passed": 6,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "aeneia-signal": {
     "letter": "D",
@@ -77,7 +101,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aeo-inspector": {
     "letter": "B",
@@ -85,7 +109,7 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aesir-domain-diagnostics": {
     "letter": "E",
@@ -93,7 +117,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agenfora": {
     "letter": "D",
@@ -101,7 +125,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agent-evidence-utility": {
     "letter": "E",
@@ -109,7 +133,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agent-exec": {
     "letter": "A",
@@ -117,7 +141,7 @@
     "passed": 19,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agent-garrett": {
     "letter": "D",
@@ -125,15 +149,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agent-guild-x402-payment-recovery": {
     "letter": "F",
-    "score": 44,
-    "passed": 9,
+    "score": 21,
+    "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agent-qa": {
     "letter": "A",
@@ -141,7 +165,7 @@
     "passed": 19,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agent-readability-service": {
     "letter": "A",
@@ -149,7 +173,7 @@
     "passed": 19,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agent-service-surface-audit": {
     "letter": "E",
@@ -157,7 +181,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agenterm": {
     "letter": "F",
@@ -165,7 +189,7 @@
     "passed": 5,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agentrelay-market": {
     "letter": "E",
@@ -173,7 +197,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "agentseo": {
     "letter": "B",
@@ -181,7 +205,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ai-anime-pickersoft": {
     "letter": "D",
@@ -189,7 +213,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ai-argue-pickersoft": {
     "letter": "D",
@@ -197,7 +221,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ai-beauty-pickersoft": {
     "letter": "D",
@@ -205,7 +229,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ai-change-hair": {
     "letter": "D",
@@ -213,7 +237,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "ai-christmas-photo": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "ai-cloth-swap": {
     "letter": "D",
@@ -221,7 +253,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ai-commons": {
     "letter": "E",
@@ -229,7 +261,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ai-handsome-pickersoft": {
     "letter": "D",
@@ -237,7 +269,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ai-health-export": {
     "letter": "E",
@@ -245,7 +277,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ai-photo-generator-studio": {
     "letter": "D",
@@ -253,7 +285,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ai-product-index": {
     "letter": "A",
@@ -261,7 +293,15 @@
     "passed": 20,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "ai-rap": {
+    "letter": "C",
+    "score": 71,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "ai-tiny-desk": {
     "letter": "C",
@@ -269,7 +309,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aibanner": {
     "letter": "D",
@@ -277,7 +317,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aichi-food": {
     "letter": "B",
@@ -285,7 +325,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aident-loadout": {
     "letter": "C",
@@ -293,7 +333,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aiglassreview": {
     "letter": "C",
@@ -301,7 +341,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aihot": {
     "letter": "C",
@@ -309,7 +349,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ailab-packscena": {
     "letter": "E",
@@ -317,7 +357,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ailearnhub": {
     "letter": "E",
@@ -325,7 +365,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "airmerce-mcp": {
     "letter": "C",
@@ -333,7 +373,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aishorto": {
     "letter": "D",
@@ -341,7 +381,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aiskills402": {
     "letter": "B",
@@ -349,7 +389,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aitransdub": {
     "letter": "E",
@@ -357,7 +397,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aivideodirectory": {
     "letter": "C",
@@ -365,7 +405,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ajun-industry": {
     "letter": "E",
@@ -373,7 +413,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "akii-seo-ai-search-optimizer": {
     "letter": "C",
@@ -381,7 +421,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "alink-apps": {
     "letter": "F",
@@ -389,7 +429,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "alink-cleaner": {
     "letter": "F",
@@ -397,7 +437,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "alink-homelab": {
     "letter": "E",
@@ -405,7 +445,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "alink-pro": {
     "letter": "F",
@@ -413,7 +453,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "alink-rdp": {
     "letter": "E",
@@ -421,7 +461,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "alink-rdp-ios": {
     "letter": "F",
@@ -429,7 +469,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "alink-remote": {
     "letter": "E",
@@ -437,7 +477,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "alink-screen-share": {
     "letter": "E",
@@ -445,7 +485,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "alink-tv-remote": {
     "letter": "F",
@@ -453,7 +493,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "alinkgram": {
     "letter": "E",
@@ -461,7 +501,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "angel-mail": {
     "letter": "F",
@@ -469,7 +509,7 @@
     "passed": 5,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "anyscript": {
     "letter": "C",
@@ -477,7 +517,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "aoojplay": {
     "letter": "F",
@@ -485,7 +525,7 @@
     "passed": 5,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "api-acre": {
     "letter": "B",
@@ -493,7 +533,7 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "api-hop": {
     "letter": "C",
@@ -501,7 +541,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "api-market-mcp-gateway": {
     "letter": "D",
@@ -509,7 +549,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "apiclaw": {
     "letter": "C",
@@ -517,7 +557,15 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "apihot": {
+    "letter": "E",
+    "score": 45,
+    "passed": 7,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "apiko": {
     "letter": "D",
@@ -525,7 +573,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "apmix": {
     "letter": "D",
@@ -533,7 +581,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "applore": {
     "letter": "D",
@@ -541,7 +589,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "arcadia-finance": {
     "letter": "D",
@@ -549,7 +597,15 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "arpamail": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "ask-japan": {
     "letter": "F",
@@ -557,7 +613,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "asyncly": {
     "letter": "D",
@@ -565,7 +621,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "atoa-agent-pay": {
     "letter": "A",
@@ -573,7 +629,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "atoa-mcp-server": {
     "letter": "A",
@@ -581,7 +637,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "atto-marketplace": {
     "letter": "A",
@@ -589,7 +645,15 @@
     "passed": 19,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "atto-wallet-mcp": {
+    "letter": "E",
+    "score": 47,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "austinsdomain": {
     "letter": "A",
@@ -597,7 +661,7 @@
     "passed": 16,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "autoposting": {
     "letter": "C",
@@ -605,15 +669,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
-  },
-  "autotasker": {
-    "letter": "D",
-    "score": 61,
-    "passed": 11,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "avo": {
     "letter": "D",
@@ -621,7 +677,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "awakepix": {
     "letter": "D",
@@ -629,23 +685,23 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "azyun": {
-    "letter": "F",
-    "score": 33,
-    "passed": 6,
+    "letter": "E",
+    "score": 49,
+    "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "b2b-influencers": {
     "letter": "D",
-    "score": 67,
-    "passed": 10,
+    "score": 69,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "baljugalpi-brief-check": {
     "letter": "E",
@@ -653,7 +709,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "baljugalpi-order-recheck": {
     "letter": "E",
@@ -661,7 +717,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "baljugalpi-release-review": {
     "letter": "E",
@@ -669,7 +725,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "bankier-street-bets": {
     "letter": "A",
@@ -677,7 +733,7 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "base-receipt-match": {
     "letter": "E",
@@ -685,7 +741,23 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "baseslip-payment-replay": {
+    "letter": "E",
+    "score": 49,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "baywick": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "beardstyles": {
     "letter": "E",
@@ -693,7 +765,15 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "beav": {
+    "letter": "C",
+    "score": 71,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "beiluo-api": {
     "letter": "F",
@@ -701,7 +781,7 @@
     "passed": 3,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "beliefstate": {
     "letter": "B",
@@ -709,7 +789,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "bencharium": {
     "letter": "C",
@@ -717,7 +797,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "bestbuy-scraper": {
     "letter": "B",
@@ -725,7 +805,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "bezbaseina": {
     "letter": "D",
@@ -733,7 +813,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "biggervs-measurements": {
     "letter": "C",
@@ -741,7 +821,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "bigplanner-facilities-workload-pt": {
     "letter": "E",
@@ -749,7 +829,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "bitpont": {
     "letter": "A",
@@ -757,15 +837,15 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "bits-and-bobbers": {
-    "letter": "C",
-    "score": 79,
-    "passed": 15,
+    "letter": "B",
+    "score": 80,
+    "passed": 16,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "bkk-staff": {
     "letter": "C",
@@ -773,7 +853,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "block-puzzle-torture": {
     "letter": "C",
@@ -781,7 +861,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "block-puzzle-torture-fyi": {
+    "letter": "C",
+    "score": 71,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "blogo": {
     "letter": "D",
@@ -789,7 +877,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "book2pub": {
     "letter": "D",
@@ -797,7 +885,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "botsee": {
     "letter": "D",
@@ -805,7 +893,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "bottle-me": {
     "letter": "C",
@@ -813,7 +901,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "boundr": {
     "letter": "F",
@@ -821,7 +909,15 @@
     "passed": 3,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "build-sonny": {
+    "letter": "D",
+    "score": 63,
+    "passed": 9,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "buildroost": {
     "letter": "F",
@@ -829,7 +925,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "bunny-shush": {
     "letter": "C",
@@ -837,7 +933,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "cadence-music": {
     "letter": "C",
@@ -845,7 +941,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "campaign-link-qa-adops": {
     "letter": "C",
@@ -853,7 +949,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "can-you-run-gta-6": {
     "letter": "C",
@@ -861,7 +957,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "cancelyoursaas": {
     "letter": "D",
@@ -869,7 +965,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "canvas64": {
     "letter": "C",
@@ -877,7 +973,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "cap": {
     "letter": "B",
@@ -885,7 +981,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "carbon-forge": {
     "letter": "E",
@@ -893,7 +989,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "carbone-mcp": {
     "letter": "C",
@@ -901,7 +997,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "cars-com-scraper": {
     "letter": "B",
@@ -909,7 +1005,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "caudexcatena-mcp": {
     "letter": "E",
@@ -917,7 +1013,15 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "cbtc-engineering-tools": {
+    "letter": "F",
+    "score": 33,
+    "passed": 6,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "celery-bnb-game": {
     "letter": "B",
@@ -925,7 +1029,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "chainiq-crypto-cost-basis": {
     "letter": "E",
@@ -933,7 +1037,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "changethisfile": {
     "letter": "C",
@@ -941,7 +1045,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "chart-my-stitch": {
     "letter": "C",
@@ -949,7 +1053,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "check-cleaning-schedule": {
     "letter": "F",
@@ -957,7 +1061,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "chiplab": {
     "letter": "B",
@@ -965,7 +1069,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "chuhaili-2fa": {
     "letter": "E",
@@ -973,7 +1077,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "chuhaili-ad-tools": {
     "letter": "C",
@@ -981,7 +1085,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "chuhaili-desk": {
     "letter": "D",
@@ -989,7 +1093,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "chuhaili-scrm": {
     "letter": "D",
@@ -997,7 +1101,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "churnwin": {
     "letter": "D",
@@ -1005,7 +1109,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "cicadas-ai": {
     "letter": "D",
@@ -1013,7 +1117,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "citepulse": {
     "letter": "D",
@@ -1021,7 +1125,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "claim-window": {
     "letter": "F",
@@ -1029,7 +1133,7 @@
     "passed": 5,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "claude-command-center": {
     "letter": "E",
@@ -1037,7 +1141,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "clipping-ai": {
     "letter": "D",
@@ -1045,7 +1149,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "clippingai-co": {
     "letter": "C",
@@ -1053,7 +1157,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "clipscript": {
     "letter": "C",
@@ -1061,7 +1165,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "cliptrend": {
     "letter": "D",
@@ -1069,7 +1173,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "cloudbrowser": {
     "letter": "D",
@@ -1077,7 +1181,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "cloudgpu": {
     "letter": "B",
@@ -1085,7 +1189,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "coachcircle-launch-automation": {
     "letter": "C",
@@ -1093,7 +1197,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "code-by-ai": {
     "letter": "C",
@@ -1101,7 +1205,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "codei-lab": {
     "letter": "D",
@@ -1109,7 +1213,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "codex-order-ops-sales-reconciliation": {
     "letter": "E",
@@ -1117,15 +1221,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "codex-quota-overlay": {
     "letter": "E",
-    "score": 51,
-    "passed": 8,
+    "score": 55,
+    "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "codex-reset-radar": {
     "letter": "D",
@@ -1133,7 +1237,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "cognme": {
     "letter": "A",
@@ -1141,7 +1245,7 @@
     "passed": 19,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "cognme-pet-ai-mcp": {
     "letter": "F",
@@ -1149,7 +1253,15 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "cookie-hive": {
+    "letter": "B",
+    "score": 82,
+    "passed": 16,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "corpusiq": {
     "letter": "C",
@@ -1157,15 +1269,15 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "coverage-cat": {
-    "letter": "B",
-    "score": 80,
-    "passed": 17,
+    "letter": "C",
+    "score": 78,
+    "passed": 16,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "creambook": {
     "letter": "D",
@@ -1173,7 +1285,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "creatorcircle-launch-automation": {
     "letter": "C",
@@ -1181,7 +1293,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "creditable": {
     "letter": "D",
@@ -1189,7 +1301,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "curverush-run": {
     "letter": "C",
@@ -1197,7 +1309,15 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "cut-pair": {
+    "letter": "F",
+    "score": 37,
+    "passed": 7,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "dash": {
     "letter": "C",
@@ -1205,7 +1325,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "datacircle": {
     "letter": "B",
@@ -1213,7 +1333,7 @@
     "passed": 16,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "datasimula": {
     "letter": "B",
@@ -1221,7 +1341,15 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "dataveilai": {
+    "letter": "E",
+    "score": 51,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "datex": {
     "letter": "C",
@@ -1229,7 +1357,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "datumguard": {
     "letter": "E",
@@ -1237,7 +1365,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "dauntless-agent-directory": {
     "letter": "E",
@@ -1245,7 +1373,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "day-of-the-dead-pet-ai": {
     "letter": "C",
@@ -1253,7 +1381,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "dc-hub": {
     "letter": "A",
@@ -1261,7 +1389,7 @@
     "passed": 19,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ddg-agent-services": {
     "letter": "D",
@@ -1269,7 +1397,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ddscore": {
     "letter": "C",
@@ -1277,7 +1405,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "deedarc-bridging-finance-calculator": {
     "letter": "F",
@@ -1285,7 +1413,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "default-privacy": {
     "letter": "C",
@@ -1293,7 +1421,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "deftrouter": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "delta-agent-services": {
     "letter": "F",
@@ -1301,7 +1437,7 @@
     "passed": 5,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "demonroute": {
     "letter": "E",
@@ -1309,7 +1445,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "dentalops-launch-automation": {
     "letter": "C",
@@ -1317,7 +1453,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "deskbot": {
     "letter": "C",
@@ -1325,7 +1461,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "diffrail-agent-handoff-check": {
     "letter": "F",
@@ -1333,7 +1469,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "diffrail-latex-revision-check": {
     "letter": "F",
@@ -1341,7 +1477,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "diffrail-multilingual-layout-check": {
     "letter": "F",
@@ -1349,7 +1485,15 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "digital-agency-automacao-ia": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "disconfirmai": {
     "letter": "D",
@@ -1357,7 +1501,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "dishvivid": {
     "letter": "F",
@@ -1365,7 +1509,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "djovan-ai-gateway": {
     "letter": "F",
@@ -1373,7 +1517,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "dmt-receipts": {
     "letter": "F",
@@ -1381,7 +1525,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "doc-tool-shed": {
     "letter": "E",
@@ -1389,7 +1533,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "dots-town": {
     "letter": "C",
@@ -1397,7 +1541,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "dreampaw-ai": {
     "letter": "B",
@@ -1405,7 +1549,7 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "dry-hours": {
     "letter": "B",
@@ -1413,7 +1557,15 @@
     "passed": 16,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "duozzle-quiz": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "earshot-ai": {
     "letter": "E",
@@ -1421,7 +1573,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "echoempire-machine-foundry": {
     "letter": "D",
@@ -1429,7 +1581,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "elvin-ai-review-reply-tool": {
+    "letter": "E",
+    "score": 53,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "embers-tabletop-rpg-toolkit": {
     "letter": "F",
@@ -1437,7 +1597,15 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "emergent-kingdoms": {
+    "letter": "E",
+    "score": 51,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "emisar": {
     "letter": "D",
@@ -1445,7 +1613,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "enhance-my-photo": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "environmental-compliance": {
     "letter": "E",
@@ -1453,7 +1629,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "eraser-magic-eraser": {
     "letter": "D",
@@ -1461,7 +1637,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "estateops-launch-automation": {
     "letter": "C",
@@ -1469,7 +1645,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "estockes": {
     "letter": "C",
@@ -1477,7 +1653,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "eventory": {
     "letter": "C",
@@ -1485,7 +1661,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "excellent-for-mac": {
     "letter": "B",
@@ -1493,7 +1669,15 @@
     "passed": 16,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "exkora": {
+    "letter": "D",
+    "score": 66,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "eye-art-polyphemus": {
     "letter": "F",
@@ -1501,15 +1685,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
-  },
-  "fable-drop": {
-    "letter": "A",
-    "score": 98,
-    "passed": 19,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "face-analysis-report": {
     "letter": "E",
@@ -1517,7 +1693,15 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "face-scorecard": {
+    "letter": "E",
+    "score": 51,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "fairvalid": {
     "letter": "E",
@@ -1525,7 +1709,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fasciaspring": {
     "letter": "C",
@@ -1533,7 +1717,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fastandezgoods-shopify-csv-preflight": {
     "letter": "E",
@@ -1541,7 +1725,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fastcrw": {
     "letter": "C",
@@ -1549,7 +1733,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fastscribe": {
     "letter": "C",
@@ -1557,7 +1741,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "feeless402": {
     "letter": "F",
@@ -1565,7 +1749,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fetch402": {
     "letter": "E",
@@ -1573,23 +1757,23 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fetchdelta": {
-    "letter": "B",
-    "score": 83,
-    "passed": 16,
+    "letter": "A",
+    "score": 91,
+    "passed": 18,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fetchfox": {
     "letter": "C",
-    "score": 72,
+    "score": 74,
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "feutex-calculator-for-llm": {
     "letter": "D",
@@ -1597,7 +1781,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "feutex-image-to-text-ocr": {
     "letter": "D",
@@ -1605,7 +1789,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "feutex-test-case-generator": {
     "letter": "D",
@@ -1613,7 +1797,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "feutex-tools": {
     "letter": "D",
@@ -1621,7 +1805,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "feutex-xsd-to-json-schema": {
     "letter": "D",
@@ -1629,7 +1813,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fiddlebops-work": {
     "letter": "C",
@@ -1637,7 +1821,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "firstpass": {
     "letter": "D",
@@ -1645,7 +1829,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fitnessops-launch-automation": {
     "letter": "C",
@@ -1653,7 +1837,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "flow-music-ai": {
     "letter": "C",
@@ -1661,7 +1845,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "flux-3-image-editor": {
     "letter": "D",
@@ -1669,7 +1853,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "folio-slip": {
+    "letter": "F",
+    "score": 33,
+    "passed": 6,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "fondoblanco-org": {
     "letter": "C",
@@ -1677,7 +1869,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fonsora": {
     "letter": "A",
@@ -1685,7 +1877,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "food-near-me": {
     "letter": "B",
@@ -1693,7 +1885,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fork-zone": {
     "letter": "B",
@@ -1701,7 +1893,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "free-ai-image-editor": {
     "letter": "C",
@@ -1709,7 +1901,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "freeai-go": {
     "letter": "D",
@@ -1717,7 +1909,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "freeaigenerator-ai": {
     "letter": "C",
@@ -1725,7 +1917,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "freight-gap": {
+    "letter": "F",
+    "score": 37,
+    "passed": 7,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "friday-invoice-chase-ranker": {
     "letter": "F",
@@ -1733,7 +1933,7 @@
     "passed": 2,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fundadmin-ai": {
     "letter": "D",
@@ -1741,7 +1941,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fundingops-launch-automation": {
     "letter": "C",
@@ -1749,7 +1949,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "futia": {
     "letter": "D",
@@ -1757,7 +1957,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "futureinfra": {
     "letter": "B",
@@ -1765,7 +1965,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "fxmacrodata": {
     "letter": "A",
@@ -1773,7 +1973,7 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "gabsy": {
     "letter": "E",
@@ -1781,7 +1981,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "generowanie-obrazow": {
     "letter": "C",
@@ -1789,7 +1989,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "genjutsu-ai": {
     "letter": "C",
@@ -1797,7 +1997,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "genjutsuaimaker": {
     "letter": "C",
@@ -1805,7 +2005,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "getreelmaker": {
     "letter": "D",
@@ -1813,7 +2013,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "getunstuck-space": {
     "letter": "B",
@@ -1821,7 +2021,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "getyoutubetranscript": {
     "letter": "C",
@@ -1829,7 +2029,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "gifclear": {
     "letter": "E",
@@ -1837,7 +2037,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "giky-api": {
     "letter": "B",
@@ -1845,7 +2045,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "gimmepage": {
     "letter": "D",
@@ -1853,7 +2053,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "goanyapi": {
     "letter": "C",
@@ -1861,7 +2061,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "gocdkey-game-prices-api": {
     "letter": "C",
@@ -1869,7 +2069,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "govisit-agent-skills": {
     "letter": "C",
@@ -1877,7 +2077,7 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "govisit-mcp": {
     "letter": "C",
@@ -1885,7 +2085,7 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "gradually-ai-benchmarks": {
     "letter": "D",
@@ -1893,7 +2093,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "grasshopper-site-ranker": {
     "letter": "E",
@@ -1901,7 +2101,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "graviola": {
     "letter": "A",
@@ -1909,7 +2109,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "guessnow": {
     "letter": "A",
@@ -1917,7 +2117,15 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "gym-dues-compare": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "handlehaul": {
     "letter": "C",
@@ -1925,7 +2133,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "happywan-video-prompts": {
     "letter": "D",
@@ -1933,7 +2141,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "har-file-viewer": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "harbour-desk": {
     "letter": "F",
@@ -1941,7 +2157,23 @@
     "passed": 4,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "headbop": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "health-vietnam": {
+    "letter": "E",
+    "score": 55,
+    "passed": 9,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "heightpair": {
     "letter": "C",
@@ -1949,7 +2181,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "heretic-relay": {
     "letter": "E",
@@ -1957,7 +2189,15 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "heroui-editor": {
+    "letter": "B",
+    "score": 81,
+    "passed": 14,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "heynab": {
     "letter": "F",
@@ -1965,7 +2205,7 @@
     "passed": 5,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hitgames": {
     "letter": "E",
@@ -1973,7 +2213,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hitgames-anime-affection-types": {
     "letter": "E",
@@ -1981,7 +2221,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hitgames-cupcake-merge": {
     "letter": "E",
@@ -1989,7 +2229,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hitgames-pancake-moji": {
     "letter": "E",
@@ -1997,7 +2237,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hitgames-signal-survey": {
     "letter": "E",
@@ -2005,7 +2245,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hitgames-trench-signal": {
     "letter": "E",
@@ -2013,7 +2253,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hitgames-virtue-compass": {
     "letter": "E",
@@ -2021,7 +2261,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hitgames-word-ladder-solver": {
     "letter": "E",
@@ -2029,7 +2269,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hitgames-word-relay": {
     "letter": "E",
@@ -2037,7 +2277,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hlido-agent-reviews": {
     "letter": "C",
@@ -2045,7 +2285,7 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "honer-ai-android": {
     "letter": "F",
@@ -2053,7 +2293,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hronaut": {
     "letter": "C",
@@ -2061,7 +2301,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "htf-creative-cut-comparison": {
     "letter": "B",
@@ -2069,7 +2309,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "htf-domain-health-audit": {
     "letter": "B",
@@ -2077,7 +2317,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "htf-employer-job-change-monitor": {
     "letter": "B",
@@ -2085,7 +2325,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "htf-eu-procurement-lead-review": {
     "letter": "B",
@@ -2093,7 +2333,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "htf-google-trends-history-review": {
     "letter": "B",
@@ -2101,7 +2341,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "htf-keyword-demand-evidence": {
     "letter": "B",
@@ -2109,7 +2349,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "htf-news-coverage-evidence": {
     "letter": "B",
@@ -2117,7 +2357,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "htf-pdf-toolkit": {
     "letter": "B",
@@ -2125,7 +2365,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "htf-retail-catalog-change-evidence": {
     "letter": "B",
@@ -2133,7 +2373,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "htf-sheet-keyed-reconciliation": {
     "letter": "B",
@@ -2141,7 +2381,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "humanpen": {
     "letter": "C",
@@ -2149,7 +2389,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "humanshot-geo-probe": {
     "letter": "B",
@@ -2157,7 +2397,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "hypearium": {
     "letter": "C",
@@ -2165,7 +2405,31 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "hyperconsciousness": {
+    "letter": "E",
+    "score": 55,
+    "passed": 9,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "ibanforge": {
+    "letter": "B",
+    "score": 88,
+    "passed": 16,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "icodeeasy": {
+    "letter": "C",
+    "score": 71,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "ideoy": {
     "letter": "C",
@@ -2173,7 +2437,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ignav": {
     "letter": "C",
@@ -2181,7 +2445,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "image-to-image-ai": {
     "letter": "C",
@@ -2189,7 +2453,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "imgai": {
     "letter": "B",
@@ -2197,7 +2461,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "imgdesk": {
     "letter": "F",
@@ -2205,7 +2469,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "improvado-ai-agent": {
     "letter": "B",
@@ -2213,7 +2477,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "indieindex": {
     "letter": "B",
@@ -2221,7 +2485,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "inkroom-image-mcp": {
     "letter": "C",
@@ -2229,7 +2493,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "inkroom-prompts-mcp": {
     "letter": "E",
@@ -2237,7 +2501,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "instagram-reel-transcript-scraper": {
     "letter": "B",
@@ -2245,7 +2509,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "instaseer": {
     "letter": "D",
@@ -2253,7 +2517,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "instockfetch": {
     "letter": "D",
@@ -2261,7 +2525,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "insuranceops-launch-automation": {
     "letter": "C",
@@ -2269,7 +2533,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "invoiceadept": {
     "letter": "D",
@@ -2277,7 +2541,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "iqinsight": {
     "letter": "D",
@@ -2285,7 +2549,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "japan-financial-watch": {
     "letter": "D",
@@ -2293,7 +2557,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "jingxuan-fuye-selected-side-projects": {
     "letter": "C",
@@ -2301,7 +2565,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "johnvc-google-jobs-scraper": {
     "letter": "B",
@@ -2309,7 +2573,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "johnvc-google-maps-places-api": {
     "letter": "B",
@@ -2317,7 +2581,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "johnvc-linkedin-jobs-api": {
     "letter": "B",
@@ -2325,7 +2589,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "johnvc-linkedin-profile-api": {
     "letter": "B",
@@ -2333,7 +2597,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "johnvc-youtube-transcripts": {
     "letter": "B",
@@ -2341,7 +2605,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "jolt": {
     "letter": "E",
@@ -2349,7 +2613,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "jotoak": {
     "letter": "D",
@@ -2357,7 +2621,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "jpeg-to-pdf": {
     "letter": "C",
@@ -2365,7 +2629,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "juno-public-guide-search": {
     "letter": "D",
@@ -2373,7 +2637,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "kaomojibox": {
     "letter": "D",
@@ -2381,7 +2645,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "keep-just-one": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "kepo-ai": {
     "letter": "C",
@@ -2389,7 +2661,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "kiintegration": {
     "letter": "A",
@@ -2397,7 +2669,7 @@
     "passed": 19,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "kinetik-docx-check": {
     "letter": "E",
@@ -2405,7 +2677,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "kinetik-gpu-optimizer": {
     "letter": "F",
@@ -2413,7 +2685,15 @@
     "passed": 3,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "kirokuslope-ai-trail-club": {
+    "letter": "E",
+    "score": 56,
+    "passed": 9,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "kismets-ziwei": {
     "letter": "E",
@@ -2421,7 +2701,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "klakk": {
     "letter": "C",
@@ -2429,7 +2709,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "kling-ai-official-mcp": {
     "letter": "C",
@@ -2437,7 +2717,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "klupt": {
     "letter": "C",
@@ -2445,7 +2725,23 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "korea-public-events": {
+    "letter": "C",
+    "score": 72,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "kui": {
+    "letter": "C",
+    "score": 78,
+    "passed": 12,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "kunavo": {
     "letter": "C",
@@ -2453,7 +2749,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "l00m": {
     "letter": "E",
@@ -2461,7 +2757,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "lacuna": {
     "letter": "E",
@@ -2469,7 +2765,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "launch-os": {
     "letter": "C",
@@ -2477,7 +2773,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "launcharium": {
     "letter": "C",
@@ -2485,7 +2781,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "launchry": {
     "letter": "C",
@@ -2493,7 +2789,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "lead-scorer-mcp": {
     "letter": "C",
@@ -2501,7 +2797,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "leadli-me": {
     "letter": "B",
@@ -2509,7 +2805,15 @@
     "passed": 16,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "leanfps": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "left-unsaid": {
     "letter": "E",
@@ -2517,7 +2821,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "letter4u": {
     "letter": "C",
@@ -2525,7 +2829,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "lfcarry-guide-evidence-smoke-tests": {
     "letter": "E",
@@ -2533,15 +2837,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
-  },
-  "lianxiaozhi": {
-    "letter": "D",
-    "score": 67,
-    "passed": 10,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "lifeverse-product-discovery": {
     "letter": "B",
@@ -2549,7 +2845,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "linger": {
     "letter": "C",
@@ -2557,7 +2853,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "linguadrop": {
     "letter": "D",
@@ -2565,7 +2861,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "linkagi": {
     "letter": "E",
@@ -2573,7 +2869,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "linkflow-desktop": {
     "letter": "E",
@@ -2581,7 +2877,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "linktotext": {
     "letter": "E",
@@ -2589,7 +2885,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "livebridge": {
     "letter": "F",
@@ -2597,7 +2893,7 @@
     "passed": 4,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "livegen": {
     "letter": "D",
@@ -2605,7 +2901,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "llm-optimizer": {
     "letter": "E",
@@ -2613,7 +2909,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "loadout-ai-rules-packs": {
     "letter": "C",
@@ -2621,7 +2917,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "lobbyclip": {
     "letter": "D",
@@ -2629,7 +2925,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "local-biz-leads-email": {
     "letter": "B",
@@ -2637,7 +2933,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "locale-release-gate": {
     "letter": "F",
@@ -2645,7 +2941,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "logomovo": {
     "letter": "F",
@@ -2653,7 +2949,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "lookscene": {
     "letter": "E",
@@ -2661,7 +2957,15 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "loopbatch": {
+    "letter": "C",
+    "score": 71,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "lora-pro": {
     "letter": "C",
@@ -2669,7 +2973,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "loretry": {
     "letter": "C",
@@ -2677,7 +2981,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "mac-ninja": {
     "letter": "C",
@@ -2685,15 +2989,23 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "maestro-b2b-ad-library": {
     "letter": "C",
-    "score": 74,
-    "passed": 12,
+    "score": 75,
+    "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "magent": {
+    "letter": "B",
+    "score": 84,
+    "passed": 14,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "magi-2-ai-video-generator": {
     "letter": "C",
@@ -2701,7 +3013,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "magi-2-video": {
     "letter": "D",
@@ -2709,7 +3021,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "magi-videos": {
     "letter": "C",
@@ -2717,7 +3029,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "magic-hour-mcp": {
     "letter": "D",
@@ -2725,15 +3037,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "mangatranslate-ko": {
-    "letter": "D",
-    "score": 67,
-    "passed": 10,
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "map-animation-studio": {
     "letter": "D",
@@ -2741,7 +3053,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "map-of-dishes": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "marigold-bridge-ai": {
     "letter": "C",
@@ -2749,7 +3069,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "marquorum": {
     "letter": "E",
@@ -2757,7 +3077,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "maru-japan-hands": {
     "letter": "E",
@@ -2765,7 +3085,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "meetini": {
     "letter": "D",
@@ -2773,7 +3093,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "mekiru": {
     "letter": "E",
@@ -2781,15 +3101,15 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "melso-fiscal-mcp": {
     "letter": "C",
-    "score": 74,
-    "passed": 11,
+    "score": 78,
+    "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "menlo-insurance-customer-mcp": {
     "letter": "B",
@@ -2797,7 +3117,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "message-com-mcp": {
     "letter": "D",
@@ -2805,7 +3125,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "mikegrid-claude-code-codex": {
     "letter": "D",
@@ -2813,7 +3133,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "minecraft-krillion-net": {
     "letter": "C",
@@ -2821,7 +3141,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "misidegame-net": {
     "letter": "C",
@@ -2829,7 +3149,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "mixai": {
     "letter": "F",
@@ -2837,7 +3157,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "modelflare": {
     "letter": "C",
@@ -2845,7 +3165,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "modelrush": {
     "letter": "D",
@@ -2853,7 +3173,15 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "moltskin-browser": {
+    "letter": "E",
+    "score": 55,
+    "passed": 9,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "mowgli": {
     "letter": "E",
@@ -2861,7 +3189,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "msgboard": {
     "letter": "E",
@@ -2869,7 +3197,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "musicvideoai": {
     "letter": "E",
@@ -2877,7 +3205,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "my-psl-scale": {
     "letter": "F",
@@ -2885,7 +3213,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "mydramadb": {
     "letter": "F",
@@ -2893,7 +3221,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "mysocial": {
     "letter": "C",
@@ -2901,7 +3229,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "nailmoodlab": {
     "letter": "F",
@@ -2909,7 +3237,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "nameidea": {
     "letter": "D",
@@ -2917,7 +3245,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "nano-banana-3-generator": {
     "letter": "C",
@@ -2925,7 +3253,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "nateandowl": {
     "letter": "D",
@@ -2933,7 +3261,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "neon-duo-guides": {
     "letter": "D",
@@ -2941,15 +3269,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "newzai-mcp-server": {
     "letter": "E",
-    "score": 51,
-    "passed": 8,
+    "score": 55,
+    "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "niche-editorial-intelligence": {
     "letter": "D",
@@ -2957,7 +3285,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "no-prompt-club": {
     "letter": "B",
@@ -2965,7 +3293,7 @@
     "passed": 16,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "nolizi-calendar": {
     "letter": "D",
@@ -2973,7 +3301,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "nonogram-board-audit": {
     "letter": "D",
@@ -2981,7 +3309,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "nonogram-line-check": {
     "letter": "D",
@@ -2989,7 +3317,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "nordic-ai-limit-reset-tracker": {
     "letter": "B",
@@ -2997,7 +3325,15 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "nose-blackhead": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "notabis-discovery": {
     "letter": "D",
@@ -3005,15 +3341,23 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "notebooklm-project-handoff": {
+    "letter": "E",
+    "score": 55,
+    "passed": 9,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "novasynth-by-noveum": {
     "letter": "D",
-    "score": 67,
-    "passed": 10,
+    "score": 69,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "octuo": {
     "letter": "E",
@@ -3021,7 +3365,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "olkot": {
     "letter": "E",
@@ -3029,7 +3373,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "open-agent-api": {
     "letter": "E",
@@ -3037,7 +3381,15 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "openany": {
+    "letter": "C",
+    "score": 76,
+    "passed": 14,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "openmewhen": {
     "letter": "C",
@@ -3045,15 +3397,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "opensparta": {
-    "letter": "D",
-    "score": 66,
-    "passed": 11,
+    "letter": "C",
+    "score": 72,
+    "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "operavue-surgical-video-split-audit": {
     "letter": "D",
@@ -3061,7 +3413,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "orbheaven": {
     "letter": "D",
@@ -3069,7 +3421,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "orbi": {
     "letter": "C",
@@ -3077,7 +3429,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "order-delta": {
     "letter": "E",
@@ -3085,7 +3437,15 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "orikite": {
+    "letter": "F",
+    "score": 16,
+    "passed": 3,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "orkas": {
     "letter": "D",
@@ -3093,7 +3453,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ormas-outcomes": {
     "letter": "C",
@@ -3101,7 +3461,31 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "outrun": {
+    "letter": "B",
+    "score": 80,
+    "passed": 13,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "overdrive-lab-agent": {
+    "letter": "E",
+    "score": 52,
+    "passed": 9,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "ovov-ai": {
+    "letter": "C",
+    "score": 71,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "ozil-goal": {
     "letter": "C",
@@ -3109,7 +3493,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "packscena": {
     "letter": "E",
@@ -3117,7 +3501,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "paircheck-csv": {
     "letter": "F",
@@ -3125,7 +3509,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "pangolinfo-amazon-scraper-api": {
     "letter": "C",
@@ -3133,7 +3517,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "paperhumanizer": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "parle-french-pronunciation": {
     "letter": "C",
@@ -3141,7 +3533,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "partyroomgames": {
+    "letter": "E",
+    "score": 55,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "pdf-fan": {
     "letter": "C",
@@ -3149,7 +3549,23 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "peagent": {
+    "letter": "E",
+    "score": 51,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "petpicto": {
+    "letter": "C",
+    "score": 71,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "photo-picker-pickersoft": {
     "letter": "D",
@@ -3157,7 +3573,23 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "photo-tool-shed": {
+    "letter": "E",
+    "score": 51,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "pilates-vs-yoga": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "pin-the-country": {
     "letter": "C",
@@ -3165,7 +3597,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "pinecourt-daoist-courtyard": {
     "letter": "F",
@@ -3173,7 +3605,7 @@
     "passed": 5,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "pitstop-claude-code": {
     "letter": "F",
@@ -3181,7 +3613,23 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "pixel-grid-works": {
+    "letter": "E",
+    "score": 45,
+    "passed": 7,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "placement-api": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "playdrop-studio": {
     "letter": "D",
@@ -3189,7 +3637,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "playretrohub": {
+    "letter": "B",
+    "score": 84,
+    "passed": 13,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "please-start-from-here": {
     "letter": "E",
@@ -3197,7 +3653,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "plenka-tv": {
     "letter": "B",
@@ -3205,7 +3661,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "pluribotica": {
     "letter": "E",
@@ -3213,7 +3669,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "plutonus-douyin-search-api": {
     "letter": "F",
@@ -3221,7 +3677,7 @@
     "passed": 4,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "pocket-editions-receipt-check": {
     "letter": "F",
@@ -3229,7 +3685,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "pocket-invoice-mcp": {
     "letter": "D",
@@ -3237,7 +3693,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "polish-sweepstakes": {
     "letter": "A",
@@ -3245,7 +3701,7 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "polishsuite-launch-automation": {
     "letter": "C",
@@ -3253,7 +3709,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "pool-care-calculators": {
     "letter": "D",
@@ -3261,7 +3717,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "poptin-mcp": {
     "letter": "D",
@@ -3269,15 +3725,15 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "poster-sh": {
     "letter": "E",
-    "score": 55,
-    "passed": 9,
+    "score": 51,
+    "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "prepplease": {
     "letter": "F",
@@ -3285,7 +3741,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "promptayesha": {
     "letter": "C",
@@ -3293,7 +3749,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "proofyard": {
     "letter": "F",
@@ -3301,7 +3757,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "przetargimiejskie": {
     "letter": "B",
@@ -3309,15 +3765,31 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
-  "publora": {
-    "letter": "B",
-    "score": 83,
-    "passed": 14,
+  "psl-reader": {
+    "letter": "E",
+    "score": 45,
+    "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "psyverse": {
+    "letter": "C",
+    "score": 78,
+    "passed": 12,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "publora": {
+    "letter": "C",
+    "score": 75,
+    "passed": 13,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "punchline": {
     "letter": "C",
@@ -3325,7 +3797,15 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "put-me-in-photo": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "puzle": {
     "letter": "A",
@@ -3333,7 +3813,7 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "pzero": {
     "letter": "D",
@@ -3341,7 +3821,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "qianliu-api": {
     "letter": "F",
@@ -3349,7 +3829,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "qilivo-subtitle-generator": {
     "letter": "E",
@@ -3357,7 +3837,15 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "qonvert-marketing-ai": {
+    "letter": "E",
+    "score": 55,
+    "passed": 9,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "question-machine": {
     "letter": "F",
@@ -3365,7 +3853,7 @@
     "passed": 1,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "quicksinq": {
     "letter": "E",
@@ -3373,15 +3861,15 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "raphael-ai": {
-    "letter": "D",
-    "score": 67,
-    "passed": 10,
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "raploom": {
     "letter": "C",
@@ -3389,7 +3877,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "rapvideolab": {
     "letter": "C",
@@ -3397,7 +3885,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "rayda-tech": {
     "letter": "B",
@@ -3405,7 +3893,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "reconcile-desk-csv-audit": {
     "letter": "E",
@@ -3413,7 +3901,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "reddit-scraper": {
     "letter": "B",
@@ -3421,7 +3909,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "reelai": {
     "letter": "D",
@@ -3429,7 +3917,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "remote-jobs-aggregator": {
     "letter": "B",
@@ -3437,7 +3925,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "rentgen-ofert": {
     "letter": "A",
@@ -3445,7 +3933,15 @@
     "passed": 15,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "reply-ribbon": {
+    "letter": "F",
+    "score": 33,
+    "passed": 6,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "reposted": {
     "letter": "E",
@@ -3453,7 +3949,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "repostit": {
     "letter": "D",
@@ -3461,7 +3957,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "resumeplot": {
     "letter": "E",
@@ -3469,7 +3965,15 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "retypeimage": {
+    "letter": "E",
+    "score": 51,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "revenue-scout": {
     "letter": "D",
@@ -3477,7 +3981,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "revzilo": {
     "letter": "E",
@@ -3485,7 +3989,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "rewords-ai": {
     "letter": "C",
@@ -3493,7 +3997,15 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "rolo8": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "rsp-editor-ai": {
     "letter": "D",
@@ -3501,7 +4013,23 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "runningcompass": {
+    "letter": "E",
+    "score": 51,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "safecli": {
+    "letter": "B",
+    "score": 83,
+    "passed": 15,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "sage-rsi-agent-harness": {
     "letter": "E",
@@ -3509,7 +4037,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "saipnote-krw-clearance": {
     "letter": "E",
@@ -3517,7 +4045,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "salestouch": {
     "letter": "E",
@@ -3525,7 +4053,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "sandbase": {
     "letter": "C",
@@ -3533,7 +4061,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "sandbox0": {
     "letter": "D",
@@ -3541,7 +4069,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "sandboxer": {
     "letter": "E",
@@ -3549,7 +4077,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "santa-in-house": {
     "letter": "C",
@@ -3557,7 +4085,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "scanmysaas": {
     "letter": "C",
@@ -3565,7 +4093,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "sciloom": {
     "letter": "D",
@@ -3573,15 +4101,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "scite": {
     "letter": "E",
-    "score": 59,
-    "passed": 9,
+    "score": 51,
+    "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "score-po-extraction": {
     "letter": "D",
@@ -3589,15 +4117,23 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "scrapingrabbit": {
     "letter": "D",
-    "score": 67,
-    "passed": 10,
+    "score": 69,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "scrapingrabbit-mcp": {
+    "letter": "E",
+    "score": 55,
+    "passed": 9,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "screenpipe": {
     "letter": "C",
@@ -3605,7 +4141,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "secret-santa-wheel": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "seedance-2-5-video-studio": {
     "letter": "D",
@@ -3613,7 +4157,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "sellanybiz": {
     "letter": "D",
@@ -3621,7 +4165,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "seller-tool-shed": {
     "letter": "E",
@@ -3629,7 +4173,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "send21": {
     "letter": "B",
@@ -3637,7 +4181,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "serai": {
     "letter": "D",
@@ -3645,7 +4189,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "serviceops-launch-automation": {
     "letter": "C",
@@ -3653,7 +4197,15 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "shared-table-check": {
+    "letter": "F",
+    "score": 37,
+    "passed": 7,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "shipvela": {
     "letter": "D",
@@ -3661,7 +4213,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "shopaipro": {
     "letter": "E",
@@ -3669,7 +4221,15 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "shortsmonkey-mcp": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "shuffle": {
     "letter": "C",
@@ -3677,7 +4237,15 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "siftingio": {
+    "letter": "C",
+    "score": 76,
+    "passed": 12,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "signvoy": {
     "letter": "D",
@@ -3685,7 +4253,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "silicon-market": {
+    "letter": "F",
+    "score": 43,
+    "passed": 7,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "skill-tree-training": {
     "letter": "D",
@@ -3693,7 +4269,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "skyaccess": {
     "letter": "E",
@@ -3701,7 +4277,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "smartoken": {
     "letter": "C",
@@ -3709,7 +4285,23 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "social-fetch": {
+    "letter": "B",
+    "score": 83,
+    "passed": 14,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "sofia-post": {
+    "letter": "C",
+    "score": 71,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "solo-lemon-founder-news": {
     "letter": "D",
@@ -3717,7 +4309,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "soma-brewing-company": {
     "letter": "C",
@@ -3725,7 +4317,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "somora-kassio-studio": {
     "letter": "D",
@@ -3733,7 +4325,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "soulbridge": {
     "letter": "A",
@@ -3741,7 +4333,7 @@
     "passed": 19,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "sound-tools": {
     "letter": "C",
@@ -3749,7 +4341,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "spriteai": {
+    "letter": "C",
+    "score": 74,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "stamp-identifier": {
     "letter": "D",
@@ -3757,7 +4357,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "stare-aparaty": {
     "letter": "B",
@@ -3765,7 +4365,15 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "steam-page-auditor": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "stitch-chart-kit": {
     "letter": "C",
@@ -3773,7 +4381,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "subatlas": {
     "letter": "E",
@@ -3781,7 +4389,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "subnano-browse": {
     "letter": "C",
@@ -3789,7 +4397,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "sverk-ai-browser": {
     "letter": "B",
@@ -3797,23 +4405,23 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "switchfrog": {
-    "letter": "E",
-    "score": 53,
-    "passed": 9,
+    "letter": "C",
+    "score": 74,
+    "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "synthetic-universe": {
-    "letter": "F",
-    "score": 33,
-    "passed": 9,
+    "letter": "E",
+    "score": 49,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "tablethis": {
     "letter": "D",
@@ -3821,7 +4429,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "take-dictation": {
     "letter": "C",
@@ -3829,7 +4437,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "tale": {
     "letter": "C",
@@ -3837,7 +4445,15 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "tarotai": {
+    "letter": "C",
+    "score": 71,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "taste-stack": {
     "letter": "D",
@@ -3845,15 +4461,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "tatseek": {
-    "letter": "C",
-    "score": 79,
-    "passed": 16,
+    "letter": "B",
+    "score": 81,
+    "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "teable": {
     "letter": "D",
@@ -3861,7 +4477,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "tech-meridian-data-api": {
+    "letter": "E",
+    "score": 45,
+    "passed": 7,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "tech-stack-detector": {
     "letter": "B",
@@ -3869,7 +4493,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "telo-blynkai": {
     "letter": "E",
@@ -3877,7 +4501,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "tessamonials": {
     "letter": "D",
@@ -3885,7 +4509,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "text-tool-shed": {
     "letter": "E",
@@ -3893,7 +4517,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "tg-ai": {
     "letter": "B",
@@ -3901,7 +4525,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "the-face-report": {
     "letter": "E",
@@ -3909,7 +4533,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "the-fort-that-holds-grand-bazaar": {
     "letter": "F",
@@ -3917,7 +4541,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "the-human-record": {
     "letter": "D",
@@ -3925,7 +4549,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "the-letter-pilot": {
     "letter": "E",
@@ -3933,7 +4557,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "theoremos": {
     "letter": "F",
@@ -3941,7 +4565,7 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "this-pic-can-change": {
     "letter": "D",
@@ -3949,7 +4573,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "tickerstat": {
     "letter": "E",
@@ -3957,7 +4581,15 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "tiertool": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "tiktok-trending-videos-scraper": {
     "letter": "B",
@@ -3965,7 +4597,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "tiny-plates": {
     "letter": "C",
@@ -3973,7 +4605,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "titanhold-qc-x402": {
     "letter": "F",
@@ -3981,7 +4613,7 @@
     "passed": 3,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "token-tracker": {
     "letter": "D",
@@ -3989,7 +4621,15 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "toolfront": {
+    "letter": "D",
+    "score": 66,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "toolso-ai": {
     "letter": "E",
@@ -3997,7 +4637,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "toolspad-mcp": {
     "letter": "C",
@@ -4005,7 +4645,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "toolvori": {
     "letter": "C",
@@ -4013,7 +4653,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "toolworthy": {
     "letter": "D",
@@ -4021,7 +4661,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "transformer-gg": {
     "letter": "C",
@@ -4029,7 +4669,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "trendarium": {
     "letter": "D",
@@ -4037,7 +4677,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "tripadvisor-reviews-scraper": {
     "letter": "B",
@@ -4045,7 +4685,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "tronixrent": {
     "letter": "E",
@@ -4053,7 +4693,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "truthifi-connect": {
     "letter": "E",
@@ -4061,7 +4701,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "tunedgift": {
     "letter": "C",
@@ -4069,7 +4709,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ui-skills-playbooks": {
     "letter": "D",
@@ -4077,7 +4717,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "ultramemory": {
     "letter": "C",
@@ -4085,7 +4725,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "uncensored-relay": {
     "letter": "E",
@@ -4093,7 +4733,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "unsora": {
     "letter": "E",
@@ -4101,7 +4741,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "usechrono": {
     "letter": "C",
@@ -4109,7 +4749,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "valmera": {
     "letter": "B",
@@ -4117,7 +4757,7 @@
     "passed": 14,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "valuedge-stock-analysis": {
     "letter": "D",
@@ -4125,7 +4765,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "vamiappsec": {
     "letter": "C",
@@ -4133,7 +4773,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "vamiguard": {
     "letter": "C",
@@ -4141,7 +4781,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "vamireverse": {
     "letter": "C",
@@ -4149,7 +4789,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "vamithreat": {
     "letter": "C",
@@ -4157,7 +4797,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "versebloom": {
     "letter": "C",
@@ -4165,7 +4805,7 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "vibe-dive": {
     "letter": "C",
@@ -4173,7 +4813,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "vicehints": {
     "letter": "C",
@@ -4181,7 +4821,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "vicelet": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "vidbreak": {
     "letter": "D",
@@ -4189,7 +4837,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "viewhtml-app": {
     "letter": "C",
@@ -4197,7 +4845,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "vocab-voyage": {
     "letter": "A",
@@ -4205,7 +4853,15 @@
     "passed": 19,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "vooqi": {
+    "letter": "F",
+    "score": 27,
+    "passed": 5,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "voxsail": {
     "letter": "D",
@@ -4213,7 +4869,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "wall-independent-products": {
     "letter": "D",
@@ -4221,7 +4877,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "wall-paint-calculator": {
     "letter": "E",
@@ -4229,7 +4885,7 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "wamo-aiwmh": {
     "letter": "D",
@@ -4237,7 +4893,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "war-room": {
+    "letter": "E",
+    "score": 51,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "watchbot-lead-radar": {
     "letter": "E",
@@ -4245,7 +4909,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "watchbot-mcp": {
     "letter": "E",
@@ -4253,7 +4917,7 @@
     "passed": 9,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "webnomous-cue-goose": {
     "letter": "F",
@@ -4261,7 +4925,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "webnomous-quote-check": {
     "letter": "F",
@@ -4269,7 +4933,15 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "whichprogram": {
+    "letter": "D",
+    "score": 67,
+    "passed": 10,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "wholiesmore-agent-checkout": {
     "letter": "E",
@@ -4277,7 +4949,31 @@
     "passed": 8,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "wide-table-proof": {
+    "letter": "F",
+    "score": 37,
+    "passed": 7,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "wishreveal": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
+  },
+  "wishtoapp": {
+    "letter": "E",
+    "score": 53,
+    "passed": 9,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "wordsearchclub": {
     "letter": "C",
@@ -4285,7 +4981,15 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "x402-weather-agent": {
+    "letter": "E",
+    "score": 50,
+    "passed": 8,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "xiaodou-field-guide": {
     "letter": "C",
@@ -4293,7 +4997,7 @@
     "passed": 12,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "xiurouter": {
     "letter": "D",
@@ -4301,7 +5005,15 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "xmas-backgrounds": {
+    "letter": "C",
+    "score": 70,
+    "passed": 11,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "yahoo-finance-scraper": {
     "letter": "B",
@@ -4309,7 +5021,7 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "yila-ai": {
     "letter": "B",
@@ -4317,7 +5029,7 @@
     "passed": 13,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "yituo-ai": {
     "letter": "F",
@@ -4325,7 +5037,15 @@
     "passed": 6,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
+  },
+  "yofune-intel": {
+    "letter": "F",
+    "score": 16,
+    "passed": 2,
+    "total": 20,
+    "check_set": "v2",
+    "checked": "2026-12-28"
   },
   "youzi-public-ai-station": {
     "letter": "F",
@@ -4333,7 +5053,7 @@
     "passed": 5,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "yylo": {
     "letter": "F",
@@ -4341,7 +5061,7 @@
     "passed": 7,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zaptural": {
     "letter": "D",
@@ -4349,7 +5069,7 @@
     "passed": 10,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zaru": {
     "letter": "C",
@@ -4357,87 +5077,87 @@
     "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zovo-barcode": {
     "letter": "D",
-    "score": 66,
-    "passed": 10,
+    "score": 67,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zovo-calendar": {
     "letter": "D",
-    "score": 66,
-    "passed": 10,
+    "score": 67,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zovo-currency": {
     "letter": "D",
-    "score": 66,
-    "passed": 10,
+    "score": 67,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zovo-image": {
     "letter": "D",
-    "score": 66,
-    "passed": 10,
+    "score": 67,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zovo-invoice": {
     "letter": "D",
-    "score": 66,
-    "passed": 10,
+    "score": 67,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zovo-pdf": {
     "letter": "D",
-    "score": 66,
-    "passed": 10,
+    "score": 67,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zovo-quotes": {
     "letter": "D",
-    "score": 66,
-    "passed": 10,
+    "score": 67,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zovo-resume": {
     "letter": "D",
-    "score": 66,
-    "passed": 10,
+    "score": 67,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zovo-spreadsheet": {
     "letter": "D",
-    "score": 66,
-    "passed": 10,
+    "score": 67,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zovo-time-tracker": {
     "letter": "D",
-    "score": 66,
-    "passed": 10,
+    "score": 67,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "zumper-rental-scraper": {
     "letter": "B",
@@ -4445,20 +5165,12 @@
     "passed": 17,
     "total": 20,
     "check_set": "v2",
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
-  "ai-visibility-checker": {
-    "letter": "A",
-    "score": 90,
-    "passed": 15,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-07"
-  },
-  "atto-wallet-mcp": {
-    "letter": "E",
-    "score": 55,
-    "passed": 9,
+  "autotasker": {
+    "letter": "D",
+    "score": 61,
+    "passed": 11,
     "total": 20,
     "check_set": "v2",
     "checked": "2026-12-21"
@@ -4471,10 +5183,10 @@
     "check_set": "v2",
     "checked": "2026-12-14"
   },
-  "cookie-hive": {
-    "letter": "B",
-    "score": 82,
-    "passed": 16,
+  "fable-drop": {
+    "letter": "A",
+    "score": 98,
+    "passed": 19,
     "total": 20,
     "check_set": "v2",
     "checked": "2026-12-21"
@@ -4487,58 +5199,10 @@
     "check_set": "v2",
     "checked": "2026-12-14"
   },
-  "hyperconsciousness": {
-    "letter": "E",
-    "score": 55,
-    "passed": 9,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-14"
-  },
-  "modumath": {
-    "letter": "F",
-    "score": 10,
-    "passed": 2,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-07"
-  },
-  "notebooklm-project-handoff": {
-    "letter": "E",
-    "score": 55,
-    "passed": 9,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-21"
-  },
-  "openany": {
-    "letter": "C",
-    "score": 76,
-    "passed": 14,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-14"
-  },
-  "paperhumanizer": {
+  "lianxiaozhi": {
     "letter": "D",
     "score": 67,
     "passed": 10,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-21"
-  },
-  "partyroomgames": {
-    "letter": "E",
-    "score": 55,
-    "passed": 8,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-14"
-  },
-  "peagent": {
-    "letter": "E",
-    "score": 51,
-    "passed": 8,
     "total": 20,
     "check_set": "v2",
     "checked": "2026-12-21"
@@ -4551,46 +5215,6 @@
     "check_set": "v2",
     "checked": "2026-12-14"
   },
-  "petpicto": {
-    "letter": "C",
-    "score": 71,
-    "passed": 11,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-21"
-  },
-  "photo-tool-shed": {
-    "letter": "E",
-    "score": 51,
-    "passed": 8,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-14"
-  },
-  "placement-api": {
-    "letter": "D",
-    "score": 67,
-    "passed": 10,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-21"
-  },
-  "qonvert-marketing-ai": {
-    "letter": "E",
-    "score": 55,
-    "passed": 9,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-21"
-  },
-  "steam-page-auditor": {
-    "letter": "D",
-    "score": 67,
-    "passed": 10,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-14"
-  },
   "yodu-ai": {
     "letter": "E",
     "score": 51,
@@ -4598,13 +5222,5 @@
     "total": 20,
     "check_set": "v2",
     "checked": "2026-12-14"
-  },
-  "yofune-intel": {
-    "letter": "F",
-    "score": 16,
-    "passed": 2,
-    "total": 20,
-    "check_set": "v2",
-    "checked": "2026-12-21"
   }
 }
