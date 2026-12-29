@@ -145,6 +145,22 @@
       "external_url": "https://unfoldloop.com/infisnap"
     },
     {
+      "id": "https://index.percall.dev/l/link-in-seconds.html",
+      "url": "https://index.percall.dev/l/link-in-seconds.html",
+      "title": "Link in Seconds",
+      "content_text": "Publish files and albums as browser links from an MCP assistant, then inspect aggregate views for links the account owns.",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "file-sharing",
+        "audio",
+        "video",
+        "documents"
+      ],
+      "external_url": "https://linkinseconds.com"
+    },
+    {
       "id": "https://index.percall.dev/l/slipfresh.html",
       "url": "https://index.percall.dev/l/slipfresh.html",
       "title": "SlipFresh: Grocery Tracker",
@@ -744,17 +760,6 @@
         "display-cards"
       ],
       "external_url": "https://proofwork-desk.pages.dev/folio-slip/"
-    },
-    {
-      "id": "https://index.percall.dev/l/icodeeasy.html",
-      "url": "https://index.percall.dev/l/icodeeasy.html",
-      "title": "I Code Easy (ICE)",
-      "content_text": "I Code Easy is a prepaid API gateway for developers using text, image, video, audio and 3D models. Developers can compare prices in CNY and review usage and costs for each request.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "api"
-      ],
-      "external_url": "https://icodeeasy.ai/"
     }
   ]
 }

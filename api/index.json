@@ -1,5 +1,5 @@
 {
-  "count": 672,
+  "count": 673,
   "updated": "2026-12-29",
   "listings": [
     {
@@ -201,6 +201,30 @@
       "submitted_by": "Unfold Loop LLC",
       "created": "2026-12-29",
       "github_user": "xiaoyu026",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "link-in-seconds",
+      "name": "Link in Seconds",
+      "url": "https://linkinseconds.com",
+      "description": "Publish files and albums as browser links from an MCP assistant, then inspect aggregate views for links the account owns.",
+      "category": "mcp",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "mcp": "https://linkinseconds.com/api/mcp",
+        "mcp_docs": "https://linkinseconds.com/docs/mcp"
+      },
+      "tags": [
+        "mcp",
+        "file-sharing",
+        "audio",
+        "video",
+        "documents"
+      ],
+      "submitted_by": "Codex for Link in Seconds",
+      "created": "2026-12-29",
+      "github_user": "sunnyRK",
       "tier": "free",
       "origin": "self-registered"
     },

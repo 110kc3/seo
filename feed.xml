@@ -79,6 +79,14 @@
     <description>InfiSnap joins overlapping screenshots or frames from a scrolling screen recording on iOS and iPadOS 18 or later. On-device OCR makes the text searchable and exportable as Markdown. For bilingual documents, it drafts an English translation on the device for the user to check against the original image. Pro adds PDF export.</description>
   </item>
   <item>
+    <title>Link in Seconds</title>
+    <link>https://index.percall.dev/l/link-in-seconds.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/link-in-seconds.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Publish files and albums as browser links from an MCP assistant, then inspect aggregate views for links the account owns.</description>
+  </item>
+  <item>
     <title>SlipFresh: Grocery Tracker</title>
     <link>https://index.percall.dev/l/slipfresh.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/slipfresh.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Make an artwork label and a separate personal record in your browser. Try example, put Drawer 8 in Storage location, then save both files. The display card shows S-014 and the print number 4/30 but omits the drawer and cost. Check the front photo and visible fields before sharing. Files are unencrypted. One work is free. The US$8 offline desktop Chrome edition saves up to 30 works per file with distinct IDs, even for prints with the same title. Built with AI assistance.</description>
-  </item>
-  <item>
-    <title>I Code Easy (ICE)</title>
-    <link>https://index.percall.dev/l/icodeeasy.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/icodeeasy.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>I Code Easy is a prepaid API gateway for developers using text, image, video, audio and 3D models. Developers can compare prices in CNY and review usage and costs for each request.</description>
   </item>
 </channel>
 </rss>
