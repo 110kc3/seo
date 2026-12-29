@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 658 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 659 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,14 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (658)
+## All listings (659)
+
+### Tiny Desk Maker (tiny-desk-maker)
+- url: https://tinydeskmaker.com/
+- category: app · pricing: paid · tags: video
+- Turn a photo of yourself or your pet into a short AI band performance with the subject singing lead.
+- listing JSON: https://index.percall.dev/listings/tiny-desk-maker.json
+- listing page: https://index.percall.dev/l/tiny-desk-maker.html
 
 ### Korea Public Events (korea-public-events)
 - url: https://maldives7700-commits.github.io/

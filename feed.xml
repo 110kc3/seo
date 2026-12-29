@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Tiny Desk Maker</title>
+    <link>https://index.percall.dev/l/tiny-desk-maker.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/tiny-desk-maker.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Turn a photo of yourself or your pet into a short AI band performance with the subject singing lead.</description>
+  </item>
+  <item>
     <title>Korea Public Events</title>
     <link>https://index.percall.dev/l/korea-public-events.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/korea-public-events.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Compare token prices across AI models and retrieve current pricing data in JSON without an API key. Pro adds historical exports.</description>
-  </item>
-  <item>
-    <title>TierTool</title>
-    <link>https://index.percall.dev/l/tiertool.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/tiertool.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Arrange images or text into S–F tiers, rename the tiers and export a PNG. TierTool is a free browser app built with Codex assistance. It offers preset boards and lets you rank your own items.</description>
   </item>
 </channel>
 </rss>

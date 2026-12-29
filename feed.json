@@ -6,6 +6,18 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/tiny-desk-maker.html",
+      "url": "https://index.percall.dev/l/tiny-desk-maker.html",
+      "title": "Tiny Desk Maker",
+      "content_text": "Turn a photo of yourself or your pet into a short AI band performance with the subject singing lead.",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "app",
+        "video"
+      ],
+      "external_url": "https://tinydeskmaker.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/korea-public-events.html",
       "url": "https://index.percall.dev/l/korea-public-events.html",
       "title": "Korea Public Events",
@@ -729,21 +741,6 @@
         "api"
       ],
       "external_url": "https://techmeridian.news/models/data-api"
-    },
-    {
-      "id": "https://index.percall.dev/l/tiertool.html",
-      "url": "https://index.percall.dev/l/tiertool.html",
-      "title": "TierTool",
-      "content_text": "Arrange images or text into S–F tiers, rename the tiers and export a PNG. TierTool is a free browser app built with Codex assistance. It offers preset boards and lets you rank your own items.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "app",
-        "ranking",
-        "design",
-        "browser-tool",
-        "png"
-      ],
-      "external_url": "https://tiertool.com/"
     }
   ]
 }
