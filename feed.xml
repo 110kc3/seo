@@ -87,6 +87,14 @@
     <description>Compare tool bundles before spending. wtn_quote picks a lowest-cost cover for up to 8 binary needs and 12 offers. wtn_fee checks fee rounding. wtn_net compares net cost after fees, retries and refunds. Free remote MCP and JSON API. Public integer examples only. No wallet, API key, orders or settlement. Try POST /v1/4 with {&quot;amount&quot;:37,&quot;bps&quot;:275,&quot;observed&quot;:1,&quot;probe&quot;:true}. Expect mismatch and expected=2. Batch quotes are research only.</description>
   </item>
   <item>
+    <title>WTN Reconcile</title>
+    <link>https://index.percall.dev/l/wtn-reconcile.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/wtn-reconcile.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Catch swapped assignments even when row counts and per-recipient totals still match. Compare two frozen exports of [item, recipient] pairs offline. Detect missing, extra and duplicate pairs. Use only synthetic or opaque integer aliases. Verify the MCPB SHA-256 in mcp_docs, then install locally with Node &gt;=22.23.1 &lt;26 over stdio. Call wtn_reconcile with {} for a synthetic swap. Expect review, 2 missing and 2 extra. No network, credentials or payments. Checks supplied pairs only.</description>
+  </item>
+  <item>
     <title>Korea Public Events</title>
     <link>https://index.percall.dev/l/korea-public-events.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/korea-public-events.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A free atlas of 3,218 regional dishes. Browse by country, main ingredient or taste, look up local names and food history, and follow publisher sources. The llms.txt index links to country guides.</description>
-  </item>
-  <item>
-    <title>Nose Blackhead</title>
-    <link>https://index.percall.dev/l/nose-blackhead.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/nose-blackhead.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free 3D browser game built with AI coding assistance. Use six tools to clear 40 pores on a cartoon nose, then compare the length of your pulls and your calm skin score. Daily Nose gives players the same layout for the day. Works with touch or a mouse in a WebGL browser. For entertainment only.</description>
   </item>
 </channel>
 </rss>
