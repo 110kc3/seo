@@ -92,9 +92,9 @@
     <guid isPermaLink="true">https://index.percall.dev/l/wtn-reconcile.html</guid>
     <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
-    <description>Catch swapped assignments despite equal counts and per-recipient totals. Check frozen [item, recipient] pairs offline for missing, extra or duplicate pairs. Use synthetic or opaque integer aliases only. Verify MCPB SHA-256 against mcp_docs and unpack. From the bundle root with Node &gt;=22.23.1 &lt;26 and MCPorter 0.20.1, run
+    <description>Assignment reconciliation. Flag swapped assignments or duplicate pairs despite equal counts and per-recipient totals. Use frozen synthetic or opaque integer [item, recipient] pairs offline. Check MCPB SHA-256 5f52e43bfa8a8cb214ad8498618a536cd7a3267a319141026c069b6e56b4a72f. Unpack. Bundle root, Node &gt;=22.23.1 &lt;26, MCPorter 0.20.1
 mcporter call --stdio &quot;node --permission ./server/reconcile.mjs&quot; wtn_reconcile --output json
-Expect sample=true, review, 2 missing and 2 extra. No credentials or payments.</description>
+sample=true, review, 2 missing, 2 extra. No credentials or payments.</description>
   </item>
   <item>
     <title>Korea Public Events</title>
