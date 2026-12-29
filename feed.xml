@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Gameprijs.nl</title>
+    <link>https://index.percall.dev/l/gameprijs-nl.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/gameprijs-nl.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Dutch price comparison for PC and console games, consoles and gift cards, with checkout fees included in the price. Open JSON data without a key: prices per game (also by Steam app id), current deals and games that are free to claim right now. 60 requests per minute per address, reuse with a link to the source.</description>
+  </item>
+  <item>
     <title>Headbop</title>
     <link>https://index.percall.dev/l/headbop-animation-maker.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/headbop-animation-maker.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Ask your agent to check public DNS, HTTPS and visible customer links after a deploy. SafeCLI returns the observation time, the next action and who owns it. Public website checks need no key. Daily monitoring requires a paid plan and verification of your hostname.</description>
-  </item>
-  <item>
-    <title>Secret Santa Wheel</title>
-    <link>https://index.percall.dev/l/secret-santa-wheel.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/secret-santa-wheel.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Draw names for a Secret Santa exchange with a browser wheel. Each participant gets a private link to their match. The free app was built with Codex assistance and asks for no signup or email.</description>
   </item>
 </channel>
 </rss>
