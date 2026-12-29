@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 661 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 662 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (661)
+## All listings (662)
 
 ### Gameprijs.nl (gameprijs-nl)
 - url: https://gameprijs.nl/
@@ -331,6 +331,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://gameprijs.nl/llms.txt
 - listing JSON: https://index.percall.dev/listings/gameprijs-nl.json
 - listing page: https://index.percall.dev/l/gameprijs-nl.html
+
+### HappyWanWorld (happywanworld)
+- url: https://happywanworld.com/
+- category: app · pricing: freemium · tags: image-editing, image-to-video, product-photography, character-design
+- Creators can replace a date on an existing poster, remove selected words from a photo, or generate front, side and back views from a character portrait. Shops can put a transparent product cutout on a white background and animate a product photo with written motion directions. AI generation uses credits.
+- llms_txt: https://happywanworld.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/happywanworld.json
+- listing page: https://index.percall.dev/l/happywanworld.html
 
 ### Headbop (headbop-animation-maker)
 - url: https://headbop.xyz/

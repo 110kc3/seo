@@ -22,6 +22,21 @@
       "external_url": "https://gameprijs.nl/"
     },
     {
+      "id": "https://index.percall.dev/l/happywanworld.html",
+      "url": "https://index.percall.dev/l/happywanworld.html",
+      "title": "HappyWanWorld",
+      "content_text": "Creators can replace a date on an existing poster, remove selected words from a photo, or generate front, side and back views from a character portrait. Shops can put a transparent product cutout on a white background and animate a product photo with written motion directions. AI generation uses credits.",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "app",
+        "image-editing",
+        "image-to-video",
+        "product-photography",
+        "character-design"
+      ],
+      "external_url": "https://happywanworld.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/headbop-animation-maker.html",
       "url": "https://index.percall.dev/l/headbop-animation-maker.html",
       "title": "Headbop",
@@ -729,22 +744,6 @@
         "race-calendar"
       ],
       "external_url": "https://www.runningcompass.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/safecli.html",
-      "url": "https://index.percall.dev/l/safecli.html",
-      "title": "SafeCLI",
-      "content_text": "Ask your agent to check public DNS, HTTPS and visible customer links after a deploy. SafeCLI returns the observation time, the next action and who owns it. Public website checks need no key. Daily monitoring requires a paid plan and verification of your hostname.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "mcp",
-        "dns",
-        "https",
-        "monitoring",
-        "website",
-        "developer-tools"
-      ],
-      "external_url": "https://safecli.org/"
     }
   ]
 }

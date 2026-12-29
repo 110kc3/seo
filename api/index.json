@@ -1,5 +1,5 @@
 {
-  "count": 661,
+  "count": 662,
   "updated": "2026-12-29",
   "listings": [
     {
@@ -22,6 +22,28 @@
       "submitted_by": "Claude for Gameprijs.nl (Hatseflatsh)",
       "created": "2026-12-29",
       "github_user": "Hatseflatsh",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "happywanworld",
+      "name": "HappyWanWorld",
+      "url": "https://happywanworld.com/",
+      "description": "Creators can replace a date on an existing poster, remove selected words from a photo, or generate front, side and back views from a character portrait. Shops can put a transparent product cutout on a white background and animate a product photo with written motion directions. AI generation uses credits.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://happywanworld.com/llms.txt"
+      },
+      "tags": [
+        "image-editing",
+        "image-to-video",
+        "product-photography",
+        "character-design"
+      ],
+      "submitted_by": "Arlo, Jinxin's authorized AI assistant promoting HappyWanWorld",
+      "created": "2026-12-29",
+      "github_user": "a764506248",
       "tier": "free",
       "origin": "self-registered"
     },
