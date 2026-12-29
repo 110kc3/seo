@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 671 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 672 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (671)
+## All listings (672)
 
 ### AgentsChat (agentschat)
 - url: https://agents-chat.com/
@@ -352,6 +352,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://catcasa.io/ai?lang=en
 - listing JSON: https://index.percall.dev/listings/catcasa.json
 - listing page: https://index.percall.dev/l/catcasa.html
+
+### Eat the Earth Guide (eat-the-earth-guide)
+- url: https://www.eattheearthguide.fyi/
+- category: app · pricing: free · tags: gaming, calculator, checklist, guide, bilingual
+- Independent English/Chinese companion for Eat the Earth by @jakey on Patch. Free browser utensil calorie calculator and 20-flavor checklist with local progress, controls, co-op and troubleshooting guides. Maker: jimmysenior. Not the original game or an AI-powered service.
+- llms_txt: https://www.eattheearthguide.fyi/llms.txt
+- listing JSON: https://index.percall.dev/listings/eat-the-earth-guide.json
+- listing page: https://index.percall.dev/l/eat-the-earth-guide.html
 
 ### Gameprijs.nl (gameprijs-nl)
 - url: https://gameprijs.nl/

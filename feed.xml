@@ -31,6 +31,14 @@
     <description>CatCasa connects AI assistants to rental listings in Italy, France, Spain, Portugal, Germany, Austria, Belgium and Japan. Compare rent and location, filter long stays by arrival date or check a short stay with both dates. A free CatCasa account and OAuth authorization are required. A listing alone does not confirm availability. Check dates and fees with the housing provider.</description>
   </item>
   <item>
+    <title>Eat the Earth Guide</title>
+    <link>https://index.percall.dev/l/eat-the-earth-guide.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/eat-the-earth-guide.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Independent English/Chinese companion for Eat the Earth by @jakey on Patch. Free browser utensil calorie calculator and 20-flavor checklist with local progress, controls, co-op and troubleshooting guides. Maker: jimmysenior. Not the original game or an AI-powered service.</description>
+  </item>
+  <item>
     <title>Gameprijs.nl</title>
     <link>https://index.percall.dev/l/gameprijs-nl.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/gameprijs-nl.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>I Code Easy is a prepaid API gateway for developers using text, image, video, audio and 3D models. Developers can compare prices in CNY and review usage and costs for each request.</description>
-  </item>
-  <item>
-    <title>Keep Just One</title>
-    <link>https://index.percall.dev/l/keep-just-one.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/keep-just-one.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Pick one video game to save from each year and compare your choices with the community vote. This free browser voting game was built with Codex assistance and needs no account.</description>
   </item>
 </channel>
 </rss>

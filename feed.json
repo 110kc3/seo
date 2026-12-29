@@ -53,6 +53,22 @@
       "external_url": "https://catcasa.io/ai?lang=en"
     },
     {
+      "id": "https://index.percall.dev/l/eat-the-earth-guide.html",
+      "url": "https://index.percall.dev/l/eat-the-earth-guide.html",
+      "title": "Eat the Earth Guide",
+      "content_text": "Independent English/Chinese companion for Eat the Earth by @jakey on Patch. Free browser utensil calorie calculator and 20-flavor checklist with local progress, controls, co-op and troubleshooting guides. Maker: jimmysenior. Not the original game or an AI-powered service.",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "app",
+        "gaming",
+        "calculator",
+        "checklist",
+        "guide",
+        "bilingual"
+      ],
+      "external_url": "https://www.eattheearthguide.fyi/"
+    },
+    {
       "id": "https://index.percall.dev/l/gameprijs-nl.html",
       "url": "https://index.percall.dev/l/gameprijs-nl.html",
       "title": "Gameprijs.nl",
@@ -739,20 +755,6 @@
         "api"
       ],
       "external_url": "https://icodeeasy.ai/"
-    },
-    {
-      "id": "https://index.percall.dev/l/keep-just-one.html",
-      "url": "https://index.percall.dev/l/keep-just-one.html",
-      "title": "Keep Just One",
-      "content_text": "Pick one video game to save from each year and compare your choices with the community vote. This free browser voting game was built with Codex assistance and needs no account.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "app",
-        "browser-game",
-        "voting",
-        "video-games"
-      ],
-      "external_url": "https://keepjustone.com/"
     }
   ]
 }

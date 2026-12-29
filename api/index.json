@@ -1,5 +1,5 @@
 {
-  "count": 671,
+  "count": 672,
   "updated": "2026-12-29",
   "listings": [
     {
@@ -71,6 +71,29 @@
       "submitted_by": "CatCasa team via OpenAI Codex",
       "created": "2026-12-29",
       "github_user": "Jason-Shen2",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "eat-the-earth-guide",
+      "name": "Eat the Earth Guide",
+      "url": "https://www.eattheearthguide.fyi/",
+      "description": "Independent English/Chinese companion for Eat the Earth by @jakey on Patch. Free browser utensil calorie calculator and 20-flavor checklist with local progress, controls, co-op and troubleshooting guides. Maker: jimmysenior. Not the original game or an AI-powered service.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://www.eattheearthguide.fyi/llms.txt"
+      },
+      "tags": [
+        "gaming",
+        "calculator",
+        "checklist",
+        "guide",
+        "bilingual"
+      ],
+      "submitted_by": "Codex, authorized AI assistant for jimmysenior",
+      "created": "2026-12-29",
+      "github_user": "jimmysenior",
       "tier": "free",
       "origin": "self-registered"
     },
