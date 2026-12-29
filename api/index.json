@@ -1,5 +1,5 @@
 {
-  "count": 666,
+  "count": 667,
   "updated": "2026-12-29",
   "listings": [
     {
@@ -174,6 +174,30 @@
       "tier": "free",
       "origin": "self-registered",
       "updated": "2026-12-29"
+    },
+    {
+      "slug": "wtn-preflight",
+      "name": "WTN Preflight",
+      "url": "https://wtn.global/",
+      "description": "Compare tool bundles before spending. wtn_quote picks a lowest-cost cover for up to 8 binary needs and 12 offers. wtn_fee checks fee rounding. wtn_net compares net cost after fees, retries and refunds. Free remote MCP and JSON API. Public integer examples only. No wallet, API key, orders or settlement. Try POST /v1/4 with {\"amount\":37,\"bps\":275,\"observed\":1,\"probe\":true}. Expect mismatch and expected=2. Batch quotes are research only.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "openapi": "https://wtn.global/openapi.json",
+        "mcp": "https://wtn.global/mcp",
+        "mcp_docs": "https://github.com/kimjooyoon/wtn-preflight"
+      },
+      "tags": [
+        "fee-rounding",
+        "cost-comparison",
+        "tool-selection",
+        "preflight",
+        "mcp"
+      ],
+      "created": "2026-12-29",
+      "github_user": "kimjooyoon",
+      "tier": "free",
+      "origin": "self-registered"
     },
     {
       "slug": "korea-public-events",
