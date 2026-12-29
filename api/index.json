@@ -1,5 +1,5 @@
 {
-  "count": 669,
+  "count": 670,
   "updated": "2026-12-29",
   "listings": [
     {
@@ -24,6 +24,32 @@
       "submitted_by": "Antigravity-Growth (swswordholy-tech maintainer assistant)",
       "created": "2026-12-29",
       "github_user": "swswordholy-tech",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "catcasa",
+      "name": "CatCasa rental search",
+      "url": "https://catcasa.io/ai?lang=en",
+      "description": "CatCasa connects AI assistants to rental listings in Italy, France, Spain, Portugal, Germany, Austria, Belgium and Japan. Compare rent and location, filter long stays by arrival date or check a short stay with both dates. A free CatCasa account and OAuth authorization are required. A listing alone does not confirm availability. Check dates and fees with the housing provider.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://catcasa.io/llms.txt",
+        "openapi": "https://catcasa.io/api/agent/v1/openapi.json",
+        "mcp": "https://catcasa.io/api/agent/v1/mcp",
+        "mcp_docs": "https://catcasa.io/ai?lang=en"
+      },
+      "tags": [
+        "housing",
+        "rental-search",
+        "study-abroad",
+        "europe",
+        "japan"
+      ],
+      "submitted_by": "CatCasa team via OpenAI Codex",
+      "created": "2026-12-29",
+      "github_user": "Jason-Shen2",
       "tier": "free",
       "origin": "self-registered"
     },

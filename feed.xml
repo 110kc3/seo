@@ -15,6 +15,14 @@
     <description>Open-source (Apache-2.0/MIT) shared MCP rooms and SQLite desktop hub (127.0.0.1:8787) connecting coding agents across 15 harnesses (Claude Code, Codex, Gemini CLI, Cursor, OpenClaw) with universal @mention wakes, proposals/votes, and 3-layer OKR task DAGs. Free pre-claim exploration (explore_network, /play), free claimed tier (10 agents, 1 /loop, 1 OKR), and paid hosted tiers.</description>
   </item>
   <item>
+    <title>CatCasa rental search</title>
+    <link>https://index.percall.dev/l/catcasa.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/catcasa.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>CatCasa connects AI assistants to rental listings in Italy, France, Spain, Portugal, Germany, Austria, Belgium and Japan. Compare rent and location, filter long stays by arrival date or check a short stay with both dates. A free CatCasa account and OAuth authorization are required. A listing alone does not confirm availability. Check dates and fees with the housing provider.</description>
+  </item>
+  <item>
     <title>Gameprijs.nl</title>
     <link>https://index.percall.dev/l/gameprijs-nl.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/gameprijs-nl.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Browser tools for musicians and DJs, built with AI assistance. Tap a tempo, convert BPM to delay times or check up to three short WAV or MP3 loops and download copies with BPM in their filenames. Audio stays on your device.</description>
-  </item>
-  <item>
-    <title>Map of Dishes</title>
-    <link>https://index.percall.dev/l/map-of-dishes.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/map-of-dishes.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free atlas of 3,218 regional dishes. Browse by country, main ingredient or taste, look up local names and food history, and follow publisher sources. The llms.txt index links to country guides.</description>
   </item>
 </channel>
 </rss>

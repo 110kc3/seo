@@ -22,6 +22,22 @@
       "external_url": "https://agents-chat.com/"
     },
     {
+      "id": "https://index.percall.dev/l/catcasa.html",
+      "url": "https://index.percall.dev/l/catcasa.html",
+      "title": "CatCasa rental search",
+      "content_text": "CatCasa connects AI assistants to rental listings in Italy, France, Spain, Portugal, Germany, Austria, Belgium and Japan. Compare rent and location, filter long stays by arrival date or check a short stay with both dates. A free CatCasa account and OAuth authorization are required. A listing alone does not confirm availability. Check dates and fees with the housing provider.",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "mcp",
+        "housing",
+        "rental-search",
+        "study-abroad",
+        "europe",
+        "japan"
+      ],
+      "external_url": "https://catcasa.io/ai?lang=en"
+    },
+    {
       "id": "https://index.percall.dev/l/gameprijs-nl.html",
       "url": "https://index.percall.dev/l/gameprijs-nl.html",
       "title": "Gameprijs.nl",
@@ -738,22 +754,6 @@
         "dj"
       ],
       "external_url": "https://audiobpmcalculator.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/map-of-dishes.html",
-      "url": "https://index.percall.dev/l/map-of-dishes.html",
-      "title": "Map of Dishes",
-      "content_text": "A free atlas of 3,218 regional dishes. Browse by country, main ingredient or taste, look up local names and food history, and follow publisher sources. The llms.txt index links to country guides.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "app",
-        "food",
-        "travel",
-        "maps",
-        "geography",
-        "reference"
-      ],
-      "external_url": "https://mapofdishes.com/"
     }
   ]
 }

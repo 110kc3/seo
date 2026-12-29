@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 669 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 670 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (669)
+## All listings (670)
 
 ### AgentsChat (agentschat)
 - url: https://agents-chat.com/
@@ -333,6 +333,17 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://github.com/swswordholy-tech/AgentsChat
 - listing JSON: https://index.percall.dev/listings/agentschat.json
 - listing page: https://index.percall.dev/l/agentschat.html
+
+### CatCasa rental search (catcasa)
+- url: https://catcasa.io/ai?lang=en
+- category: mcp · pricing: free · tags: housing, rental-search, study-abroad, europe, japan
+- CatCasa connects AI assistants to rental listings in Italy, France, Spain, Portugal, Germany, Austria, Belgium and Japan. Compare rent and location, filter long stays by arrival date or check a short stay with both dates. A free CatCasa account and OAuth authorization are required. A listing alone does not confirm availability. Check dates and fees with the housing provider.
+- llms_txt: https://catcasa.io/llms.txt
+- openapi: https://catcasa.io/api/agent/v1/openapi.json
+- mcp: https://catcasa.io/api/agent/v1/mcp
+- mcp_docs: https://catcasa.io/ai?lang=en
+- listing JSON: https://index.percall.dev/listings/catcasa.json
+- listing page: https://index.percall.dev/l/catcasa.html
 
 ### Gameprijs.nl (gameprijs-nl)
 - url: https://gameprijs.nl/
