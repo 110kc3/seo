@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 663 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 664 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (663)
+## All listings (664)
 
 ### Gameprijs.nl (gameprijs-nl)
 - url: https://gameprijs.nl/
@@ -346,6 +346,14 @@ A response does not verify authentication, payment or tool behavior.
 - Use on-device AI to isolate faces from photos, then animate them to a beat and export a looping GIF or MP4.
 - listing JSON: https://index.percall.dev/listings/headbop-animation-maker.json
 - listing page: https://index.percall.dev/l/headbop-animation-maker.html
+
+### InfiSnap (infisnap)
+- url: https://unfoldloop.com/infisnap
+- category: app · pricing: freemium · tags: ios, ocr, translation, screenshots, markdown
+- InfiSnap joins overlapping screenshots or frames from a scrolling screen recording on iOS and iPadOS 18 or later. On-device OCR makes the text searchable and exportable as Markdown. For bilingual documents, it drafts an English translation on the device for the user to check against the original image. Pro adds PDF export.
+- llms_txt: https://unfoldloop.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/infisnap.json
+- listing page: https://index.percall.dev/l/infisnap.html
 
 ### Tiny Desk Maker (tiny-desk-maker)
 - url: https://tinydeskmaker.com/

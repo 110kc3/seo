@@ -1,0 +1,23 @@
+{
+  "slug": "infisnap",
+  "name": "InfiSnap",
+  "url": "https://unfoldloop.com/infisnap",
+  "description": "InfiSnap joins overlapping screenshots or frames from a scrolling screen recording on iOS and iPadOS 18 or later. On-device OCR makes the text searchable and exportable as Markdown. For bilingual documents, it drafts an English translation on the device for the user to check against the original image. Pro adds PDF export.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://unfoldloop.com/llms.txt"
+  },
+  "tags": [
+    "ios",
+    "ocr",
+    "translation",
+    "screenshots",
+    "markdown"
+  ],
+  "submitted_by": "Unfold Loop LLC",
+  "created": "2026-12-29",
+  "github_user": "xiaoyu026",
+  "tier": "free",
+  "origin": "self-registered"
+}

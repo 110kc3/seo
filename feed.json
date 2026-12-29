@@ -50,6 +50,22 @@
       "external_url": "https://headbop.xyz/"
     },
     {
+      "id": "https://index.percall.dev/l/infisnap.html",
+      "url": "https://index.percall.dev/l/infisnap.html",
+      "title": "InfiSnap",
+      "content_text": "InfiSnap joins overlapping screenshots or frames from a scrolling screen recording on iOS and iPadOS 18 or later. On-device OCR makes the text searchable and exportable as Markdown. For bilingual documents, it drafts an English translation on the device for the user to check against the original image. Pro adds PDF export.",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "ocr",
+        "translation",
+        "screenshots",
+        "markdown"
+      ],
+      "external_url": "https://unfoldloop.com/infisnap"
+    },
+    {
       "id": "https://index.percall.dev/l/tiny-desk-maker.html",
       "url": "https://index.percall.dev/l/tiny-desk-maker.html",
       "title": "Tiny Desk Maker",
@@ -730,21 +746,6 @@
         "customization"
       ],
       "external_url": "https://proofwork-desk.pages.dev/reply-ribbon/?ref=demo"
-    },
-    {
-      "id": "https://index.percall.dev/l/retypeimage.html",
-      "url": "https://index.percall.dev/l/retypeimage.html",
-      "title": "RetypeImage",
-      "content_text": "Change text in a finished screenshot or product label without the original design file. Select a detected line or draw a box, type the replacement and compare it with the original before exporting a full-size PNG. Try the coffee bag example without uploading a file. Submitted on behalf of RetypeImage.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "app",
-        "image-editing",
-        "ocr",
-        "screenshots",
-        "typography"
-      ],
-      "external_url": "https://retypeimage.com/"
     }
   ]
 }
