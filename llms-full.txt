@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 664 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 665 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (664)
+## All listings (665)
 
 ### Gameprijs.nl (gameprijs-nl)
 - url: https://gameprijs.nl/
@@ -354,6 +354,17 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://unfoldloop.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/infisnap.json
 - listing page: https://index.percall.dev/l/infisnap.html
+
+### SlipFresh: Grocery Tracker (slipfresh)
+- url: https://slipfresh.com/
+- category: app · pricing: freemium · tags: ios, groceries, receipts, family-sharing, mcp
+- Receipt-first grocery tracker for iPhone and iPad (iOS 17+). Scan long grocery receipts or stack up to 3 digital order screenshots to track fresh food by purchase date, compare item prices, turn dish photos into shopping lists, and share lists, inventory, and Premium scans with family over Apple iCloud with no separate account.
+- llms_txt: https://slipfresh.com/llms.txt
+- openapi: https://slipfresh.com/.well-known/openapi.json
+- mcp: https://slipfresh.com/mcp
+- mcp_docs: https://slipfresh.com/ai-assistants
+- listing JSON: https://index.percall.dev/listings/slipfresh.json
+- listing page: https://index.percall.dev/l/slipfresh.html
 
 ### Tiny Desk Maker (tiny-desk-maker)
 - url: https://tinydeskmaker.com/

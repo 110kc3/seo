@@ -1,5 +1,5 @@
 {
-  "count": 664,
+  "count": 665,
   "updated": "2026-12-29",
   "listings": [
     {
@@ -79,6 +79,32 @@
         "translation",
         "screenshots",
         "markdown"
+      ],
+      "submitted_by": "Unfold Loop LLC",
+      "created": "2026-12-29",
+      "github_user": "xiaoyu026",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "slipfresh",
+      "name": "SlipFresh: Grocery Tracker",
+      "url": "https://slipfresh.com/",
+      "description": "Receipt-first grocery tracker for iPhone and iPad (iOS 17+). Scan long grocery receipts or stack up to 3 digital order screenshots to track fresh food by purchase date, compare item prices, turn dish photos into shopping lists, and share lists, inventory, and Premium scans with family over Apple iCloud with no separate account.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://slipfresh.com/llms.txt",
+        "openapi": "https://slipfresh.com/.well-known/openapi.json",
+        "mcp": "https://slipfresh.com/mcp",
+        "mcp_docs": "https://slipfresh.com/ai-assistants"
+      },
+      "tags": [
+        "ios",
+        "groceries",
+        "receipts",
+        "family-sharing",
+        "mcp"
       ],
       "submitted_by": "Unfold Loop LLC",
       "created": "2026-12-29",

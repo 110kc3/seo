@@ -66,6 +66,22 @@
       "external_url": "https://unfoldloop.com/infisnap"
     },
     {
+      "id": "https://index.percall.dev/l/slipfresh.html",
+      "url": "https://index.percall.dev/l/slipfresh.html",
+      "title": "SlipFresh: Grocery Tracker",
+      "content_text": "Receipt-first grocery tracker for iPhone and iPad (iOS 17+). Scan long grocery receipts or stack up to 3 digital order screenshots to track fresh food by purchase date, compare item prices, turn dish photos into shopping lists, and share lists, inventory, and Premium scans with family over Apple iCloud with no separate account.",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "groceries",
+        "receipts",
+        "family-sharing",
+        "mcp"
+      ],
+      "external_url": "https://slipfresh.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/tiny-desk-maker.html",
       "url": "https://index.percall.dev/l/tiny-desk-maker.html",
       "title": "Tiny Desk Maker",
@@ -732,20 +748,6 @@
         "comparison"
       ],
       "external_url": "https://pslreader.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/reply-ribbon.html",
-      "url": "https://index.percall.dev/l/reply-ribbon.html",
-      "title": "Reply Ribbon",
-      "content_text": "AI-assisted customization service for couples tracking wedding supplier replies. Try four fictional suppliers in the free browser worksheet. Check who needs an answer today, record what a quote includes and save a local backup. The US$12 commission delivers one offline HTML tracker with up to three extra text fields, a printable shortlist and one revision. Send field names only after arranging a reply. No supplier list, automatic messages or live AI processing.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "other",
-        "wedding-planning",
-        "vendor-tracking",
-        "customization"
-      ],
-      "external_url": "https://proofwork-desk.pages.dev/reply-ribbon/?ref=demo"
     }
   ]
 }
