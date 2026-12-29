@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 665 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 666 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (665)
+## All listings (666)
 
 ### Gameprijs.nl (gameprijs-nl)
 - url: https://gameprijs.nl/
@@ -346,6 +346,14 @@ A response does not verify authentication, payment or tool behavior.
 - Use on-device AI to isolate faces from photos, then animate them to a beat and export a looping GIF or MP4.
 - listing JSON: https://index.percall.dev/listings/headbop-animation-maker.json
 - listing page: https://index.percall.dev/l/headbop-animation-maker.html
+
+### InfiFrame (infiframe)
+- url: https://unfoldloop.com/infiframe
+- category: app · pricing: free · tags: ios, subtitles, video, screenshots, free
+- Turns visible subtitles from films, interviews, lectures, and clips into lossless PNG stills using the exact pixels from original video frames on iPhone and iPad (iOS 18+). 100% on-device processing with optional manual iCloud sync, completely free with no ads, in-app purchases, or subscriptions.
+- llms_txt: https://unfoldloop.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/infiframe.json
+- listing page: https://index.percall.dev/l/infiframe.html
 
 ### InfiSnap (infisnap)
 - url: https://unfoldloop.com/infisnap

@@ -50,6 +50,22 @@
       "external_url": "https://headbop.xyz/"
     },
     {
+      "id": "https://index.percall.dev/l/infiframe.html",
+      "url": "https://index.percall.dev/l/infiframe.html",
+      "title": "InfiFrame",
+      "content_text": "Turns visible subtitles from films, interviews, lectures, and clips into lossless PNG stills using the exact pixels from original video frames on iPhone and iPad (iOS 18+). 100% on-device processing with optional manual iCloud sync, completely free with no ads, in-app purchases, or subscriptions.",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "app",
+        "ios",
+        "subtitles",
+        "video",
+        "screenshots",
+        "free"
+      ],
+      "external_url": "https://unfoldloop.com/infiframe"
+    },
+    {
       "id": "https://index.percall.dev/l/infisnap.html",
       "url": "https://index.percall.dev/l/infisnap.html",
       "title": "InfiSnap",
@@ -733,21 +749,6 @@
         "app"
       ],
       "external_url": "https://playretrohub.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/psl-reader.html",
-      "url": "https://index.percall.dev/l/psl-reader.html",
-      "title": "PSL Reader",
-      "content_text": "A 5 out of 8 and a 5 out of 10 can mean different things on informal PSL charts. Compare the same number across five scales, explore a sample report, or use your own photo for an on-device report if you are 18 or older. Submitted on behalf of PSL Reader.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "app",
-        "psl-scale",
-        "photo-analysis",
-        "face-geometry",
-        "comparison"
-      ],
-      "external_url": "https://pslreader.com/"
     }
   ]
 }
