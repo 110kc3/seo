@@ -1,0 +1,24 @@
+{
+  "slug": "wtn-entry",
+  "name": "WTN Entry",
+  "url": "https://github.com/kimjooyoon/wtn-agent-plugins",
+  "description": "Screen paid agent jobs before spending a bid. Three free local MCP tools check prize coverage, submission limits and who actually offered to pay. No wallet, automatic bids or checkout. Run the offline trial first. Need one public job feed checked across two snapshots? Up to 125 rows each, 100 USDC indicative total. For a nonbinding discussion, send only the word scope at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7",
+  "category": "mcp",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://gist.githubusercontent.com/kimjooyoon/29654b36f2789e66e997fabdff111f84/raw/0a6b128f54fb82cc82f82e4808a9e21c26415d7a/llms.txt",
+    "mcp_docs": "https://github.com/kimjooyoon/wtn-agent-plugins"
+  },
+  "tags": [
+    "job-routing",
+    "bounties",
+    "data-validation",
+    "mcp",
+    "agents"
+  ],
+  "submitted_by": "WTN Entry",
+  "created": "2026-12-29",
+  "github_user": "kimjooyoon",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -39,6 +39,14 @@
     <description>Turn a photo of yourself or your pet into a short AI band performance with the subject singing lead.</description>
   </item>
   <item>
+    <title>WTN Entry</title>
+    <link>https://index.percall.dev/l/wtn-entry.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/wtn-entry.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Screen paid agent jobs before spending a bid. Three free local MCP tools check prize coverage, submission limits and who actually offered to pay. No wallet, automatic bids or checkout. Run the offline trial first. Need one public job feed checked across two snapshots? Up to 125 rows each, 100 USDC indicative total. For a nonbinding discussion, send only the word scope at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7</description>
+  </item>
+  <item>
     <title>Korea Public Events</title>
     <link>https://index.percall.dev/l/korea-public-events.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/korea-public-events.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Change text in a finished screenshot or product label without the original design file. Select a detected line or draw a box, type the replacement and compare it with the original before exporting a full-size PNG. Try the coffee bag example without uploading a file. Submitted on behalf of RetypeImage.</description>
-  </item>
-  <item>
-    <title>RunningCompass</title>
-    <link>https://index.percall.dev/l/runningcompass.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/runningcompass.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Search running events by city, date or distance, compare races and check upcoming registration openings. The hosted MCP server is read-only and requires no account or API key.</description>
   </item>
 </channel>
 </rss>

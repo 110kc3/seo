@@ -62,6 +62,22 @@
       "external_url": "https://tinydeskmaker.com/"
     },
     {
+      "id": "https://index.percall.dev/l/wtn-entry.html",
+      "url": "https://index.percall.dev/l/wtn-entry.html",
+      "title": "WTN Entry",
+      "content_text": "Screen paid agent jobs before spending a bid. Three free local MCP tools check prize coverage, submission limits and who actually offered to pay. No wallet, automatic bids or checkout. Run the offline trial first. Need one public job feed checked across two snapshots? Up to 125 rows each, 100 USDC indicative total. For a nonbinding discussion, send only the word scope at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "mcp",
+        "job-routing",
+        "bounties",
+        "data-validation",
+        "mcp",
+        "agents"
+      ],
+      "external_url": "https://github.com/kimjooyoon/wtn-agent-plugins"
+    },
+    {
       "id": "https://index.percall.dev/l/korea-public-events.html",
       "url": "https://index.percall.dev/l/korea-public-events.html",
       "title": "Korea Public Events",
@@ -729,21 +745,6 @@
         "typography"
       ],
       "external_url": "https://retypeimage.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/runningcompass.html",
-      "url": "https://index.percall.dev/l/runningcompass.html",
-      "title": "RunningCompass",
-      "content_text": "Search running events by city, date or distance, compare races and check upcoming registration openings. The hosted MCP server is read-only and requires no account or API key.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "mcp",
-        "running",
-        "sports",
-        "events",
-        "race-calendar"
-      ],
-      "external_url": "https://www.runningcompass.com/"
     }
   ]
 }
