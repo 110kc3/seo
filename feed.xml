@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Headbop</title>
+    <link>https://index.percall.dev/l/headbop-animation-maker.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/headbop-animation-maker.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Use on-device AI to isolate faces from photos, then animate them to a beat and export a looping GIF or MP4.</description>
+  </item>
+  <item>
     <title>Tiny Desk Maker</title>
     <link>https://index.percall.dev/l/tiny-desk-maker.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/tiny-desk-maker.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Draw names for a Secret Santa exchange with a browser wheel. Each participant gets a private link to their match. The free app was built with Codex assistance and asks for no signup or email.</description>
-  </item>
-  <item>
-    <title>Tech Meridian Data API</title>
-    <link>https://index.percall.dev/l/tech-meridian-data-api.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/tech-meridian-data-api.html</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Compare token prices across AI models and retrieve current pricing data in JSON without an API key. Pro adds historical exports.</description>
   </item>
 </channel>
 </rss>

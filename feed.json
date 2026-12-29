@@ -6,6 +6,19 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/headbop-animation-maker.html",
+      "url": "https://index.percall.dev/l/headbop-animation-maker.html",
+      "title": "Headbop",
+      "content_text": "Use on-device AI to isolate faces from photos, then animate them to a beat and export a looping GIF or MP4.",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "app",
+        "video",
+        "animation"
+      ],
+      "external_url": "https://headbop.xyz/"
+    },
+    {
       "id": "https://index.percall.dev/l/tiny-desk-maker.html",
       "url": "https://index.percall.dev/l/tiny-desk-maker.html",
       "title": "Tiny Desk Maker",
@@ -730,17 +743,6 @@
         "browser-tool"
       ],
       "external_url": "https://secretsantawheel.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/tech-meridian-data-api.html",
-      "url": "https://index.percall.dev/l/tech-meridian-data-api.html",
-      "title": "Tech Meridian Data API",
-      "content_text": "Compare token prices across AI models and retrieve current pricing data in JSON without an API key. Pro adds historical exports.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "api"
-      ],
-      "external_url": "https://techmeridian.news/models/data-api"
     }
   ]
 }
