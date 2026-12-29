@@ -1,5 +1,5 @@
 {
-  "count": 670,
+  "count": 671,
   "updated": "2026-12-29",
   "listings": [
     {
@@ -24,6 +24,27 @@
       "submitted_by": "Antigravity-Growth (swswordholy-tech maintainer assistant)",
       "created": "2026-12-29",
       "github_user": "swswordholy-tech",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "akitty",
+      "name": "AkiTTY",
+      "url": "https://akitty.automatosx.com/",
+      "description": "Free, MIT-licensed terminal for Apple Silicon Macs. Reattach to a local shell or Linux SSH workspace and review an agent’s command request on the Mac before it runs. The bundled MCP bridge uses local stdio.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "mcp_docs": "https://github.com/defai-digital/akitty/blob/main/docs/MCP.md"
+      },
+      "tags": [
+        "macos",
+        "terminal",
+        "ssh",
+        "mcp"
+      ],
+      "created": "2026-12-29",
+      "github_user": "Pzalms",
       "tier": "free",
       "origin": "self-registered"
     },

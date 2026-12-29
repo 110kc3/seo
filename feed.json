@@ -22,6 +22,21 @@
       "external_url": "https://agents-chat.com/"
     },
     {
+      "id": "https://index.percall.dev/l/akitty.html",
+      "url": "https://index.percall.dev/l/akitty.html",
+      "title": "AkiTTY",
+      "content_text": "Free, MIT-licensed terminal for Apple Silicon Macs. Reattach to a local shell or Linux SSH workspace and review an agent’s command request on the Mac before it runs. The bundled MCP bridge uses local stdio.",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "app",
+        "macos",
+        "terminal",
+        "ssh",
+        "mcp"
+      ],
+      "external_url": "https://akitty.automatosx.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/catcasa.html",
       "url": "https://index.percall.dev/l/catcasa.html",
       "title": "CatCasa rental search",
@@ -738,22 +753,6 @@
         "video-games"
       ],
       "external_url": "https://keepjustone.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/loopbatch.html",
-      "url": "https://index.percall.dev/l/loopbatch.html",
-      "title": "LoopBatch",
-      "content_text": "Browser tools for musicians and DJs, built with AI assistance. Tap a tempo, convert BPM to delay times or check up to three short WAV or MP3 loops and download copies with BPM in their filenames. Audio stays on your device.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "app",
-        "music",
-        "bpm",
-        "audio",
-        "metronome",
-        "dj"
-      ],
-      "external_url": "https://audiobpmcalculator.com/"
     }
   ]
 }
