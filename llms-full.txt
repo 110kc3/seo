@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 688 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 689 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (688)
+## All listings (689)
 
 ### AI Portrait Prompts (ai-portrait-prompts)
 - url: https://www.aiportraitprompts.com/
@@ -377,6 +377,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://github.com/exhibitday/exhibitday-mcp
 - listing JSON: https://index.percall.dev/listings/exhibitday-mcp.json
 - listing page: https://index.percall.dev/l/exhibitday-mcp.html
+
+### Fluent UI Agent Skill (fluentui-skill)
+- url: https://github.com/nobru-dev/fluentui-skill
+- category: agent · pricing: free · tags: agent-skills, fluentui, react, typescript, accessibility
+- An MIT-licensed skill for coding agents working with Fluent UI React v9. Codex, Claude Code and OpenCode can check props and slots offline, consult 199 component references and follow 19 recipes. The README walks through a project access dialog with keyboard support. Maintained by nobru-dev as a fork of blendsdk/fluentui-mcp.
+- listing JSON: https://index.percall.dev/listings/fluentui-skill.json
+- listing page: https://index.percall.dev/l/fluentui-skill.html
 
 ### Get Vocal Remover (get-vocal-remover)
 - url: https://www.getvocalremover.com/

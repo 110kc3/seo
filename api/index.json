@@ -1,5 +1,5 @@
 {
-  "count": 688,
+  "count": 689,
   "updated": "2026-12-30",
   "listings": [
     {
@@ -138,6 +138,25 @@
       "submitted_by": "ExhibitDay",
       "created": "2026-12-30",
       "github_user": "AEDay",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "fluentui-skill",
+      "name": "Fluent UI Agent Skill",
+      "url": "https://github.com/nobru-dev/fluentui-skill",
+      "description": "An MIT-licensed skill for coding agents working with Fluent UI React v9. Codex, Claude Code and OpenCode can check props and slots offline, consult 199 component references and follow 19 recipes. The README walks through a project access dialog with keyboard support. Maintained by nobru-dev as a fork of blendsdk/fluentui-mcp.",
+      "category": "agent",
+      "pricing": "free",
+      "tags": [
+        "agent-skills",
+        "fluentui",
+        "react",
+        "typescript",
+        "accessibility"
+      ],
+      "created": "2026-12-30",
+      "github_user": "brunoporto-nobru",
       "tier": "free",
       "origin": "self-registered"
     },

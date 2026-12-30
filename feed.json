@@ -100,6 +100,22 @@
       "external_url": "https://mcp.exhibitday.com"
     },
     {
+      "id": "https://index.percall.dev/l/fluentui-skill.html",
+      "url": "https://index.percall.dev/l/fluentui-skill.html",
+      "title": "Fluent UI Agent Skill",
+      "content_text": "An MIT-licensed skill for coding agents working with Fluent UI React v9. Codex, Claude Code and OpenCode can check props and slots offline, consult 199 component references and follow 19 recipes. The README walks through a project access dialog with keyboard support. Maintained by nobru-dev as a fork of blendsdk/fluentui-mcp.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "fluentui",
+        "react",
+        "typescript",
+        "accessibility"
+      ],
+      "external_url": "https://github.com/nobru-dev/fluentui-skill"
+    },
+    {
       "id": "https://index.percall.dev/l/get-vocal-remover.html",
       "url": "https://index.percall.dev/l/get-vocal-remover.html",
       "title": "Get Vocal Remover",
@@ -752,20 +768,6 @@
         "enhancement"
       ],
       "external_url": "https://enhancemyphoto.net/"
-    },
-    {
-      "id": "https://index.percall.dev/l/gym-dues-compare.html",
-      "url": "https://index.percall.dev/l/gym-dues-compare.html",
-      "title": "Gym Dues Compare",
-      "content_text": "Enter two gym quotes to compare enrollment, recurring fees and first-year costs with a free local calculator.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "app",
-        "fitness",
-        "calculator",
-        "comparison"
-      ],
-      "external_url": "https://gymduescompare.com/"
     }
   ]
 }

@@ -55,6 +55,14 @@
     <description>Connect an AI assistant such as Claude or ChatGPT to ExhibitDay, trade show planning, project management, and event team collaboration software for exhibitors. Plan trade shows, answer questions about events, and update tasks, budgets, travel and asset reservations. Remote server with OAuth sign-in.</description>
   </item>
   <item>
+    <title>Fluent UI Agent Skill</title>
+    <link>https://index.percall.dev/l/fluentui-skill.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/fluentui-skill.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>agent</category>
+    <description>An MIT-licensed skill for coding agents working with Fluent UI React v9. Codex, Claude Code and OpenCode can check props and slots offline, consult 199 component references and follow 19 recipes. The README walks through a project access dialog with keyboard support. Maintained by nobru-dev as a fork of blendsdk/fluentui-mcp.</description>
+  </item>
+  <item>
     <title>Get Vocal Remover</title>
     <link>https://index.percall.dev/l/get-vocal-remover.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/get-vocal-remover.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Use AI to enhance an existing photo, compare changes and download the result. Free daily credits or paid plans.</description>
-  </item>
-  <item>
-    <title>Gym Dues Compare</title>
-    <link>https://index.percall.dev/l/gym-dues-compare.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/gym-dues-compare.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Enter two gym quotes to compare enrollment, recurring fees and first-year costs with a free local calculator.</description>
   </item>
 </channel>
 </rss>
