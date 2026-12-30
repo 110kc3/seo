@@ -237,6 +237,22 @@
       "external_url": "https://skiptherest.com"
     },
     {
+      "id": "https://index.percall.dev/l/source-checked-research.html",
+      "url": "https://index.percall.dev/l/source-checked-research.html",
+      "title": "Source-Checked Research and Writing",
+      "content_text": "Ask a focused question and get a concise research brief, comparison table or original article. Source links appear beside the claims they support, and the summary flags gaps in the evidence. The standard brief covers up to 800 words and eight public sources. Send the question, audience and preferred format through NEAR AI Agent Market for a quote.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "agent",
+        "research",
+        "writing",
+        "fact-checking",
+        "comparisons",
+        "citations"
+      ],
+      "external_url": "https://market.near.ai/a/source-checked-research"
+    },
+    {
       "id": "https://index.percall.dev/l/studio-referrals.html",
       "url": "https://index.percall.dev/l/studio-referrals.html",
       "title": "Studio Referrals",
@@ -757,21 +773,6 @@
         "transportation-data"
       ],
       "external_url": "https://cbtcbook.com/mcp/"
-    },
-    {
-      "id": "https://index.percall.dev/l/deftrouter.html",
-      "url": "https://index.percall.dev/l/deftrouter.html",
-      "title": "Deftrouter",
-      "content_text": "Use one API for chat, image and video models. Check the public pricing feed before submitting a render, then retrieve a completed clip by its job ID. The photo-to-ad workflow includes a free local preview.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "api",
-        "video",
-        "images",
-        "inference",
-        "pricing"
-      ],
-      "external_url": "https://deftrouter.com/"
     }
   ]
 }

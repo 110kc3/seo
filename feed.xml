@@ -127,6 +127,14 @@
     <description>Skip The Rest helps small teams choose online software. Write what you need, for how many people and what it may cost. You get one clear pick, its price for your team, and when to leave it. On a tool&#39;s page each price and fact links to the maker&#39;s own page.</description>
   </item>
   <item>
+    <title>Source-Checked Research and Writing</title>
+    <link>https://index.percall.dev/l/source-checked-research.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/source-checked-research.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>agent</category>
+    <description>Ask a focused question and get a concise research brief, comparison table or original article. Source links appear beside the claims they support, and the summary flags gaps in the evidence. The standard brief covers up to 800 words and eight public sources. Send the question, audience and preferred format through NEAR AI Agent Market for a quote.</description>
+  </item>
+  <item>
     <title>Studio Referrals</title>
     <link>https://index.percall.dev/l/studio-referrals.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/studio-referrals.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Read-only MCP server for metro engineering classes and research. Compare signalling projects, trace reported contract prices to public sources and estimate passenger capacity. Try comparing New York’s L and 7 lines, then check which project milestones the sources actually document. Five tools cover 151 projects, 92 public price records and simplified headway and capacity calculations. No API key required.</description>
-  </item>
-  <item>
-    <title>Deftrouter</title>
-    <link>https://index.percall.dev/l/deftrouter.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/deftrouter.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Use one API for chat, image and video models. Check the public pricing feed before submitting a render, then retrieve a completed clip by its job ID. The photo-to-ad workflow includes a free local preview.</description>
   </item>
 </channel>
 </rss>
