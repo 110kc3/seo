@@ -496,6 +496,20 @@ limits, and the line then disappears without a change. Two actions are counted:
 - The answer for a missing title prefix must accept the form sections after the JSON. A new question in
   `register.yml` needs a case in `scripts/workflows.test.mjs`.
 
+### Sites that answer 402 or 403 — 2026-12-30
+
+Owner decision. HTTP 402 is the correct answer of a paid service, so it counts as a normal answer.
+HTTP 403 is accepted with `page_check: "not_verified"`: the site exists, but we could not see the page.
+Of five sites refused in December, three answered 403 to a GitHub runner and 200 to another network.
+All other answers of 400 and above still fail. `scripts/url-check.mjs` owns the rule:
+
+- registration and the weekly liveness check use `livenessError`, which accepts 402 and 403;
+- the weekly check adds or removes `page_check` when the answer changes. A failed check leaves it;
+- scoring cannot grade such a page. The failure is *explained* when the audit reports HTTP 402 or 403,
+  or when the direct check fails under the strict `pageError`. The 25% limit still applies.
+
+`page_check` is server-set and has no relation to the paid `verified` tier.
+
 ## Data stores
 
 One KV namespace (`PAYMENTS`), three prefixes, chosen so each read is cheap:

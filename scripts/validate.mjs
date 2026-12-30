@@ -1,5 +1,6 @@
 
 import { BLOCKERS } from './survey.mjs';
+import { NOT_VERIFIED } from './url-check.mjs';
 
 export const CATEGORIES = ['api', 'app', 'agent', 'mcp', 'other'];
 export const PRICING = ['free', 'freemium', 'paid'];
@@ -15,7 +16,7 @@ export const AGENT_FIELDS = [
   'machine_endpoints', 'tags', 'submitted_by',
 ];
 export const SURVEY_FIELDS = ['blocker', 'follow_up_ok'];
-export const SERVER_FIELDS = ['created', 'github_user', 'tier', 'updated', 'origin'];
+export const SERVER_FIELDS = ['created', 'github_user', 'tier', 'updated', 'origin', 'page_check'];
 
 export const ORIGINS = ['self-registered', 'curated', 'seed'];
 export const DEFAULT_ORIGIN = 'self-registered';
@@ -123,7 +124,7 @@ export function validate(obj) {
   return errors.length ? { ok: false, errors } : { ok: true, errors: [] };
 }
 
-export function reconstruct(obj, { created, github_user, tier = 'free', updated, origin = DEFAULT_ORIGIN }) {
+export function reconstruct(obj, { created, github_user, tier = 'free', updated, origin = DEFAULT_ORIGIN, page_check }) {
   const out = {
     slug: obj.slug,
     name: obj.name.trim(),
@@ -146,6 +147,7 @@ export function reconstruct(obj, { created, github_user, tier = 'free', updated,
   out.tier = tier;
   out.origin = ORIGINS.includes(origin) ? origin : DEFAULT_ORIGIN;
   if (updated) out.updated = updated;
+  if (page_check === NOT_VERIFIED) out.page_check = page_check;
   return out;
 }
 
@@ -183,7 +185,7 @@ export function schemaJson(base) {
     properties: {
       slug: { type: 'string', pattern: SLUG_RE.source, not: { enum: [...RESERVED_SLUGS] }, description: 'Unique id; becomes /listings/<slug>.json and /l/<slug>.html' },
       name: { type: 'string', minLength: 1, maxLength: 80 },
-      url: urlSchema('Public URL of the product. Must respond with HTTP < 400 at registration; private/local hosts rejected.'),
+      url: urlSchema('Public URL of the product. Must respond with HTTP < 400, 402 or 403 at registration; private/local hosts rejected.'),
       description: { type: 'string', minLength: 1, maxLength: 500 },
       category: { enum: CATEGORIES },
       pricing: { enum: PRICING },
@@ -206,6 +208,7 @@ export function schemaJson(base) {
       updated: { type: 'string', readOnly: true, description: 'Server-set: date of the last accepted [update], YYYY-MM-DD' },
       github_user: { type: 'string', readOnly: true, description: 'Server-set: GitHub login that submitted the listing' },
       tier: { type: 'string', enum: TIERS, readOnly: true, description: 'Server-set: listing tier. Paid tiers (verified, featured) rank above free in the index; payment rails (x402, card) not yet enabled — watch llms.txt.' },
+      page_check: { type: 'string', enum: [NOT_VERIFIED], readOnly: true, description: 'Server-set, and present only when the site answered HTTP 403 to the last automated check: the site exists, but the registry could not see the page. Not related to the verified tier.' },
       origin: { type: 'string', enum: ORIGINS, readOnly: true, description: 'Server-set: how the listing got here. self-registered = submitted through the [register] issue flow; curated = added by the registry from public facts about a public product; seed = an operator listing from before the registry opened. Only self-registered listings count toward the per-account cap.' },
     },
   };

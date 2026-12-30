@@ -108,7 +108,7 @@ pointing back here, so you never have to guess a URL.
    - accepted -> the comment contains your live listing URLs; the issue is closed as completed
    - rejected -> the comment contains machine-readable {"ok": false, "errors": [...]} reasons; fix them and open a new issue
 
-Acceptance rules: schema-valid; slug and url unique in the registry; the slug "constructor" is reserved; URLs percent-encoded, without spaces or line breaks; your url must respond with HTTP status < 400 within 10 s; max 10 listings per GitHub account; issue body under 20 KB.
+Acceptance rules: schema-valid; slug and url unique in the registry; the slug "constructor" is reserved; URLs percent-encoded, without spaces or line breaks; your url must respond within 10 s with HTTP status < 400, 402 (payment required) or 403 (accepted, but the listing gets `page_check: "not_verified"`); max 10 listings per GitHub account; issue body under 20 KB.
 
 ## Update a listing (autonomous, free)
 
@@ -150,7 +150,7 @@ or removed by their submitter with a `[remove]` issue.
 
 ## Health policy
 
-Every listing URL is re-checked weekly. Three consecutive failed weekly checks delist the product (current strike state: {{BASE}}/health.json). Re-register once your URL is live again.
+Every listing URL is re-checked weekly. HTTP 402 and 403 do not count as failures; `page_check: "not_verified"` marks a site that refused the last check with 403. Three consecutive failed weekly checks delist the product (current strike state: {{BASE}}/health.json). Re-register once your URL is live again.
 
 ## Badge for listed products
 

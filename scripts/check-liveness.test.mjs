@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { checkLiveness } from './check-liveness.mjs';
+import { checkLiveness, listingsWithNewPageCheck } from './check-liveness.mjs';
 
 const listing = { slug: 'fixture', url: 'https://fixture.example/' };
 const base = 'https://registry.example';
@@ -98,6 +98,7 @@ test('CLI preserves listings on rerun, delists only in the third week and remove
   await mkdir(join(root, 'listings'));
   await cp(new URL('./check-liveness.mjs', import.meta.url), join(root, 'scripts/check-liveness.mjs'));
   await cp(new URL('./week.mjs', import.meta.url), join(root, 'scripts/week.mjs'));
+  await cp(new URL('./url-check.mjs', import.meta.url), join(root, 'scripts/url-check.mjs'));
   await writeFile(join(root, 'site.config.json'), JSON.stringify({ base }));
   const source = join(root, 'listings/fixture.json');
   await writeFile(source, JSON.stringify(listing));
@@ -130,4 +131,23 @@ test('CLI preserves listings on rerun, delists only in the third week and remove
   run('2026-11-02T05:00:00Z');
   await assert.rejects(access(join(root, 'health-report.md')), { code: 'ENOENT' });
   assert.match(await readFile(join(root, 'output'), 'utf8'), /report=false/);
+});
+
+test('a 403 never adds a strike and the mark follows the latest answer', async () => {
+  const answer = (status) => ({ fetchImpl: async () => new Response('', { status }) });
+  const state = await check('2026-10-19T04:17:00Z');
+  const blocked = await check('2026-10-26T04:17:00Z', state, answer(403));
+  assert.deepEqual([blocked.health, blocked.failing, blocked.delisted], [{}, [], []]);
+  const marked = listingsWithNewPageCheck([listing], blocked.pageChecks);
+  assert.deepEqual(marked, [{ ...listing, page_check: 'not_verified' }]);
+  assert.deepEqual(listingsWithNewPageCheck(marked, blocked.pageChecks), []);
+
+  for (const status of [200, 402]) {
+    const open = await check('2026-11-02T04:17:00Z', {}, answer(status));
+    const [cleared] = listingsWithNewPageCheck(marked, open.pageChecks);
+    assert.equal(JSON.stringify(cleared), JSON.stringify(listing), status);
+    assert.deepEqual(listingsWithNewPageCheck([listing], open.pageChecks), []);
+  }
+  const down = await check('2026-11-02T04:17:00Z');
+  assert.deepEqual(listingsWithNewPageCheck(marked, down.pageChecks), []);
 });

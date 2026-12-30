@@ -34,7 +34,7 @@
       "format": "uri",
       "maxLength": 300,
       "pattern": "^https?://[^\\s<>\"`\\\\]+$",
-      "description": "Public URL of the product. Must respond with HTTP < 400 at registration; private/local hosts rejected."
+      "description": "Public URL of the product. Must respond with HTTP < 400, 402 or 403 at registration; private/local hosts rejected."
     },
     "description": {
       "type": "string",
@@ -145,6 +145,14 @@
       ],
       "readOnly": true,
       "description": "Server-set: listing tier. Paid tiers (verified, featured) rank above free in the index; payment rails (x402, card) not yet enabled — watch llms.txt."
+    },
+    "page_check": {
+      "type": "string",
+      "enum": [
+        "not_verified"
+      ],
+      "readOnly": true,
+      "description": "Server-set, and present only when the site answered HTTP 403 to the last automated check: the site exists, but the registry could not see the page. Not related to the verified tier."
     },
     "origin": {
       "type": "string",

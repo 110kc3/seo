@@ -24,7 +24,10 @@ and asked for the known faults to be fixed.
 - [x] Verify production once (done 30 December: 36 of 36 searches, `llms.txt` and the offer page match): search `calendar`, `sql`, `image`, `crypto` and `slack` in both catalogs
   (all should return 200), and compare live `llms.txt` with the committed file.
   Open `/search-pages.html`.
-- [ ] Read the 4 January 2027 health run once.
+- [x] Sites that answer 402 or 403 can register and stay listed (owner decision, 30 December). See
+  `ARCHITECTURE.md`, "Sites that answer 402 or 403". Issue #854 is answered.
+- [ ] Read the 4 January 2027 health run once. Check that the catalog test step ran, and that listings with
+  `page_check` did not fail the run.
 - [ ] After 100 accepted registrations from 31 December 2026, run
   `node scripts/survey-report.mjs 2026-12-31`. Test the top answer only if at least 10 accounts chose
   it and agreed to a follow-up. Otherwise build nothing from it.

@@ -132,7 +132,8 @@ ${jsonLd(ld)}
   <dt>Tags</dt><dd>${tags}</dd>` : ''}${endpoints ? `
   <dt>Machine endpoints</dt><dd><ul>${endpoints}</ul></dd>` : ''}${l.submitted_by ? `
   <dt>Submitted by</dt><dd>${esc(l.submitted_by)}</dd>` : ''}
-  <dt>Listed</dt><dd>${esc(l.created)}${l.updated ? ` · updated ${esc(l.updated)}` : ''} · tier: ${l.tier === 'free' ? esc(l.tier) : `<strong>${esc(l.tier)} ★</strong>`}</dd>
+  <dt>Listed</dt><dd>${esc(l.created)}${l.updated ? ` · updated ${esc(l.updated)}` : ''} · tier: ${l.tier === 'free' ? esc(l.tier) : `<strong>${esc(l.tier)} ★</strong>`}</dd>${l.page_check ? `
+  <dt>Page check</dt><dd>Not verified: the site refuses our automated check (HTTP 403), so we could not see the page.</dd>` : ''}
 </dl>
 <p class="meta">Machine-readable: <a href="../listings/${l.slug}.json">listing JSON</a> · <a href="../api/index.json">full registry</a> · <a href="../llms.txt">llms.txt</a></p>
 

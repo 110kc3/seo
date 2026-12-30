@@ -8,6 +8,7 @@ import { historyJson } from './score-history.mjs';
 import { separateMcpDocs } from './mcp-endpoint.mjs';
 import { offerIsOpen } from './offer-test.mjs';
 import { submittedJson } from './submission-json.mjs';
+import { NOT_VERIFIED, livenessError, pageCheck, requestUrl } from './url-check.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8'));
@@ -44,21 +45,12 @@ function output(kv) {
   }
 }
 
-async function checkLiveness(url) {
-  if (process.env.SKIP_LIVENESS === '1') return;
-  try {
-    const ctl = new AbortController();
-    const timer = setTimeout(() => ctl.abort(), 10_000);
-    const resp = await fetch(url, {
-      redirect: 'follow',
-      signal: ctl.signal,
-      headers: { 'user-agent': `ai-product-index-registry (+${BASE})` },
-    });
-    clearTimeout(timer);
-    if (resp.status >= 400) reject([`url liveness check failed: HTTP ${resp.status} from ${url}`], 'url_dead');
-  } catch (e) {
-    reject([`url liveness check failed: ${e.cause?.code ?? e.name} fetching ${url}`], 'url_dead');
-  }
+async function checkedPage(url) {
+  if (process.env.SKIP_LIVENESS === '1') return undefined;
+  const answer = await requestUrl(url, { userAgent: `ai-product-index-registry (+${BASE})` });
+  const error = livenessError(answer);
+  if (error) reject([`url liveness check failed: ${error} ${answer.status ? 'from' : 'fetching'} ${url}`], 'url_dead');
+  return pageCheck(answer);
 }
 
 function literal(text) {
@@ -262,7 +254,7 @@ if (MODE === 'register' && mine >= MAX_LISTINGS_PER_USER) {
   reject([`account ${user} already has ${mine} listings (max ${MAX_LISTINGS_PER_USER})`], 'account_cap');
 }
 
-await checkLiveness(obj.url);
+server.page_check = await checkedPage(obj.url);
 
 const separated = await separateMcpDocs(obj, process.env.SKIP_LIVENESS === '1' ? null : fetch);
 const listing = reconstruct(separated.listing, server);
@@ -282,6 +274,8 @@ writeFileSync(join(ROOT, 'result.md'), [
   `- Free report (score history, availability, page requests): ${BASE}/owner-report.html?slug=${listing.slug}&from=reply`,
   ...(MODE === 'register' && offerIsOpen(today)
     ? [`- Few visitors? We ask makers if they want a service that brings search clicks. It is not available yet: ${BASE}/search-pages.html`] : []),
+  ...(listing.page_check === NOT_VERIFIED
+    ? ['- Page check: not verified. Your site answers HTTP 403 to our automated check, so the listing says so and may have no grade. The listing stays, and the check runs again every week.'] : []),
   ...movedMcpNotice(separated),
   '',
   'Verified live in the AI Product Index.',

@@ -79,6 +79,7 @@ const publicFields = (l, base) => ({
   tier: l.tier,
   tags: l.tags ?? [],
   machine_endpoints: l.machine_endpoints ?? undefined,
+  page_check: l.page_check,
   page: `${base}/l/${l.slug}.html`,
   json: `${base}/listings/${l.slug}.json`,
 });

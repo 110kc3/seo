@@ -198,7 +198,7 @@ test('CLI publishes partial scores and exits unsuccessfully unless liveness expl
   await cp(new URL('../site.config.json', import.meta.url), join(root, 'site.config.json'));
   await cp(new URL('../package.json', import.meta.url), join(root, 'package.json'));
   await cp(new URL('./validate.mjs', import.meta.url), join(root, 'scripts/validate.mjs'));
-  for (const name of ['survey.mjs', 'submission-json.mjs', 'check-liveness.mjs', 'week.mjs']) await cp(new URL(`./${name}`, import.meta.url), join(root, 'scripts', name));
+  for (const name of ['survey.mjs', 'submission-json.mjs', 'url-check.mjs']) await cp(new URL(`./${name}`, import.meta.url), join(root, 'scripts', name));
   await cp(new URL('./score-history.mjs', import.meta.url), join(root, 'scripts/score-history.mjs'));
   await cp(new URL('./score-listings.mjs', import.meta.url), join(root, 'scripts/score-listings.mjs'));
   await writeFile(join(root, 'listings/old.json'), JSON.stringify(listings[0]));
@@ -258,4 +258,15 @@ test('a registered URL is found without parsing every listing URL', async (t) =>
   t.after(() => { globalThis.URL = OriginalURL; });
   assert.equal((await call(env, target, auth)).status, 200);
   assert.ok(parsed < 10, `${parsed} URLs parsed for ${listings.length} listings`);
+});
+
+test('a site that refuses the audit is explained without a second request', async () => {
+  const sample = listings.slice(0, 8);
+  const result = await refreshScores({ listings: sample, base, token, now, sleep: noWait,
+    siteError: async () => assert.fail('no direct check is needed'),
+    fetchImpl: async (url) => targetOf(url) === sample[0].url
+      ? Response.json({ ok: false, code: 'audit_failed', error: 'could not fetch: HTTP 403' }, { status: 502 })
+      : Response.json(good) });
+  assert.equal(result.acceptable, true);
+  assert.match(scoreSummary(result), /site-000: .*refuses automated checks or asks for payment/);
 });

@@ -561,3 +561,25 @@ test('the offer line appears only for a new registration', async () => {
   assert.equal(updated.code, 0, updated.result);
   assert.equal(updated.result.includes('/search-pages.html'), false);
 });
+
+test('a paid or robot-protected site can register, a dead one cannot', async () => {
+  const submit = async (status, stored_ = {}, over = {}) => {
+    const dir = await sandbox(stored_);
+    await writeFile(join(dir, 'answer.mjs'), `globalThis.fetch = async () => new Response('', { status: ${status} });`);
+    const result = await run(dir, issue(listing({ page_check: 'not_verified' }), { SKIP_LIVENESS: '0', NODE_OPTIONS: `--import ${join(dir, 'answer.mjs')}`, ...over }));
+    return { ...result, saved: await readFile(join(dir, 'listings', 'test-product.json'), 'utf8').then(JSON.parse, () => null) };
+  };
+  for (const [status, mark] of [[200, undefined], [402, undefined], [403, 'not_verified']]) {
+    const { code, saved, result } = await submit(status);
+    assert.equal(code, 0, result);
+    assert.equal(saved.page_check, mark, status);
+    assert.equal(result.includes('Page check: not verified'), Boolean(mark), status);
+  }
+  const dead = await submit(404);
+  assert.equal(dead.saved, null);
+  assert.deepEqual(rejection(dead.result).errors.map((e) => e.replace(/https:.*/, 'URL')), ['url liveness check failed: HTTP 404 from URL']);
+
+  const reopened = await submit(200, { 'test-product': stored({ page_check: 'not_verified' }) }, { ISSUE_TITLE: '[update] X', ISSUE_USER: 'original-owner' });
+  assert.equal(reopened.code, 0, reopened.result);
+  assert.equal('page_check' in reopened.saved, false);
+});

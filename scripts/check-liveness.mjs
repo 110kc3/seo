@@ -1,29 +1,12 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, rmSync, appendFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { livenessError, pageCheck, requestUrl } from './url-check.mjs';
 import { weekStart } from './week.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const MAX_STRIKES = 3;
 const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
-
-export async function livenessError(url, base, fetchImpl, timeoutMs) {
-  const ctl = new AbortController();
-  const timer = setTimeout(() => ctl.abort(), timeoutMs);
-  try {
-    const resp = await fetchImpl(url, {
-      redirect: 'follow',
-      signal: ctl.signal,
-      headers: { 'user-agent': `ai-product-index-health-check (+${base})` },
-    });
-    await resp.body?.cancel().catch(() => {});
-    return resp.status < 400 ? null : `HTTP ${resp.status}`;
-  } catch (e) {
-    return e.cause?.code ?? e.name;
-  } finally {
-    clearTimeout(timer);
-  }
-}
 
 export async function checkLiveness({ listings, previous = {}, previousWeeks = {}, base,
   fetchImpl = fetch, now = () => new Date(), timeoutMs = 10_000 }) {
@@ -33,9 +16,15 @@ export async function checkLiveness({ listings, previous = {}, previousWeeks = {
   const weeks = {};
   const failing = [];
   const delisted = [];
+  const pageChecks = {};
+  const userAgent = `ai-product-index-health-check (+${base})`;
   for (const listing of [...listings].sort((a, b) => a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0)) {
-    const err = await livenessError(listing.url, base, fetchImpl, timeoutMs);
-    if (err === null) continue;
+    const answer = await requestUrl(listing.url, { userAgent, fetchImpl, timeoutMs });
+    const err = livenessError(answer);
+    if (err === null) {
+      pageChecks[listing.slug] = pageCheck(answer);
+      continue;
+    }
     const last = previousWeeks[listing.slug];
     const count = previous[listing.slug];
     const known = last?.url === listing.url && Number.isInteger(count)
@@ -50,7 +39,13 @@ export async function checkLiveness({ listings, previous = {}, previousWeeks = {
       failing.push({ slug: listing.slug, url: listing.url, err, strikes });
     }
   }
-  return { health, weeks, failing, delisted };
+  return { health, weeks, failing, delisted, pageChecks };
+}
+
+export function listingsWithNewPageCheck(listings, pageChecks) {
+  return listings
+    .filter((listing) => Object.hasOwn(pageChecks, listing.slug) && listing.page_check !== pageChecks[listing.slug])
+    .map((listing) => ({ ...listing, page_check: pageChecks[listing.slug] }));
 }
 
 async function main() {
@@ -62,17 +57,21 @@ async function main() {
   const oldWeeks = existsSync(weeksFile) ? JSON.parse(readFileSync(weeksFile, 'utf8')) : {};
   const files = readdirSync(listingDir).filter((n) => n.endsWith('.json')).sort();
   const listings = files.map((f) => JSON.parse(readFileSync(join(listingDir, f), 'utf8')));
-  const { health, weeks, failing, delisted } = await checkLiveness({
+  const { health, weeks, failing, delisted, pageChecks } = await checkLiveness({
     listings, previous: oldHealth, previousWeeks: oldWeeks, base: cfg.base.replace(/\/+$/, ''),
   });
   const removed = new Set(delisted.map((listing) => listing.slug));
   for (let i = 0; i < files.length; i++) {
     if (removed.has(listings[i].slug)) rmSync(join(listingDir, files[i]));
   }
+  const rechecked = listingsWithNewPageCheck(listings, pageChecks);
+  for (const listing of rechecked) {
+    writeFileSync(join(listingDir, `${listing.slug}.json`), JSON.stringify(listing, null, 2) + '\n');
+  }
   writeFileSync(healthFile, JSON.stringify(health, null, 2) + '\n');
   writeFileSync(weeksFile, JSON.stringify(weeks, null, 2) + '\n');
 
-  const changed = delisted.length > 0
+  const changed = delisted.length > 0 || rechecked.length > 0
     || JSON.stringify(health) !== JSON.stringify(oldHealth)
     || JSON.stringify(weeks) !== JSON.stringify(oldWeeks);
 

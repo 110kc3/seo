@@ -100,12 +100,13 @@ function trafficSection(traffic, slug) {
   };
 }
 
-function healthSection(health, slug) {
+function healthSection(health, slug, pageCheck) {
   const misses = Object.hasOwn(health, slug) ? health[slug] : 0;
   return {
     state: misses ? 'failing' : 'no_recorded_failure',
     consecutive_weekly_failures: misses,
     delisted_at: 3,
+    page_check: pageCheck ?? null,
   };
 }
 
@@ -137,7 +138,7 @@ export async function handleListingReport(url, env, { listings, scores, health, 
     score_history: history && Object.hasOwn(history, slug) ? history[slug] : [],
     failed_checks: `${base}/api/score?url=${encodeURIComponent(listing.url)}`,
     remedies: `${base}/checks/`,
-    health: healthSection(health, slug),
+    health: healthSection(health, slug, listing.page_check),
     traffic: trafficSection(traffic, slug),
   });
 }

@@ -46,6 +46,7 @@ function runOwnerReport() {
     add('p', health.state === 'failing'
       ? `Your URL failed ${health.consecutive_weekly_failures} weekly check(s) in a row. The listing is removed after ${health.delisted_at}.`
       : 'No current failure is recorded. The URL is checked once a week, so short outages are not seen.');
+    if (health.page_check) add('p', 'Page check: not verified. Your site answers HTTP 403 to our automated check. The listing stays.');
   };
   const showTraffic = ({ traffic }) => {
     add('h2', 'Listing page requests');
