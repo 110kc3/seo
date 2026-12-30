@@ -1,5 +1,5 @@
 {
-  "count": 676,
+  "count": 677,
   "updated": "2026-12-30",
   "listings": [
     {
@@ -41,6 +41,31 @@
         "project-management",
         "exhibitors",
         "rest-api"
+      ],
+      "submitted_by": "ExhibitDay",
+      "created": "2026-12-30",
+      "github_user": "AEDay",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "exhibitday-mcp",
+      "name": "ExhibitDay MCP Server",
+      "url": "https://mcp.exhibitday.com",
+      "description": "Connect an AI assistant such as Claude or ChatGPT to ExhibitDay, trade show planning, project management, and event team collaboration software for exhibitors. Plan trade shows, answer questions about events, and update tasks, budgets, travel and asset reservations. Remote server with OAuth sign-in.",
+      "category": "mcp",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://mcp.exhibitday.com/llms.txt",
+        "mcp": "https://mcp.exhibitday.com/mcp",
+        "mcp_docs": "https://github.com/exhibitday/exhibitday-mcp"
+      },
+      "tags": [
+        "trade-shows",
+        "events",
+        "mcp-server",
+        "exhibitors",
+        "project-management"
       ],
       "submitted_by": "ExhibitDay",
       "created": "2026-12-30",

@@ -37,6 +37,22 @@
       "external_url": "https://api.exhibitday.com"
     },
     {
+      "id": "https://index.percall.dev/l/exhibitday-mcp.html",
+      "url": "https://index.percall.dev/l/exhibitday-mcp.html",
+      "title": "ExhibitDay MCP Server",
+      "content_text": "Connect an AI assistant such as Claude or ChatGPT to ExhibitDay, trade show planning, project management, and event team collaboration software for exhibitors. Plan trade shows, answer questions about events, and update tasks, budgets, travel and asset reservations. Remote server with OAuth sign-in.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "mcp",
+        "trade-shows",
+        "events",
+        "mcp-server",
+        "exhibitors",
+        "project-management"
+      ],
+      "external_url": "https://mcp.exhibitday.com"
+    },
+    {
       "id": "https://index.percall.dev/l/xmg-food-sourcing-mcp.html",
       "url": "https://index.percall.dev/l/xmg-food-sourcing-mcp.html",
       "title": "XMG Food Sourcing MCP",
@@ -746,21 +762,6 @@
         "financial-data"
       ],
       "external_url": "https://api.siliconmkt.com/agents"
-    },
-    {
-      "id": "https://index.percall.dev/l/toolfront.html",
-      "url": "https://index.percall.dev/l/toolfront.html",
-      "title": "Toolfront",
-      "content_text": "Toolfront is a free, read-only directory for finding and comparing tools for agents by task and price. Each listing says how you pay: x402 or the seller's own checkout. The public JSON catalog and OpenAPI require no account or API key. Toolfront does not execute tools or collect payments; sellers set their own terms.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "api",
-        "x402",
-        "api-discovery",
-        "api-directory",
-        "agent-tools"
-      ],
-      "external_url": "https://toolfront.t6y11a.workers.dev/"
     }
   ]
 }
