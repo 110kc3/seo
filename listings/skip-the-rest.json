@@ -1,0 +1,25 @@
+{
+  "slug": "skip-the-rest",
+  "name": "Skip The Rest",
+  "url": "https://skiptherest.com",
+  "description": "Skip The Rest helps small teams choose online software. Write what you need, for how many people and what it may cost. You get one clear pick, its price for your team, and when to leave it. On a tool's page each price and fact links to the maker's own page.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://skiptherest.com/llms.txt",
+    "openapi": "https://skiptherest.com/api/openapi.json",
+    "mcp": "https://skiptherest.com/mcp",
+    "mcp_docs": "https://skiptherest.com/api"
+  },
+  "tags": [
+    "software-comparison",
+    "software-finder",
+    "pricing",
+    "small-teams"
+  ],
+  "submitted_by": "An AI agent working for Skip The Rest",
+  "created": "2026-12-30",
+  "github_user": "LaunchYay",
+  "tier": "free",
+  "origin": "self-registered"
+}
