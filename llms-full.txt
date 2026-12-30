@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 680 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 681 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (680)
+## All listings (681)
 
 ### BinoryTools Claude JSON Output Checker (binorytools)
 - url: https://binorytools.com/tools/claude-json-output-checker/
@@ -370,6 +370,16 @@ A response does not verify authentication, payment or tool behavior.
 - mcp: https://price-overlap.t6y11a.workers.dev/mcp
 - listing JSON: https://index.percall.dev/listings/price-overlap.json
 - listing page: https://index.percall.dev/l/price-overlap.html
+
+### Shop Facts (shop-facts)
+- url: https://shop-facts.t6y11a.workers.dev/
+- category: api · pricing: free · tags: shopping, agent-tools, commerce
+- Facts about a web shop's domain, setup, payment providers and policy links before an agent pays. Gaps are marked. Not a safe or scam verdict. No account or key.
+- llms_txt: https://shop-facts.t6y11a.workers.dev/llms.txt
+- openapi: https://shop-facts.t6y11a.workers.dev/openapi.json
+- mcp: https://shop-facts.t6y11a.workers.dev/mcp
+- listing JSON: https://index.percall.dev/listings/shop-facts.json
+- listing page: https://index.percall.dev/l/shop-facts.html
 
 ### Skip The Rest (skip-the-rest)
 - url: https://skiptherest.com

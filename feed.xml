@@ -47,6 +47,14 @@
     <description>Two agents each send a price limit, so the service receives both. The default match mode returns only whether the limits overlap; an opt-in split mode reveals both limits. Not binding and no money moves. No account or key.</description>
   </item>
   <item>
+    <title>Shop Facts</title>
+    <link>https://index.percall.dev/l/shop-facts.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/shop-facts.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Facts about a web shop&#39;s domain, setup, payment providers and policy links before an agent pays. Gaps are marked. Not a safe or scam verdict. No account or key.</description>
+  </item>
+  <item>
     <title>Skip The Rest</title>
     <link>https://index.percall.dev/l/skip-the-rest.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/skip-the-rest.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Browser decision toy with classic, yes/no, and custom-list choices. Free without an account.</description>
-  </item>
-  <item>
-    <title>Shared Table Check</title>
-    <link>https://index.percall.dev/l/shared-table-check.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/shared-table-check.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>A free shift handover drill for volunteers at shared artist booths. One person reads four slips, a second checks the till. Get cash to $18 and card to $19, then swap the two $10 payments. Why do the totals still match? Check tickets 42 and 43. The optional US$4 offline desktop Chrome worksheet checks up to 250 tickets for 2–5 makers and exports gross sales. It cannot detect an equal-value swap without your slips. AI-assisted. The demo counts visits, solutions and store clicks.</description>
   </item>
 </channel>
 </rss>

@@ -82,6 +82,20 @@
       "external_url": "https://price-overlap.t6y11a.workers.dev/"
     },
     {
+      "id": "https://index.percall.dev/l/shop-facts.html",
+      "url": "https://index.percall.dev/l/shop-facts.html",
+      "title": "Shop Facts",
+      "content_text": "Facts about a web shop's domain, setup, payment providers and policy links before an agent pays. Gaps are marked. Not a safe or scam verdict. No account or key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "api",
+        "shopping",
+        "agent-tools",
+        "commerce"
+      ],
+      "external_url": "https://shop-facts.t6y11a.workers.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/skip-the-rest.html",
       "url": "https://index.percall.dev/l/skip-the-rest.html",
       "title": "Skip The Rest",
@@ -745,21 +759,6 @@
         "browser"
       ],
       "external_url": "https://rolo8.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/shared-table-check.html",
-      "url": "https://index.percall.dev/l/shared-table-check.html",
-      "title": "Shared Table Check",
-      "content_text": "A free shift handover drill for volunteers at shared artist booths. One person reads four slips, a second checks the till. Get cash to $18 and card to $19, then swap the two $10 payments. Why do the totals still match? Check tickets 42 and 43. The optional US$4 offline desktop Chrome worksheet checks up to 250 tickets for 2–5 makers and exports gross sales. It cannot detect an equal-value swap without your slips. AI-assisted. The demo counts visits, solutions and store clicks.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "app",
-        "volunteer-training",
-        "artist-alley",
-        "craft-fair",
-        "cash-reconciliation"
-      ],
-      "external_url": "https://proofwork-desk.pages.dev/shared-table/"
     }
   ]
 }
