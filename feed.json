@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/ai-portrait-prompts.html",
+      "url": "https://index.percall.dev/l/ai-portrait-prompts.html",
+      "title": "AI Portrait Prompts",
+      "content_text": "Curated library of copy-paste AI portrait prompts and interactive prompt builder organized by photography style, lighting, and AI image generation model.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "app",
+        "ai-prompts",
+        "portrait",
+        "image-generation",
+        "prompt-builder"
+      ],
+      "external_url": "https://www.aiportraitprompts.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/binorytools.html",
       "url": "https://index.percall.dev/l/binorytools.html",
       "title": "BinoryTools Claude JSON Output Checker",
@@ -745,20 +760,6 @@
         "group-photos"
       ],
       "external_url": "https://putmeinphoto.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/rolo8.html",
-      "url": "https://index.percall.dev/l/rolo8.html",
-      "title": "Rolo8",
-      "content_text": "Browser decision toy with classic, yes/no, and custom-list choices. Free without an account.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "app",
-        "game",
-        "decision",
-        "browser"
-      ],
-      "external_url": "https://rolo8.com/"
     }
   ]
 }

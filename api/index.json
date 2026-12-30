@@ -1,7 +1,28 @@
 {
-  "count": 681,
+  "count": 682,
   "updated": "2026-12-30",
   "listings": [
+    {
+      "slug": "ai-portrait-prompts",
+      "name": "AI Portrait Prompts",
+      "url": "https://www.aiportraitprompts.com/",
+      "description": "Curated library of copy-paste AI portrait prompts and interactive prompt builder organized by photography style, lighting, and AI image generation model.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://www.aiportraitprompts.com/llms.txt"
+      },
+      "tags": [
+        "ai-prompts",
+        "portrait",
+        "image-generation",
+        "prompt-builder"
+      ],
+      "created": "2026-12-30",
+      "github_user": "bluescorpio",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "binorytools",
       "name": "BinoryTools Claude JSON Output Checker",
