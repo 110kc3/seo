@@ -2,7 +2,7 @@
   "slug": "wtn-preflight",
   "name": "WTN Preflight",
   "url": "https://wtn.global/",
-  "description": "Compare tool bundles before spending. wtn_quote finds a lowest-cost cover (up to 8 binary needs and 12 offers). wtn_fee tests fee rounding. wtn_net shows net cost after fees, retries and refunds. Free remote MCP and JSON API. Public integer data only. No wallet, API key, orders or settlement. POST /v1/4 {\"amount\":37,\"bps\":275,\"observed\":1,\"probe\":true} -> mismatch, expected=2. Batch quotes are research only. MCP https://wtn.global/mcp",
+  "description": "Compare tool bundles before spending. wtn_quote finds a lowest-cost cover (up to 8 binary needs, 12 offers). Set have to reuse results on a retry budget. wtn_fee tests fee rounding. wtn_net shows net cost and savings after fees, retries, refunds. Free remote MCP + JSON API. Public integer data only. No wallet, API key, orders or settlement. POST https://wtn.global/v1/4 {\"amount\":37,\"bps\":275,\"observed\":1,\"probe\":true} -> mismatch expected=2. Batch quotes research only. MCP https://wtn.global/mcp",
   "category": "mcp",
   "pricing": "free",
   "machine_endpoints": {
@@ -21,5 +21,5 @@
   "github_user": "kimjooyoon",
   "tier": "free",
   "origin": "self-registered",
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

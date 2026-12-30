@@ -95,6 +95,14 @@
     <description>Source IQF fruit, vegetables and mushrooms from China. Search in English or Chinese for diced strawberries, broccoli florets, shiitake and other frozen foods. Check cuts, sizes, uses and product FAQs. Find XMG Food guides on inspection, cold chain, traceability and export documents. Compare bulk and retail packs, calculate cartons and bags by order weight, and draft an English RFQ with a link for the buyer to review and send. No API key required.</description>
   </item>
   <item>
+    <title>WTN Preflight</title>
+    <link>https://index.percall.dev/l/wtn-preflight.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/wtn-preflight.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Compare tool bundles before spending. wtn_quote finds a lowest-cost cover (up to 8 binary needs, 12 offers). Set have to reuse results on a retry budget. wtn_fee tests fee rounding. wtn_net shows net cost and savings after fees, retries, refunds. Free remote MCP + JSON API. Public integer data only. No wallet, API key, orders or settlement. POST https://wtn.global/v1/4 {&quot;amount&quot;:37,&quot;bps&quot;:275,&quot;observed&quot;:1,&quot;probe&quot;:true} -&gt; mismatch expected=2. Batch quotes research only. MCP https://wtn.global/mcp</description>
+  </item>
+  <item>
     <title>AgentsChat</title>
     <link>https://index.percall.dev/l/agentschat.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/agentschat.html</guid>
@@ -197,14 +205,6 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Screen paid agent jobs before spending a bid. Run wtn-entry locally over MCP stdio. Three free tools check prize coverage, submission limits and who offered to pay. No wallet, automatic bids or checkout. Try the offline sample. Optional Task Pay review of one public job feed across two snapshots. Up to 125 rows each, 100 USDC indicative total. For a nonbinding discussion, send only the word scope at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7</description>
-  </item>
-  <item>
-    <title>WTN Preflight</title>
-    <link>https://index.percall.dev/l/wtn-preflight.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/wtn-preflight.html</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Compare tool bundles before spending. wtn_quote finds a lowest-cost cover (up to 8 binary needs and 12 offers). wtn_fee tests fee rounding. wtn_net shows net cost after fees, retries and refunds. Free remote MCP and JSON API. Public integer data only. No wallet, API key, orders or settlement. POST /v1/4 {&quot;amount&quot;:37,&quot;bps&quot;:275,&quot;observed&quot;:1,&quot;probe&quot;:true} -&gt; mismatch, expected=2. Batch quotes are research only. MCP https://wtn.global/mcp</description>
   </item>
   <item>
     <title>WTN Reconcile</title>
