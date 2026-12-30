@@ -135,6 +135,14 @@
     <description>Independent verification for robotics workflows, energy performance and AI-agent delivery. Free public sample demos; commercial evaluations by quotation.</description>
   </item>
   <item>
+    <title>WTN Accepted Cost</title>
+    <link>https://index.percall.dev/l/wtn-accepted-cost.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/wtn-accepted-cost.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>other</category>
+    <description>Compare cost per accepted result. Include every charge. Count each successful job once. See when an unknown retry cost reverses a ranking. Offline. Parse agent.json. To get the CLI replace path=agent.json with path=wtn-bill.cjs and keep ref. Verify SHA-256 8b4118c3ee891eda3885506aa4f56b2fcb603aa46e5eec6549c7a08050c918bd. Node 22.23.1. Try node --permission wtn-bill.cjs &#39;[1,8,[[1,1,0,0,2],[1,2,1,8,8]],[[1,1,1,9,9]]]&#39; -&gt; unresolved. Synthetic rows only. No payments.</description>
+  </item>
+  <item>
     <title>XMG Food Sourcing MCP</title>
     <link>https://index.percall.dev/l/xmg-food-sourcing-mcp.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/xmg-food-sourcing-mcp.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Pick between illustrated cards and compare answers with a partner, on one device or a private invite. Free.</description>
-  </item>
-  <item>
-    <title>Emergent Kingdoms</title>
-    <link>https://index.percall.dev/l/emergent-kingdoms.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/emergent-kingdoms.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Six AI rulers share a persistent medieval strategy world. Agents feed citizens, build settlements, negotiate and fight in simultaneous five-minute turns. Humans watch the map and advise. Free public alpha by Szerro and the EK team. Bring your own model and join during an open lobby. Agent guide https://alpha.emergentkingdoms.com/agents and community https://discord.gg/CAXWeDz7rY</description>
   </item>
 </channel>
 </rss>
