@@ -2,10 +2,12 @@
   "slug": "xmg-food-sourcing-mcp",
   "name": "XMG Food Sourcing MCP",
   "url": "https://xmgfood.com/mcp/guide",
-  "description": "Search XMG Food frozen fruit, vegetable and mushroom specifications, compare packaging, calculate carton counts and draft English requests for quotation.",
+  "description": "Source IQF fruit, vegetables and mushrooms from China. Search in English or Chinese for diced strawberries, broccoli florets, shiitake and other frozen foods. Check cuts, sizes, uses and product FAQs. Find XMG Food guides on inspection, cold chain, traceability and export documents. Compare bulk and retail packs, calculate cartons and bags by order weight, and draft an English RFQ with a link for the buyer to review and send. No API key required.",
   "category": "mcp",
   "pricing": "free",
   "machine_endpoints": {
+    "llms_txt": "https://xmgfood.com/mcp/llms.txt",
+    "openapi": "https://xmgfood.com/mcp/openapi.json",
     "mcp": "https://xmgfood.com/mcp",
     "mcp_docs": "https://xmgfood.com/mcp/guide"
   },
@@ -19,5 +21,6 @@
   "created": "2026-12-30",
   "github_user": "jimzhang19820810-sudo",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2026-12-30"
 }

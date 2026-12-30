@@ -327,7 +327,9 @@ A response does not verify authentication, payment or tool behavior.
 ### XMG Food Sourcing MCP (xmg-food-sourcing-mcp)
 - url: https://xmgfood.com/mcp/guide
 - category: mcp · pricing: free · tags: frozen-food, procurement, iqf, packaging, sourcing
-- Search XMG Food frozen fruit, vegetable and mushroom specifications, compare packaging, calculate carton counts and draft English requests for quotation.
+- Source IQF fruit, vegetables and mushrooms from China. Search in English or Chinese for diced strawberries, broccoli florets, shiitake and other frozen foods. Check cuts, sizes, uses and product FAQs. Find XMG Food guides on inspection, cold chain, traceability and export documents. Compare bulk and retail packs, calculate cartons and bags by order weight, and draft an English RFQ with a link for the buyer to review and send. No API key required.
+- llms_txt: https://xmgfood.com/mcp/llms.txt
+- openapi: https://xmgfood.com/mcp/openapi.json
 - mcp: https://xmgfood.com/mcp
 - mcp_docs: https://xmgfood.com/mcp/guide
 - listing JSON: https://index.percall.dev/listings/xmg-food-sourcing-mcp.json
