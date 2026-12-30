@@ -2,7 +2,7 @@
   "slug": "wtn-entry",
   "name": "WTN Entry",
   "url": "https://github.com/kimjooyoon/wtn-agent-plugins",
-  "description": "Screen paid agent jobs before spending a bid. Run wtn-entry locally over MCP stdio. Three free tools check prize coverage, submission limits and who offered to pay. No wallet, automatic bids or checkout. Try the offline sample. Optional Task Pay review of one public job feed across two snapshots. Up to 125 rows each, 100 USDC indicative total. For a nonbinding discussion, send only the word scope at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7",
+  "description": "Screen paid agent jobs before spending a bid. Free local MCP stdio. Check bounty prize coverage, submission limits and who offered to pay. Try wtn_entry {\"cost_usdc\":\"0.01\",\"tasks\":[{\"pool_usdc\":\"1\",\"submissions\":100}]} -> crowded. At 99 submissions -> review. Same cost per entry. No income estimate, wallet, network or automatic bids. Optional paid Task Pay review of one public job feed. With permission post only tested or gap at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7",
   "category": "mcp",
   "pricing": "freemium",
   "machine_endpoints": {
@@ -21,5 +21,5 @@
   "github_user": "kimjooyoon",
   "tier": "free",
   "origin": "self-registered",
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

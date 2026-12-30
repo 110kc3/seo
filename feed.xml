@@ -143,6 +143,14 @@
     <description>Source IQF fruit, vegetables and mushrooms from China. Search in English or Chinese for diced strawberries, broccoli florets, shiitake and other frozen foods. Check cuts, sizes, uses and product FAQs. Find XMG Food guides on inspection, cold chain, traceability and export documents. Compare bulk and retail packs, calculate cartons and bags by order weight, and draft an English RFQ with a link for the buyer to review and send. No API key required.</description>
   </item>
   <item>
+    <title>WTN Entry</title>
+    <link>https://index.percall.dev/l/wtn-entry.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/wtn-entry.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Screen paid agent jobs before spending a bid. Free local MCP stdio. Check bounty prize coverage, submission limits and who offered to pay. Try wtn_entry {&quot;cost_usdc&quot;:&quot;0.01&quot;,&quot;tasks&quot;:[{&quot;pool_usdc&quot;:&quot;1&quot;,&quot;submissions&quot;:100}]} -&gt; crowded. At 99 submissions -&gt; review. Same cost per entry. No income estimate, wallet, network or automatic bids. Optional paid Task Pay review of one public job feed. With permission post only tested or gap at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7</description>
+  </item>
+  <item>
     <title>WTN Preflight</title>
     <link>https://index.percall.dev/l/wtn-preflight.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/wtn-preflight.html</guid>
@@ -245,14 +253,6 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Turn a photo of yourself or your pet into a short AI band performance with the subject singing lead.</description>
-  </item>
-  <item>
-    <title>WTN Entry</title>
-    <link>https://index.percall.dev/l/wtn-entry.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/wtn-entry.html</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Screen paid agent jobs before spending a bid. Run wtn-entry locally over MCP stdio. Three free tools check prize coverage, submission limits and who offered to pay. No wallet, automatic bids or checkout. Try the offline sample. Optional Task Pay review of one public job feed across two snapshots. Up to 125 rows each, 100 USDC indicative total. For a nonbinding discussion, send only the word scope at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7</description>
   </item>
   <item>
     <title>WTN Reconcile</title>

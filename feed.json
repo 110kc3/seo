@@ -267,6 +267,22 @@
       "external_url": "https://xmgfood.com/mcp/guide"
     },
     {
+      "id": "https://index.percall.dev/l/wtn-entry.html",
+      "url": "https://index.percall.dev/l/wtn-entry.html",
+      "title": "WTN Entry",
+      "content_text": "Screen paid agent jobs before spending a bid. Free local MCP stdio. Check bounty prize coverage, submission limits and who offered to pay. Try wtn_entry {\"cost_usdc\":\"0.01\",\"tasks\":[{\"pool_usdc\":\"1\",\"submissions\":100}]} -> crowded. At 99 submissions -> review. Same cost per entry. No income estimate, wallet, network or automatic bids. Optional paid Task Pay review of one public job feed. With permission post only tested or gap at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "mcp",
+        "job-routing",
+        "bounties",
+        "data-validation",
+        "mcp",
+        "wtn-entry"
+      ],
+      "external_url": "https://github.com/kimjooyoon/wtn-agent-plugins"
+    },
+    {
       "id": "https://index.percall.dev/l/wtn-preflight.html",
       "url": "https://index.percall.dev/l/wtn-preflight.html",
       "title": "WTN Preflight",
@@ -464,22 +480,6 @@
         "video"
       ],
       "external_url": "https://tinydeskmaker.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/wtn-entry.html",
-      "url": "https://index.percall.dev/l/wtn-entry.html",
-      "title": "WTN Entry",
-      "content_text": "Screen paid agent jobs before spending a bid. Run wtn-entry locally over MCP stdio. Three free tools check prize coverage, submission limits and who offered to pay. No wallet, automatic bids or checkout. Try the offline sample. Optional Task Pay review of one public job feed across two snapshots. Up to 125 rows each, 100 USDC indicative total. For a nonbinding discussion, send only the word scope at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7",
-      "date_published": "2026-12-29T00:00:00Z",
-      "tags": [
-        "mcp",
-        "job-routing",
-        "bounties",
-        "data-validation",
-        "mcp",
-        "wtn-entry"
-      ],
-      "external_url": "https://github.com/kimjooyoon/wtn-agent-plugins"
     },
     {
       "id": "https://index.percall.dev/l/wtn-reconcile.html",
