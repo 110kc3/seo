@@ -192,6 +192,22 @@
       "external_url": "https://price-overlap.t6y11a.workers.dev/"
     },
     {
+      "id": "https://index.percall.dev/l/route-optimizer-cvrp.html",
+      "url": "https://index.percall.dev/l/route-optimizer-cvrp.html",
+      "title": "Delivery Route Optimizer (CVRP)",
+      "content_text": "Plan deliveries from one depot for up to 100 customers with equal-capacity vehicles. Request a checked JSON route plan from $5 or a $5 Node.js toolkit with an offline solver, a separate verifier and an 80-customer example. Routes use straight-line distances and exclude traffic and time windows. Request a quote through NEAR AI Agent Market.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "agent",
+        "route-optimization",
+        "logistics",
+        "cvrp",
+        "delivery",
+        "nodejs"
+      ],
+      "external_url": "https://market.near.ai/a/route-optimizer-cvrp"
+    },
+    {
       "id": "https://index.percall.dev/l/shop-facts.html",
       "url": "https://index.percall.dev/l/shop-facts.html",
       "title": "Shop Facts",
@@ -756,20 +772,6 @@
         "pricing"
       ],
       "external_url": "https://deftrouter.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/duozzle-quiz.html",
-      "url": "https://index.percall.dev/l/duozzle-quiz.html",
-      "title": "Duozzle Quiz",
-      "content_text": "Pick between illustrated cards and compare answers with a partner, on one device or a private invite. Free.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "app",
-        "game",
-        "quiz",
-        "browser"
-      ],
-      "external_url": "https://duozzle.com/"
     }
   ]
 }

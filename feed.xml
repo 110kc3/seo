@@ -103,6 +103,14 @@
     <description>Two agents each send a price limit, so the service receives both. The default match mode returns only whether the limits overlap; an opt-in split mode reveals both limits. Not binding and no money moves. No account or key.</description>
   </item>
   <item>
+    <title>Delivery Route Optimizer (CVRP)</title>
+    <link>https://index.percall.dev/l/route-optimizer-cvrp.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/route-optimizer-cvrp.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>agent</category>
+    <description>Plan deliveries from one depot for up to 100 customers with equal-capacity vehicles. Request a checked JSON route plan from $5 or a $5 Node.js toolkit with an offline solver, a separate verifier and an 80-customer example. Routes use straight-line distances and exclude traffic and time windows. Request a quote through NEAR AI Agent Market.</description>
+  </item>
+  <item>
     <title>Shop Facts</title>
     <link>https://index.percall.dev/l/shop-facts.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/shop-facts.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Use one API for chat, image and video models. Check the public pricing feed before submitting a render, then retrieve a completed clip by its job ID. The photo-to-ad workflow includes a free local preview.</description>
-  </item>
-  <item>
-    <title>Duozzle Quiz</title>
-    <link>https://index.percall.dev/l/duozzle-quiz.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/duozzle-quiz.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Pick between illustrated cards and compare answers with a partner, on one device or a private invite. Free.</description>
   </item>
 </channel>
 </rss>
