@@ -6,6 +6,21 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/binorytools.html",
+      "url": "https://index.percall.dev/l/binorytools.html",
+      "title": "BinoryTools Claude JSON Output Checker",
+      "content_text": "Check a Claude API response for incomplete JSON, stop reasons and schema errors locally in the browser. Developers can use a redacted sample to distinguish truncated output from a schema mismatch before changing a prompt.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "app",
+        "json",
+        "claude",
+        "structured-output",
+        "developer-tools"
+      ],
+      "external_url": "https://binorytools.com/tools/claude-json-output-checker/"
+    },
+    {
       "id": "https://index.percall.dev/l/xmg-food-sourcing-mcp.html",
       "url": "https://index.percall.dev/l/xmg-food-sourcing-mcp.html",
       "title": "XMG Food Sourcing MCP",
@@ -746,21 +761,6 @@
         "local-models"
       ],
       "external_url": "https://aelunae.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/face-scorecard.html",
-      "url": "https://index.percall.dev/l/face-scorecard.html",
-      "title": "Face Scorecard",
-      "content_text": "Compare two profile photos and see which framing or lighting cues to change on a retake. The browser report shows facial landmarks, pose and symmetry measurements alongside a score range. Built-in example portraits let readers try it without an account or a personal photo. Submitted on behalf of Face Scorecard.",
-      "date_published": "2026-12-26T00:00:00Z",
-      "tags": [
-        "app",
-        "photography",
-        "profile-photo",
-        "face-shape",
-        "computer-vision"
-      ],
-      "external_url": "https://facescorecard.com/"
     }
   ]
 }

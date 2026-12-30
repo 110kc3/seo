@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 674 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 675 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,15 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (674)
+## All listings (675)
+
+### BinoryTools Claude JSON Output Checker (binorytools)
+- url: https://binorytools.com/tools/claude-json-output-checker/
+- category: app · pricing: free · tags: json, claude, structured-output, developer-tools
+- Check a Claude API response for incomplete JSON, stop reasons and schema errors locally in the browser. Developers can use a redacted sample to distinguish truncated output from a schema mismatch before changing a prompt.
+- llms_txt: https://binorytools.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/binorytools.json
+- listing page: https://index.percall.dev/l/binorytools.html
 
 ### XMG Food Sourcing MCP (xmg-food-sourcing-mcp)
 - url: https://xmgfood.com/mcp/guide
