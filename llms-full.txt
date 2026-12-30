@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 689 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 690 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (689)
+## All listings (690)
 
 ### AI Portrait Prompts (ai-portrait-prompts)
 - url: https://www.aiportraitprompts.com/
@@ -348,6 +348,15 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://binorytools.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/binorytools.json
 - listing page: https://index.percall.dev/l/binorytools.html
+
+### Breakout Rounds (breakout-rounds)
+- url: https://breakout-rounds.run402.com
+- category: api · pricing: freemium · tags: workshop, seating, speed-networking, event-planning, x402
+- Plan workshop seating and speed networking without uploading attendee names. Free print packs cover a 24-person session and eight tables for 16–32 people. Get a custom JSON rotation for 0.04 USDC, an offline planner for 0.10, or bilingual English and Traditional Chinese badges for 6–120 people for 0.99 via x402 on Base.
+- llms_txt: https://breakout-rounds.run402.com/llms.txt
+- openapi: https://breakout-rounds.run402.com/openapi.json
+- listing JSON: https://index.percall.dev/listings/breakout-rounds.json
+- listing page: https://index.percall.dev/l/breakout-rounds.html
 
 ### Drento (drento)
 - url: https://drento.app/

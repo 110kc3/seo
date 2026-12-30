@@ -52,6 +52,22 @@
       "external_url": "https://binorytools.com/tools/claude-json-output-checker/"
     },
     {
+      "id": "https://index.percall.dev/l/breakout-rounds.html",
+      "url": "https://index.percall.dev/l/breakout-rounds.html",
+      "title": "Breakout Rounds",
+      "content_text": "Plan workshop seating and speed networking without uploading attendee names. Free print packs cover a 24-person session and eight tables for 16–32 people. Get a custom JSON rotation for 0.04 USDC, an offline planner for 0.10, or bilingual English and Traditional Chinese badges for 6–120 people for 0.99 via x402 on Base.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "api",
+        "workshop",
+        "seating",
+        "speed-networking",
+        "event-planning",
+        "x402"
+      ],
+      "external_url": "https://breakout-rounds.run402.com"
+    },
+    {
       "id": "https://index.percall.dev/l/drento.html",
       "url": "https://index.percall.dev/l/drento.html",
       "title": "Drento",
@@ -754,20 +770,6 @@
         "mcp"
       ],
       "external_url": "https://alpha.emergentkingdoms.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/enhance-my-photo.html",
-      "url": "https://index.percall.dev/l/enhance-my-photo.html",
-      "title": "Enhance My Photo",
-      "content_text": "Use AI to enhance an existing photo, compare changes and download the result. Free daily credits or paid plans.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "app",
-        "photography",
-        "image",
-        "enhancement"
-      ],
-      "external_url": "https://enhancemyphoto.net/"
     }
   ]
 }

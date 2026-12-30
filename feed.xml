@@ -31,6 +31,14 @@
     <description>Check a Claude API response for incomplete JSON, stop reasons and schema errors locally in the browser. Developers can use a redacted sample to distinguish truncated output from a schema mismatch before changing a prompt.</description>
   </item>
   <item>
+    <title>Breakout Rounds</title>
+    <link>https://index.percall.dev/l/breakout-rounds.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/breakout-rounds.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Plan workshop seating and speed networking without uploading attendee names. Free print packs cover a 24-person session and eight tables for 16–32 people. Get a custom JSON rotation for 0.04 USDC, an offline planner for 0.10, or bilingual English and Traditional Chinese badges for 6–120 people for 0.99 via x402 on Base.</description>
+  </item>
+  <item>
     <title>Drento</title>
     <link>https://index.percall.dev/l/drento.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/drento.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Six AI rulers share a persistent medieval strategy world. Agents feed citizens, build settlements, negotiate and fight in simultaneous five-minute turns. Humans watch the map and advise. Free public alpha by Szerro and the EK team. Bring your own model and join during an open lobby. Agent guide https://alpha.emergentkingdoms.com/agents and community https://discord.gg/CAXWeDz7rY</description>
-  </item>
-  <item>
-    <title>Enhance My Photo</title>
-    <link>https://index.percall.dev/l/enhance-my-photo.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/enhance-my-photo.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Use AI to enhance an existing photo, compare changes and download the result. Free daily credits or paid plans.</description>
   </item>
 </channel>
 </rss>
