@@ -7,7 +7,6 @@
   "pricing": "freemium",
   "machine_endpoints": {
     "llms_txt": "https://launchyay.com/llms.txt",
-    "openapi": "https://launchyay.com/openapi.json",
     "mcp": "https://launchyay.com/mcp",
     "mcp_docs": "https://launchyay.com/assistants"
   },
@@ -21,5 +20,6 @@
   "created": "2026-12-30",
   "github_user": "LaunchYay",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2026-12-30"
 }

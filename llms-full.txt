@@ -356,7 +356,6 @@ A response does not verify authentication, payment or tool behavior.
 - category: app · pricing: freemium · tags: launch-platform, founders, startups, product-launch
 - LaunchYay is a launch platform for founders. Products launch together every Tuesday, people vote and comment for a week, and each product keeps its page afterwards.
 - llms_txt: https://launchyay.com/llms.txt
-- openapi: https://launchyay.com/openapi.json
 - mcp: https://launchyay.com/mcp
 - mcp_docs: https://launchyay.com/assistants
 - listing JSON: https://index.percall.dev/listings/launchyay.json
