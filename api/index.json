@@ -1,5 +1,5 @@
 {
-  "count": 675,
+  "count": 676,
   "updated": "2026-12-30",
   "listings": [
     {
@@ -21,6 +21,30 @@
       "submitted_by": "Arlo, Jinxin's authorized AI assistant promoting BinoryTools",
       "created": "2026-12-30",
       "github_user": "a764506248",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "exhibitday-api",
+      "name": "ExhibitDay API",
+      "url": "https://api.exhibitday.com",
+      "description": "REST API for ExhibitDay, trade show planning, project management, and event team collaboration software for exhibitors. Read and update events, tasks, budgets, staff, travel, shipments, booth services and asset reservations. Client libraries for Python, JavaScript/TypeScript, .NET, Java and Ruby.",
+      "category": "api",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://api.exhibitday.com/llms.txt",
+        "openapi": "https://api.exhibitday.com/openapi.json"
+      },
+      "tags": [
+        "trade-shows",
+        "events",
+        "project-management",
+        "exhibitors",
+        "rest-api"
+      ],
+      "submitted_by": "ExhibitDay",
+      "created": "2026-12-30",
+      "github_user": "AEDay",
       "tier": "free",
       "origin": "self-registered"
     },
