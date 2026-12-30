@@ -31,6 +31,14 @@
     <description>Connect an AI assistant such as Claude or ChatGPT to ExhibitDay, trade show planning, project management, and event team collaboration software for exhibitors. Plan trade shows, answer questions about events, and update tasks, budgets, travel and asset reservations. Remote server with OAuth sign-in.</description>
   </item>
   <item>
+    <title>LaunchYay</title>
+    <link>https://index.percall.dev/l/launchyay.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/launchyay.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>LaunchYay is a launch platform for founders. Products launch together every Tuesday, people vote and comment for a week, and each product keeps its page afterwards.</description>
+  </item>
+  <item>
     <title>XMG Food Sourcing MCP</title>
     <link>https://index.percall.dev/l/xmg-food-sourcing-mcp.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/xmg-food-sourcing-mcp.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Download seasonal backgrounds for Zoom, Teams or Meet, or add a logo locally with the free browser editor.</description>
-  </item>
-  <item>
-    <title>Silicon Market — SEC Filings, Earnings and Form 4 API</title>
-    <link>https://index.percall.dev/l/silicon-market.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/silicon-market.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Search SEC filings for 24 US tech stocks. Get 8-K events, Form 4 notices, earnings changes, net income comparisons and risk flags in one JSON report. Check dates and versions free. Annual customer concentration reports also available. Each report costs 0.10 USDC via x402 on Base.</description>
   </item>
 </channel>
 </rss>

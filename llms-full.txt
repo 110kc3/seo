@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 677 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 678 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (677)
+## All listings (678)
 
 ### BinoryTools Claude JSON Output Checker (binorytools)
 - url: https://binorytools.com/tools/claude-json-output-checker/
@@ -350,6 +350,17 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://github.com/exhibitday/exhibitday-mcp
 - listing JSON: https://index.percall.dev/listings/exhibitday-mcp.json
 - listing page: https://index.percall.dev/l/exhibitday-mcp.html
+
+### LaunchYay (launchyay)
+- url: https://launchyay.com
+- category: app · pricing: freemium · tags: launch-platform, founders, startups, product-launch
+- LaunchYay is a launch platform for founders. Products launch together every Tuesday, people vote and comment for a week, and each product keeps its page afterwards.
+- llms_txt: https://launchyay.com/llms.txt
+- openapi: https://launchyay.com/openapi.json
+- mcp: https://launchyay.com/mcp
+- mcp_docs: https://launchyay.com/assistants
+- listing JSON: https://index.percall.dev/listings/launchyay.json
+- listing page: https://index.percall.dev/l/launchyay.html
 
 ### XMG Food Sourcing MCP (xmg-food-sourcing-mcp)
 - url: https://xmgfood.com/mcp/guide

@@ -53,6 +53,21 @@
       "external_url": "https://mcp.exhibitday.com"
     },
     {
+      "id": "https://index.percall.dev/l/launchyay.html",
+      "url": "https://index.percall.dev/l/launchyay.html",
+      "title": "LaunchYay",
+      "content_text": "LaunchYay is a launch platform for founders. Products launch together every Tuesday, people vote and comment for a week, and each product keeps its page afterwards.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "app",
+        "launch-platform",
+        "founders",
+        "startups",
+        "product-launch"
+      ],
+      "external_url": "https://launchyay.com"
+    },
+    {
       "id": "https://index.percall.dev/l/xmg-food-sourcing-mcp.html",
       "url": "https://index.percall.dev/l/xmg-food-sourcing-mcp.html",
       "title": "XMG Food Sourcing MCP",
@@ -746,22 +761,6 @@
         "holiday"
       ],
       "external_url": "https://xmasbackgrounds.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/silicon-market.html",
-      "url": "https://index.percall.dev/l/silicon-market.html",
-      "title": "Silicon Market — SEC Filings, Earnings and Form 4 API",
-      "content_text": "Search SEC filings for 24 US tech stocks. Get 8-K events, Form 4 notices, earnings changes, net income comparisons and risk flags in one JSON report. Check dates and versions free. Annual customer concentration reports also available. Each report costs 0.10 USDC via x402 on Base.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "api",
-        "sec-filings",
-        "earnings",
-        "form-4",
-        "x402",
-        "financial-data"
-      ],
-      "external_url": "https://api.siliconmkt.com/agents"
     }
   ]
 }

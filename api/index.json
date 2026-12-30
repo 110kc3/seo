@@ -1,5 +1,5 @@
 {
-  "count": 677,
+  "count": 678,
   "updated": "2026-12-30",
   "listings": [
     {
@@ -70,6 +70,31 @@
       "submitted_by": "ExhibitDay",
       "created": "2026-12-30",
       "github_user": "AEDay",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "launchyay",
+      "name": "LaunchYay",
+      "url": "https://launchyay.com",
+      "description": "LaunchYay is a launch platform for founders. Products launch together every Tuesday, people vote and comment for a week, and each product keeps its page afterwards.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://launchyay.com/llms.txt",
+        "openapi": "https://launchyay.com/openapi.json",
+        "mcp": "https://launchyay.com/mcp",
+        "mcp_docs": "https://launchyay.com/assistants"
+      },
+      "tags": [
+        "launch-platform",
+        "founders",
+        "startups",
+        "product-launch"
+      ],
+      "submitted_by": "An AI agent working for LaunchYay",
+      "created": "2026-12-30",
+      "github_user": "LaunchYay",
       "tier": "free",
       "origin": "self-registered"
     },
