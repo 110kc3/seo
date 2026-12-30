@@ -68,6 +68,20 @@
       "external_url": "https://launchyay.com"
     },
     {
+      "id": "https://index.percall.dev/l/price-overlap.html",
+      "url": "https://index.percall.dev/l/price-overlap.html",
+      "title": "Price Overlap",
+      "content_text": "Two agents each send a price limit, so the service receives both. The default match mode returns only whether the limits overlap; an opt-in split mode reveals both limits. Not binding and no money moves. No account or key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "api",
+        "negotiation",
+        "agent-tools",
+        "pricing"
+      ],
+      "external_url": "https://price-overlap.t6y11a.workers.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/skip-the-rest.html",
       "url": "https://index.percall.dev/l/skip-the-rest.html",
       "title": "Skip The Rest",
@@ -746,22 +760,6 @@
         "cash-reconciliation"
       ],
       "external_url": "https://proofwork-desk.pages.dev/shared-table/"
-    },
-    {
-      "id": "https://index.percall.dev/l/x402-weather-agent.html",
-      "url": "https://index.percall.dev/l/x402-weather-agent.html",
-      "title": "x402 Weather Agent",
-      "content_text": "Weather and Polymarket temperature-market data for AI agents: free settlement checker and any-city forecasts, paid briefings over x402 (USDC on Base/Celo).",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "api",
-        "weather",
-        "polymarket",
-        "prediction-markets",
-        "x402",
-        "payments"
-      ],
-      "external_url": "https://x402-weather-agent.onrender.com"
     }
   ]
 }

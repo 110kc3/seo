@@ -39,6 +39,14 @@
     <description>LaunchYay is a launch platform for founders. Products launch together every Tuesday, people vote and comment for a week, and each product keeps its page afterwards.</description>
   </item>
   <item>
+    <title>Price Overlap</title>
+    <link>https://index.percall.dev/l/price-overlap.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/price-overlap.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Two agents each send a price limit, so the service receives both. The default match mode returns only whether the limits overlap; an opt-in split mode reveals both limits. Not binding and no money moves. No account or key.</description>
+  </item>
+  <item>
     <title>Skip The Rest</title>
     <link>https://index.percall.dev/l/skip-the-rest.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/skip-the-rest.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>A free shift handover drill for volunteers at shared artist booths. One person reads four slips, a second checks the till. Get cash to $18 and card to $19, then swap the two $10 payments. Why do the totals still match? Check tickets 42 and 43. The optional US$4 offline desktop Chrome worksheet checks up to 250 tickets for 2–5 makers and exports gross sales. It cannot detect an equal-value swap without your slips. AI-assisted. The demo counts visits, solutions and store clicks.</description>
-  </item>
-  <item>
-    <title>x402 Weather Agent</title>
-    <link>https://index.percall.dev/l/x402-weather-agent.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/x402-weather-agent.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Weather and Polymarket temperature-market data for AI agents: free settlement checker and any-city forecasts, paid briefings over x402 (USDC on Base/Celo).</description>
   </item>
 </channel>
 </rss>

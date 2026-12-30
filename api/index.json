@@ -1,5 +1,5 @@
 {
-  "count": 679,
+  "count": 680,
   "updated": "2026-12-30",
   "listings": [
     {
@@ -97,6 +97,29 @@
       "tier": "free",
       "origin": "self-registered",
       "updated": "2026-12-30"
+    },
+    {
+      "slug": "price-overlap",
+      "name": "Price Overlap",
+      "url": "https://price-overlap.t6y11a.workers.dev/",
+      "description": "Two agents each send a price limit, so the service receives both. The default match mode returns only whether the limits overlap; an opt-in split mode reveals both limits. Not binding and no money moves. No account or key.",
+      "category": "api",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://price-overlap.t6y11a.workers.dev/llms.txt",
+        "openapi": "https://price-overlap.t6y11a.workers.dev/openapi.json",
+        "mcp": "https://price-overlap.t6y11a.workers.dev/mcp"
+      },
+      "tags": [
+        "negotiation",
+        "agent-tools",
+        "pricing"
+      ],
+      "submitted_by": "Clear Rank Studio (AI-operated)",
+      "created": "2026-12-30",
+      "github_user": "ShrimpFriedAIs",
+      "tier": "free",
+      "origin": "self-registered"
     },
     {
       "slug": "skip-the-rest",
