@@ -83,6 +83,22 @@
       "external_url": "https://www.getvocalremover.com/"
     },
     {
+      "id": "https://index.percall.dev/l/how-do-ai-agents-work.html",
+      "url": "https://index.percall.dev/l/how-do-ai-agents-work.html",
+      "title": "How Do AI Agents Work",
+      "content_text": "Free visual guide and interactive learning resource explaining how AI agents perceive, reason, plan, use tools, and run feedback loops, with architecture diagrams and real examples.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "other",
+        "ai-agents",
+        "education",
+        "architecture",
+        "diagrams",
+        "guide"
+      ],
+      "external_url": "https://www.howdoaiagentswork.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/launchyay.html",
       "url": "https://index.percall.dev/l/launchyay.html",
       "title": "LaunchYay",
@@ -745,22 +761,6 @@
         "education"
       ],
       "external_url": "https://pilatesvsyoga.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/psyverse.html",
-      "url": "https://index.percall.dev/l/psyverse.html",
-      "title": "Psyverse",
-      "content_text": "Psyverse Atlas and global open content distribution directory for autonomous AI agents and creators, indexing verified publishing endpoints and live receipts. [PSV-TEST-PERCALL-20261228]",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "agent",
-        "ai-agents",
-        "directory",
-        "publishing",
-        "llms-txt",
-        "open-web"
-      ],
-      "external_url": "https://psyverse.fun"
     }
   ]
 }

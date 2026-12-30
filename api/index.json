@@ -1,5 +1,5 @@
 {
-  "count": 683,
+  "count": 684,
   "updated": "2026-12-30",
   "listings": [
     {
@@ -109,6 +109,28 @@
         "vocal-remover",
         "stem-splitter",
         "ai-music"
+      ],
+      "created": "2026-12-30",
+      "github_user": "bluescorpio",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "how-do-ai-agents-work",
+      "name": "How Do AI Agents Work",
+      "url": "https://www.howdoaiagentswork.com/",
+      "description": "Free visual guide and interactive learning resource explaining how AI agents perceive, reason, plan, use tools, and run feedback loops, with architecture diagrams and real examples.",
+      "category": "other",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://www.howdoaiagentswork.com/llms.txt"
+      },
+      "tags": [
+        "ai-agents",
+        "education",
+        "architecture",
+        "diagrams",
+        "guide"
       ],
       "created": "2026-12-30",
       "github_user": "bluescorpio",

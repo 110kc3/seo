@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 683 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 684 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (683)
+## All listings (684)
 
 ### AI Portrait Prompts (ai-portrait-prompts)
 - url: https://www.aiportraitprompts.com/
@@ -366,6 +366,14 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://www.getvocalremover.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/get-vocal-remover.json
 - listing page: https://index.percall.dev/l/get-vocal-remover.html
+
+### How Do AI Agents Work (how-do-ai-agents-work)
+- url: https://www.howdoaiagentswork.com/
+- category: other · pricing: free · tags: ai-agents, education, architecture, diagrams, guide
+- Free visual guide and interactive learning resource explaining how AI agents perceive, reason, plan, use tools, and run feedback loops, with architecture diagrams and real examples.
+- llms_txt: https://www.howdoaiagentswork.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/how-do-ai-agents-work.json
+- listing page: https://index.percall.dev/l/how-do-ai-agents-work.html
 
 ### LaunchYay (launchyay)
 - url: https://launchyay.com
