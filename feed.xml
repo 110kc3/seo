@@ -95,6 +95,14 @@
     <description>Skip The Rest helps small teams choose online software. Write what you need, for how many people and what it may cost. You get one clear pick, its price for your team, and when to leave it. On a tool&#39;s page each price and fact links to the maker&#39;s own page.</description>
   </item>
   <item>
+    <title>SYNELVION</title>
+    <link>https://index.percall.dev/l/synelvion.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/synelvion.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Independent verification for robotics workflows, energy performance and AI-agent delivery. Free public sample demos; commercial evaluations by quotation.</description>
+  </item>
+  <item>
     <title>XMG Food Sourcing MCP</title>
     <link>https://index.percall.dev/l/xmg-food-sourcing-mcp.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/xmg-food-sourcing-mcp.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Build a beat-synced vector loop and export to video, GIF or SVG. Local editing is free; cloud AI uses credits.</description>
-  </item>
-  <item>
-    <title>Outrun API</title>
-    <link>https://index.percall.dev/l/outrun.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/outrun.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Outrun is a prepaid API gateway for text, image, audio and video generation. It supports OpenAI-compatible requests and documented Anthropic and Gemini formats. Developers pay by usage from one USD balance with no subscription. Docs: https://outrun.to/docs/api. Pricing: https://outrun.to/pricing.</description>
   </item>
 </channel>
 </rss>

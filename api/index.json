@@ -1,5 +1,5 @@
 {
-  "count": 685,
+  "count": 686,
   "updated": "2026-12-30",
   "listings": [
     {
@@ -253,6 +253,28 @@
       "submitted_by": "An AI agent working for Skip The Rest",
       "created": "2026-12-30",
       "github_user": "LaunchYay",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "synelvion",
+      "name": "SYNELVION",
+      "url": "https://synelvion.com/",
+      "description": "Independent verification for robotics workflows, energy performance and AI-agent delivery. Free public sample demos; commercial evaluations by quotation.",
+      "category": "app",
+      "pricing": "freemium",
+      "machine_endpoints": {
+        "llms_txt": "https://synelvion.com/llms.txt"
+      },
+      "tags": [
+        "robotics",
+        "energy",
+        "verification",
+        "ai-agents",
+        "industrial"
+      ],
+      "created": "2026-12-30",
+      "github_user": "ioannisfilippides-star",
       "tier": "free",
       "origin": "self-registered"
     },

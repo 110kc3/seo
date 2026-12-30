@@ -173,6 +173,22 @@
       "external_url": "https://skiptherest.com"
     },
     {
+      "id": "https://index.percall.dev/l/synelvion.html",
+      "url": "https://index.percall.dev/l/synelvion.html",
+      "title": "SYNELVION",
+      "content_text": "Independent verification for robotics workflows, energy performance and AI-agent delivery. Free public sample demos; commercial evaluations by quotation.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "app",
+        "robotics",
+        "energy",
+        "verification",
+        "ai-agents",
+        "industrial"
+      ],
+      "external_url": "https://synelvion.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/xmg-food-sourcing-mcp.html",
       "url": "https://index.percall.dev/l/xmg-food-sourcing-mcp.html",
       "title": "XMG Food Sourcing MCP",
@@ -748,21 +764,6 @@
         "video"
       ],
       "external_url": "https://headbopper.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/outrun.html",
-      "url": "https://index.percall.dev/l/outrun.html",
-      "title": "Outrun API",
-      "content_text": "Outrun is a prepaid API gateway for text, image, audio and video generation. It supports OpenAI-compatible requests and documented Anthropic and Gemini formats. Developers pay by usage from one USD balance with no subscription. Docs: https://outrun.to/docs/api. Pricing: https://outrun.to/pricing.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "api",
-        "ai",
-        "api-gateway",
-        "llm",
-        "multimodal"
-      ],
-      "external_url": "https://outrun.to/"
     }
   ]
 }

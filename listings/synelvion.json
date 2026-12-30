@@ -1,0 +1,22 @@
+{
+  "slug": "synelvion",
+  "name": "SYNELVION",
+  "url": "https://synelvion.com/",
+  "description": "Independent verification for robotics workflows, energy performance and AI-agent delivery. Free public sample demos; commercial evaluations by quotation.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://synelvion.com/llms.txt"
+  },
+  "tags": [
+    "robotics",
+    "energy",
+    "verification",
+    "ai-agents",
+    "industrial"
+  ],
+  "created": "2026-12-30",
+  "github_user": "ioannisfilippides-star",
+  "tier": "free",
+  "origin": "self-registered"
+}
