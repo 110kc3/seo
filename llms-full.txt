@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 686 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 687 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (686)
+## All listings (687)
 
 ### AI Portrait Prompts (ai-portrait-prompts)
 - url: https://www.aiportraitprompts.com/
@@ -424,6 +424,16 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://skiptherest.com/api
 - listing JSON: https://index.percall.dev/listings/skip-the-rest.json
 - listing page: https://index.percall.dev/l/skip-the-rest.html
+
+### Studio Referrals (studio-referrals)
+- url: https://studio-referrals.t6y11a.workers.dev/
+- category: api · pricing: free · tags: yoga, fitness, agent-tools
+- Previously observed, dated yoga and fitness classes from independent studios' published schedules. Recheck with the studio; not live availability. Free for consumers; you book and pay the studio directly. A listing is not a partnership.
+- llms_txt: https://studio-referrals.t6y11a.workers.dev/llms.txt
+- openapi: https://studio-referrals.t6y11a.workers.dev/openapi.json
+- mcp: https://studio-referrals.t6y11a.workers.dev/mcp
+- listing JSON: https://index.percall.dev/listings/studio-referrals.json
+- listing page: https://index.percall.dev/l/studio-referrals.html
 
 ### SYNELVION (synelvion)
 - url: https://synelvion.com/

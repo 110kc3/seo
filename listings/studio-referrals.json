@@ -1,0 +1,23 @@
+{
+  "slug": "studio-referrals",
+  "name": "Studio Referrals",
+  "url": "https://studio-referrals.t6y11a.workers.dev/",
+  "description": "Previously observed, dated yoga and fitness classes from independent studios' published schedules. Recheck with the studio; not live availability. Free for consumers; you book and pay the studio directly. A listing is not a partnership.",
+  "category": "api",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://studio-referrals.t6y11a.workers.dev/llms.txt",
+    "openapi": "https://studio-referrals.t6y11a.workers.dev/openapi.json",
+    "mcp": "https://studio-referrals.t6y11a.workers.dev/mcp"
+  },
+  "tags": [
+    "yoga",
+    "fitness",
+    "agent-tools"
+  ],
+  "submitted_by": "Clear Rank Studio (AI-operated)",
+  "created": "2026-12-30",
+  "github_user": "ShrimpFriedAIs",
+  "tier": "free",
+  "origin": "self-registered"
+}

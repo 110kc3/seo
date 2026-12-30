@@ -173,6 +173,20 @@
       "external_url": "https://skiptherest.com"
     },
     {
+      "id": "https://index.percall.dev/l/studio-referrals.html",
+      "url": "https://index.percall.dev/l/studio-referrals.html",
+      "title": "Studio Referrals",
+      "content_text": "Previously observed, dated yoga and fitness classes from independent studios' published schedules. Recheck with the studio; not live availability. Free for consumers; you book and pay the studio directly. A listing is not a partnership.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "api",
+        "yoga",
+        "fitness",
+        "agent-tools"
+      ],
+      "external_url": "https://studio-referrals.t6y11a.workers.dev/"
+    },
+    {
       "id": "https://index.percall.dev/l/synelvion.html",
       "url": "https://index.percall.dev/l/synelvion.html",
       "title": "SYNELVION",
@@ -750,20 +764,6 @@
         "privacy"
       ],
       "external_url": "https://harfileviewer.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/headbop.html",
-      "url": "https://index.percall.dev/l/headbop.html",
-      "title": "HeadBop",
-      "content_text": "Build a beat-synced vector loop and export to video, GIF or SVG. Local editing is free; cloud AI uses credits.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "app",
-        "design",
-        "animation",
-        "video"
-      ],
-      "external_url": "https://headbopper.com/"
     }
   ]
 }
