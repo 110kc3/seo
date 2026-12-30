@@ -15,6 +15,14 @@
     <description>Curated library of copy-paste AI portrait prompts and interactive prompt builder organized by photography style, lighting, and AI image generation model.</description>
   </item>
   <item>
+    <title>APIMaster Agent Payments</title>
+    <link>https://index.percall.dev/l/apimaster-agent-payments.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/apimaster-agent-payments.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>AI agents can buy prepaid API credits with USDC on Base through x402 or MPP EVM. A wallet signature lets the agent claim an API key after payment confirmation. Credits start at $1, never expire and cover text, image and video model usage.</description>
+  </item>
+  <item>
     <title>BinoryTools Claude JSON Output Checker</title>
     <link>https://index.percall.dev/l/binorytools.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/binorytools.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Outrun is a prepaid API gateway for text, image, audio and video generation. It supports OpenAI-compatible requests and documented Anthropic and Gemini formats. Developers pay by usage from one USD balance with no subscription. Docs: https://outrun.to/docs/api. Pricing: https://outrun.to/pricing.</description>
-  </item>
-  <item>
-    <title>Pilates vs Yoga</title>
-    <link>https://index.percall.dev/l/pilates-vs-yoga.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/pilates-vs-yoga.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free education site compares class formats, equipment and costs and offers a short matching quiz.</description>
   </item>
 </channel>
 </rss>

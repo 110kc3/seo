@@ -1,5 +1,5 @@
 {
-  "count": 684,
+  "count": 685,
   "updated": "2026-12-30",
   "listings": [
     {
@@ -20,6 +20,29 @@
       ],
       "created": "2026-12-30",
       "github_user": "bluescorpio",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "apimaster-agent-payments",
+      "name": "APIMaster Agent Payments",
+      "url": "https://apimaster.ai/agent-payments",
+      "description": "AI agents can buy prepaid API credits with USDC on Base through x402 or MPP EVM. A wallet signature lets the agent claim an API key after payment confirmation. Credits start at $1, never expire and cover text, image and video model usage.",
+      "category": "api",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://apimaster.ai/llms.txt",
+        "openapi": "https://apimaster.ai/openapi.json"
+      },
+      "tags": [
+        "x402",
+        "mpp",
+        "usdc",
+        "inference",
+        "ai"
+      ],
+      "created": "2026-12-30",
+      "github_user": "lisaluoyf",
       "tier": "free",
       "origin": "self-registered"
     },

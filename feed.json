@@ -21,6 +21,22 @@
       "external_url": "https://www.aiportraitprompts.com/"
     },
     {
+      "id": "https://index.percall.dev/l/apimaster-agent-payments.html",
+      "url": "https://index.percall.dev/l/apimaster-agent-payments.html",
+      "title": "APIMaster Agent Payments",
+      "content_text": "AI agents can buy prepaid API credits with USDC on Base through x402 or MPP EVM. A wallet signature lets the agent claim an API key after payment confirmation. Credits start at $1, never expire and cover text, image and video model usage.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "api",
+        "x402",
+        "mpp",
+        "usdc",
+        "inference",
+        "ai"
+      ],
+      "external_url": "https://apimaster.ai/agent-payments"
+    },
+    {
       "id": "https://index.percall.dev/l/binorytools.html",
       "url": "https://index.percall.dev/l/binorytools.html",
       "title": "BinoryTools Claude JSON Output Checker",
@@ -747,20 +763,6 @@
         "multimodal"
       ],
       "external_url": "https://outrun.to/"
-    },
-    {
-      "id": "https://index.percall.dev/l/pilates-vs-yoga.html",
-      "url": "https://index.percall.dev/l/pilates-vs-yoga.html",
-      "title": "Pilates vs Yoga",
-      "content_text": "Free education site compares class formats, equipment and costs and offers a short matching quiz.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "app",
-        "fitness",
-        "quiz",
-        "education"
-      ],
-      "external_url": "https://pilatesvsyoga.com/"
     }
   ]
 }
