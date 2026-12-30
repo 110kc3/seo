@@ -1,125 +1,124 @@
 {
   "source": "Official MCP Registry",
   "source_url": "https://registry.modelcontextprotocol.io/v0/servers",
-  "fetched": "2026-09-07",
-  "remote_endpoints": 16526,
-  "hosts": 11899,
+  "fetched": "2026-12-30",
+  "remote_endpoints": 81703,
+  "hosts": 63004,
   "scope": {
     "rule": "active + latest + remotely callable",
-    "registry_records_seen": 94665,
-    "excluded_superseded": 66430,
-    "excluded_inactive": 317,
-    "excluded_packages_only": 11801,
+    "registry_records_seen": 112283,
+    "excluded_inactive": 1719,
+    "excluded_packages_only": 29538,
     "note": "Servers distributed only as installable packages are excluded: this catalog answers \"what can an agent call right now\", not \"what exists\"."
   },
   "by_transport": {
-    "streamable-http": 15460,
-    "sse": 1066
+    "streamable-http": 80530,
+    "sse": 1173
   },
   "by_auth": {
-    "none": 13469,
-    "required": 3057
+    "none": 67433,
+    "required": 14270
   },
   "top_hosts": [
     {
-      "host": "gateway.pipeworx.io",
-      "endpoints": 1314
-    },
-    {
-      "host": "api.mcp.ai",
-      "endpoints": 1115
-    },
-    {
-      "host": "api.m2mcent.com",
-      "endpoints": 276
-    },
-    {
-      "host": "server.smithery.ai",
-      "endpoints": 216
-    },
-    {
       "host": "mcp.apify.com",
-      "endpoints": 107
+      "endpoints": 2761
     },
     {
       "host": "agent-observatory-sensor.nolimit-observatory.workers.dev",
-      "endpoints": 103
+      "endpoints": 2365
     },
     {
-      "host": "openings-vote-drilling-initially.trycloudflare.com",
-      "endpoints": 90
+      "host": "gateway.pipeworx.io",
+      "endpoints": 2274
     },
     {
-      "host": "tooloracle.io",
-      "endpoints": 57
+      "host": "api.mcp.ai",
+      "endpoints": 1131
+    },
+    {
+      "host": "cotlet.dev",
+      "endpoints": 982
+    },
+    {
+      "host": "apick.app",
+      "endpoints": 648
+    },
+    {
+      "host": "api.m2mcent.com",
+      "endpoints": 277
+    },
+    {
+      "host": "a2awire.com",
+      "endpoints": 243
+    },
+    {
+      "host": "server.smithery.ai",
+      "endpoints": 214
+    },
+    {
+      "host": "mcp.mambabuilt.com",
+      "endpoints": 200
+    },
+    {
+      "host": "api.universalmcp.app",
+      "endpoints": 199
+    },
+    {
+      "host": "www.brainiac.software",
+      "endpoints": 147
+    },
+    {
+      "host": "mcp.tryus.me",
+      "endpoints": 146
+    },
+    {
+      "host": "atoms.pipavia.com",
+      "endpoints": 145
+    },
+    {
+      "host": "textforagents.com",
+      "endpoints": 131
+    },
+    {
+      "host": "api.unitcostlab.com",
+      "endpoints": 113
+    },
+    {
+      "host": "mcp.zovo.one",
+      "endpoints": 88
+    },
+    {
+      "host": "www.gethandora.com",
+      "endpoints": 84
+    },
+    {
+      "host": "ukdata.reliness.co.uk",
+      "endpoints": 65
+    },
+    {
+      "host": "pom-data-api.pomlabs.workers.dev",
+      "endpoints": 58
     },
     {
       "host": "api.lazy-mac.com",
       "endpoints": 54
     },
     {
+      "host": "app-api.cubelv.com",
+      "endpoints": 54
+    },
+    {
+      "host": "nova.civai.co",
+      "endpoints": 53
+    },
+    {
       "host": "mcp.jojapi.com",
       "endpoints": 49
     },
     {
-      "host": "a2awire.com",
-      "endpoints": 44
-    },
-    {
-      "host": "api.meok.ai",
-      "endpoints": 39
-    },
-    {
-      "host": "mcp.olyport.com",
-      "endpoints": 38
-    },
-    {
-      "host": "nexgendata-mcp-proxy.steve-corbeil.workers.dev",
-      "endpoints": 33
-    },
-    {
-      "host": "antibody-package-occasional-floppy.trycloudflare.com",
-      "endpoints": 30
-    },
-    {
-      "host": "mcp.zovo.one",
-      "endpoints": 30
-    },
-    {
-      "host": "mcp.viridisconservation.com",
-      "endpoints": 29
-    },
-    {
-      "host": "mcp.nexlab.net",
-      "endpoints": 24
-    },
-    {
-      "host": "waystation.ai",
-      "endpoints": 24
-    },
-    {
-      "host": "mcp.moltlinestudio.com",
-      "endpoints": 22
-    },
-    {
-      "host": "lab.flashalpha.com",
-      "endpoints": 20
-    },
-    {
-      "host": "hive-mcp-gateway.onrender.com",
-      "endpoints": 19
-    },
-    {
-      "host": "roxyapi.com",
-      "endpoints": 19
-    },
-    {
-      "host": "{host}",
-      "endpoints": 18
-    },
-    {
-      "host": "mcp.boykaf.com",
-      "endpoints": 18
+      "host": "st-skills-mcp.spru.run",
+      "endpoints": 49
     }
   ]
 }

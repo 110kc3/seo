@@ -104,6 +104,8 @@ test('only valid listing and report addresses record a slug', () => {
 
 test('report traffic is kept apart from listing page traffic', () => {
   assert.equal(classifyPath('/owner-report.html'), 'owner_report');
+  assert.equal(classifyPath('/owner-report.html', { fromReply: true }), 'owner_report_reply');
+  assert.equal(classifyPath('/l/my-tool.html', { fromReply: true }), 'listing_page');
   assert.equal(classifyPath('/api/listing-report'), 'listing_report');
   assert.deepEqual(shapeTraffic([
     { slug: 'my-tool', client_type: 'browser', requests: '2' },

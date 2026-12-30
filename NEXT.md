@@ -1,6 +1,26 @@
 # NEXT — the one pending list
 
-## Current — 2026-12-25
+## Current — 2026-12-30
+
+The owner selected the registration question as an exception to the commercial-evidence gate,
+and asked for the known faults to be fixed.
+
+- [x] Optional registration question (`blocker`, `follow_up_ok`). See `ARCHITECTURE.md`,
+  "Registration question".
+- [x] The MCP catalog is complete and current again: 81,703 endpoints. A stale catalog now fails
+  the weekly run. See "MCP catalog parts and complete refresh".
+- [x] Catalog search no longer reads the whole index for each query. See "Catalog search over text".
+- [x] The 28 December health run failed because one site (`autotasker`) went down between the
+  liveness check and scoring. Such a site no longer fails the run.
+- [x] The listing report test counts only visits from the registration reply.
+- [ ] Verify production once: search `calendar`, `sql`, `image`, `crypto` and `slack` in both catalogs
+  (all should return 200), and compare live `llms.txt` with the committed file.
+- [ ] Read the 4 January 2027 health run once.
+- [ ] After 100 accepted registrations from 31 December 2026, run
+  `node scripts/survey-report.mjs 2026-12-31`. Test the top answer only if at least 10 accounts chose
+  it and agreed to a follow-up. Otherwise build nothing from it.
+
+## Previous — 2026-12-25
 
 The owner selected four items on 24 December as an explicit exception to the
 commercial-evidence gate. The gate stays in force for everything else.
@@ -23,8 +43,10 @@ commercial-evidence gate. The gate stays in force for everything else.
 - [x] Second bug check: listing text could fail the tests and block deploys, and a URL with line
   breaks could forge an entry in `llms-full.txt`. Fixed with regression tests. See
   `ARCHITECTURE.md`, "Submitter text".
-- [ ] After 50 new registrations, count `owner_report` requests. Fewer than 5 means that
-  owners do not want the report: keep it as it is and do not extend it.
+- [ ] After 50 registrations from 31 December 2026, read `by_path.owner_report_reply` in
+  `/api/stats.json`. Fewer than 5 means that owners do not want the report: keep it as it is and
+  do not extend it. The first form of this test counted `owner_report`, which was 3,418 in six
+  days because crawlers follow the links on the listing pages.
 
 - [x] MCP Doctor web version at `/mcp-doctor.html`, selected by the owner on 25 December as a second
   exception to the gate. Production verified for `d7a46d6`. See `ARCHITECTURE.md`, "MCP Doctor web version".
@@ -145,7 +167,8 @@ posts a "deployment pending" comment if it still fails, so deploys close such is
 
 - [x] Read the 7 December scheduled health run: [green](https://github.com/110kc3/seo/actions/runs/47854625942),
   397 of 401 refreshed, all four failures explained by liveness.
-- [ ] Read the 28 December health run once. Check the six listings whose scoring failure
+- [x] Read the 28 December health run once (done 30 December; only `autotasker` was unexplained and none of
+  these six failed). Check the six listings whose scoring failure
   was unexplained on 21 December: `health-vietnam` (HTTP 502 `audit_failed`),
   `hyperconsciousness`, `moltskin-browser`, `partyroomgames`, `photo-tool-shed` and
   `scrapingrabbit-mcp` (HTTP 503).

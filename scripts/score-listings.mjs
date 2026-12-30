@@ -3,10 +3,12 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { appendReadings, historyJson } from './score-history.mjs';
 import { letterGrade, CHECK_SETS } from '../worker/audit.js';
+import { livenessError } from './check-liveness.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DEFAULT_RETRY_DELAY_MS = 30_000;
 const MAX_EXPLAINED_FAILURE_SHARE = 0.25;
+const DIRECT_CHECK_TIMEOUT_MS = 10_000;
 
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -81,7 +83,8 @@ function sortedBySlug(listings) {
 }
 
 export async function refreshScores({ listings, previous = {}, health = {}, base, token, fetchImpl = fetch,
-  now = () => new Date(), retryDelayMs = DEFAULT_RETRY_DELAY_MS, sleep = wait }) {
+  now = () => new Date(), retryDelayMs = DEFAULT_RETRY_DELAY_MS, sleep = wait,
+  siteError = (url) => livenessError(url, base, fetch, DIRECT_CHECK_TIMEOUT_MS) }) {
   const endpoint = assertSafeService(base, token);
   const attempt = (listing) => scoreListing({ listing, endpoint, base, token, fetchImpl, now });
   const scores = {};
@@ -103,13 +106,14 @@ export async function refreshScores({ listings, previous = {}, health = {}, base
     }
     const kept = previous[listing.slug];
     if (kept) scores[listing.slug] = kept;
+    const livenessFailing = (health[listing.slug] ?? 0) > 0;
     failures.push({
-      slug: listing.slug, reason: outcome.reason, retained: Boolean(kept),
-      livenessFailing: (health[listing.slug] ?? 0) > 0,
+      slug: listing.slug, reason: outcome.reason, retained: Boolean(kept), livenessFailing,
+      directError: livenessFailing ? null : await siteError(listing.url),
     });
   }
   const retained = failures.filter((f) => f.retained).length;
-  const explained = failures.filter((f) => f.livenessFailing).length;
+  const explained = failures.filter((f) => f.livenessFailing || f.directError).length;
   const unexplained = failures.length - explained;
   const tooManyExplained = explained > listings.length * MAX_EXPLAINED_FAILURE_SHARE;
   return {
@@ -123,16 +127,17 @@ export async function refreshScores({ listings, previous = {}, health = {}, base
 
 function failureLine(failure) {
   const grade = failure.retained ? 'kept previous date and grade' : 'no previous grade';
-  const cause = failure.livenessFailing ? '; also failing liveness' : '';
+  const cause = failure.livenessFailing ? '; also failing liveness'
+    : failure.directError ? `; the site also fails a direct check: ${failure.directError}` : '';
   return `- ${failure.slug}: ${failure.reason} (${grade}${cause})`;
 }
 
 function verdict(result) {
   if (result.complete) return 'Complete.\n';
   const heading = result.acceptable
-    ? 'INCOMPLETE — every remaining failure is a listing that is also failing liveness; the run passes.'
+    ? 'INCOMPLETE — every remaining failure is a site that is also down when checked directly; the run passes.'
     : result.unexplained
-      ? `INCOMPLETE — ${result.unexplained} failure(s) not explained by liveness; successful updates are kept, but the run must fail.`
+      ? `INCOMPLETE — ${result.unexplained} failure(s) where the site itself answers; successful updates are kept, but the run must fail.`
       : `INCOMPLETE — more than ${MAX_EXPLAINED_FAILURE_SHARE * 100}% of listings failed; successful updates are kept, but the run must fail.`;
   return `${heading}\n\n${result.failures.map(failureLine).join('\n')}\n`;
 }

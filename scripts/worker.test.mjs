@@ -10,6 +10,7 @@ import { alternatesFor, negotiate, alternateContentType } from '../worker/negoti
 import { paymentRequirements, paymentRequirementsV1, requirePayment, attachSettlement, __testing as x402 } from '../worker/x402.js';
 import { auditUrl, parseAuditRequest, __testing as audit } from '../worker/audit.js';
 import { __testing as stats } from '../worker/stats.js';
+import { serializeSearchIndex } from '../worker/catalog-text.js';
 import { resolveX402, needsCdpAuth } from './x402-config.mjs';
 import { createCdpAuthHeader, facilitatorHeaders } from '../worker/cdp-auth.js';
 import { handleRevenue, authorizeDashboard, sessionCookie, __testing as revenue } from '../worker/revenue.js';
@@ -1947,6 +1948,7 @@ test('stem matching does not pair short unrelated words', () => {
 });
 
 
+const searchIndexFile = ({ rows, ...header }) => serializeSearchIndex(header, rows);
 const X402_INDEX = {
   fetched: '2026-08-01',
   count: 4,
@@ -1959,7 +1961,7 @@ const X402_INDEX = {
   ],
 };
 const x402Env = {
-  ASSETS: { fetch: async () => new Response(JSON.stringify(X402_INDEX), { headers: { 'content-type': 'application/json' } }) },
+  ASSETS: { fetch: async () => new Response(searchIndexFile(X402_INDEX), { headers: { 'content-type': 'application/json' } }) },
 };
 const x402Get = async (qs) => (await handleCatalogSearch('x402', new URL(`${BASE}/api/x402/search?${qs}`), x402Env, BASE)).json();
 
@@ -1986,7 +1988,7 @@ const withHealth = (health) => ({
           ? new Response(JSON.stringify(health), { headers: { 'content-type': 'application/json' } })
           : new Response('not found', { status: 404 });
       }
-      return new Response(JSON.stringify(X402_INDEX), { headers: { 'content-type': 'application/json' } });
+      return new Response(searchIndexFile(X402_INDEX), { headers: { 'content-type': 'application/json' } });
     },
   },
 });
@@ -2041,7 +2043,7 @@ test('x402 search survives a missing catalog without poisoning later requests', 
         attempts += 1;
         return attempts === 1
           ? new Response('nope', { status: 500 })
-          : new Response(JSON.stringify(X402_INDEX), { headers: { 'content-type': 'application/json' } });
+          : new Response(searchIndexFile(X402_INDEX), { headers: { 'content-type': 'application/json' } });
       },
     },
   };
@@ -2094,7 +2096,7 @@ test('the MCP catalog is scoped honestly and searchable by auth', async () => {
       ['https://c.example/sse', 'c.example', 'io.c/web', 'Web Fetch', 'Fetch a page.', 'sse', 'none'],
     ],
   };
-  const env = { ASSETS: { fetch: async () => new Response(JSON.stringify(index)) } };
+  const env = { ASSETS: { fetch: async () => new Response(searchIndexFile(index)) } };
   const get = async (qs) => (await handleCatalogSearch('mcp', new URL(`${BASE}/api/mcp/search?${qs}`), env, BASE)).json();
 
   discovery.resetCatalog();
@@ -2110,6 +2112,26 @@ test('the MCP catalog is scoped honestly and searchable by auth', async () => {
   assert.equal(st.scope.rule, 'active + latest + remotely callable');
   assert.ok(st.scope.excluded_packages_only > 0);
   assert.match(st.scope.note, /excluded/);
+});
+
+test('the published MCP catalog parts, search index and stats agree', async () => {
+  const load = async (name) => {
+    const text = await readFile(new URL(`../api/mcp/${name}`, import.meta.url), 'utf8');
+    assert.ok(Buffer.byteLength(text) < MAX_ASSET_BYTES, `${name} must stay under the asset size limit`);
+    return JSON.parse(text);
+  };
+  const [manifest, index, st] = await Promise.all(['catalog.json', 'index.json', 'stats.json'].map(load));
+  const parts = {};
+  for (const part of manifest.parts) {
+    const name = part.url.split('/').at(-1);
+    parts[name] = await load(name);
+  }
+  const servers = readCatalogEndpoints(manifest, (name) => parts[name], 'servers');
+  assert.equal(servers.length, manifest.count);
+  assert.equal(index.rows.length, manifest.count);
+  assert.equal(st.remote_endpoints, manifest.count);
+  assert.equal(index.fetched, manifest.fetched);
+  assert.equal(index.rows[0][0], servers[0].url);
 });
 
 test('an unknown catalog is refused rather than guessed at', async () => {

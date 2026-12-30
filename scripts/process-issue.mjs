@@ -283,7 +283,7 @@ writeFileSync(join(ROOT, 'result.md'), [
   `- Listing page: ${html}`,
   `- Listing JSON: ${json}`,
   `- Registry: ${BASE}/api/index.json`,
-  `- Free report (score history, availability, page requests): ${BASE}/owner-report.html?slug=${listing.slug}`,
+  `- Free report (score history, availability, page requests): ${BASE}/owner-report.html?slug=${listing.slug}&from=reply`,
   ...movedMcpNotice(separated),
   '',
   'Verified live in the AI Product Index.',

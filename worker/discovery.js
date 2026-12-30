@@ -1,6 +1,7 @@
 
 import x402Stats from '../api/x402/stats.json' with { type: 'json' };
 import mcpStats from '../api/mcp/stats.json' with { type: 'json' };
+import { candidateRows, minimumSharedPrefix, openSearchIndex } from './catalog-text.js';
 
 const MAX_QUERY = 512;
 const MAX_LIMIT = 50;
@@ -22,7 +23,7 @@ function strength(haystack, term) {
   if (new RegExp(`\\b${escapeRe(term)}\\b`).test(haystack)) return 1;
   if (haystack.includes(term)) return 0.6;
 
-  const floor = Math.max(4, Math.ceil(term.length * 0.6));
+  const floor = minimumSharedPrefix(term);
   for (const word of haystack.split(/[^\p{L}\p{N}]+/u)) {
     if (word.length < floor) continue;
     let i = 0;
@@ -134,7 +135,7 @@ function loadCatalog(env, base, key) {
       const get = (u) => (env?.ASSETS ? env.ASSETS.fetch(new Request(u)) : fetch(u));
       const resp = await get(`${base}/api/${path}/index.json`);
       if (!resp.ok) throw new Error(`catalog unavailable (HTTP ${resp.status})`);
-      const body = await resp.json();
+      const index = openSearchIndex(await resp.text());
 
       let unreachable = new Set();
       let observations = new Map();
@@ -149,7 +150,7 @@ function loadCatalog(env, base, key) {
         }
       } catch { /* liveness is an enrichment, never a dependency */ }
 
-      return { ...body, at: Object.fromEntries(body.fields.map((f, i) => [f, i])), unreachable, observations, probed };
+      return { ...index, at: Object.fromEntries(index.fields.map((f, i) => [f, i])), unreachable, observations, probed };
     })().catch((e) => {
       catalogPromises.delete(key);
       throw e;
@@ -183,8 +184,13 @@ export async function handleCatalogSearch(key, url, env, base) {
     active.push([at[field], op, op === 'lte' ? Number(raw) : raw.toLowerCase()]);
   }
 
+  const exactValues = active.filter(([, op]) => op === 'eq').map(([, , want]) => want);
+  const { rows, partial } = candidateRows(catalog, {
+    terms, host: (p.get('host') ?? '').toLowerCase(), fieldValues: exactValues,
+  });
+
   const scored = [];
-  rows: for (const row of catalog.rows) {
+  rows: for (const row of rows) {
     for (const [i, op, want] of active) {
       const value = row[i];
       if (op === 'lte') {
@@ -228,6 +234,7 @@ export async function handleCatalogSearch(key, url, env, base) {
     ok: true,
     query: q,
     total: scored.length,
+    ...(partial ? { total_is_minimum: true } : {}),
     count: Math.min(scored.length, limit),
     results: scored.slice(0, limit).map(view),
     source: spec.source,

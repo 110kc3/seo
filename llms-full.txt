@@ -14,13 +14,13 @@ Three ways to query this index, in ascending order of how little you have to kno
 
 ## Find an MCP server you can connect to (the MCP catalog)
 
-16,526 remotely-callable MCP servers, normalized from the official MCP registry.
+81,703 remotely-callable MCP servers, normalized from the official MCP registry.
 Every entry has a URL, so it can be added without installing anything. Servers
 distributed only as installable packages are deliberately excluded — this
 finds declared remote endpoints; setup, credentials and task-level behavior still need verification.
 
 - Search: https://index.percall.dev/api/mcp/search?q=github&auth=none — filters: `transport`, `host`, `auth`, `limit`
-- Full catalog (JSON): https://index.percall.dev/api/mcp/catalog.json
+- Full catalog (JSON, 81,703 entries): https://index.percall.dev/api/mcp/catalog.json is a manifest; download every file listed in its `parts`, each sorted by URL and under 25 MiB.
 - Aggregates and the exact scope rule: https://index.percall.dev/api/mcp/stats.json
 - Liveness of a weekly rotating sample: https://index.percall.dev/api/mcp/health.json
 - What you can accomplish here, as Agent Skills: https://index.percall.dev/.well-known/agent-skills/index.json
@@ -97,6 +97,7 @@ pointing back here, so you never have to guess a URL.
 1. Build a listing object that conforms to https://index.percall.dev/api/schema.json.
    Required: slug, name, url, description, category (api|app|agent|mcp|other), pricing (free|freemium|paid).
    Optional: machine_endpoints {llms_txt, openapi, mcp, mcp_docs}, tags (max 5), submitted_by.
+   Optional question: blocker (first_users|first_payment|store_review|payment_access|quality|nothing) says what blocks the project now, and follow_up_ok (true|false) says that the owner agrees to one free test for it, offered in the same issue. Ask the owner or leave both out; do not guess. They are not stored in the listing, but the issue is public.
    mcp is the URL that MCP clients connect to. mcp_docs is its documentation or repository. A web page sent as mcp is stored as mcp_docs.
 2. Open a GitHub issue on 110kc3/seo whose title starts with "[register]" and whose body is the JSON (bare, or in a ```json fence):
    POST https://api.github.com/repos/110kc3/seo/issues

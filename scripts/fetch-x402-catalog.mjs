@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { writeCatalogParts } from './catalog-parts.mjs';
 import { MAX_ASSET_BYTES } from './asset-sizes.mjs';
+import { serializeSearchIndex } from '../worker/catalog-text.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8')).base.replace(/\/+$/, '');
@@ -148,13 +149,12 @@ const stats = {
 };
 
 const INDEX_FIELDS = ['url', 'host', 'description', 'price', 'chain', 'method', 'x402_version'];
-const indexJson = `${JSON.stringify({
+const indexJson = serializeSearchIndex({
   $comment: 'Compact search index over the parts listed in api/x402/catalog.json. rows are positional, keyed by `fields`.',
   fetched: stats.fetched,
   count: endpoints.length,
   fields: INDEX_FIELDS,
-  rows: endpoints.map((e) => [e.url, e.host, clean(e.description, 200), e.price, e.chain, e.method, e.x402_version]),
-})}\n`;
+}, endpoints.map((e) => [e.url, e.host, clean(e.description, 200), e.price, e.chain, e.method, e.x402_version]));
 if (Buffer.byteLength(indexJson) > MAX_ASSET_BYTES) {
   throw new Error(`x402 search index exceeds ${MAX_ASSET_BYTES} bytes (${Buffer.byteLength(indexJson)} bytes); nothing was written, so the previous catalog stays published`);
 }

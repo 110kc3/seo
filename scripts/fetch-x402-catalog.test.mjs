@@ -13,6 +13,8 @@ async function fetchCatalog(t, { total, pageSize, available }) {
   t.after(() => rm(root, { recursive: true, force: true }));
   await cp(join(REPO, 'scripts'), join(root, 'scripts'), { recursive: true });
   await cp(join(REPO, 'site.config.json'), join(root, 'site.config.json'));
+  await mkdir(join(root, 'worker'));
+  await cp(join(REPO, 'worker/catalog-text.js'), join(root, 'worker/catalog-text.js'));
   await mkdir(join(root, 'api/x402'), { recursive: true });
   await writeFile(join(root, 'api/x402/index.json'), 'previous');
   const stub = `globalThis.fetch = async (url) => {

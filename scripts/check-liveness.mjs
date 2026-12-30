@@ -7,7 +7,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const MAX_STRIKES = 3;
 const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 
-async function alive(url, base, fetchImpl, timeoutMs) {
+export async function livenessError(url, base, fetchImpl, timeoutMs) {
   const ctl = new AbortController();
   const timer = setTimeout(() => ctl.abort(), timeoutMs);
   try {
@@ -34,7 +34,7 @@ export async function checkLiveness({ listings, previous = {}, previousWeeks = {
   const failing = [];
   const delisted = [];
   for (const listing of [...listings].sort((a, b) => a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0)) {
-    const err = await alive(listing.url, base, fetchImpl, timeoutMs);
+    const err = await livenessError(listing.url, base, fetchImpl, timeoutMs);
     if (err === null) continue;
     const last = previousWeeks[listing.slug];
     const count = previous[listing.slug];

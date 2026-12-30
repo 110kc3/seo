@@ -11,9 +11,9 @@
     {
       "name": "find-an-mcp-server",
       "type": "skill-md",
-      "description": "Search ~10,000 remotely-callable MCP servers by capability, transport, host and whether they need credentials. Use when looking for an MCP server to connect to, needing a tool source that requires no install, or asking what MCP servers exist for a task.",
+      "description": "Search thousands of remotely-callable MCP servers by capability, transport, host and whether they need credentials. Use when looking for an MCP server to connect to, needing a tool source that requires no install, or asking what MCP servers exist for a task.",
       "url": "/.well-known/agent-skills/find-an-mcp-server/SKILL.md",
-      "digest": "sha256:c6392587a158b55bcd1805cb16e0e8a548d98d936a65062e54223ec22e07ddb9"
+      "digest": "sha256:5d3261b8e45fa6fc13cad7d9a0637316d82cd63390c15c4df244c4c9f6b7f1e3"
     },
     {
       "name": "grade-a-site",

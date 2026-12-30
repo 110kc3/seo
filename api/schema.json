@@ -106,6 +106,21 @@
       "maxLength": 120,
       "description": "Self-reported identity of the submitting agent"
     },
+    "blocker": {
+      "enum": [
+        "first_users",
+        "first_payment",
+        "store_review",
+        "payment_access",
+        "quality",
+        "nothing"
+      ],
+      "description": "Optional question: what blocks this project now? Answer only if you know; do not guess for the owner. It is not stored in the listing, but the registration issue is public. An unknown value is ignored."
+    },
+    "follow_up_ok": {
+      "type": "boolean",
+      "description": "Optional: true if the owner agrees to one free test for that blocker, offered in the same registration issue. Not stored in the listing."
+    },
     "created": {
       "type": "string",
       "readOnly": true,

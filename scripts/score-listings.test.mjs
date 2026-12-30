@@ -1,9 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { refreshScores, scoreSummary } from './score-listings.mjs';
+import { refreshScores as refreshScoresWithDirectCheck, scoreSummary } from './score-listings.mjs';
 import { handleScore, __testing as score } from '../worker/score.js';
 
 const base = 'https://registry.example';
+const refreshScores = (options) => refreshScoresWithDirectCheck({ siteError: async () => null, ...options });
 const token = 'test-operations-token';
 const now = () => new Date('2026-10-03T12:00:00Z');
 const good = { ok: true, score: 100, max_score: 100, letter: 'A', passed: 20, total_checks: 20, check_set: 'v2' };
@@ -91,7 +92,7 @@ test('partial refresh retains old dates, reports missing grades and continues af
   assert.deepEqual(result.scores['site-000'], previous['site-000']);
   assert.equal(result.scores['site-003'].checked, '2026-10-03');
   assert.match(scoreSummary(result), /1\/4 refreshed \(0 on retry\); 1 previous grades retained; 2 without a grade/);
-  assert.match(scoreSummary(result), /3 failure\(s\) not explained by liveness/);
+  assert.match(scoreSummary(result), /3 failure\(s\) where the site itself answers/);
   assert.doesNotMatch(scoreSummary(result), new RegExp(token));
 });
 
@@ -139,6 +140,20 @@ test('failures of listings already failing liveness are reported but do not fail
   assert.match(summary, /site-000: HTTP 502 audit_failed \(no previous grade; also failing liveness\)/);
 });
 
+test('a site that is down when checked directly explains its scoring failure', async () => {
+  const sample = listings.slice(0, 8);
+  const checked = [];
+  const result = await refreshScores({ listings: sample, base, token, now, sleep: noWait,
+    siteError: async (url) => { checked.push(url); return 'HTTP 502'; },
+    fetchImpl: async (url) => targetOf(url) === sample[0].url
+      ? Response.json({ ok: false, code: 'audit_failed', error: 'could not fetch: HTTP 502' }, { status: 502 })
+      : Response.json(good) });
+  assert.deepEqual(checked, [sample[0].url]);
+  assert.equal(result.unexplained, 0);
+  assert.equal(result.acceptable, true);
+  assert.match(scoreSummary(result), /site-000: .*the site also fails a direct check: HTTP 502/);
+});
+
 test('one unexplained failure fails the run even when others are explained', async () => {
   const result = await refreshScores({ listings: listings.slice(0, 8), base, token, now, sleep: noWait,
     health: { [listings[0].slug]: 1 },
@@ -183,13 +198,14 @@ test('CLI publishes partial scores and exits unsuccessfully unless liveness expl
   await cp(new URL('../site.config.json', import.meta.url), join(root, 'site.config.json'));
   await cp(new URL('../package.json', import.meta.url), join(root, 'package.json'));
   await cp(new URL('./validate.mjs', import.meta.url), join(root, 'scripts/validate.mjs'));
+  for (const name of ['survey.mjs', 'check-liveness.mjs', 'week.mjs']) await cp(new URL(`./${name}`, import.meta.url), join(root, 'scripts', name));
   await cp(new URL('./score-history.mjs', import.meta.url), join(root, 'scripts/score-history.mjs'));
   await cp(new URL('./score-listings.mjs', import.meta.url), join(root, 'scripts/score-listings.mjs'));
   await writeFile(join(root, 'listings/old.json'), JSON.stringify(listings[0]));
   await writeFile(join(root, 'listings/new.json'), JSON.stringify(listings[1]));
   const old = { letter: 'B', score: 80, checked: '2026-09-21' };
   await writeFile(join(root, 'scores.json'), JSON.stringify({ 'site-000': old }));
-  await writeFile(join(root, 'fetch.mjs'), `globalThis.fetch = async (url) => new URL(url).searchParams.get('url').endsWith('/0') ? new Response('', {status: 502}) : Response.json(${JSON.stringify(good)});`);
+  await writeFile(join(root, 'fetch.mjs'), `globalThis.fetch = async (url) => !new URL(url).pathname.startsWith('/api/') ? new Response('up') : new URL(url).searchParams.get('url').endsWith('/0') ? new Response('', {status: 502}) : Response.json(${JSON.stringify(good)});`);
   const env = { ...process.env, DASHBOARD_TOKEN: token, SCORE_RETRY_DELAY_MS: '0', GITHUB_OUTPUT: join(root, 'outputs'), GITHUB_STEP_SUMMARY: join(root, 'summary') };
   const result = spawnSync(process.execPath, ['--import', join(root, 'fetch.mjs'), join(root, 'scripts/score-listings.mjs')], { env, encoding: 'utf8' });
   assert.equal(result.status, 1, result.stderr);

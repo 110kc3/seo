@@ -1,4 +1,6 @@
 
+import { BLOCKERS } from './survey.mjs';
+
 export const CATEGORIES = ['api', 'app', 'agent', 'mcp', 'other'];
 export const PRICING = ['free', 'freemium', 'paid'];
 export const ENDPOINT_KEYS = ['llms_txt', 'openapi', 'mcp', 'mcp_docs'];
@@ -12,6 +14,7 @@ export const AGENT_FIELDS = [
   'slug', 'name', 'url', 'description', 'category', 'pricing',
   'machine_endpoints', 'tags', 'submitted_by',
 ];
+export const SURVEY_FIELDS = ['blocker', 'follow_up_ok'];
 export const SERVER_FIELDS = ['created', 'github_user', 'tier', 'updated', 'origin'];
 
 export const ORIGINS = ['self-registered', 'curated', 'seed'];
@@ -70,7 +73,7 @@ export function validate(obj) {
   }
   const errors = [];
   for (const k of Object.keys(obj)) {
-    if (!AGENT_FIELDS.includes(k) && !SERVER_FIELDS.includes(k)) {
+    if (![AGENT_FIELDS, SURVEY_FIELDS, SERVER_FIELDS].some((fields) => fields.includes(k))) {
       errors.push(`unknown field: ${String(k).slice(0, 60)}`);
     }
   }
@@ -197,6 +200,8 @@ export function schemaJson(base) {
       },
       tags: { type: 'array', maxItems: 5, items: { type: 'string', pattern: TAG_RE.source } },
       submitted_by: { type: 'string', minLength: 1, maxLength: 120, description: 'Self-reported identity of the submitting agent' },
+      blocker: { enum: Object.keys(BLOCKERS), description: 'Optional question: what blocks this project now? Answer only if you know; do not guess for the owner. It is not stored in the listing, but the registration issue is public. An unknown value is ignored.' },
+      follow_up_ok: { type: 'boolean', description: 'Optional: true if the owner agrees to one free test for that blocker, offered in the same registration issue. Not stored in the listing.' },
       created: { type: 'string', readOnly: true, description: 'Server-set: acceptance date, YYYY-MM-DD' },
       updated: { type: 'string', readOnly: true, description: 'Server-set: date of the last accepted [update], YYYY-MM-DD' },
       github_user: { type: 'string', readOnly: true, description: 'Server-set: GitHub login that submitted the listing' },

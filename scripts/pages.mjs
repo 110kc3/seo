@@ -395,7 +395,7 @@ sorted as free.</p>`;
   });
 }
 
-export function mcpPage({ base, stats, health }) {
+export function mcpPage({ base, stats, health, parts = null }) {
   const auth = stats.by_auth ?? {};
   const transport = stats.by_transport ?? {};
   const extra = `
@@ -411,9 +411,8 @@ exclusions are the opinion. A server distributed only as an installable package 
 a thing you install; this catalog covers declared remote URLs. A URL may still
 require provider setup, credentials or an account before you can use it.</p>
 <table>
-<thead><tr><th class="wrap">from ${num(stats.scope?.registry_records_seen ?? 0)} registry records</th><th class="num">excluded</th></tr></thead>
+<thead><tr><th class="wrap">from ${num(stats.scope?.registry_records_seen ?? 0)} latest-version registry records</th><th class="num">excluded</th></tr></thead>
 <tbody>
-<tr><td class="wrap">superseded by a newer version</td><td class="num">${num(stats.scope?.excluded_superseded ?? 0)}</td></tr>
 <tr><td class="wrap">marked inactive</td><td class="num">${num(stats.scope?.excluded_inactive ?? 0)}</td></tr>
 <tr><td class="wrap">package-only, no remote URL</td><td class="num">${num(stats.scope?.excluded_packages_only ?? 0)}</td></tr>
 </tbody></table>
@@ -432,6 +431,7 @@ ${Object.entries(auth).sort((a, b) => b[1] - a[1]).map(([k, v], i) => {
     kind: 'mcp',
     stats,
     health,
+    parts,
     title: 'Find a remote MCP endpoint',
     lede: `${num(stats.remote_endpoints)} declared remote MCP endpoints across ${num(stats.hosts)} hosts, with authentication and transport details. A rotating sample is probed weekly; individual availability and tool behavior remain unverified.`,
     searchPath: '/api/mcp/search',

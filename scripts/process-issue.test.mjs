@@ -87,6 +87,16 @@ test('register writes the listing, the reply and the workflow outputs', async ()
   assert.match(r.output, /verb=Add/);
 });
 
+test('survey answers never reach the listing and a bad answer does not reject it', async () => {
+  for (const survey of [{ blocker: 'first_users', follow_up_ok: true }, { blocker: 'something else', follow_up_ok: 'maybe' }]) {
+    const dir = await sandbox();
+    const r = await run(dir, issue(listing(survey)));
+    assert.equal(r.code, 0, r.result);
+    const written = JSON.parse(await readFile(join(dir, 'listings', 'test-product.json'), 'utf8'));
+    assert.equal('blocker' in written || 'follow_up_ok' in written, false);
+  }
+});
+
 test('a repository sent as the mcp endpoint is stored as documentation and explained', async () => {
   const dir = await sandbox();
   const repository = 'https://github.com/owner/server';
@@ -96,7 +106,7 @@ test('a repository sent as the mcp endpoint is stored as documentation and expla
   const written = JSON.parse(await readFile(join(dir, 'listings', 'test-product.json'), 'utf8'));
   assert.deepEqual(written.machine_endpoints, { mcp_docs: repository });
   assert.match(r.result, /stored as `mcp_docs`/);
-  assert.match(r.result, /owner-report\.html\?slug=test-product/);
+  assert.match(r.result, /owner-report\.html\?slug=test-product&from=reply/);
 });
 
 test('a dropped mcp URL is not reported as stored', async () => {

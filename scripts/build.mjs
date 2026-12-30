@@ -278,7 +278,7 @@ if (x402Stats) {
   pagePaths.push(['/x402.html', x402Stats.fetched]);
 }
 if (mcpStats) {
-  writeFileSync(join(ROOT, 'mcp-servers.html'), mcpPage({ base: BASE, stats: mcpStats, health: mcpHealth }));
+  writeFileSync(join(ROOT, 'mcp-servers.html'), mcpPage({ base: BASE, stats: mcpStats, health: mcpHealth, parts: readJson('api/mcp/catalog.json')?.parts }));
   pagePaths.push(['/mcp-servers.html', mcpStats.fetched]);
 }
 if (Object.keys(scores).length) {

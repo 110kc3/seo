@@ -24,10 +24,10 @@ export function splitIntoParts(endpoints, budgetBytes = PART_BUDGET_BYTES) {
   return parts;
 }
 
-export function serializePart(header, endpoints) {
-  const lines = endpoints.map((endpoint) => JSON.stringify(endpoint)).join(',\n');
+export function serializePart(header, entries, entriesKey = 'endpoints') {
+  const lines = entries.map((entry) => JSON.stringify(entry)).join(',\n');
   const head = JSON.stringify(header).slice(0, -1);
-  return `${head},"endpoints":[\n${lines}\n]}\n`;
+  return `${head},"${entriesKey}":[\n${lines}\n]}\n`;
 }
 
 export function catalogManifest({ comment, source, sourceUrl, fetched, publicBase, parts }) {
@@ -46,7 +46,7 @@ export function catalogManifest({ comment, source, sourceUrl, fetched, publicBas
   };
 }
 
-export function writeCatalogParts(dir, { comment, source, sourceUrl, fetched, publicBase, endpoints, budgetBytes }) {
+export function writeCatalogParts(dir, { comment, source, sourceUrl, fetched, publicBase, endpoints, budgetBytes, entriesKey }) {
   const parts = splitIntoParts(endpoints, budgetBytes);
   const keep = new Set(parts.map((_, index) => partFileName(index + 1)));
   for (const name of readdirSync(dir)) {
@@ -61,13 +61,13 @@ export function writeCatalogParts(dir, { comment, source, sourceUrl, fetched, pu
       of: parts.length,
       count: partEndpoints.length,
     };
-    writeFileSync(join(dir, partFileName(index + 1)), serializePart(header, partEndpoints));
+    writeFileSync(join(dir, partFileName(index + 1)), serializePart(header, partEndpoints, entriesKey));
   });
   const manifest = catalogManifest({ comment, source, sourceUrl, fetched, publicBase, parts });
   writeFileSync(join(dir, 'catalog.json'), `${JSON.stringify(manifest, null, 2)}\n`);
   return manifest;
 }
 
-export function readCatalogEndpoints(manifest, readPart) {
-  return manifest.parts.flatMap((part) => readPart(part.url.split('/').at(-1)).endpoints);
+export function readCatalogEndpoints(manifest, readPart, entriesKey = 'endpoints') {
+  return manifest.parts.flatMap((part) => readPart(part.url.split('/').at(-1))[entriesKey]);
 }

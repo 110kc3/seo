@@ -1,6 +1,6 @@
 ---
 name: find-an-mcp-server
-description: Search ~10,000 remotely-callable MCP servers by capability, transport, host and whether they need credentials. Use when looking for an MCP server to connect to, needing a tool source that requires no install, or asking what MCP servers exist for a task.
+description: Search thousands of remotely-callable MCP servers by capability, transport, host and whether they need credentials. Use when looking for an MCP server to connect to, needing a tool source that requires no install, or asking what MCP servers exist for a task.
 ---
 
 # Find an MCP server you can connect to right now
@@ -22,7 +22,8 @@ GET https://index.percall.dev/api/mcp/search?q=github&auth=none
 | `host` | substring match on hostname |
 | `limit` | results to return |
 
-Full catalog: `https://index.percall.dev/api/mcp/catalog.json`.
+Full catalog: `https://index.percall.dev/api/mcp/catalog.json` is a manifest; download every file in its `parts`.
+A very broad query is ranked over part of the catalog and returns `total_is_minimum: true`; add a word or a filter.
 Aggregates and the exact scope rule: `https://index.percall.dev/api/mcp/stats.json`.
 
 ## The scope rule is the opinion

@@ -71,7 +71,7 @@ export function catalogBrowser(config, render) {
         out.innerHTML = render(data.results, config.columns, config.kind);
         const summary = document.createElement('p');
         summary.className = 'meta';
-        summary.textContent = data.results.length + ' of ' + data.total + ' matches shown. '
+        summary.textContent = data.results.length + ' of ' + (data.total_is_minimum ? 'at least ' : '') + data.total + ' matches shown. '
           + 'Unverified and failed endpoints stay visible. A response does not prove a tool works or that authorization will succeed.';
         out.prepend(summary);
       }

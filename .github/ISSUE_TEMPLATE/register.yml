@@ -19,3 +19,25 @@ body:
         }
     validations:
       required: true
+  - type: dropdown
+    id: blocker
+    attributes:
+      label: What blocks this project now?
+      description: "Optional. Not shown on the listing, but this issue is public. In JSON, use the field `blocker`."
+      options:
+        - Getting the first users
+        - Getting the first payment
+        - A store or plugin review rejected it
+        - Payment or account access faults
+        - Quality or reliability of the results
+        - Nothing blocks it
+    validations:
+      required: false
+  - type: checkboxes
+    id: follow_up
+    attributes:
+      label: One free test
+      description: Optional.
+      options:
+        - label: You may reply in this issue with one free test for this.
+          required: false

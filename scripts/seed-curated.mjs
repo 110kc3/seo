@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { validate } from './validate.mjs';
 import { isMcpPage } from './mcp-endpoint.mjs';
+import { readCatalogEndpoints } from './catalog-parts.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const LIMIT = Number(process.argv[process.argv.indexOf('--limit') + 1]) || 30;
@@ -38,7 +39,9 @@ if (!existsSync(catalogPath)) {
   console.error('api/mcp/catalog.json is missing — run scripts/fetch-mcp-catalog.mjs first');
   process.exit(2);
 }
-const catalog = JSON.parse(readFileSync(catalogPath, 'utf8'));
+const catalogManifest = JSON.parse(readFileSync(catalogPath, 'utf8'));
+const readPart = (name) => JSON.parse(readFileSync(join(dirname(catalogPath), name), 'utf8'));
+const catalog = { servers: readCatalogEndpoints(catalogManifest, readPart, 'servers') };
 
 const existing = new Set(readdirSync(join(ROOT, 'listings')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)));
 const existingUrls = new Set(

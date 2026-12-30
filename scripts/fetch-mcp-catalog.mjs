@@ -1,46 +1,59 @@
-
-import { writeFileSync, mkdirSync, statSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { MAX_ASSET_BYTES } from './asset-sizes.mjs';
+import { writeCatalogParts } from './catalog-parts.mjs';
+import { serializeSearchIndex } from '../worker/catalog-text.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const BASE = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8')).base.replace(/\/+$/, '');
 const REGISTRY = 'https://registry.modelcontextprotocol.io/v0/servers';
 const PAGE = 100;
-const MAX_PAGES = 1000;
+const MAX_PAGES = 10_000;
+const ATTEMPTS = 4;
+const RETRY_DELAY_MS = Number(process.env.CATALOG_RETRY_DELAY_MS ?? 5000);
 const OFFICIAL = 'io.modelcontextprotocol.registry/official';
 
 const clean = (s, max) => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, max);
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-async function page(cursor) {
+async function requestPage(cursor) {
   const url = new URL(REGISTRY);
   url.searchParams.set('limit', String(PAGE));
+  url.searchParams.set('version', 'latest');
   if (cursor) url.searchParams.set('cursor', cursor);
-  const resp = await fetch(url, { headers: { accept: 'application/json', 'user-agent': 'ai-product-index-catalog' } });
+  const resp = await fetch(url, {
+    headers: { accept: 'application/json', 'user-agent': 'ai-product-index-catalog' },
+    signal: AbortSignal.timeout(30_000),
+  });
   if (!resp.ok) throw new Error(`registry HTTP ${resp.status}`);
   return resp.json();
 }
 
+async function page(cursor) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      return await requestPage(cursor);
+    } catch (error) {
+      if (attempt === ATTEMPTS) throw error;
+      await wait(RETRY_DELAY_MS * attempt);
+    }
+  }
+}
 
 const raw = [];
 let cursor = '';
 for (let i = 0; i < MAX_PAGES; i += 1) {
   const body = await page(cursor);
   raw.push(...(body.servers ?? []));
-  process.stderr.write(`\rfetched ${raw.length}`);
   cursor = body.metadata?.nextCursor ?? '';
   if (!cursor) break;
 }
-process.stderr.write('\n');
 
-if (cursor) {
-  console.error(`\nERROR: stopped at the ${MAX_PAGES}-page cap with more records available.`);
-  console.error('The catalog would be incomplete. Raise MAX_PAGES and re-run.');
-  process.exit(1);
+if (cursor || raw.length === 0) {
+  throw new Error(`the registry listing is incomplete after ${raw.length} records; nothing was written, so the previous catalog stays published`);
 }
 
-
-let notLatest = 0;
 let inactive = 0;
 let packagesOnly = 0;
 const byUrl = new Map();
@@ -48,7 +61,7 @@ const byUrl = new Map();
 for (const item of raw) {
   const meta = item._meta?.[OFFICIAL] ?? {};
   const server = item.server ?? {};
-  if (meta.isLatest !== true) { notLatest += 1; continue; }
+  if (meta.isLatest !== true) continue;
   if (meta.status !== 'active') { inactive += 1; continue; }
 
   const remotes = Array.isArray(server.remotes) ? server.remotes : [];
@@ -96,7 +109,6 @@ const stats = {
   scope: {
     rule: 'active + latest + remotely callable',
     registry_records_seen: raw.length,
-    excluded_superseded: notLatest,
     excluded_inactive: inactive,
     excluded_packages_only: packagesOnly,
     note: 'Servers distributed only as installable packages are excluded: this catalog answers "what can an agent call right now", not "what exists".',
@@ -106,39 +118,32 @@ const stats = {
   top_hosts: hosts.slice(0, 25).map(([host, count]) => ({ host, endpoints: count })),
 };
 
-mkdirSync(join(ROOT, 'api', 'mcp'), { recursive: true });
-const mcpCatalogPayload = {
-  $comment: 'Remotely-callable MCP servers, normalized from the official MCP registry so they can be searched. Scope is active + latest + has a remote URL; package-only servers are excluded and counted in stats.json. The facts belong to the server authors. Refreshed weekly; to have an entry corrected or removed, open an issue at https://github.com/110kc3/seo/issues.',
-  source: stats.source,
-  source_url: REGISTRY,
-  fetched: stats.fetched,
-  count: servers.length,
-  servers,
-};
-
-let mcpCatalogJson = `${JSON.stringify(mcpCatalogPayload, null, 1)}\n`;
-if (Buffer.byteLength(mcpCatalogJson) > MAX_ASSET_BYTES) {
-  mcpCatalogJson = `${JSON.stringify(mcpCatalogPayload)}\n`;
-}
-if (Buffer.byteLength(mcpCatalogJson) > MAX_ASSET_BYTES) {
-  throw new Error(`mcp catalog exceeds ${MAX_ASSET_BYTES} bytes limit (${Buffer.byteLength(mcpCatalogJson)} bytes)`);
-}
-
-writeFileSync(join(ROOT, 'api', 'mcp', 'catalog.json'), mcpCatalogJson);
-
-writeFileSync(join(ROOT, 'api', 'mcp', 'stats.json'), `${JSON.stringify(stats, null, 2)}\n`);
-
 const INDEX_FIELDS = ['url', 'host', 'name', 'title', 'description', 'transport', 'auth'];
-writeFileSync(join(ROOT, 'api', 'mcp', 'index.json'), `${JSON.stringify({
-  $comment: 'Compact search index over api/mcp/catalog.json. rows are positional, keyed by `fields`.',
+const indexJson = serializeSearchIndex({
+  $comment: 'Compact search index over the parts listed in api/mcp/catalog.json. rows are positional, keyed by `fields`.',
   fetched: stats.fetched,
   count: servers.length,
   fields: INDEX_FIELDS,
-  rows: servers.map((s) => [s.url, s.host, s.name, s.title, clean(s.description, 200), s.transport, s.auth]),
-})}\n`);
+}, servers.map((s) => [s.url, s.host, s.name, s.title, clean(s.description, 200), s.transport, s.auth]));
+if (Buffer.byteLength(indexJson) > MAX_ASSET_BYTES) {
+  throw new Error(`mcp search index exceeds ${MAX_ASSET_BYTES} bytes (${Buffer.byteLength(indexJson)} bytes); nothing was written, so the previous catalog stays published`);
+}
 
-const mb = (p) => (statSync(join(ROOT, p)).size / 1048576).toFixed(2);
-console.log(`mcp catalog: ${servers.length} remote endpoints across ${hosts.length} hosts`);
-console.log(`  scope: ${raw.length} records seen · ${notLatest} superseded · ${inactive} inactive · ${packagesOnly} package-only (excluded)`);
+const catalogDir = join(ROOT, 'api', 'mcp');
+mkdirSync(catalogDir, { recursive: true });
+const manifest = writeCatalogParts(catalogDir, {
+  comment: 'Remotely-callable MCP servers, normalized from the official MCP registry so they can be searched. Scope is active + latest + has a remote URL; package-only servers are excluded and counted in stats.json. The facts belong to the server authors. Refreshed weekly; to have an entry corrected or removed, open an issue at https://github.com/110kc3/seo/issues. The servers are split across the files listed in `parts`, sorted by URL, so each file stays under the hosting size limit.',
+  source: stats.source,
+  sourceUrl: REGISTRY,
+  fetched: stats.fetched,
+  publicBase: `${BASE}/api/mcp`,
+  endpoints: servers,
+  entriesKey: 'servers',
+});
+writeFileSync(join(catalogDir, 'stats.json'), `${JSON.stringify(stats, null, 2)}\n`);
+writeFileSync(join(catalogDir, 'index.json'), indexJson);
+
+console.log(`mcp catalog: ${servers.length} remote endpoints across ${hosts.length} hosts in ${manifest.parts.length} part(s)`);
+console.log(`  scope: ${raw.length} latest records seen · ${inactive} inactive · ${packagesOnly} package-only (excluded)`);
 console.log(`  auth:  ${Object.entries(stats.by_auth).map(([k, v]) => `${k} ${v}`).join(', ')}`);
-console.log(`  wrote api/mcp/catalog.json (${mb('api/mcp/catalog.json')} MB) and index.json (${mb('api/mcp/index.json')} MB)`);
+console.log(`  search index ${(Buffer.byteLength(indexJson) / 1048576).toFixed(1)} MB`);

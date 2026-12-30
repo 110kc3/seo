@@ -92,7 +92,7 @@ function record(env, request, url, clientType, status) {
   try {
     env.ANALYTICS.writeDataPoint({
       blobs: [
-        classifyPath(url.pathname, { apex: isApexRoot(url) }),
+        classifyPath(url.pathname, { apex: isApexRoot(url), fromReply: url.searchParams.get('from') === 'reply' }),
         clientType,
         request.method,
         `${Math.floor(status / 100)}xx`,

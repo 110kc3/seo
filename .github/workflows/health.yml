@@ -213,5 +213,9 @@ jobs:
       - name: Report incomplete scoring
         if: always() && (steps.score.outcome == 'failure' || steps.commit.outputs.scoring_failed == 'true')
         run: |
-          echo "::error::Registry scoring had failures not explained by liveness, or too many failures overall; see the score refresh job summary. Previous successful grades were retained with their original dates."
+          echo "::error::Registry scoring failed for sites that answer directly, or for too many listings; see the score refresh job summary. Previous successful grades were retained with their original dates."
           exit 1
+
+      - name: Report stale catalogs
+        if: always()
+        run: node scripts/catalog-age.mjs

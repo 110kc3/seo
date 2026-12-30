@@ -269,6 +269,10 @@ no thin page per listing is generated. The report is public, like the data behin
   within one check set.
 - Telemetry stores a slug only for a listing page or report that returned 200 or 304.
   Recording started on 24 December 2026; earlier traffic cannot be recovered.
+- The registration reply links to the report with `from=reply`, counted as `owner_report_reply`.
+  Public listing pages link to the report too, and crawlers follow them, so `owner_report`
+  does not show owner interest. Crawlers can also read the public issue: treat the new count
+  as an upper limit.
 - Report views use their own path buckets, so opening a report does not raise the count that
   it shows.
 - An update that changes the hostname (`www.` is ignored) clears the score, history and health of the old site.
@@ -392,7 +396,10 @@ days later.
 `scripts/score-listings.mjs` therefore retries every first-pass failure once after a
 30-second pause (`SCORE_RETRY_DELAY_MS` overrides it, for tests). A failure that
 remains is *explained* when `health.json` already records a liveness strike for that
-listing; the liveness step runs first. The run fails when any remaining failure is
+listing; the liveness step runs first. Since 30 December it is also *explained* when the site
+fails a direct request from the runner at that moment: `autotasker` passed liveness on
+28 December, then returned HTTP 502 to both scoring attempts and failed the run. A site that
+answers directly while our score fails still counts as our fault. The run fails when any remaining failure is
 unexplained, or when explained failures exceed a quarter of all listings, which
 points to a problem on our side rather than on the targets. The job summary always
 lists every remaining failure with its HTTP status and the Worker's error `code`, and
@@ -423,6 +430,45 @@ page links the manifest and every part, and its schema.org `Dataset` lists one
 the earlier 60-page bound would have cut the catalog off without an error. The offset follows
 the number of endpoints received, because the API may return shorter pages than requested.
 A result below 90% of the reported total fails the step and leaves the previous catalog.
+
+### MCP catalog parts and complete refresh — 2026-12-30
+
+The MCP catalog stood still from 7 September to 30 December. The fetch read every version of
+every server and stopped at 1,000 pages; the step is `continue-on-error`, so the weekly run
+hid the failure. The fetch now asks the registry for `version=latest`, follows the cursor to
+the end and tries each page four times. The published catalog went from 16,526 to 81,703
+endpoints. `api/mcp/catalog.json` is therefore a manifest with `catalog-N.json` parts, as for
+x402, with the entries under `servers`. `stats.json` no longer counts superseded versions,
+because the fetch does not read them.
+
+`scripts/catalog-age.mjs` is the last step of the weekly run. It fails the run when the
+published x402 or MCP catalog is 14 or more days old, so one missed week is tolerated.
+
+### Catalog search over text — 2026-12-30
+
+Search parsed the whole index and scored every row. On 30 December this exceeded the Worker
+CPU limit (Cloudflare error 1102) for 13 of 15 x402 queries and 4 of 15 MCP queries.
+
+`worker/catalog-text.js` keeps the index as text. `index.json` is still valid JSON, but it
+has one row per line and only ASCII characters (other characters are `\u` escapes), which
+halves its memory. A search finds the lines that contain the required prefix of a term with
+one regular expression, and parses and scores only those lines. The prefix is the shortest
+one that `strength()` accepts, so a query within the row limit returns the same results as
+a full scan. Both fetch scripts must write the index with `serializeSearchIndex`.
+
+At most 3,000 rows per term are scored. For a broader query, rare terms choose the rows and
+common terms only rank them. If every term is common, rows with a field that starts with the
+term come first. Such an answer has `total_is_minimum: true`, and its order covers only the
+scored rows. The same applies to a price filter without words.
+
+### Registration question — 2026-12-30
+
+Registration accepts two optional answers: `blocker` and `follow_up_ok`. The issue form asks
+the same questions. The answers stay in the public issue and are never written to a listing.
+An unknown answer is ignored, so the question cannot reject a registration.
+`scripts/survey.mjs` owns the answer list; `node scripts/survey-report.mjs YYYY-MM-DD` counts
+accounts per answer with the `gh` login. An answer can come from an agent, so it selects what
+to test and does not prove demand.
 
 ## Data stores
 

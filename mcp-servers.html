@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Find a remote MCP endpoint — AI Product Index</title>
-<meta name="description" content="16,526 declared remote MCP endpoints across 11,899 hosts, with authentication and transport details. A rotating sample is probed weekly; individual…">
+<meta name="description" content="81,703 declared remote MCP endpoints across 63,004 hosts, with authentication and transport details. A rotating sample is probed weekly; individual…">
 
 <link rel="canonical" href="https://index.percall.dev/mcp-servers.html">
 <link rel="alternate" type="text/markdown" href="./llms.txt" title="llms.txt (agent-readable index)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Find a remote MCP endpoint — AI Product Index">
-<meta property="og:description" content="16,526 declared remote MCP endpoints across 11,899 hosts, with authentication and transport details. A rotating sample is probed weekly; individual…">
+<meta property="og:description" content="81,703 declared remote MCP endpoints across 63,004 hosts, with authentication and transport details. A rotating sample is probed weekly; individual…">
 <meta property="og:url" content="https://index.percall.dev/mcp-servers.html">
 <meta property="og:image" content="https://index.percall.dev/assets/og.png">
 <script type="application/ld+json">
@@ -18,7 +18,7 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "Find a remote MCP endpoint",
-  "description": "16,526 declared remote MCP endpoints across 11,899 hosts, with authentication and transport details. A rotating sample is probed weekly; individual availability and tool behavior remain unverified.",
+  "description": "81,703 declared remote MCP endpoints across 63,004 hosts, with authentication and transport details. A rotating sample is probed weekly; individual availability and tool behavior remain unverified.",
   "url": "https://index.percall.dev/mcp-servers.html",
   "creator": {
     "@type": "Organization",
@@ -26,12 +26,22 @@
     "url": "https://index.percall.dev/"
   },
   "isBasedOn": "https://registry.modelcontextprotocol.io/v0/servers",
-  "dateModified": "2026-09-07",
+  "dateModified": "2026-12-30",
   "distribution": [
     {
       "@type": "DataDownload",
       "encodingFormat": "application/json",
-      "contentUrl": "https://index.percall.dev/api/mcp/catalog.json"
+      "contentUrl": "https://index.percall.dev/api/mcp/catalog-1.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://index.percall.dev/api/mcp/catalog-2.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://index.percall.dev/api/mcp/catalog-3.json"
     }
   ]
 }
@@ -84,31 +94,30 @@
   .health { border-left:3px solid var(--accent); padding-left:.7rem; }
 </style>
 <h1>Find a remote MCP endpoint</h1>
-<p class="lede">16,526 declared remote MCP endpoints across 11,899 hosts, with authentication and transport details. A rotating sample is probed weekly; individual availability and tool behavior remain unverified.</p>
-<p class="meta">Mirrored from <a href="https://registry.modelcontextprotocol.io/v0/servers">Official MCP Registry</a> on 2026-09-07, liveness probed 2026-12-28.
+<p class="lede">81,703 declared remote MCP endpoints across 63,004 hosts, with authentication and transport details. A rotating sample is probed weekly; individual availability and tool behavior remain unverified.</p>
+<p class="meta">Mirrored from <a href="https://registry.modelcontextprotocol.io/v0/servers">Official MCP Registry</a> on 2026-12-30, liveness probed 2026-12-28.
 Raw: <a href="https://index.percall.dev/api/mcp/stats.json">stats.json</a> ·
-<a href="https://index.percall.dev/api/mcp/catalog.json">catalog.json</a> · <a href="https://index.percall.dev/api/mcp/health.json">health.json</a>.</p>
+<a href="https://index.percall.dev/api/mcp/catalog.json">catalog.json</a> (manifest of 3 parts: <a href="https://index.percall.dev/api/mcp/catalog-1.json">catalog-1.json</a> · <a href="https://index.percall.dev/api/mcp/catalog-2.json">catalog-2.json</a> · <a href="https://index.percall.dev/api/mcp/catalog-3.json">catalog-3.json</a>) · <a href="https://index.percall.dev/api/mcp/health.json">health.json</a>.</p>
 
 
-<div class="cards"><div class="card"><div class="n">16,526</div><div class="k">declared remote endpoints</div></div><div class="card"><div class="n">11,899</div><div class="k">distinct hosts</div></div><div class="card"><div class="n">13,469</div><div class="k">declare no credentials</div></div><div class="card"><div class="n">88.3%</div><div class="k">responded in latest sample</div></div></div>
+<div class="cards"><div class="card"><div class="n">81,703</div><div class="k">declared remote endpoints</div></div><div class="card"><div class="n">63,004</div><div class="k">distinct hosts</div></div><div class="card"><div class="n">67,433</div><div class="k">declare no credentials</div></div><div class="card"><div class="n">88.3%</div><div class="k">responded in latest sample</div></div></div>
 <h2>What is in scope</h2>
 <p>The rule is <strong>active + latest + remotely callable</strong>, and the
 exclusions are the opinion. A server distributed only as an installable package is
 a thing you install; this catalog covers declared remote URLs. A URL may still
 require provider setup, credentials or an account before you can use it.</p>
 <table>
-<thead><tr><th class="wrap">from 94,665 registry records</th><th class="num">excluded</th></tr></thead>
+<thead><tr><th class="wrap">from 112,283 latest-version registry records</th><th class="num">excluded</th></tr></thead>
 <tbody>
-<tr><td class="wrap">superseded by a newer version</td><td class="num">66,430</td></tr>
-<tr><td class="wrap">marked inactive</td><td class="num">317</td></tr>
-<tr><td class="wrap">package-only, no remote URL</td><td class="num">11,801</td></tr>
+<tr><td class="wrap">marked inactive</td><td class="num">1,719</td></tr>
+<tr><td class="wrap">package-only, no remote URL</td><td class="num">29,538</td></tr>
 </tbody></table>
 <h2>Credentials and transport</h2>
 <table>
 <thead><tr><th>auth</th><th class="num">servers</th><th>transport</th><th class="num">servers</th></tr></thead>
 <tbody>
-<tr><td>none</td><td class="num">13,469</td><td>streamable-http</td><td class="num">15,460</td></tr>
-<tr><td>required</td><td class="num">3,057</td><td>sse</td><td class="num">1,066</td></tr>
+<tr><td>none</td><td class="num">67,433</td><td>streamable-http</td><td class="num">80,530</td></tr>
+<tr><td>required</td><td class="num">14,270</td><td>sse</td><td class="num">1,173</td></tr>
 </tbody></table>
 
 <h2>Find an endpoint</h2>
@@ -153,7 +162,7 @@ require provider setup, credentials or an account before you can use it.</p>
         out.innerHTML = render(data.results, config.columns, config.kind);
         const summary = document.createElement('p');
         summary.className = 'meta';
-        summary.textContent = data.results.length + ' of ' + data.total + ' matches shown. '
+        summary.textContent = data.results.length + ' of ' + (data.total_is_minimum ? 'at least ' : '') + data.total + ' matches shown. '
           + 'Unverified and failed endpoints stay visible. A response does not prove a tool works or that authorization will succeed.';
         out.prepend(summary);
       }
@@ -221,160 +230,160 @@ that authentication, payment or a tool operation will succeed.</p>
 <li>Inspect the offered tools and permissions before running anything. This directory has not verified their task-level behavior.</li></ol>
 
 <h2>The 25 largest operators</h2>
-<p>Concentration is the thing the headline count hides: 16,526 endpoints across
-11,899 hosts means the typical operator publishes a handful, and a few publish thousands.</p>
+<p>Concentration is the thing the headline count hides: 81,703 endpoints across
+63,004 hosts means the typical operator publishes a handful, and a few publish thousands.</p>
 <table>
 <thead><tr><th class="num">#</th><th class="wrap">host</th><th class="num">endpoints</th><th></th></tr></thead>
 <tbody>
 <tr>
     <td class="num">1</td>
-    <td class="wrap">gateway.pipeworx.io</td>
-    <td class="num">1,314</td>
+    <td class="wrap">mcp.apify.com</td>
+    <td class="num">2,761</td>
     <td><div class="bar"><i style="width:100%"></i></div></td>
   </tr>
 <tr>
     <td class="num">2</td>
-    <td class="wrap">api.mcp.ai</td>
-    <td class="num">1,115</td>
-    <td><div class="bar"><i style="width:85%"></i></div></td>
+    <td class="wrap">agent-observatory-sensor.nolimit-observatory.workers.dev</td>
+    <td class="num">2,365</td>
+    <td><div class="bar"><i style="width:86%"></i></div></td>
   </tr>
 <tr>
     <td class="num">3</td>
-    <td class="wrap">api.m2mcent.com</td>
-    <td class="num">276</td>
-    <td><div class="bar"><i style="width:21%"></i></div></td>
+    <td class="wrap">gateway.pipeworx.io</td>
+    <td class="num">2,274</td>
+    <td><div class="bar"><i style="width:82%"></i></div></td>
   </tr>
 <tr>
     <td class="num">4</td>
-    <td class="wrap">server.smithery.ai</td>
-    <td class="num">216</td>
-    <td><div class="bar"><i style="width:16%"></i></div></td>
+    <td class="wrap">api.mcp.ai</td>
+    <td class="num">1,131</td>
+    <td><div class="bar"><i style="width:41%"></i></div></td>
   </tr>
 <tr>
     <td class="num">5</td>
-    <td class="wrap">mcp.apify.com</td>
-    <td class="num">107</td>
-    <td><div class="bar"><i style="width:8%"></i></div></td>
+    <td class="wrap">cotlet.dev</td>
+    <td class="num">982</td>
+    <td><div class="bar"><i style="width:36%"></i></div></td>
   </tr>
 <tr>
     <td class="num">6</td>
-    <td class="wrap">agent-observatory-sensor.nolimit-observatory.workers.dev</td>
-    <td class="num">103</td>
-    <td><div class="bar"><i style="width:8%"></i></div></td>
+    <td class="wrap">apick.app</td>
+    <td class="num">648</td>
+    <td><div class="bar"><i style="width:23%"></i></div></td>
   </tr>
 <tr>
     <td class="num">7</td>
-    <td class="wrap">openings-vote-drilling-initially.trycloudflare.com</td>
-    <td class="num">90</td>
-    <td><div class="bar"><i style="width:7%"></i></div></td>
+    <td class="wrap">api.m2mcent.com</td>
+    <td class="num">277</td>
+    <td><div class="bar"><i style="width:10%"></i></div></td>
   </tr>
 <tr>
     <td class="num">8</td>
-    <td class="wrap">tooloracle.io</td>
-    <td class="num">57</td>
-    <td><div class="bar"><i style="width:4%"></i></div></td>
+    <td class="wrap">a2awire.com</td>
+    <td class="num">243</td>
+    <td><div class="bar"><i style="width:9%"></i></div></td>
   </tr>
 <tr>
     <td class="num">9</td>
-    <td class="wrap">api.lazy-mac.com</td>
-    <td class="num">54</td>
-    <td><div class="bar"><i style="width:4%"></i></div></td>
+    <td class="wrap">server.smithery.ai</td>
+    <td class="num">214</td>
+    <td><div class="bar"><i style="width:8%"></i></div></td>
   </tr>
 <tr>
     <td class="num">10</td>
-    <td class="wrap">mcp.jojapi.com</td>
-    <td class="num">49</td>
-    <td><div class="bar"><i style="width:4%"></i></div></td>
+    <td class="wrap">mcp.mambabuilt.com</td>
+    <td class="num">200</td>
+    <td><div class="bar"><i style="width:7%"></i></div></td>
   </tr>
 <tr>
     <td class="num">11</td>
-    <td class="wrap">a2awire.com</td>
-    <td class="num">44</td>
-    <td><div class="bar"><i style="width:3%"></i></div></td>
+    <td class="wrap">api.universalmcp.app</td>
+    <td class="num">199</td>
+    <td><div class="bar"><i style="width:7%"></i></div></td>
   </tr>
 <tr>
     <td class="num">12</td>
-    <td class="wrap">api.meok.ai</td>
-    <td class="num">39</td>
-    <td><div class="bar"><i style="width:3%"></i></div></td>
+    <td class="wrap">www.brainiac.software</td>
+    <td class="num">147</td>
+    <td><div class="bar"><i style="width:5%"></i></div></td>
   </tr>
 <tr>
     <td class="num">13</td>
-    <td class="wrap">mcp.olyport.com</td>
-    <td class="num">38</td>
-    <td><div class="bar"><i style="width:3%"></i></div></td>
+    <td class="wrap">mcp.tryus.me</td>
+    <td class="num">146</td>
+    <td><div class="bar"><i style="width:5%"></i></div></td>
   </tr>
 <tr>
     <td class="num">14</td>
-    <td class="wrap">nexgendata-mcp-proxy.steve-corbeil.workers.dev</td>
-    <td class="num">33</td>
-    <td><div class="bar"><i style="width:3%"></i></div></td>
+    <td class="wrap">atoms.pipavia.com</td>
+    <td class="num">145</td>
+    <td><div class="bar"><i style="width:5%"></i></div></td>
   </tr>
 <tr>
     <td class="num">15</td>
-    <td class="wrap">antibody-package-occasional-floppy.trycloudflare.com</td>
-    <td class="num">30</td>
-    <td><div class="bar"><i style="width:2%"></i></div></td>
+    <td class="wrap">textforagents.com</td>
+    <td class="num">131</td>
+    <td><div class="bar"><i style="width:5%"></i></div></td>
   </tr>
 <tr>
     <td class="num">16</td>
-    <td class="wrap">mcp.zovo.one</td>
-    <td class="num">30</td>
-    <td><div class="bar"><i style="width:2%"></i></div></td>
+    <td class="wrap">api.unitcostlab.com</td>
+    <td class="num">113</td>
+    <td><div class="bar"><i style="width:4%"></i></div></td>
   </tr>
 <tr>
     <td class="num">17</td>
-    <td class="wrap">mcp.viridisconservation.com</td>
-    <td class="num">29</td>
-    <td><div class="bar"><i style="width:2%"></i></div></td>
+    <td class="wrap">mcp.zovo.one</td>
+    <td class="num">88</td>
+    <td><div class="bar"><i style="width:3%"></i></div></td>
   </tr>
 <tr>
     <td class="num">18</td>
-    <td class="wrap">mcp.nexlab.net</td>
-    <td class="num">24</td>
-    <td><div class="bar"><i style="width:2%"></i></div></td>
+    <td class="wrap">www.gethandora.com</td>
+    <td class="num">84</td>
+    <td><div class="bar"><i style="width:3%"></i></div></td>
   </tr>
 <tr>
     <td class="num">19</td>
-    <td class="wrap">waystation.ai</td>
-    <td class="num">24</td>
+    <td class="wrap">ukdata.reliness.co.uk</td>
+    <td class="num">65</td>
     <td><div class="bar"><i style="width:2%"></i></div></td>
   </tr>
 <tr>
     <td class="num">20</td>
-    <td class="wrap">mcp.moltlinestudio.com</td>
-    <td class="num">22</td>
+    <td class="wrap">pom-data-api.pomlabs.workers.dev</td>
+    <td class="num">58</td>
     <td><div class="bar"><i style="width:2%"></i></div></td>
   </tr>
 <tr>
     <td class="num">21</td>
-    <td class="wrap">lab.flashalpha.com</td>
-    <td class="num">20</td>
+    <td class="wrap">api.lazy-mac.com</td>
+    <td class="num">54</td>
     <td><div class="bar"><i style="width:2%"></i></div></td>
   </tr>
 <tr>
     <td class="num">22</td>
-    <td class="wrap">hive-mcp-gateway.onrender.com</td>
-    <td class="num">19</td>
-    <td><div class="bar"><i style="width:1%"></i></div></td>
+    <td class="wrap">app-api.cubelv.com</td>
+    <td class="num">54</td>
+    <td><div class="bar"><i style="width:2%"></i></div></td>
   </tr>
 <tr>
     <td class="num">23</td>
-    <td class="wrap">roxyapi.com</td>
-    <td class="num">19</td>
-    <td><div class="bar"><i style="width:1%"></i></div></td>
+    <td class="wrap">nova.civai.co</td>
+    <td class="num">53</td>
+    <td><div class="bar"><i style="width:2%"></i></div></td>
   </tr>
 <tr>
     <td class="num">24</td>
-    <td class="wrap">{host}</td>
-    <td class="num">18</td>
-    <td><div class="bar"><i style="width:1%"></i></div></td>
+    <td class="wrap">mcp.jojapi.com</td>
+    <td class="num">49</td>
+    <td><div class="bar"><i style="width:2%"></i></div></td>
   </tr>
 <tr>
     <td class="num">25</td>
-    <td class="wrap">mcp.boykaf.com</td>
-    <td class="num">18</td>
-    <td><div class="bar"><i style="width:1%"></i></div></td>
+    <td class="wrap">st-skills-mcp.spru.run</td>
+    <td class="num">49</td>
+    <td><div class="bar"><i style="width:2%"></i></div></td>
   </tr>
 </tbody></table>
 

@@ -86,7 +86,7 @@
     {
       "method": "GET",
       "url": "{{BASE}}/api/mcp/search?q=github&auth=none",
-      "description": "Search ~10,000 remotely-callable MCP servers from the official MCP registry. Filters: transport, host, auth, limit. Package-only servers are excluded — this answers what an agent can call now.",
+      "description": "Search {{MCP_COUNT}} remotely-callable MCP servers from the official MCP registry. Filters: transport, host, auth, limit. Package-only servers are excluded — this answers what an agent can call now.",
       "auth": "none",
       "price": "free"
     },
