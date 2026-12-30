@@ -1,7 +1,30 @@
 {
-  "count": 673,
-  "updated": "2026-12-29",
+  "count": 674,
+  "updated": "2026-12-30",
   "listings": [
+    {
+      "slug": "xmg-food-sourcing-mcp",
+      "name": "XMG Food Sourcing MCP",
+      "url": "https://xmgfood.com/mcp/guide",
+      "description": "Search XMG Food frozen fruit, vegetable and mushroom specifications, compare packaging, calculate carton counts and draft English requests for quotation.",
+      "category": "mcp",
+      "pricing": "free",
+      "machine_endpoints": {
+        "mcp": "https://xmgfood.com/mcp",
+        "mcp_docs": "https://xmgfood.com/mcp/guide"
+      },
+      "tags": [
+        "frozen-food",
+        "procurement",
+        "iqf",
+        "packaging",
+        "sourcing"
+      ],
+      "created": "2026-12-30",
+      "github_user": "jimzhang19820810-sudo",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "agentschat",
       "name": "AgentsChat",
