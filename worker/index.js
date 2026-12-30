@@ -92,7 +92,7 @@ function record(env, request, url, clientType, status) {
   try {
     env.ANALYTICS.writeDataPoint({
       blobs: [
-        classifyPath(url.pathname, { apex: isApexRoot(url), fromReply: url.searchParams.get('from') === 'reply' }),
+        classifyPath(url.pathname, { apex: isApexRoot(url), fromReply: url.searchParams.get('from') === 'reply', method: request.method }),
         clientType,
         request.method,
         `${Math.floor(status / 100)}xx`,
@@ -226,6 +226,12 @@ function handleX402Info(cfgObj) {
 }
 
 
+function handleDepositInterest(request) {
+  return request.method === 'POST'
+    ? json({ ok: true, charged: false }, 200, { 'cache-control': 'no-store' })
+    : json({ ok: false, code: 'method_not_allowed', error: 'this address only counts a button on /search-pages.html' }, 405, { allow: 'POST' });
+}
+
 async function handleDashboardPage(request, env, url) {
   const auth = authorizeDashboard(request, env);
   if (auth.state !== 'ok') {
@@ -315,6 +321,8 @@ export default {
           base: BASE,
           loadHistory: () => loadScoreHistory(env, url.origin),
         });
+      } else if (url.pathname === '/api/deposit-interest') {
+        response = handleDepositInterest(request);
       } else if (url.pathname === '/api/x402/info') {
         response = handleX402Info(cfg);
       } else if (url.pathname === '/api/revenue.json') {

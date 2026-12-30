@@ -470,6 +470,20 @@ An unknown answer is ignored, so the question cannot reject a registration.
 accounts per answer with the `gh` login. An answer can come from an agent, so it selects what
 to test and does not prove demand.
 
+### Search pages offer test — 2026-12-30
+
+`search-pages.html` describes a service that does not exist, says so, and takes no payment. The
+registration reply links to it through 20 January 2027; `scripts/offer-test.mjs` owns the dates and
+limits, and the line then disappears without a change. Two actions are counted:
+
+- a `[demand-check]` issue, per GitHub account. The registration workflow ignores that prefix;
+- the deposit button, which sends `POST /api/deposit-interest`. A GET is refused and not counted,
+  because crawlers follow links. The endpoint stores nothing except normal telemetry. Clicks are
+  not people: a script can send the request too.
+
+`node scripts/offer-report.mjs` prints the result. The page is `noindex` and is in no sitemap,
+`llms.txt` or MCP tool. Remove the page, endpoint and form when the test is decided.
+
 ## Data stores
 
 One KV namespace (`PAYMENTS`), three prefixes, chosen so each read is cheap:

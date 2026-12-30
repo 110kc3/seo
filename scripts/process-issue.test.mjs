@@ -551,3 +551,13 @@ test('the title prefix selects the mode in any letter case', async () => {
   assert.equal(r.code, 0, r.result);
   assert.match(r.output, /verb=Update/);
 });
+
+test('the offer line appears only for a new registration', async () => {
+  const { offerIsOpen } = await import('./offer-test.mjs');
+  const shown = offerIsOpen(new Date().toISOString().slice(0, 10));
+  const added = await run(await sandbox(), issue(listing()));
+  assert.equal(added.result.includes('/search-pages.html'), shown);
+  const updated = await run(await sandbox({ 'test-product': stored() }), issue(listing(), { ISSUE_TITLE: '[update] X', ISSUE_USER: 'original-owner' }));
+  assert.equal(updated.code, 0, updated.result);
+  assert.equal(updated.result.includes('/search-pages.html'), false);
+});

@@ -13,8 +13,14 @@ and asked for the known faults to be fixed.
 - [x] The 28 December health run failed because one site (`autotasker`) went down between the
   liveness check and scoring. Such a site no longer fails the run.
 - [x] The listing report test counts only visits from the registration reply.
+- [x] Offer test for "search pages, pay after clicks" (owner-selected on 30 December). Nothing is built or
+  sold. See `ARCHITECTURE.md`, "Search pages offer test".
+- [ ] On 21 January 2027, run `node scripts/offer-report.mjs`. Pass: 10 of the first 100 accounts asked for
+  the check **and** 3 deposit clicks. Otherwise do not build it.
+- [ ] By 31 January 2027, answer every `[demand-check]` issue: the page promises it. Then remove the test.
 - [ ] Verify production once: search `calendar`, `sql`, `image`, `crypto` and `slack` in both catalogs
   (all should return 200), and compare live `llms.txt` with the committed file.
+  Open `/search-pages.html`.
 - [ ] Read the 4 January 2027 health run once.
 - [ ] After 100 accepted registrations from 31 December 2026, run
   `node scripts/survey-report.mjs 2026-12-31`. Test the top answer only if at least 10 accounts chose

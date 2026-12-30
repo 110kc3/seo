@@ -1,0 +1,17 @@
+name: Ask for a free demand check
+description: The service is not available yet. This request tells us that you want it.
+title: "[demand-check] "
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Product URL or listing slug
+    validations:
+      required: true
+  - type: input
+    id: problem
+    attributes:
+      label: What would a person type into Google to find a product like yours?
+      description: Optional. One short phrase.
+    validations:
+      required: false

@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, readdirSync, rmSync, mkdirSync } from 'nod
 import { reportPage, x402Page, mcpPage, leaderboardPage, checkPages, comparePage, apexPage, routerPage } from './pages.mjs';
 import { CHECK_META, SIGNAL_META, V2_WEIGHTS, CHECK_LABELS, SNIPPETS } from '../worker/audit.js';
 import { ownerReportPage } from './owner-report-page.mjs';
+import { searchPagesPage } from './search-pages-page.mjs';
 import { mcpDoctorPage } from './mcp-doctor-page.mjs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -317,6 +318,7 @@ if (cfg.apex_host && x402Stats && mcpStats) {
 }
 
 writeFileSync(join(ROOT, 'owner-report.html'), ownerReportPage({ base: BASE }));
+writeFileSync(join(ROOT, 'search-pages.html'), searchPagesPage({ base: BASE, repo: REPO }));
 writeFileSync(join(ROOT, 'compare.html'),
   comparePage({ base: BASE, checkCount: Object.keys(CHECK_META).length + Object.keys(V2_WEIGHTS).length }));
 pagePaths.push(['/compare.html', null]);

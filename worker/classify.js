@@ -50,7 +50,7 @@ export function classifyUserAgent(userAgent) {
   return 'other';
 }
 
-export function classifyPath(pathname, { apex = false, fromReply = false } = {}) {
+export function classifyPath(pathname, { apex = false, fromReply = false, method = 'GET' } = {}) {
   if (pathname === '/' || pathname === '/index.html') return apex ? 'apex_home' : 'home';
   if (pathname === '/llms.txt' || pathname === '/llms-full.txt') return 'llms_txt';
   if (pathname === '/robots.txt') return 'robots';
@@ -66,6 +66,8 @@ export function classifyPath(pathname, { apex = false, fromReply = false } = {})
   if (pathname === '/api/stats.json') return 'stats';
   if (pathname === '/api/listing-report') return 'listing_report';
   if (pathname === '/owner-report.html' || pathname === '/owner-report') return fromReply ? 'owner_report_reply' : 'owner_report';
+  if (pathname === '/search-pages.html' || pathname === '/search-pages') return 'search_pages';
+  if (pathname === '/api/deposit-interest' && method === 'POST') return 'deposit_interest';
   if (pathname === '/api/mcp-check') return 'mcp_check';
   if (pathname === '/mcp-doctor.html' || pathname === '/mcp-doctor') return 'mcp_doctor';
   if (pathname === '/api/x402/info') return 'x402_info';

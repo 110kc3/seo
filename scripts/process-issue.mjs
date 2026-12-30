@@ -6,6 +6,7 @@ import { verifyReceipt, tierPriceAtomic, TX_RE } from './x402-receipt.mjs';
 import { resolveX402 } from './x402-config.mjs';
 import { historyJson } from './score-history.mjs';
 import { separateMcpDocs } from './mcp-endpoint.mjs';
+import { offerIsOpen } from './offer-test.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8'));
@@ -284,6 +285,8 @@ writeFileSync(join(ROOT, 'result.md'), [
   `- Listing JSON: ${json}`,
   `- Registry: ${BASE}/api/index.json`,
   `- Free report (score history, availability, page requests): ${BASE}/owner-report.html?slug=${listing.slug}&from=reply`,
+  ...(MODE === 'register' && offerIsOpen(today)
+    ? [`- Few visitors? We ask makers if they want a service that brings search clicks. It is not available yet: ${BASE}/search-pages.html`] : []),
   ...movedMcpNotice(separated),
   '',
   'Verified live in the AI Product Index.',
