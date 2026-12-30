@@ -1,0 +1,24 @@
+{
+  "slug": "drento",
+  "name": "Drento",
+  "url": "https://drento.app/",
+  "description": "Drento turns a brief into editable web or mobile interface designs. Review the page plan before generating screens with consistent typography, colors and layouts. Connect an AI assistant through MCP to work on the same project. The free trial includes your first design. Further designs use paid credits.",
+  "category": "app",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://drento.app/llms.txt",
+    "mcp": "https://mcp.drento.app/mcp",
+    "mcp_docs": "https://drento.app/docs/mcp"
+  },
+  "tags": [
+    "ui-design",
+    "web-design",
+    "mobile-design",
+    "prototyping",
+    "mcp"
+  ],
+  "created": "2026-12-30",
+  "github_user": "fadi-hares",
+  "tier": "free",
+  "origin": "self-registered"
+}

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 687 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 688 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (687)
+## All listings (688)
 
 ### AI Portrait Prompts (ai-portrait-prompts)
 - url: https://www.aiportraitprompts.com/
@@ -348,6 +348,16 @@ A response does not verify authentication, payment or tool behavior.
 - llms_txt: https://binorytools.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/binorytools.json
 - listing page: https://index.percall.dev/l/binorytools.html
+
+### Drento (drento)
+- url: https://drento.app/
+- category: app · pricing: paid · tags: ui-design, web-design, mobile-design, prototyping, mcp
+- Drento turns a brief into editable web or mobile interface designs. Review the page plan before generating screens with consistent typography, colors and layouts. Connect an AI assistant through MCP to work on the same project. The free trial includes your first design. Further designs use paid credits.
+- llms_txt: https://drento.app/llms.txt
+- mcp: https://mcp.drento.app/mcp
+- mcp_docs: https://drento.app/docs/mcp
+- listing JSON: https://index.percall.dev/listings/drento.json
+- listing page: https://index.percall.dev/l/drento.html
 
 ### ExhibitDay API (exhibitday-api)
 - url: https://api.exhibitday.com

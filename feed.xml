@@ -31,6 +31,14 @@
     <description>Check a Claude API response for incomplete JSON, stop reasons and schema errors locally in the browser. Developers can use a redacted sample to distinguish truncated output from a schema mismatch before changing a prompt.</description>
   </item>
   <item>
+    <title>Drento</title>
+    <link>https://index.percall.dev/l/drento.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/drento.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Drento turns a brief into editable web or mobile interface designs. Review the page plan before generating screens with consistent typography, colors and layouts. Connect an AI assistant through MCP to work on the same project. The free trial includes your first design. Further designs use paid credits.</description>
+  </item>
+  <item>
     <title>ExhibitDay API</title>
     <link>https://index.percall.dev/l/exhibitday-api.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/exhibitday-api.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Enter two gym quotes to compare enrollment, recurring fees and first-year costs with a free local calculator.</description>
-  </item>
-  <item>
-    <title>HAR File Viewer</title>
-    <link>https://index.percall.dev/l/har-file-viewer.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/har-file-viewer.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Open a HAR archive, inspect requests and timing, and export a separate redacted copy entirely in your browser.</description>
   </item>
 </channel>
 </rss>

@@ -52,6 +52,22 @@
       "external_url": "https://binorytools.com/tools/claude-json-output-checker/"
     },
     {
+      "id": "https://index.percall.dev/l/drento.html",
+      "url": "https://index.percall.dev/l/drento.html",
+      "title": "Drento",
+      "content_text": "Drento turns a brief into editable web or mobile interface designs. Review the page plan before generating screens with consistent typography, colors and layouts. Connect an AI assistant through MCP to work on the same project. The free trial includes your first design. Further designs use paid credits.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "app",
+        "ui-design",
+        "web-design",
+        "mobile-design",
+        "prototyping",
+        "mcp"
+      ],
+      "external_url": "https://drento.app/"
+    },
+    {
       "id": "https://index.percall.dev/l/exhibitday-api.html",
       "url": "https://index.percall.dev/l/exhibitday-api.html",
       "title": "ExhibitDay API",
@@ -750,20 +766,6 @@
         "comparison"
       ],
       "external_url": "https://gymduescompare.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/har-file-viewer.html",
-      "url": "https://index.percall.dev/l/har-file-viewer.html",
-      "title": "HAR File Viewer",
-      "content_text": "Open a HAR archive, inspect requests and timing, and export a separate redacted copy entirely in your browser.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "app",
-        "developer-tools",
-        "har",
-        "privacy"
-      ],
-      "external_url": "https://harfileviewer.com/"
     }
   ]
 }
