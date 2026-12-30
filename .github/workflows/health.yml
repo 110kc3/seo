@@ -123,6 +123,14 @@ jobs:
         continue-on-error: true
         run: node scripts/fetch-mcp-catalog.mjs
 
+      - name: Keep the published catalogs if the refreshed ones fail the tests
+        run: |
+          if ! { node scripts/build.mjs && node --test scripts/worker.test.mjs; }; then
+            echo "::error::the refreshed catalogs fail the deploy tests; the published catalogs stay in place"
+            git checkout HEAD -- api/x402 api/mcp
+            git clean -fdq api/x402 api/mcp
+          fi
+
       # Bazaar cataloging is CDP-side and gives no signal when it happens, so
       # the weekly run watches for it rather than leaving it to be remembered.
       # Never fails the job: not being listed is the status quo, not a fault.
@@ -155,7 +163,7 @@ jobs:
           git config user.name "registry-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           readings=$(mktemp -d)
-          cp --parents api/traffic.json api/x402/health.json api/mcp/health.json "$readings"
+          cp -r --parents api/traffic.json api/x402 api/mcp "$readings"
           for attempt in 1 2 3; do
             node scripts/build.mjs
             git add -A
@@ -170,13 +178,12 @@ jobs:
             fi
             git fetch origin main
             git reset --hard origin/main
+            rm -rf api/x402 api/mcp
             cp -r "$readings/." .
             node scripts/check-liveness.mjs
             if ! node scripts/score-listings.mjs; then
               echo "scoring_failed=true" >> "$GITHUB_OUTPUT"
             fi
-            node scripts/fetch-x402-catalog.mjs || true
-            node scripts/fetch-mcp-catalog.mjs || true
             sleep $(( (RANDOM % 5) + 2 ))
           done
           exit 1

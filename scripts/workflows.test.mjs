@@ -45,6 +45,7 @@ async function clonedRepo(t, seed) {
   await put(bin, 'node', `#!/bin/sh
 case "$1" in
   scripts/process-issue.mjs) exec "${process.execPath}" "$@" ;;
+  --test) exit "\${CATALOG_TEST_EXIT:-0}" ;;
 esac
 exit 0
 `);
@@ -142,6 +143,22 @@ test('a health push retry keeps the traffic reading and the probe results', asyn
   assert.equal(git(repo.root, '--git-dir=origin.git', 'show', 'main:listings/new.json').toString(), '{}\n');
 });
 
+test('refreshed catalogs that fail the deploy tests are not published', async (t) => {
+  const script = runBlock(await workflow('health.yml'), 'Keep the published catalogs if the refreshed ones fail the tests');
+  for (const [testExit, kept] of [['0', 'new'], ['1', 'old']]) {
+    const repo = await clonedRepo(t, async (root) => {
+      await put(root, 'api/mcp/catalog.json', 'old\n');
+      await put(root, 'api/x402/catalog.json', 'old\n');
+    });
+    await put(repo.first, 'api/mcp/catalog.json', 'new\n');
+    await put(repo.first, 'api/mcp/catalog-9.json', 'new\n');
+    assert.equal((await runStep({ ...repo, cwd: repo.first }, script, { CATALOG_TEST_EXIT: testExit })).code, 0);
+    assert.equal(await readFile(join(repo.first, 'api/mcp/catalog.json'), 'utf8'), `${kept}\n`);
+    const added = await readFile(join(repo.first, 'api/mcp/catalog-9.json'), 'utf8').catch(() => null);
+    assert.equal(added, kept === 'new' ? 'new\n' : null);
+  }
+});
+
 const jq = (filter, input, ...args) => execFileSync('jq', [...args, filter], { input: JSON.stringify(input) }).toString().trim();
 
 test('title prefixes match in any letter case', async () => {
@@ -201,10 +218,11 @@ esac
   return { ...result, calls, reply: await readFile(join(root, 'reply.md'), 'utf8').catch(() => null) };
 }
 
+const formSurvey = '\r\n\r\n### What blocks this project now?\r\n\r\n_No response_\r\n\r\n### One free test\r\n\r\n- [ ] You may reply in this issue with one free test for this.';
 const formBody = `### Listing JSON\r\n\r\n\`\`\`json\r\n${JSON.stringify(LISTING, null, 2)}\r\n\`\`\``;
 
 test('listing JSON without a title prefix gets an answer instead of silence', async (t) => {
-  for (const [title, body] of [['Register: Race', formBody], ['Register Race', formBody], ['Race', JSON.stringify(LISTING)]]) {
+  for (const [title, body] of [['Register: Race', formBody], ['Register Race', formBody], ['Race', formBody + formSurvey], ['Race', JSON.stringify(LISTING)]]) {
     const { code, output, reply, calls } = await runLoadStep(t, { title, body });
     assert.equal(code, 0, title);
     assert.match(output, /^skip=true$/m, title);

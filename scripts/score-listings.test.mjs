@@ -198,7 +198,7 @@ test('CLI publishes partial scores and exits unsuccessfully unless liveness expl
   await cp(new URL('../site.config.json', import.meta.url), join(root, 'site.config.json'));
   await cp(new URL('../package.json', import.meta.url), join(root, 'package.json'));
   await cp(new URL('./validate.mjs', import.meta.url), join(root, 'scripts/validate.mjs'));
-  for (const name of ['survey.mjs', 'check-liveness.mjs', 'week.mjs']) await cp(new URL(`./${name}`, import.meta.url), join(root, 'scripts', name));
+  for (const name of ['survey.mjs', 'submission-json.mjs', 'check-liveness.mjs', 'week.mjs']) await cp(new URL(`./${name}`, import.meta.url), join(root, 'scripts', name));
   await cp(new URL('./score-history.mjs', import.meta.url), join(root, 'scripts/score-history.mjs'));
   await cp(new URL('./score-listings.mjs', import.meta.url), join(root, 'scripts/score-listings.mjs'));
   await writeFile(join(root, 'listings/old.json'), JSON.stringify(listings[0]));

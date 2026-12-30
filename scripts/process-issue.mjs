@@ -7,6 +7,7 @@ import { resolveX402 } from './x402-config.mjs';
 import { historyJson } from './score-history.mjs';
 import { separateMcpDocs } from './mcp-endpoint.mjs';
 import { offerIsOpen } from './offer-test.mjs';
+import { submittedJson } from './submission-json.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8'));
@@ -67,16 +68,10 @@ function literal(text) {
 if (!user) reject(['internal: missing ISSUE_USER'], 'internal');
 if (Buffer.byteLength(body, 'utf8') > 20 * 1024) reject(['issue body larger than 20 KB'], 'too_large');
 
-const fence = body.match(/```json\s*\n([\s\S]*?)```/i) ?? body.match(/```\s*\n([\s\S]*?)```/);
-const raw = (fence ? fence[1] : body).trim();
-if (!raw) reject(['no JSON found in issue body'], 'no_json');
-
-let obj;
-try {
-  obj = JSON.parse(raw);
-} catch (e) {
-  reject([`invalid JSON: ${e.message.slice(0, 200)}`], 'bad_json');
-}
+const submission = submittedJson(body);
+if (submission.missing) reject(['no JSON found in issue body'], 'no_json');
+if (submission.error) reject([`invalid JSON: ${submission.error.message.slice(0, 200)}`], 'bad_json');
+let obj = submission.value;
 
 const listingDir = join(ROOT, 'listings');
 const today = new Date().toISOString().slice(0, 10);

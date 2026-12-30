@@ -18,7 +18,10 @@ and asked for the known faults to be fixed.
 - [ ] On 21 January 2027, run `node scripts/offer-report.mjs`. Pass: 10 of the first 100 accounts asked for
   the check **and** 3 deposit clicks. Otherwise do not build it.
 - [ ] By 31 January 2027, answer every `[demand-check]` issue: the page promises it. Then remove the test.
-- [ ] Verify production once: search `calendar`, `sql`, `image`, `crypto` and `slack` in both catalogs
+- [x] Registration check after the deploy: #887 was accepted, published and answered. Fixed: no reply for a
+  form without the title prefix, valid JSON rejected for its code marks, and bad weekly data that could
+  stop every deploy. See `ARCHITECTURE.md`, "What must not stop a registration".
+- [x] Verify production once (done 30 December: 36 of 36 searches, `llms.txt` and the offer page match): search `calendar`, `sql`, `image`, `crypto` and `slack` in both catalogs
   (all should return 200), and compare live `llms.txt` with the committed file.
   Open `/search-pages.html`.
 - [ ] Read the 4 January 2027 health run once.

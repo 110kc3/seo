@@ -42,7 +42,7 @@ jobs:
               --jq '[.[] | select(.user.login == "github-actions[bot]") | select(.body | contains("The registration will be retried.") | not)] | length' | awk '{ total += $1 } END { print total + 0 }'
           }
           if ! jq -e '.state == "open" and (.pull | not) and (.title | test("^\\[(register|update|upgrade|remove)\\]"; "i"))' <<<"$issue" >/dev/null; then
-            if jq -e '.state == "open" and (.pull | not) and (.title | test("^\\s*\\[") | not) and ([.body | gsub("\r"; "") | sub("^\\s*### Listing JSON\\s*"; "") | (capture("^\\s*```(json)?[ \\t]*\\n(?<listing>[^`]*)```\\s*$").listing // .) | fromjson? | type == "object" and (.slug | type) == "string" and (.url | type) == "string"] | any)' <<<"$issue" >/dev/null; then
+            if jq -e '.state == "open" and (.pull | not) and (.title | test("^\\s*\\[") | not) and ([.body | gsub("\r"; "") | sub("^\\s*### Listing JSON\\s*"; "") | (capture("^\\s*```(json)?[ \\t]*\\n(?<listing>[^`]*)```\\s*(### [\\s\\S]*)?$").listing // .) | fromjson? | type == "object" and (.slug | type) == "string" and (.url | type) == "string"] | any)' <<<"$issue" >/dev/null; then
               replies=$(bot_replies)
               [ "$replies" -eq 0 ] || skip "already answered"
               {

@@ -484,6 +484,18 @@ limits, and the line then disappears without a change. Two actions are counted:
 `node scripts/offer-report.mjs` prints the result. The page is `noindex` and is in no sitemap,
 `llms.txt` or MCP tool. Remove the page, endpoint and form when the test is decided.
 
+### What must not stop a registration — 2026-12-30
+
+- The deploy runs the full tests, and some of them read the weekly catalog data. Bad data would stop
+  the publication of every new listing. The weekly run therefore tests refreshed catalogs before the
+  commit and keeps the published ones if a test fails. The catalog age alarm reports a lasting fault.
+  A push retry reuses the tested files and does not download them again.
+- `scripts/submission-json.mjs` reads the listing. If the fenced block is not valid JSON, it tries the
+  text from the first `{` to the last `}`. In December three valid listings were rejected only for
+  their code marks or a trailing note. The listing still has to pass every check.
+- The answer for a missing title prefix must accept the form sections after the JSON. A new question in
+  `register.yml` needs a case in `scripts/workflows.test.mjs`.
+
 ## Data stores
 
 One KV namespace (`PAYMENTS`), three prefixes, chosen so each read is cheap:

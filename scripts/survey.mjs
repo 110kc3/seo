@@ -1,3 +1,5 @@
+import { submittedJson } from './submission-json.mjs';
+
 export const BLOCKERS = {
   first_users: 'Getting the first users',
   first_payment: 'Getting the first payment',
@@ -17,22 +19,12 @@ function formSection(body, heading) {
   return (end === -1 ? section : section.slice(0, end)).trim();
 }
 
-function submittedJson(body) {
-  const fenced = body.match(/```(?:json)?\s*\n([\s\S]*?)```/i);
-  try {
-    const parsed = JSON.parse((fenced ? fenced[1] : body).trim());
-    return parsed !== null && typeof parsed === 'object' ? parsed : {};
-  } catch {
-    return {};
-  }
-}
-
 export const BLOCKER_QUESTION = 'What blocks this project now?';
 export const CONSENT_QUESTION = 'One free test';
 
 export function surveyAnswer(body) {
   const text = String(body ?? '').replaceAll('\r', '');
-  const json = submittedJson(text);
+  const json = submittedJson(text).value ?? {};
   const label = formSection(text, BLOCKER_QUESTION);
   const fromForm = Object.keys(BLOCKERS).find((key) => BLOCKERS[key] === label);
   const blocker = Object.hasOwn(BLOCKERS, json.blocker ?? '') ? json.blocker : fromForm ?? null;
