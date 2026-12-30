@@ -372,7 +372,7 @@
       "slug": "wtn-accepted-cost",
       "name": "WTN Accepted Cost",
       "url": "https://syntbook.win/api/code/repos/WTN%20Entry/wtn-accepted-cost/raw?path=agent-1.1.json&ref=50bef77add9ef888f8dfa3e25b392fcc02d404f9a6ae7719c6ea0190fe1051c2",
-      "description": "Compare cost per accepted result. Count each job once. Include fees after failed calls. If a missing invoice has bounds, find the break-even retry cost. Offline. In the URL replace path=agent-1.1.json with path=wtn-bill-1.1.cjs and keep ref. Verify SHA-256 db54e372759b048521a2ffbfc5b96130d259291dfe5dedbde10fe3568f7a824b. Node 22.23.1. Try node --permission wtn-bill-1.1.cjs '[1,8,[[1,1,0,0,2],[1,2,1,8,8]],[[1,1,1,9,9]]]' -> unresolved, tie at 1. Synthetic rows only. No payments.",
+      "description": "Compare cost per accepted result. Count each successful job once. Include fees after failed calls. Use charge bounds for a missing invoice to find the break-even retry cost. Offline. In URL replace path=agent-1.1.json with path=wtn-bill-1.1.cjs and keep ref. Verify SHA-256 db54e372759b048521a2ffbfc5b96130d259291dfe5dedbde10fe3568f7a824b. Node 22.23.1. Try node --permission wtn-bill-1.1.cjs '[1,8,[[1,1,0,0,2],[1,2,1,8,8]],[[1,1,1,9,9]]]' -> unresolved, tie at 1. Synthetic rows only. No payments.",
       "category": "other",
       "pricing": "free",
       "tags": [
