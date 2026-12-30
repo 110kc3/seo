@@ -1,0 +1,21 @@
+{
+  "slug": "get-vocal-remover",
+  "name": "Get Vocal Remover",
+  "url": "https://www.getvocalremover.com/",
+  "description": "Online AI vocal remover and audio stem splitter. Separate vocals and instrumentals directly in the browser with no signup required for free daily clips.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://www.getvocalremover.com/llms.txt"
+  },
+  "tags": [
+    "audio",
+    "vocal-remover",
+    "stem-splitter",
+    "ai-music"
+  ],
+  "created": "2026-12-30",
+  "github_user": "bluescorpio",
+  "tier": "free",
+  "origin": "self-registered"
+}

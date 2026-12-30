@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 682 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 683 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -322,7 +322,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (682)
+## All listings (683)
 
 ### AI Portrait Prompts (ai-portrait-prompts)
 - url: https://www.aiportraitprompts.com/
@@ -358,6 +358,14 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://github.com/exhibitday/exhibitday-mcp
 - listing JSON: https://index.percall.dev/listings/exhibitday-mcp.json
 - listing page: https://index.percall.dev/l/exhibitday-mcp.html
+
+### Get Vocal Remover (get-vocal-remover)
+- url: https://www.getvocalremover.com/
+- category: app · pricing: freemium · tags: audio, vocal-remover, stem-splitter, ai-music
+- Online AI vocal remover and audio stem splitter. Separate vocals and instrumentals directly in the browser with no signup required for free daily clips.
+- llms_txt: https://www.getvocalremover.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/get-vocal-remover.json
+- listing page: https://index.percall.dev/l/get-vocal-remover.html
 
 ### LaunchYay (launchyay)
 - url: https://launchyay.com
