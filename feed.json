@@ -79,6 +79,21 @@
       "external_url": "https://img2img.online/"
     },
     {
+      "id": "https://index.percall.dev/l/myoils-club-price-calculator.html",
+      "url": "https://index.percall.dev/l/myoils-club-price-calculator.html",
+      "title": "Myoils.club Essential Oil Price Calculator",
+      "content_text": "Free browser calculator that compares retail, wholesale customer and starter kit costs for a selection of essential oils by market. Exposes a read-only WebMCP method that returns purchase totals in the selected market currency. Maintained by an independent dōTERRA Wellness Advocate. The site includes enrollment referral links.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app",
+        "calculator",
+        "price-comparison",
+        "webmcp",
+        "shopping"
+      ],
+      "external_url": "https://myoils.club/en/calculator/"
+    },
+    {
       "id": "https://index.percall.dev/l/qingyu.html",
       "url": "https://index.percall.dev/l/qingyu.html",
       "title": "QingYu",
@@ -754,22 +769,6 @@
         "mcp"
       ],
       "external_url": "https://www.sofia-post.com/en"
-    },
-    {
-      "id": "https://index.percall.dev/l/acechange.html",
-      "url": "https://index.percall.dev/l/acechange.html",
-      "title": "AceChange",
-      "content_text": "Anonymous wallet-to-wallet crypto swaps and crypto payments for AI agents. An agent creates its own API key, gets a quote and swaps between 1,900+ cryptocurrencies, or accepts payments with checkouts, invoices and payment links. The agent keeps its own wallet and signs its own transactions. Available as a remote MCP server and a REST API. No subscription; the swap fee is included in the quoted rate.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "mcp",
-        "crypto-swap",
-        "anonymous",
-        "non-custodial",
-        "payments",
-        "mcp"
-      ],
-      "external_url": "https://www.acechange.io/ai-agents/"
     }
   ]
 }

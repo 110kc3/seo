@@ -47,6 +47,14 @@
     <description>Generate images from text or edit a reference image in the browser. Eligible new accounts get one credit valid for seven days. Studio plans and credit packs are paid.</description>
   </item>
   <item>
+    <title>Myoils.club Essential Oil Price Calculator</title>
+    <link>https://index.percall.dev/l/myoils-club-price-calculator.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/myoils-club-price-calculator.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Free browser calculator that compares retail, wholesale customer and starter kit costs for a selection of essential oils by market. Exposes a read-only WebMCP method that returns purchase totals in the selected market currency. Maintained by an independent dōTERRA Wellness Advocate. The site includes enrollment referral links.</description>
+  </item>
+  <item>
     <title>QingYu</title>
     <link>https://index.percall.dev/l/qingyu.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/qingyu.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Draft social captions from photos sent through WhatsApp, review the publishing calendar and schedule approved posts for a small business. A hosted MCP server connects compatible assistants via OAuth.</description>
-  </item>
-  <item>
-    <title>AceChange</title>
-    <link>https://index.percall.dev/l/acechange.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/acechange.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Anonymous wallet-to-wallet crypto swaps and crypto payments for AI agents. An agent creates its own API key, gets a quote and swaps between 1,900+ cryptocurrencies, or accepts payments with checkouts, invoices and payment links. The agent keeps its own wallet and signs its own transactions. Available as a remote MCP server and a REST API. No subscription; the swap fee is included in the quoted rate.</description>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,22 @@
+{
+  "slug": "myoils-club-price-calculator",
+  "name": "Myoils.club Essential Oil Price Calculator",
+  "url": "https://myoils.club/en/calculator/",
+  "description": "Free browser calculator that compares retail, wholesale customer and starter kit costs for a selection of essential oils by market. Exposes a read-only WebMCP method that returns purchase totals in the selected market currency. Maintained by an independent dōTERRA Wellness Advocate. The site includes enrollment referral links.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://myoils.club/llms.txt"
+  },
+  "tags": [
+    "calculator",
+    "price-comparison",
+    "webmcp",
+    "shopping"
+  ],
+  "created": "2026-12-31",
+  "github_user": "sashgluk",
+  "tier": "free",
+  "origin": "self-registered",
+  "page_check": "not_verified"
+}
