@@ -90,6 +90,17 @@
       "external_url": "https://img2img.online/"
     },
     {
+      "id": "https://index.percall.dev/l/jev-model.html",
+      "url": "https://index.percall.dev/l/jev-model.html",
+      "title": "Jev Model",
+      "content_text": "Jev Model is an independent service for applications that need a choice or score from a model. It has no affiliation with the model vendors. A developer can try a classification in the playground, inspect the structured response and move the same task into an HTTP client. The remote MCP endpoint lets compatible clients use the same decision tools. Model options share an input token balance.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "api"
+      ],
+      "external_url": "https://jevmodel.org/"
+    },
+    {
       "id": "https://index.percall.dev/l/musesong.html",
       "url": "https://index.percall.dev/l/musesong.html",
       "title": "MuseSong",
@@ -740,22 +751,6 @@
         "video-generation"
       ],
       "external_url": "https://omniakey.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/satport.html",
-      "url": "https://index.percall.dev/l/satport.html",
-      "title": "Satport",
-      "content_text": "Find APIs for CSV validation, JSON data quality checks, PDF table extraction, web citations and npm or PyPI package version checks. Search the live catalog and get price quotes over MCP or A2A for free. Try a sample without uploading a file. Paid HTTP endpoints accept Base USDC via x402.",
-      "date_published": "2026-12-28T00:00:00Z",
-      "tags": [
-        "mcp",
-        "data-validation",
-        "pdf-tables",
-        "web-citations",
-        "dependency-checks",
-        "x402"
-      ],
-      "external_url": "https://satport.app/"
     }
   ]
 }

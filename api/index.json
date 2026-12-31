@@ -1,5 +1,5 @@
 {
-  "count": 704,
+  "count": 705,
   "updated": "2026-12-31",
   "listings": [
     {
@@ -110,6 +110,18 @@
       "pricing": "freemium",
       "created": "2026-12-31",
       "github_user": "wu1064442747",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "jev-model",
+      "name": "Jev Model",
+      "url": "https://jevmodel.org/",
+      "description": "Jev Model is an independent service for applications that need a choice or score from a model. It has no affiliation with the model vendors. A developer can try a classification in the playground, inspect the structured response and move the same task into an HTTP client. The remote MCP endpoint lets compatible clients use the same decision tools. Model options share an input token balance.",
+      "category": "api",
+      "pricing": "freemium",
+      "created": "2026-12-31",
+      "github_user": "ACs-del",
       "tier": "free",
       "origin": "self-registered"
     },
