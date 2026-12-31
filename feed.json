@@ -145,6 +145,17 @@
       "external_url": "https://jevmodel.org/"
     },
     {
+      "id": "https://index.percall.dev/l/muse-ai-video.html",
+      "url": "https://index.percall.dev/l/muse-ai-video.html",
+      "title": "Muse AI Video",
+      "content_text": "Muse AI Video is a browser studio for creating short clips with sound from text and still images. A creator can describe a shot, set the framing and supply a starting image to guide the look of a scene. A product team can test several opening shots for the same social post before deciding which one to extend.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://museaivideo.app/"
+    },
+    {
       "id": "https://index.percall.dev/l/musesong.html",
       "url": "https://index.percall.dev/l/musesong.html",
       "title": "MuseSong",
@@ -724,18 +735,6 @@
         "mcp"
       ],
       "external_url": "https://slipfresh.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/tiny-desk-maker.html",
-      "url": "https://index.percall.dev/l/tiny-desk-maker.html",
-      "title": "Tiny Desk Maker",
-      "content_text": "Turn a photo of yourself or your pet into a short AI band performance with the subject singing lead.",
-      "date_published": "2026-12-29T00:00:00Z",
-      "tags": [
-        "app",
-        "video"
-      ],
-      "external_url": "https://tinydeskmaker.com/"
     }
   ]
 }

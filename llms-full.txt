@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 709 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 710 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (709)
+## All listings (710)
 
 ### AI K-Stock Data (aikstockdata) (aikstockdata)
 - url: https://aikstockdata.com
@@ -407,6 +407,13 @@ A response does not verify authentication, payment or tool behavior.
 - Jev Model is an independent service for applications that need a choice or score from a model. It has no affiliation with the model vendors. A developer can try a classification in the playground, inspect the structured response and move the same task into an HTTP client. The remote MCP endpoint lets compatible clients use the same decision tools. Model options share an input token balance.
 - listing JSON: https://index.percall.dev/listings/jev-model.json
 - listing page: https://index.percall.dev/l/jev-model.html
+
+### Muse AI Video (muse-ai-video)
+- url: https://museaivideo.app/
+- category: app · pricing: freemium
+- Muse AI Video is a browser studio for creating short clips with sound from text and still images. A creator can describe a shot, set the framing and supply a starting image to guide the look of a scene. A product team can test several opening shots for the same social post before deciding which one to extend.
+- listing JSON: https://index.percall.dev/listings/muse-ai-video.json
+- listing page: https://index.percall.dev/l/muse-ai-video.html
 
 ### MuseSong (musesong)
 - url: https://musesong.io/
