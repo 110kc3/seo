@@ -38,6 +38,17 @@
       "external_url": "https://aiswapface.live/"
     },
     {
+      "id": "https://index.percall.dev/l/casttranscript.html",
+      "url": "https://index.percall.dev/l/casttranscript.html",
+      "title": "CastTranscript",
+      "content_text": "CastTranscript turns podcast episodes, audio files and videos into searchable text for producers, writers and researchers. The input can be an Apple Podcasts or Spotify episode link, a podcast feed or a local recording. This saves a download step for supported shows. A researcher can search an interview for a topic and use the time markers to replay just that section.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://casttranscript.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/devtoolhub.html",
       "url": "https://index.percall.dev/l/devtoolhub.html",
       "title": "DevToolHub",
@@ -730,22 +741,6 @@
         "mcpb"
       ],
       "external_url": "https://github.com/kimjooyoon/wtn-agent-plugins/releases/tag/reconcile-1.0.0-rc.1"
-    },
-    {
-      "id": "https://index.percall.dev/l/korea-public-events.html",
-      "url": "https://index.percall.dev/l/korea-public-events.html",
-      "title": "Korea Public Events",
-      "content_text": "Daily-updated index of quiz, survey and voting giveaway events from Korean public institutions and local governments, with deadlines, prizes, entry conditions and verified answers. A free JSON API covers open events, events closing within 7 days, login-free events, answers, guides and 2026-2027 Korean holidays, with an OpenAPI description.",
-      "date_published": "2026-12-28T00:00:00Z",
-      "tags": [
-        "api",
-        "korea",
-        "events",
-        "giveaways",
-        "public-data",
-        "api"
-      ],
-      "external_url": "https://maldives7700-commits.github.io/"
     }
   ]
 }

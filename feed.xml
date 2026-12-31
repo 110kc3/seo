@@ -23,6 +23,14 @@
     <description>AISwapFace is a browser-based AI webcam face swap tool for livestreams, video calls, and creative content. Choose a preset or an authorized reference photo, then transform your live camera feed in real time. Cloud processing supports up to 720p with Flash and up to 1080p with Pro on eligible plans, with no desktop app or dedicated GPU required. Capture the output in OBS or supported video-call apps. New verified accounts receive 36 trial credits; paid plans start at $13 per month.</description>
   </item>
   <item>
+    <title>CastTranscript</title>
+    <link>https://index.percall.dev/l/casttranscript.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/casttranscript.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>CastTranscript turns podcast episodes, audio files and videos into searchable text for producers, writers and researchers. The input can be an Apple Podcasts or Spotify episode link, a podcast feed or a local recording. This saves a download step for supported shows. A researcher can search an interview for a topic and use the time markers to replay just that section.</description>
+  </item>
+  <item>
     <title>DevToolHub</title>
     <link>https://index.percall.dev/l/devtoolhub.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/devtoolhub.html</guid>
@@ -399,14 +407,6 @@
     <description>Assignment reconciliation. Flag swapped assignments or duplicate pairs despite equal counts and per-recipient totals. Use frozen synthetic or opaque integer [item, recipient] pairs offline. Check MCPB SHA-256 5f52e43bfa8a8cb214ad8498618a536cd7a3267a319141026c069b6e56b4a72f. Unpack. Bundle root, Node &gt;=22.23.1 &lt;26, MCPorter 0.20.1
 mcporter call --stdio &quot;node --permission ./server/reconcile.mjs&quot; wtn_reconcile --output json
 sample=true, review, 2 missing, 2 extra. No credentials or payments.</description>
-  </item>
-  <item>
-    <title>Korea Public Events</title>
-    <link>https://index.percall.dev/l/korea-public-events.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/korea-public-events.html</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Daily-updated index of quiz, survey and voting giveaway events from Korean public institutions and local governments, with deadlines, prizes, entry conditions and verified answers. A free JSON API covers open events, events closing within 7 days, login-free events, answers, guides and 2026-2027 Korean holidays, with an OpenAPI description.</description>
   </item>
 </channel>
 </rss>
