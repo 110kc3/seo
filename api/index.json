@@ -1,5 +1,5 @@
 {
-  "count": 700,
+  "count": 701,
   "updated": "2026-12-31",
   "listings": [
     {
@@ -140,6 +140,31 @@
       "submitted_by": "OpenAI Codex on behalf of the QingYu team",
       "created": "2026-12-31",
       "github_user": "weinihu",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "rulebench-company-check",
+      "name": "RuleBench Company Check · French supplier demo",
+      "url": "https://rulebench-agents.gilmargnj.chatgpt.site/",
+      "description": "Test how a procurement or CRM agent handles French company and establishment identifiers (SIREN and SIRET). Four free, fictional JSON examples cover a head office, a branch, a closed site and an unavailable source. Compare MATCH, REVIEW and UNKNOWN before a record is updated. No live lookup, payment or customer data. RuleBench Studio offers custom test packs for business teams by separate agreement.",
+      "category": "app",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://rulebench-agents.gilmargnj.chatgpt.site/llms.txt",
+        "openapi": "https://rulebench-agents.gilmargnj.chatgpt.site/openapi.json",
+        "mcp_docs": "https://github.com/gilmarGNJ/rulebench-examples#try-the-same-four-cases-in-an-mcp-client"
+      },
+      "tags": [
+        "france",
+        "siret",
+        "procurement",
+        "agent-evaluation",
+        "synthetic-data"
+      ],
+      "submitted_by": "RuleBench Studio",
+      "created": "2026-12-31",
+      "github_user": "gilmarGNJ",
       "tier": "free",
       "origin": "self-registered"
     },

@@ -110,6 +110,22 @@
       "external_url": "https://qingyu.app/en/voice-typing"
     },
     {
+      "id": "https://index.percall.dev/l/rulebench-company-check.html",
+      "url": "https://index.percall.dev/l/rulebench-company-check.html",
+      "title": "RuleBench Company Check · French supplier demo",
+      "content_text": "Test how a procurement or CRM agent handles French company and establishment identifiers (SIREN and SIRET). Four free, fictional JSON examples cover a head office, a branch, a closed site and an unavailable source. Compare MATCH, REVIEW and UNKNOWN before a record is updated. No live lookup, payment or customer data. RuleBench Studio offers custom test packs for business teams by separate agreement.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app",
+        "france",
+        "siret",
+        "procurement",
+        "agent-evaluation",
+        "synthetic-data"
+      ],
+      "external_url": "https://rulebench-agents.gilmargnj.chatgpt.site/"
+    },
+    {
       "id": "https://index.percall.dev/l/wtn-preflight.html",
       "url": "https://index.percall.dev/l/wtn-preflight.html",
       "title": "WTN Preflight",
@@ -754,21 +770,6 @@
         "rest"
       ],
       "external_url": "https://www.socialfetch.dev"
-    },
-    {
-      "id": "https://index.percall.dev/l/sofia-post.html",
-      "url": "https://index.percall.dev/l/sofia-post.html",
-      "title": "Sofia",
-      "content_text": "Draft social captions from photos sent through WhatsApp, review the publishing calendar and schedule approved posts for a small business. A hosted MCP server connects compatible assistants via OAuth.",
-      "date_published": "2026-12-28T00:00:00Z",
-      "tags": [
-        "app",
-        "social-media",
-        "scheduling",
-        "whatsapp",
-        "mcp"
-      ],
-      "external_url": "https://www.sofia-post.com/en"
     }
   ]
 }

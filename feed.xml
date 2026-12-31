@@ -63,6 +63,14 @@
     <description>Voice typing for Mac and Windows that can handle spoken corrections and mixed Mandarin-English sentences. Compare “Thursday, sorry, Friday at two” with the resulting draft, or hear an English project term inside a Mandarin sentence. Listen to both synthetic clips without an account or microphone. Live dictation needs sign-in and internet access. After a 7-day trial, 5,000 characters a week are free. During beta, raw transcripts and edited drafts are kept by default.</description>
   </item>
   <item>
+    <title>RuleBench Company Check · French supplier demo</title>
+    <link>https://index.percall.dev/l/rulebench-company-check.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/rulebench-company-check.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Test how a procurement or CRM agent handles French company and establishment identifiers (SIREN and SIRET). Four free, fictional JSON examples cover a head office, a branch, a closed site and an unavailable source. Compare MATCH, REVIEW and UNKNOWN before a record is updated. No live lookup, payment or customer data. RuleBench Studio offers custom test packs for business teams by separate agreement.</description>
+  </item>
+  <item>
     <title>WTN Preflight</title>
     <link>https://index.percall.dev/l/wtn-preflight.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/wtn-preflight.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Search public posts, profiles and comments across 88 platforms from an AI assistant. Connect through OAuth 2.1 and get structured results for research or monitoring.</description>
-  </item>
-  <item>
-    <title>Sofia</title>
-    <link>https://index.percall.dev/l/sofia-post.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/sofia-post.html</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Draft social captions from photos sent through WhatsApp, review the publishing calendar and schedule approved posts for a small business. A hosted MCP server connects compatible assistants via OAuth.</description>
   </item>
 </channel>
 </rss>
