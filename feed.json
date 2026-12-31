@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/wtn-preflight.html",
+      "url": "https://index.percall.dev/l/wtn-preflight.html",
+      "title": "WTN Preflight",
+      "content_text": "Compare tool bundles. wtn_quote finds lowest cost (8 binary needs, 12 offers max). Set have to reuse results on a retry budget. wtn_fee tests fee rounding. wtn_net shows net savings after fees, retries, refunds. Free MCP https://wtn.global/mcp read-only wtn_quote_read wtn_fee_read wtn_net_read. JSON API POST https://wtn.global/v1/4 {\"amount\":37,\"bps\":275,\"observed\":1,\"probe\":true} -> mismatch expected=2. Public integers only. No wallet, API key, orders or settlement. Batch quotes research only.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "mcp",
+        "fee-rounding",
+        "cost-comparison",
+        "tool-selection",
+        "preflight",
+        "mcp"
+      ],
+      "external_url": "https://wtn.global/"
+    },
+    {
       "id": "https://index.percall.dev/l/ai-portrait-prompts.html",
       "url": "https://index.percall.dev/l/ai-portrait-prompts.html",
       "title": "AI Portrait Prompts",
@@ -329,22 +345,6 @@
         "wtn-entry"
       ],
       "external_url": "https://github.com/kimjooyoon/wtn-agent-plugins"
-    },
-    {
-      "id": "https://index.percall.dev/l/wtn-preflight.html",
-      "url": "https://index.percall.dev/l/wtn-preflight.html",
-      "title": "WTN Preflight",
-      "content_text": "Compare tool bundles before spending. wtn_quote finds a lowest-cost cover (up to 8 binary needs, 12 offers). Set have to reuse results on a retry budget. wtn_fee tests fee rounding. wtn_net shows net cost and savings after fees, retries, refunds. Free remote MCP + JSON API. Public integer data only. No wallet, API key, orders or settlement. POST https://wtn.global/v1/4 {\"amount\":37,\"bps\":275,\"observed\":1,\"probe\":true} -> mismatch expected=2. Batch quotes research only. MCP https://wtn.global/mcp",
-      "date_published": "2026-12-30T00:00:00Z",
-      "tags": [
-        "mcp",
-        "fee-rounding",
-        "cost-comparison",
-        "tool-selection",
-        "preflight",
-        "mcp"
-      ],
-      "external_url": "https://wtn.global/"
     },
     {
       "id": "https://index.percall.dev/l/agentschat.html",

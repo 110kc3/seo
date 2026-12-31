@@ -617,7 +617,7 @@ A response does not verify authentication, payment or tool behavior.
 ### WTN Preflight (wtn-preflight)
 - url: https://wtn.global/
 - category: mcp · pricing: free · tags: fee-rounding, cost-comparison, tool-selection, preflight, mcp
-- Compare tool bundles before spending. wtn_quote finds a lowest-cost cover (up to 8 binary needs, 12 offers). Set have to reuse results on a retry budget. wtn_fee tests fee rounding. wtn_net shows net cost and savings after fees, retries, refunds. Free remote MCP + JSON API. Public integer data only. No wallet, API key, orders or settlement. POST https://wtn.global/v1/4 {"amount":37,"bps":275,"observed":1,"probe":true} -> mismatch expected=2. Batch quotes research only. MCP https://wtn.global/mcp
+- Compare tool bundles. wtn_quote finds lowest cost (8 binary needs, 12 offers max). Set have to reuse results on a retry budget. wtn_fee tests fee rounding. wtn_net shows net savings after fees, retries, refunds. Free MCP https://wtn.global/mcp read-only wtn_quote_read wtn_fee_read wtn_net_read. JSON API POST https://wtn.global/v1/4 {"amount":37,"bps":275,"observed":1,"probe":true} -> mismatch expected=2. Public integers only. No wallet, API key, orders or settlement. Batch quotes research only.
 - openapi: https://wtn.global/openapi.json
 - mcp: https://wtn.global/mcp
 - mcp_docs: https://github.com/kimjooyoon/wtn-preflight

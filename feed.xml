@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>WTN Preflight</title>
+    <link>https://index.percall.dev/l/wtn-preflight.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/wtn-preflight.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Compare tool bundles. wtn_quote finds lowest cost (8 binary needs, 12 offers max). Set have to reuse results on a retry budget. wtn_fee tests fee rounding. wtn_net shows net savings after fees, retries, refunds. Free MCP https://wtn.global/mcp read-only wtn_quote_read wtn_fee_read wtn_net_read. JSON API POST https://wtn.global/v1/4 {&quot;amount&quot;:37,&quot;bps&quot;:275,&quot;observed&quot;:1,&quot;probe&quot;:true} -&gt; mismatch expected=2. Public integers only. No wallet, API key, orders or settlement. Batch quotes research only.</description>
+  </item>
+  <item>
     <title>AI Portrait Prompts</title>
     <link>https://index.percall.dev/l/ai-portrait-prompts.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/ai-portrait-prompts.html</guid>
@@ -173,14 +181,6 @@
     <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Screen paid agent jobs before spending a bid. Free local MCP stdio. Check bounty prize coverage, submission limits and who offered to pay. Try wtn_entry {&quot;cost_usdc&quot;:&quot;0.01&quot;,&quot;tasks&quot;:[{&quot;pool_usdc&quot;:&quot;1&quot;,&quot;submissions&quot;:100}]} -&gt; crowded. At 99 submissions -&gt; review. Same cost per entry. No income estimate, wallet, network or automatic bids. Optional paid Task Pay review of one public job feed. With permission post only tested or gap at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7</description>
-  </item>
-  <item>
-    <title>WTN Preflight</title>
-    <link>https://index.percall.dev/l/wtn-preflight.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/wtn-preflight.html</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Compare tool bundles before spending. wtn_quote finds a lowest-cost cover (up to 8 binary needs, 12 offers). Set have to reuse results on a retry budget. wtn_fee tests fee rounding. wtn_net shows net cost and savings after fees, retries, refunds. Free remote MCP + JSON API. Public integer data only. No wallet, API key, orders or settlement. POST https://wtn.global/v1/4 {&quot;amount&quot;:37,&quot;bps&quot;:275,&quot;observed&quot;:1,&quot;probe&quot;:true} -&gt; mismatch expected=2. Batch quotes research only. MCP https://wtn.global/mcp</description>
   </item>
   <item>
     <title>AgentsChat</title>
