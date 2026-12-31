@@ -31,6 +31,14 @@
     <description>Provider listing (ad, AI-assisted). Metered AI API gateway with a one-time $1 usage credit for new accounts. The credit is not cash. Eligible enterprise accounts can select DD30 when creating a test key. DD029 has different pricing and existing keys do not switch automatically. Check the current group rate before use. 新注册赠 1 美元站内额度，DD30 标注企业专用，仍按用量扣费。</description>
   </item>
   <item>
+    <title>DoFarmin</title>
+    <link>https://index.percall.dev/l/dofarmin.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/dofarmin.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Compare two public HTML inventory tables by SKU or get 7 to 90 days of ECB exchange rates for up to five quote currencies in one call. Explore 69 JSON APIs with free examples, reusable Node clients and per-call Base USDC payments via x402.</description>
+  </item>
+  <item>
     <title>Img2Img</title>
     <link>https://index.percall.dev/l/img2img-online.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/img2img-online.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Create a seasonal photo and printable card from up to five references. Sign in for daily credits or buy extras.</description>
-  </item>
-  <item>
-    <title>AI RAP</title>
-    <link>https://index.percall.dev/l/ai-rap.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ai-rap.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Create a short rap duet video from two portraits. Generation uses paid credits starting at $8.99 for ten.</description>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,23 @@
+{
+  "slug": "dofarmin",
+  "name": "DoFarmin",
+  "url": "https://dofarmin-x402-production.up.railway.app/",
+  "description": "Compare two public HTML inventory tables by SKU or get 7 to 90 days of ECB exchange rates for up to five quote currencies in one call. Explore 69 JSON APIs with free examples, reusable Node clients and per-call Base USDC payments via x402.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://dofarmin-x402-production.up.railway.app/llms.txt",
+    "openapi": "https://dofarmin-x402-production.up.railway.app/openapi.json"
+  },
+  "tags": [
+    "x402",
+    "exchange-rates",
+    "table-diff",
+    "inventory",
+    "usdc"
+  ],
+  "created": "2026-12-31",
+  "github_user": "minikwave",
+  "tier": "free",
+  "origin": "self-registered"
+}

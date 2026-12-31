@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 697 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 698 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (697)
+## All listings (698)
 
 ### AI K-Stock Data (aikstockdata) (aikstockdata)
 - url: https://aikstockdata.com
@@ -349,6 +349,15 @@ A response does not verify authentication, payment or tool behavior.
 - Provider listing (ad, AI-assisted). Metered AI API gateway with a one-time $1 usage credit for new accounts. The credit is not cash. Eligible enterprise accounts can select DD30 when creating a test key. DD029 has different pricing and existing keys do not switch automatically. Check the current group rate before use. 新注册赠 1 美元站内额度，DD30 标注企业专用，仍按用量扣费。
 - listing JSON: https://index.percall.dev/listings/dodo-code-api-gateway.json
 - listing page: https://index.percall.dev/l/dodo-code-api-gateway.html
+
+### DoFarmin (dofarmin)
+- url: https://dofarmin-x402-production.up.railway.app/
+- category: api · pricing: paid · tags: x402, exchange-rates, table-diff, inventory, usdc
+- Compare two public HTML inventory tables by SKU or get 7 to 90 days of ECB exchange rates for up to five quote currencies in one call. Explore 69 JSON APIs with free examples, reusable Node clients and per-call Base USDC payments via x402.
+- llms_txt: https://dofarmin-x402-production.up.railway.app/llms.txt
+- openapi: https://dofarmin-x402-production.up.railway.app/openapi.json
+- listing JSON: https://index.percall.dev/listings/dofarmin.json
+- listing page: https://index.percall.dev/l/dofarmin.html
 
 ### Img2Img (img2img-online)
 - url: https://img2img.online/
