@@ -6,6 +6,17 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/img2img-online.html",
+      "url": "https://index.percall.dev/l/img2img-online.html",
+      "title": "Img2Img",
+      "content_text": "Generate images from text or edit a reference image in the browser. Eligible new accounts get one credit valid for seven days. Studio plans and credit packs are paid.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://img2img.online/"
+    },
+    {
       "id": "https://index.percall.dev/l/wtn-preflight.html",
       "url": "https://index.percall.dev/l/wtn-preflight.html",
       "title": "WTN Preflight",
@@ -757,22 +768,6 @@
         "leaderboards"
       ],
       "external_url": "https://www.blockpuzzletorture.fyi/"
-    },
-    {
-      "id": "https://index.percall.dev/l/cbtc-engineering-tools.html",
-      "url": "https://index.percall.dev/l/cbtc-engineering-tools.html",
-      "title": "CBTC Engineering Tools",
-      "content_text": "Read-only MCP server for metro engineering classes and research. Compare signalling projects, trace reported contract prices to public sources and estimate passenger capacity. Try comparing New York’s L and 7 lines, then check which project milestones the sources actually document. Five tools cover 151 projects, 92 public price records and simplified headway and capacity calculations. No API key required.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "mcp",
-        "railway",
-        "public-transit",
-        "engineering",
-        "education",
-        "transportation-data"
-      ],
-      "external_url": "https://cbtcbook.com/mcp/"
     }
   ]
 }

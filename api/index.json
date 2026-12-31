@@ -1,7 +1,19 @@
 {
-  "count": 693,
+  "count": 694,
   "updated": "2026-12-31",
   "listings": [
+    {
+      "slug": "img2img-online",
+      "name": "Img2Img",
+      "url": "https://img2img.online/",
+      "description": "Generate images from text or edit a reference image in the browser. Eligible new accounts get one credit valid for seven days. Studio plans and credit packs are paid.",
+      "category": "app",
+      "pricing": "freemium",
+      "created": "2026-12-31",
+      "github_user": "wu1064442747",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "ai-portrait-prompts",
       "name": "AI Portrait Prompts",
