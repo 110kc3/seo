@@ -90,6 +90,22 @@
       "external_url": "https://dofarmin-x402-production.up.railway.app/"
     },
     {
+      "id": "https://index.percall.dev/l/face-harmony-lab.html",
+      "url": "https://index.percall.dev/l/face-harmony-lab.html",
+      "title": "Face Harmony Lab",
+      "content_text": "Free browser-local 478-landmark facial geometry analyzer (MediaPipe Face Landmarker WASM) with 3D head-pose calibration, symmetry, golden ratio, and PSL 1-8 reference views. Zero photo uploads for all scans; optional one-time credit packs unlock ratio-only Gemini 3 Pro text styling reports.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app",
+        "face-analysis",
+        "mediapipe",
+        "privacy",
+        "webassembly",
+        "symmetry"
+      ],
+      "external_url": "https://faceharmonylab.com"
+    },
+    {
       "id": "https://index.percall.dev/l/grok-music.html",
       "url": "https://index.percall.dev/l/grok-music.html",
       "title": "Grok Music",
@@ -719,22 +735,6 @@
         "markdown"
       ],
       "external_url": "https://unfoldloop.com/infisnap"
-    },
-    {
-      "id": "https://index.percall.dev/l/link-in-seconds.html",
-      "url": "https://index.percall.dev/l/link-in-seconds.html",
-      "title": "Link in Seconds",
-      "content_text": "Publish files and albums as browser links from an MCP assistant, then inspect aggregate views for links the account owns.",
-      "date_published": "2026-12-29T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "file-sharing",
-        "audio",
-        "video",
-        "documents"
-      ],
-      "external_url": "https://linkinseconds.com"
     }
   ]
 }

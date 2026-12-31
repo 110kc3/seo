@@ -1,0 +1,23 @@
+{
+  "slug": "face-harmony-lab",
+  "name": "Face Harmony Lab",
+  "url": "https://faceharmonylab.com",
+  "description": "Free browser-local 478-landmark facial geometry analyzer (MediaPipe Face Landmarker WASM) with 3D head-pose calibration, symmetry, golden ratio, and PSL 1-8 reference views. Zero photo uploads for all scans; optional one-time credit packs unlock ratio-only Gemini 3 Pro text styling reports.",
+  "category": "app",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://faceharmonylab.com/llms.txt"
+  },
+  "tags": [
+    "face-analysis",
+    "mediapipe",
+    "privacy",
+    "webassembly",
+    "symmetry"
+  ],
+  "submitted_by": "Titanicccc",
+  "created": "2026-12-31",
+  "github_user": "Titanicccc",
+  "tier": "free",
+  "origin": "self-registered"
+}

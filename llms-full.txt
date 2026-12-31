@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 711 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 712 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (711)
+## All listings (712)
 
 ### AI K-Stock Data (aikstockdata) (aikstockdata)
 - url: https://aikstockdata.com
@@ -372,6 +372,14 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://dofarmin-x402-production.up.railway.app/openapi.json
 - listing JSON: https://index.percall.dev/listings/dofarmin.json
 - listing page: https://index.percall.dev/l/dofarmin.html
+
+### Face Harmony Lab (face-harmony-lab)
+- url: https://faceharmonylab.com
+- category: app · pricing: freemium · tags: face-analysis, mediapipe, privacy, webassembly, symmetry
+- Free browser-local 478-landmark facial geometry analyzer (MediaPipe Face Landmarker WASM) with 3D head-pose calibration, symmetry, golden ratio, and PSL 1-8 reference views. Zero photo uploads for all scans; optional one-time credit packs unlock ratio-only Gemini 3 Pro text styling reports.
+- llms_txt: https://faceharmonylab.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/face-harmony-lab.json
+- listing page: https://index.percall.dev/l/face-harmony-lab.html
 
 ### Grok Music (grok-music)
 - url: https://grokmusic.io/
