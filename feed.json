@@ -38,6 +38,17 @@
       "external_url": "https://aiswapface.live/"
     },
     {
+      "id": "https://index.percall.dev/l/devtoolhub.html",
+      "url": "https://index.percall.dev/l/devtoolhub.html",
+      "title": "DevToolHub",
+      "content_text": "DevToolHub is a free, source-verified directory of AI coding tools, portable agent skills (SKILL.md), and Model Context Protocol (MCP) servers. Developers can compare editors, coding agents, and app builders by task, platform, and price, then follow links to official pricing and documentation. The pricing matrix covers free tiers, subscriptions, and bring-your-own-key plans.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://devtoolhub.io/"
+    },
+    {
       "id": "https://index.percall.dev/l/dodo-code-api-gateway.html",
       "url": "https://index.percall.dev/l/dodo-code-api-gateway.html",
       "title": "DODO Code API Gateway",
@@ -749,22 +760,6 @@
         "analytics"
       ],
       "external_url": "https://www.shortsmonkey.com/en/youtube-mcp"
-    },
-    {
-      "id": "https://index.percall.dev/l/sidehop.html",
-      "url": "https://index.percall.dev/l/sidehop.html",
-      "title": "Sidehop",
-      "content_text": "OpenAI-compatible API for 40+ open models, including 16 uncensored ones, plus GPUs and sandboxes billed by the second.",
-      "date_published": "2026-12-28T00:00:00Z",
-      "tags": [
-        "api",
-        "llm-api",
-        "uncensored",
-        "openai-compatible",
-        "gpu",
-        "sandbox"
-      ],
-      "external_url": "https://sidehop.com"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "count": 702,
+  "count": 703,
   "updated": "2026-12-31",
   "listings": [
     {
@@ -45,6 +45,18 @@
       "submitted_by": "AISwapFace Team via an authorized AI assistant",
       "created": "2026-12-31",
       "github_user": "aiswapface-live",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "devtoolhub",
+      "name": "DevToolHub",
+      "url": "https://devtoolhub.io/",
+      "description": "DevToolHub is a free, source-verified directory of AI coding tools, portable agent skills (SKILL.md), and Model Context Protocol (MCP) servers. Developers can compare editors, coding agents, and app builders by task, platform, and price, then follow links to official pricing and documentation. The pricing matrix covers free tiers, subscriptions, and bring-your-own-key plans.",
+      "category": "app",
+      "pricing": "free",
+      "created": "2026-12-31",
+      "github_user": "ACs-del",
       "tier": "free",
       "origin": "self-registered"
     },

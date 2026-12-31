@@ -23,6 +23,14 @@
     <description>AISwapFace is a browser-based AI webcam face swap tool for livestreams, video calls, and creative content. Choose a preset or an authorized reference photo, then transform your live camera feed in real time. Cloud processing supports up to 720p with Flash and up to 1080p with Pro on eligible plans, with no desktop app or dedicated GPU required. Capture the output in OBS or supported video-call apps. New verified accounts receive 36 trial credits; paid plans start at $13 per month.</description>
   </item>
   <item>
+    <title>DevToolHub</title>
+    <link>https://index.percall.dev/l/devtoolhub.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/devtoolhub.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>DevToolHub is a free, source-verified directory of AI coding tools, portable agent skills (SKILL.md), and Model Context Protocol (MCP) servers. Developers can compare editors, coding agents, and app builders by task, platform, and price, then follow links to official pricing and documentation. The pricing matrix covers free tiers, subscriptions, and bring-your-own-key plans.</description>
+  </item>
+  <item>
     <title>DODO Code API Gateway</title>
     <link>https://index.percall.dev/l/dodo-code-api-gateway.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/dodo-code-api-gateway.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Read-only YouTube research for AI assistants. Search by keyword and views per subscriber, retrieve regional Shorts rankings, and inspect a video URL. The hosted server uses a ShortsMonkey account token.</description>
-  </item>
-  <item>
-    <title>Sidehop</title>
-    <link>https://index.percall.dev/l/sidehop.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/sidehop.html</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>OpenAI-compatible API for 40+ open models, including 16 uncensored ones, plus GPUs and sandboxes billed by the second.</description>
   </item>
 </channel>
 </rss>
