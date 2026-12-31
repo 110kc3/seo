@@ -1,5 +1,5 @@
 {
-  "count": 706,
+  "count": 707,
   "updated": "2026-12-31",
   "listings": [
     {
@@ -98,6 +98,18 @@
       ],
       "created": "2026-12-31",
       "github_user": "minikwave",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "grok-music",
+      "name": "Grok Music",
+      "url": "https://grokmusic.io/",
+      "description": "Grok Music is an independent browser studio for song demos, covers and stem separation. It is unaffiliated with xAI. Writers can bring original lyrics or start from a short description of the sound, mood and vocal style they have in mind. Stem separation helps a producer check the lead voice against the backing arrangement and plan the next edit.",
+      "category": "app",
+      "pricing": "freemium",
+      "created": "2026-12-31",
+      "github_user": "ACs-del",
       "tier": "free",
       "origin": "self-registered"
     },

@@ -79,6 +79,17 @@
       "external_url": "https://dofarmin-x402-production.up.railway.app/"
     },
     {
+      "id": "https://index.percall.dev/l/grok-music.html",
+      "url": "https://index.percall.dev/l/grok-music.html",
+      "title": "Grok Music",
+      "content_text": "Grok Music is an independent browser studio for song demos, covers and stem separation. It is unaffiliated with xAI. Writers can bring original lyrics or start from a short description of the sound, mood and vocal style they have in mind. Stem separation helps a producer check the lead voice against the backing arrangement and plan the next edit.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://grokmusic.io/"
+    },
+    {
       "id": "https://index.percall.dev/l/image2-6-app.html",
       "url": "https://index.percall.dev/l/image2-6-app.html",
       "title": "Image2-6.app",
@@ -735,17 +746,6 @@
         "api"
       ],
       "external_url": "https://maldives7700-commits.github.io/"
-    },
-    {
-      "id": "https://index.percall.dev/l/moou-ai.html",
-      "url": "https://index.percall.dev/l/moou-ai.html",
-      "title": "MOOU AI",
-      "content_text": "MOOU AI is a Chinese-language creative workspace for short dramas and e-commerce visuals. Break scripts into shots on a visual canvas, use character or product references, generate images and video clips, and add narration. Generation uses credits.",
-      "date_published": "2026-12-28T00:00:00Z",
-      "tags": [
-        "app"
-      ],
-      "external_url": "https://www.moouai.com/"
     }
   ]
 }

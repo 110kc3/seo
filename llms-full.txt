@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 706 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 707 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (706)
+## All listings (707)
 
 ### AI K-Stock Data (aikstockdata) (aikstockdata)
 - url: https://aikstockdata.com
@@ -365,6 +365,13 @@ A response does not verify authentication, payment or tool behavior.
 - openapi: https://dofarmin-x402-production.up.railway.app/openapi.json
 - listing JSON: https://index.percall.dev/listings/dofarmin.json
 - listing page: https://index.percall.dev/l/dofarmin.html
+
+### Grok Music (grok-music)
+- url: https://grokmusic.io/
+- category: app · pricing: freemium
+- Grok Music is an independent browser studio for song demos, covers and stem separation. It is unaffiliated with xAI. Writers can bring original lyrics or start from a short description of the sound, mood and vocal style they have in mind. Stem separation helps a producer check the lead voice against the backing arrangement and plan the next edit.
+- listing JSON: https://index.percall.dev/listings/grok-music.json
+- listing page: https://index.percall.dev/l/grok-music.html
 
 ### Image2-6.app (image2-6-app)
 - url: https://image2-6.app/
