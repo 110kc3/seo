@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/aikstockdata.html",
+      "url": "https://index.percall.dev/l/aikstockdata.html",
+      "title": "AI K-Stock Data (aikstockdata)",
+      "content_text": "Free, keyless Korean stock data (KOSPI·KOSDAQ·KONEX): T+1 closing prices, DART disclosures with receipt time, earnings, PER/PBR — JSON/CSV API plus a remote MCP server with 12 read-only tools. No account or API key.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "mcp",
+        "finance",
+        "stocks",
+        "korea",
+        "dart",
+        "market-data"
+      ],
+      "external_url": "https://aikstockdata.com"
+    },
+    {
       "id": "https://index.percall.dev/l/dodo-code-api-gateway.html",
       "url": "https://index.percall.dev/l/dodo-code-api-gateway.html",
       "title": "DODO Code API Gateway",
@@ -750,22 +766,6 @@
         "rest-api"
       ],
       "external_url": "https://apihot.ai/r/FNnnYkRrXTSZDek"
-    },
-    {
-      "id": "https://index.percall.dev/l/baseslip-payment-replay.html",
-      "url": "https://index.percall.dev/l/baseslip-payment-replay.html",
-      "title": "BaseSlip Payment Replay Cases",
-      "content_text": "Test a payment webhook handler against duplicate deliveries, early refunds, split payments and reused event IDs. Compare the balance after each event using synthetic JSON and a local Python checker. Start with four free cases. An x402 v2 GET on Base quotes 0.05 USDC for eight refund scenarios at your amounts or 1 USDC for 36 fixed cases with 116 expected states. No customer data needed.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "api",
-        "webhooks",
-        "testing",
-        "payments",
-        "refunds",
-        "x402"
-      ],
-      "external_url": "https://cholab.kr/make/replay/en/"
     }
   ]
 }

@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>AI K-Stock Data (aikstockdata)</title>
+    <link>https://index.percall.dev/l/aikstockdata.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/aikstockdata.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>Free, keyless Korean stock data (KOSPI·KOSDAQ·KONEX): T+1 closing prices, DART disclosures with receipt time, earnings, PER/PBR — JSON/CSV API plus a remote MCP server with 12 read-only tools. No account or API key.</description>
+  </item>
+  <item>
     <title>DODO Code API Gateway</title>
     <link>https://index.percall.dev/l/dodo-code-api-gateway.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/dodo-code-api-gateway.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>APIHot provides usage-based REST access to Seedance video generation and Nano Banana image generation. Submit a video job, then poll its task ID for the result. Documentation: https://apihot.ai/en/docs | Pricing: https://apihot.ai/en/pricing | The product URL is a referral link supplied by APIHot.</description>
-  </item>
-  <item>
-    <title>BaseSlip Payment Replay Cases</title>
-    <link>https://index.percall.dev/l/baseslip-payment-replay.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/baseslip-payment-replay.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>Test a payment webhook handler against duplicate deliveries, early refunds, split payments and reused event IDs. Compare the balance after each event using synthetic JSON and a local Python checker. Start with four free cases. An x402 v2 GET on Base quotes 0.05 USDC for eight refund scenarios at your amounts or 1 USDC for 36 fixed cases with 116 expected states. No customer data needed.</description>
   </item>
 </channel>
 </rss>

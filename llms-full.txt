@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 695 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 696 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,18 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (695)
+## All listings (696)
+
+### AI K-Stock Data (aikstockdata) (aikstockdata)
+- url: https://aikstockdata.com
+- category: mcp · pricing: free · tags: finance, stocks, korea, dart, market-data
+- Free, keyless Korean stock data (KOSPI·KOSDAQ·KONEX): T+1 closing prices, DART disclosures with receipt time, earnings, PER/PBR — JSON/CSV API plus a remote MCP server with 12 read-only tools. No account or API key.
+- llms_txt: https://aikstockdata.com/llms.txt
+- openapi: https://aikstockdata.com/openapi.json
+- mcp: https://mcp.aikstockdata.com/mcp
+- mcp_docs: https://github.com/na77tech-creator/aikstockdata
+- listing JSON: https://index.percall.dev/listings/aikstockdata.json
+- listing page: https://index.percall.dev/l/aikstockdata.html
 
 ### DODO Code API Gateway (dodo-code-api-gateway)
 - url: https://dodocode.top/register

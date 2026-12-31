@@ -1,0 +1,26 @@
+{
+  "slug": "aikstockdata",
+  "name": "AI K-Stock Data (aikstockdata)",
+  "url": "https://aikstockdata.com",
+  "description": "Free, keyless Korean stock data (KOSPI·KOSDAQ·KONEX): T+1 closing prices, DART disclosures with receipt time, earnings, PER/PBR — JSON/CSV API plus a remote MCP server with 12 read-only tools. No account or API key.",
+  "category": "mcp",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://aikstockdata.com/llms.txt",
+    "openapi": "https://aikstockdata.com/openapi.json",
+    "mcp": "https://mcp.aikstockdata.com/mcp",
+    "mcp_docs": "https://github.com/na77tech-creator/aikstockdata"
+  },
+  "tags": [
+    "finance",
+    "stocks",
+    "korea",
+    "dart",
+    "market-data"
+  ],
+  "submitted_by": "na77tech-creator (owner, SB Co., Ltd.)",
+  "created": "2026-12-31",
+  "github_user": "na77tech-creator",
+  "tier": "free",
+  "origin": "self-registered"
+}
