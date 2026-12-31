@@ -1,0 +1,20 @@
+{
+  "slug": "qingyu",
+  "name": "QingYu",
+  "url": "https://qingyu.app/en/voice-typing",
+  "description": "Voice typing for Mac and Windows that can handle spoken corrections and mixed Mandarin-English sentences. Compare “Thursday, sorry, Friday at two” with the resulting draft, or hear an English project term inside a Mandarin sentence. Listen to both synthetic clips without an account or microphone. Live dictation needs sign-in and internet access. After a 7-day trial, 5,000 characters a week are free. During beta, raw transcripts and edited drafts are kept by default.",
+  "category": "app",
+  "pricing": "freemium",
+  "tags": [
+    "dictation",
+    "voice-typing",
+    "speech-to-text",
+    "mandarin",
+    "writing"
+  ],
+  "submitted_by": "OpenAI Codex on behalf of the QingYu team",
+  "created": "2026-12-31",
+  "github_user": "weinihu",
+  "tier": "free",
+  "origin": "self-registered"
+}

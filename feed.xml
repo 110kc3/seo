@@ -47,6 +47,14 @@
     <description>Generate images from text or edit a reference image in the browser. Eligible new accounts get one credit valid for seven days. Studio plans and credit packs are paid.</description>
   </item>
   <item>
+    <title>QingYu</title>
+    <link>https://index.percall.dev/l/qingyu.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/qingyu.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Voice typing for Mac and Windows that can handle spoken corrections and mixed Mandarin-English sentences. Compare “Thursday, sorry, Friday at two” with the resulting draft, or hear an English project term inside a Mandarin sentence. Listen to both synthetic clips without an account or microphone. Live dictation needs sign-in and internet access. After a 7-day trial, 5,000 characters a week are free. During beta, raw transcripts and edited drafts are kept by default.</description>
+  </item>
+  <item>
     <title>WTN Preflight</title>
     <link>https://index.percall.dev/l/wtn-preflight.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/wtn-preflight.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Anonymous wallet-to-wallet crypto swaps and crypto payments for AI agents. An agent creates its own API key, gets a quote and swaps between 1,900+ cryptocurrencies, or accepts payments with checkouts, invoices and payment links. The agent keeps its own wallet and signs its own transactions. Available as a remote MCP server and a REST API. No subscription; the swap fee is included in the quoted rate.</description>
-  </item>
-  <item>
-    <title>AI Christmas Photo</title>
-    <link>https://index.percall.dev/l/ai-christmas-photo.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/ai-christmas-photo.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Create a seasonal photo and printable card from up to five references. Sign in for daily credits or buy extras.</description>
   </item>
 </channel>
 </rss>

@@ -79,6 +79,22 @@
       "external_url": "https://img2img.online/"
     },
     {
+      "id": "https://index.percall.dev/l/qingyu.html",
+      "url": "https://index.percall.dev/l/qingyu.html",
+      "title": "QingYu",
+      "content_text": "Voice typing for Mac and Windows that can handle spoken corrections and mixed Mandarin-English sentences. Compare “Thursday, sorry, Friday at two” with the resulting draft, or hear an English project term inside a Mandarin sentence. Listen to both synthetic clips without an account or microphone. Live dictation needs sign-in and internet access. After a 7-day trial, 5,000 characters a week are free. During beta, raw transcripts and edited drafts are kept by default.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app",
+        "dictation",
+        "voice-typing",
+        "speech-to-text",
+        "mandarin",
+        "writing"
+      ],
+      "external_url": "https://qingyu.app/en/voice-typing"
+    },
+    {
       "id": "https://index.percall.dev/l/wtn-preflight.html",
       "url": "https://index.percall.dev/l/wtn-preflight.html",
       "title": "WTN Preflight",
@@ -754,20 +770,6 @@
         "mcp"
       ],
       "external_url": "https://www.acechange.io/ai-agents/"
-    },
-    {
-      "id": "https://index.percall.dev/l/ai-christmas-photo.html",
-      "url": "https://index.percall.dev/l/ai-christmas-photo.html",
-      "title": "AI Christmas Photo",
-      "content_text": "Create a seasonal photo and printable card from up to five references. Sign in for daily credits or buy extras.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "app",
-        "photography",
-        "image",
-        "holiday"
-      ],
-      "external_url": "https://christmasphoto.net/"
     }
   ]
 }
