@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 712 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 713 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (712)
+## All listings (713)
 
 ### AI K-Stock Data (aikstockdata) (aikstockdata)
 - url: https://aikstockdata.com
@@ -464,6 +464,17 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://github.com/gilmarGNJ/rulebench-examples#try-the-same-four-cases-in-an-mcp-client
 - listing JSON: https://index.percall.dev/listings/rulebench-company-check.json
 - listing page: https://index.percall.dev/l/rulebench-company-check.html
+
+### The Jobs API (thejobsapi)
+- url: https://thejobsapi.com
+- category: api · pricing: paid · tags: job-search, employment, recruiting, mcp
+- Search employer job postings by title, location and work arrangement. Retrieve posting details and application links through REST or MCP. Live searches use an account key. A separate daily sample of 500 US postings is available without credentials.
+- llms_txt: https://thejobsapi.com/llms.txt
+- openapi: https://thejobsapi.com/openapi.json
+- mcp: https://api.thejobsapi.com/mcp
+- mcp_docs: https://thejobsapi.com/docs/mcp
+- listing JSON: https://index.percall.dev/listings/thejobsapi.json
+- listing page: https://index.percall.dev/l/thejobsapi.html
 
 ### Trackmatch (trackmatch)
 - url: https://trackmatch.co/

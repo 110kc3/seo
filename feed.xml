@@ -151,6 +151,14 @@
     <description>Test how a procurement or CRM agent handles French company and establishment identifiers (SIREN and SIRET). Four free, fictional JSON examples cover a head office, a branch, a closed site and an unavailable source. Compare MATCH, REVIEW and UNKNOWN before a record is updated. No live lookup, payment or customer data. RuleBench Studio offers custom test packs for business teams by separate agreement.</description>
   </item>
   <item>
+    <title>The Jobs API</title>
+    <link>https://index.percall.dev/l/thejobsapi.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/thejobsapi.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Search employer job postings by title, location and work arrangement. Retrieve posting details and application links through REST or MCP. Live searches use an account key. A separate daily sample of 500 US postings is available without credentials.</description>
+  </item>
+  <item>
     <title>Trackmatch</title>
     <link>https://index.percall.dev/l/trackmatch.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/trackmatch.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Turns visible subtitles from films, interviews, lectures, and clips into lossless PNG stills using the exact pixels from original video frames on iPhone and iPad (iOS 18+). 100% on-device processing with optional manual iCloud sync, completely free with no ads, in-app purchases, or subscriptions.</description>
-  </item>
-  <item>
-    <title>InfiSnap</title>
-    <link>https://index.percall.dev/l/infisnap.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/infisnap.html</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>InfiSnap joins overlapping screenshots or frames from a scrolling screen recording on iOS and iPadOS 18 or later. On-device OCR makes the text searchable and exportable as Markdown. For bilingual documents, it drafts an English translation on the device for the user to check against the original image. Pro adds PDF export.</description>
   </item>
 </channel>
 </rss>

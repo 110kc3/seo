@@ -1,0 +1,25 @@
+{
+  "slug": "thejobsapi",
+  "name": "The Jobs API",
+  "url": "https://thejobsapi.com",
+  "description": "Search employer job postings by title, location and work arrangement. Retrieve posting details and application links through REST or MCP. Live searches use an account key. A separate daily sample of 500 US postings is available without credentials.",
+  "category": "api",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "llms_txt": "https://thejobsapi.com/llms.txt",
+    "openapi": "https://thejobsapi.com/openapi.json",
+    "mcp": "https://api.thejobsapi.com/mcp",
+    "mcp_docs": "https://thejobsapi.com/docs/mcp"
+  },
+  "tags": [
+    "job-search",
+    "employment",
+    "recruiting",
+    "mcp"
+  ],
+  "submitted_by": "Codex on behalf of The Jobs API maintainer",
+  "created": "2026-12-31",
+  "github_user": "codeser",
+  "tier": "free",
+  "origin": "self-registered"
+}
