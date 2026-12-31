@@ -71,6 +71,14 @@
     <description>Test how a procurement or CRM agent handles French company and establishment identifiers (SIREN and SIRET). Four free, fictional JSON examples cover a head office, a branch, a closed site and an unavailable source. Compare MATCH, REVIEW and UNKNOWN before a record is updated. No live lookup, payment or customer data. RuleBench Studio offers custom test packs for business teams by separate agreement.</description>
   </item>
   <item>
+    <title>Trackmatch</title>
+    <link>https://index.percall.dev/l/trackmatch.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/trackmatch.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Trackmatch helps listeners find songs that sound like a favorite recording and decide which ones belong on a playlist. Enter an artist and track name or paste a Spotify, Apple Music or YouTube Music link to start from a particular recording. A DJ can compare two tracks before following a link to a streaming service. A casual listener can explore related artists and save favorites.</description>
+  </item>
+  <item>
     <title>WTN Preflight</title>
     <link>https://index.percall.dev/l/wtn-preflight.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/wtn-preflight.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>OpenAI-compatible API for 40+ open models, including 16 uncensored ones, plus GPUs and sandboxes billed by the second.</description>
-  </item>
-  <item>
-    <title>Social Fetch</title>
-    <link>https://index.percall.dev/l/social-fetch.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/social-fetch.html</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Search public posts, profiles and comments across 88 platforms from an AI assistant. Connect through OAuth 2.1 and get structured results for research or monitoring.</description>
   </item>
 </channel>
 </rss>

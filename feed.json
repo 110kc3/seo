@@ -126,6 +126,17 @@
       "external_url": "https://rulebench-agents.gilmargnj.chatgpt.site/"
     },
     {
+      "id": "https://index.percall.dev/l/trackmatch.html",
+      "url": "https://index.percall.dev/l/trackmatch.html",
+      "title": "Trackmatch",
+      "content_text": "Trackmatch helps listeners find songs that sound like a favorite recording and decide which ones belong on a playlist. Enter an artist and track name or paste a Spotify, Apple Music or YouTube Music link to start from a particular recording. A DJ can compare two tracks before following a link to a streaming service. A casual listener can explore related artists and save favorites.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://trackmatch.co/"
+    },
+    {
       "id": "https://index.percall.dev/l/wtn-preflight.html",
       "url": "https://index.percall.dev/l/wtn-preflight.html",
       "title": "WTN Preflight",
@@ -754,22 +765,6 @@
         "sandbox"
       ],
       "external_url": "https://sidehop.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/social-fetch.html",
-      "url": "https://index.percall.dev/l/social-fetch.html",
-      "title": "Social Fetch",
-      "content_text": "Search public posts, profiles and comments across 88 platforms from an AI assistant. Connect through OAuth 2.1 and get structured results for research or monitoring.",
-      "date_published": "2026-12-28T00:00:00Z",
-      "tags": [
-        "mcp",
-        "social-data",
-        "research",
-        "monitoring",
-        "mcp",
-        "rest"
-      ],
-      "external_url": "https://www.socialfetch.dev"
     }
   ]
 }
