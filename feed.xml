@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>DODO Code API Gateway</title>
+    <link>https://index.percall.dev/l/dodo-code-api-gateway.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/dodo-code-api-gateway.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>Provider listing (ad, AI-assisted). Metered AI API gateway with a one-time $1 usage credit for new accounts. The credit is not cash. Eligible enterprise accounts can select DD30 when creating a test key. DD029 has different pricing and existing keys do not switch automatically. Check the current group rate before use. 新注册赠 1 美元站内额度，DD30 标注企业专用，仍按用量扣费。</description>
+  </item>
+  <item>
     <title>Img2Img</title>
     <link>https://index.percall.dev/l/img2img-online.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/img2img-online.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>api</category>
     <description>Test a payment webhook handler against duplicate deliveries, early refunds, split payments and reused event IDs. Compare the balance after each event using synthetic JSON and a local Python checker. Start with four free cases. An x402 v2 GET on Base quotes 0.05 USDC for eight refund scenarios at your amounts or 1 USDC for 36 fixed cases with 116 expected states. No customer data needed.</description>
-  </item>
-  <item>
-    <title>Block Puzzle Torture</title>
-    <link>https://index.percall.dev/l/block-puzzle-torture-fyi.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/block-puzzle-torture-fyi.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free browser puzzle game built with Codex assistance. Cut blocks, fit pieces into a tray and collect stars. Includes story puzzles, a 30-second belt mode, daily challenges, global leaderboards and illustrated English and Chinese guides. Story mode contains cartoon blood and screams. Core play requires no installation or account.</description>
   </item>
 </channel>
 </rss>

@@ -1,7 +1,25 @@
 {
-  "count": 694,
+  "count": 695,
   "updated": "2026-12-31",
   "listings": [
+    {
+      "slug": "dodo-code-api-gateway",
+      "name": "DODO Code API Gateway",
+      "url": "https://dodocode.top/register",
+      "description": "Provider listing (ad, AI-assisted). Metered AI API gateway with a one-time $1 usage credit for new accounts. The credit is not cash. Eligible enterprise accounts can select DD30 when creating a test key. DD029 has different pricing and existing keys do not switch automatically. Check the current group rate before use. 新注册赠 1 美元站内额度，DD30 标注企业专用，仍按用量扣费。",
+      "category": "api",
+      "pricing": "paid",
+      "tags": [
+        "ai-api",
+        "developer-tools",
+        "api-gateway"
+      ],
+      "submitted_by": "Codex for DODO Code",
+      "created": "2026-12-31",
+      "github_user": "Cedar15243",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "img2img-online",
       "name": "Img2Img",
