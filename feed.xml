@@ -15,6 +15,14 @@
     <description>Free, keyless Korean stock data (KOSPI·KOSDAQ·KONEX): T+1 closing prices, DART disclosures with receipt time, earnings, PER/PBR — JSON/CSV API plus a remote MCP server with 12 read-only tools. No account or API key.</description>
   </item>
   <item>
+    <title>AISwapFace</title>
+    <link>https://index.percall.dev/l/aiswapface.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/aiswapface.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>AISwapFace is a browser-based AI webcam face swap tool for livestreams, video calls, and creative content. Choose a preset or an authorized reference photo, then transform your live camera feed in real time. Cloud processing supports up to 720p with Flash and up to 1080p with Pro on eligible plans, with no desktop app or dedicated GPU required. Capture the output in OBS or supported video-call apps. New verified accounts receive 36 trial credits; paid plans start at $13 per month.</description>
+  </item>
+  <item>
     <title>DODO Code API Gateway</title>
     <link>https://index.percall.dev/l/dodo-code-api-gateway.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/dodo-code-api-gateway.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Create a short rap duet video from two portraits. Generation uses paid credits starting at $8.99 for ten.</description>
-  </item>
-  <item>
-    <title>APIHot</title>
-    <link>https://index.percall.dev/l/apihot.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/apihot.html</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>api</category>
-    <description>APIHot provides usage-based REST access to Seedance video generation and Nano Banana image generation. Submit a video job, then poll its task ID for the result. Documentation: https://apihot.ai/en/docs | Pricing: https://apihot.ai/en/pricing | The product URL is a referral link supplied by APIHot.</description>
   </item>
 </channel>
 </rss>

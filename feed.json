@@ -22,6 +22,22 @@
       "external_url": "https://aikstockdata.com"
     },
     {
+      "id": "https://index.percall.dev/l/aiswapface.html",
+      "url": "https://index.percall.dev/l/aiswapface.html",
+      "title": "AISwapFace",
+      "content_text": "AISwapFace is a browser-based AI webcam face swap tool for livestreams, video calls, and creative content. Choose a preset or an authorized reference photo, then transform your live camera feed in real time. Cloud processing supports up to 720p with Flash and up to 1080p with Pro on eligible plans, with no desktop app or dedicated GPU required. Capture the output in OBS or supported video-call apps. New verified accounts receive 36 trial credits; paid plans start at $13 per month.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app",
+        "face-swap",
+        "webcam",
+        "livestream",
+        "video-calls",
+        "ai-video"
+      ],
+      "external_url": "https://aiswapface.live/"
+    },
+    {
       "id": "https://index.percall.dev/l/dodo-code-api-gateway.html",
       "url": "https://index.percall.dev/l/dodo-code-api-gateway.html",
       "title": "DODO Code API Gateway",
@@ -750,22 +766,6 @@
         "image"
       ],
       "external_url": "https://ai-rap.org/"
-    },
-    {
-      "id": "https://index.percall.dev/l/apihot.html",
-      "url": "https://index.percall.dev/l/apihot.html",
-      "title": "APIHot",
-      "content_text": "APIHot provides usage-based REST access to Seedance video generation and Nano Banana image generation. Submit a video job, then poll its task ID for the result. Documentation: https://apihot.ai/en/docs | Pricing: https://apihot.ai/en/pricing | The product URL is a referral link supplied by APIHot.",
-      "date_published": "2026-12-27T00:00:00Z",
-      "tags": [
-        "api",
-        "video-generation",
-        "image-generation",
-        "seedance",
-        "nano-banana",
-        "rest-api"
-      ],
-      "external_url": "https://apihot.ai/r/FNnnYkRrXTSZDek"
     }
   ]
 }

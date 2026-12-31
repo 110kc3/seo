@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 696 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 697 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (696)
+## All listings (697)
 
 ### AI K-Stock Data (aikstockdata) (aikstockdata)
 - url: https://aikstockdata.com
@@ -335,6 +335,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://github.com/na77tech-creator/aikstockdata
 - listing JSON: https://index.percall.dev/listings/aikstockdata.json
 - listing page: https://index.percall.dev/l/aikstockdata.html
+
+### AISwapFace (aiswapface)
+- url: https://aiswapface.live/
+- category: app · pricing: paid · tags: face-swap, webcam, livestream, video-calls, ai-video
+- AISwapFace is a browser-based AI webcam face swap tool for livestreams, video calls, and creative content. Choose a preset or an authorized reference photo, then transform your live camera feed in real time. Cloud processing supports up to 720p with Flash and up to 1080p with Pro on eligible plans, with no desktop app or dedicated GPU required. Capture the output in OBS or supported video-call apps. New verified accounts receive 36 trial credits; paid plans start at $13 per month.
+- listing JSON: https://index.percall.dev/listings/aiswapface.json
+- listing page: https://index.percall.dev/l/aiswapface.html
 
 ### DODO Code API Gateway (dodo-code-api-gateway)
 - url: https://dodocode.top/register
