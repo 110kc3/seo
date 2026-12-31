@@ -1,0 +1,25 @@
+{
+  "slug": "mergestorm-vortex",
+  "name": "Vortex by Mergestorm",
+  "url": "https://mergestorm.ai/ai-code-review",
+  "description": "Vortex is a GitHub App that reviews pull requests against the surrounding code and linked issue. It posts inline findings and a check, answers questions in the review thread and checks fixes on the next push. Developers can also request a review through Mergestorm MCP or review a local diff with the CLI. The free plan includes monthly credits for public and private repositories.",
+  "category": "agent",
+  "pricing": "freemium",
+  "machine_endpoints": {
+    "llms_txt": "https://mergestorm.ai/llms.txt",
+    "mcp": "https://api.mergestorm.ai/api/v1/mcp",
+    "mcp_docs": "https://mergestorm.ai/mcp"
+  },
+  "tags": [
+    "code-review",
+    "github-app",
+    "pull-requests",
+    "developer-tools",
+    "mcp"
+  ],
+  "submitted_by": "Codex on behalf of the Mergestorm team",
+  "created": "2026-12-31",
+  "github_user": "marginsystems",
+  "tier": "free",
+  "origin": "self-registered"
+}

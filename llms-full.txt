@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 710 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 711 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (710)
+## All listings (711)
 
 ### AI K-Stock Data (aikstockdata) (aikstockdata)
 - url: https://aikstockdata.com
@@ -407,6 +407,16 @@ A response does not verify authentication, payment or tool behavior.
 - Jev Model is an independent service for applications that need a choice or score from a model. It has no affiliation with the model vendors. A developer can try a classification in the playground, inspect the structured response and move the same task into an HTTP client. The remote MCP endpoint lets compatible clients use the same decision tools. Model options share an input token balance.
 - listing JSON: https://index.percall.dev/listings/jev-model.json
 - listing page: https://index.percall.dev/l/jev-model.html
+
+### Vortex by Mergestorm (mergestorm-vortex)
+- url: https://mergestorm.ai/ai-code-review
+- category: agent · pricing: freemium · tags: code-review, github-app, pull-requests, developer-tools, mcp
+- Vortex is a GitHub App that reviews pull requests against the surrounding code and linked issue. It posts inline findings and a check, answers questions in the review thread and checks fixes on the next push. Developers can also request a review through Mergestorm MCP or review a local diff with the CLI. The free plan includes monthly credits for public and private repositories.
+- llms_txt: https://mergestorm.ai/llms.txt
+- mcp: https://api.mergestorm.ai/api/v1/mcp
+- mcp_docs: https://mergestorm.ai/mcp
+- listing JSON: https://index.percall.dev/listings/mergestorm-vortex.json
+- listing page: https://index.percall.dev/l/mergestorm-vortex.html
 
 ### Muse AI Video (muse-ai-video)
 - url: https://museaivideo.app/

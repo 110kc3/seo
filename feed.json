@@ -145,6 +145,22 @@
       "external_url": "https://jevmodel.org/"
     },
     {
+      "id": "https://index.percall.dev/l/mergestorm-vortex.html",
+      "url": "https://index.percall.dev/l/mergestorm-vortex.html",
+      "title": "Vortex by Mergestorm",
+      "content_text": "Vortex is a GitHub App that reviews pull requests against the surrounding code and linked issue. It posts inline findings and a check, answers questions in the review thread and checks fixes on the next push. Developers can also request a review through Mergestorm MCP or review a local diff with the CLI. The free plan includes monthly credits for public and private repositories.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "agent",
+        "code-review",
+        "github-app",
+        "pull-requests",
+        "developer-tools",
+        "mcp"
+      ],
+      "external_url": "https://mergestorm.ai/ai-code-review"
+    },
+    {
       "id": "https://index.percall.dev/l/muse-ai-video.html",
       "url": "https://index.percall.dev/l/muse-ai-video.html",
       "title": "Muse AI Video",
@@ -719,22 +735,6 @@
         "documents"
       ],
       "external_url": "https://linkinseconds.com"
-    },
-    {
-      "id": "https://index.percall.dev/l/slipfresh.html",
-      "url": "https://index.percall.dev/l/slipfresh.html",
-      "title": "SlipFresh: Grocery Tracker",
-      "content_text": "Receipt-first grocery tracker for iPhone and iPad (iOS 17+). Scan long grocery receipts or stack up to 3 digital order screenshots to track fresh food by purchase date, compare item prices, turn dish photos into shopping lists, and share lists, inventory, and Premium scans with family over Apple iCloud with no separate account.",
-      "date_published": "2026-12-29T00:00:00Z",
-      "tags": [
-        "app",
-        "ios",
-        "groceries",
-        "receipts",
-        "family-sharing",
-        "mcp"
-      ],
-      "external_url": "https://slipfresh.com/"
     }
   ]
 }
