@@ -79,6 +79,17 @@
       "external_url": "https://dofarmin-x402-production.up.railway.app/"
     },
     {
+      "id": "https://index.percall.dev/l/image2-6-app.html",
+      "url": "https://index.percall.dev/l/image2-6-app.html",
+      "title": "Image2-6.app",
+      "content_text": "Image2-6.app is an independent image generation and editing studio for designers and online sellers. A seller can use an existing product shot as a reference, describe the background and lighting, and compare variations of the same scene. For a campaign, a designer can try several compositions before exporting a larger version of the preferred layout.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://image2-6.app/"
+    },
+    {
       "id": "https://index.percall.dev/l/img2img-online.html",
       "url": "https://index.percall.dev/l/img2img-online.html",
       "title": "Img2Img",
@@ -735,22 +746,6 @@
         "app"
       ],
       "external_url": "https://www.moouai.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/omniakey.html",
-      "url": "https://index.percall.dev/l/omniakey.html",
-      "title": "OmniaKey",
-      "content_text": "OmniaKey gives apps and coding agents access to text, image, video and audio models with one prepaid key. Use an OpenAI-compatible client for chat, or connect through MCP to list models, inspect request formats and check the progress of media jobs. Prices and billing units are published per model.",
-      "date_published": "2026-12-28T00:00:00Z",
-      "tags": [
-        "api",
-        "ai-api",
-        "mcp",
-        "llm",
-        "image-generation",
-        "video-generation"
-      ],
-      "external_url": "https://omniakey.com/"
     }
   ]
 }

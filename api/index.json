@@ -1,5 +1,5 @@
 {
-  "count": 705,
+  "count": 706,
   "updated": "2026-12-31",
   "listings": [
     {
@@ -98,6 +98,18 @@
       ],
       "created": "2026-12-31",
       "github_user": "minikwave",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "image2-6-app",
+      "name": "Image2-6.app",
+      "url": "https://image2-6.app/",
+      "description": "Image2-6.app is an independent image generation and editing studio for designers and online sellers. A seller can use an existing product shot as a reference, describe the background and lighting, and compare variations of the same scene. For a campaign, a designer can try several compositions before exporting a larger version of the preferred layout.",
+      "category": "app",
+      "pricing": "freemium",
+      "created": "2026-12-31",
+      "github_user": "ACs-del",
       "tier": "free",
       "origin": "self-registered"
     },
