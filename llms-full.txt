@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 703 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 704 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (703)
+## All listings (704)
 
 ### AI K-Stock Data (aikstockdata) (aikstockdata)
 - url: https://aikstockdata.com
@@ -372,6 +372,13 @@ A response does not verify authentication, payment or tool behavior.
 - Generate images from text or edit a reference image in the browser. Eligible new accounts get one credit valid for seven days. Studio plans and credit packs are paid.
 - listing JSON: https://index.percall.dev/listings/img2img-online.json
 - listing page: https://index.percall.dev/l/img2img-online.html
+
+### MuseSong (musesong)
+- url: https://musesong.io/
+- category: app · pricing: freemium
+- MuseSong is a browser music studio for songwriters who want to hear how an idea works as a full arrangement. Start with an original lyric and describe the style, or sketch an instrumental from a brief. The studio offers a choice of music models. A songwriter can extend a promising take and use the stem tools to listen to the voice and accompaniment separately.
+- listing JSON: https://index.percall.dev/listings/musesong.json
+- listing page: https://index.percall.dev/l/musesong.html
 
 ### Myoils.club Essential Oil Price Calculator (myoils-club-price-calculator)
 - url: https://myoils.club/en/calculator/

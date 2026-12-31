@@ -90,6 +90,17 @@
       "external_url": "https://img2img.online/"
     },
     {
+      "id": "https://index.percall.dev/l/musesong.html",
+      "url": "https://index.percall.dev/l/musesong.html",
+      "title": "MuseSong",
+      "content_text": "MuseSong is a browser music studio for songwriters who want to hear how an idea works as a full arrangement. Start with an original lyric and describe the style, or sketch an instrumental from a brief. The studio offers a choice of music models. A songwriter can extend a promising take and use the stem tools to listen to the voice and accompaniment separately.",
+      "date_published": "2026-12-31T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://musesong.io/"
+    },
+    {
       "id": "https://index.percall.dev/l/myoils-club-price-calculator.html",
       "url": "https://index.percall.dev/l/myoils-club-price-calculator.html",
       "title": "Myoils.club Essential Oil Price Calculator",
@@ -745,21 +756,6 @@
         "x402"
       ],
       "external_url": "https://satport.app/"
-    },
-    {
-      "id": "https://index.percall.dev/l/shortsmonkey-mcp.html",
-      "url": "https://index.percall.dev/l/shortsmonkey-mcp.html",
-      "title": "ShortsMonkey MCP",
-      "content_text": "Read-only YouTube research for AI assistants. Search by keyword and views per subscriber, retrieve regional Shorts rankings, and inspect a video URL. The hosted server uses a ShortsMonkey account token.",
-      "date_published": "2026-12-28T00:00:00Z",
-      "tags": [
-        "mcp",
-        "youtube",
-        "research",
-        "shorts",
-        "analytics"
-      ],
-      "external_url": "https://www.shortsmonkey.com/en/youtube-mcp"
     }
   ]
 }

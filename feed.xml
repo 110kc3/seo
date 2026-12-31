@@ -55,6 +55,14 @@
     <description>Generate images from text or edit a reference image in the browser. Eligible new accounts get one credit valid for seven days. Studio plans and credit packs are paid.</description>
   </item>
   <item>
+    <title>MuseSong</title>
+    <link>https://index.percall.dev/l/musesong.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/musesong.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>MuseSong is a browser music studio for songwriters who want to hear how an idea works as a full arrangement. Start with an original lyric and describe the style, or sketch an instrumental from a brief. The studio offers a choice of music models. A songwriter can extend a promising take and use the stem tools to listen to the voice and accompaniment separately.</description>
+  </item>
+  <item>
     <title>Myoils.club Essential Oil Price Calculator</title>
     <link>https://index.percall.dev/l/myoils-club-price-calculator.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/myoils-club-price-calculator.html</guid>
@@ -399,14 +407,6 @@ sample=true, review, 2 missing, 2 extra. No credentials or payments.</descriptio
     <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Find APIs for CSV validation, JSON data quality checks, PDF table extraction, web citations and npm or PyPI package version checks. Search the live catalog and get price quotes over MCP or A2A for free. Try a sample without uploading a file. Paid HTTP endpoints accept Base USDC via x402.</description>
-  </item>
-  <item>
-    <title>ShortsMonkey MCP</title>
-    <link>https://index.percall.dev/l/shortsmonkey-mcp.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/shortsmonkey-mcp.html</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Read-only YouTube research for AI assistants. Search by keyword and views per subscriber, retrieve regional Shorts rankings, and inspect a video URL. The hosted server uses a ShortsMonkey account token.</description>
   </item>
 </channel>
 </rss>
