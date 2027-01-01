@@ -6,6 +6,17 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/geo-keywords.html",
+      "url": "https://index.percall.dev/l/geo-keywords.html",
+      "title": "GEO Keywords",
+      "content_text": "See which keywords to target first for AI search.",
+      "date_published": "2027-01-01T00:00:00Z",
+      "tags": [
+        "mcp"
+      ],
+      "external_url": "https://keywords.geoz.ai/"
+    },
+    {
       "id": "https://index.percall.dev/l/aikstockdata.html",
       "url": "https://index.percall.dev/l/aikstockdata.html",
       "title": "AI K-Stock Data (aikstockdata)",
@@ -718,22 +729,6 @@
         "animation"
       ],
       "external_url": "https://headbop.xyz/"
-    },
-    {
-      "id": "https://index.percall.dev/l/infiframe.html",
-      "url": "https://index.percall.dev/l/infiframe.html",
-      "title": "InfiFrame",
-      "content_text": "Turns visible subtitles from films, interviews, lectures, and clips into lossless PNG stills using the exact pixels from original video frames on iPhone and iPad (iOS 18+). 100% on-device processing with optional manual iCloud sync, completely free with no ads, in-app purchases, or subscriptions.",
-      "date_published": "2026-12-29T00:00:00Z",
-      "tags": [
-        "app",
-        "ios",
-        "subtitles",
-        "video",
-        "screenshots",
-        "free"
-      ],
-      "external_url": "https://unfoldloop.com/infiframe"
     }
   ]
 }

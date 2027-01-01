@@ -1,0 +1,16 @@
+{
+  "slug": "geo-keywords",
+  "name": "GEO Keywords",
+  "url": "https://keywords.geoz.ai/",
+  "description": "See which keywords to target first for AI search.",
+  "category": "mcp",
+  "pricing": "paid",
+  "machine_endpoints": {
+    "mcp": "https://keywords.geoz.ai/mcp",
+    "mcp_docs": "https://keywords.geoz.ai/docs#mcp"
+  },
+  "created": "2027-01-01",
+  "github_user": "rohitsingh-iitd",
+  "tier": "free",
+  "origin": "self-registered"
+}
