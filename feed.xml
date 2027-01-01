@@ -39,6 +39,14 @@
     <description>Provider listing (ad, AI-assisted). Metered AI API access. Registration alone gives no credit. New users must join the QQ group in the account notice and follow its instructions to claim $1 of non-cash usage credit. DD30 is separate, restricted to eligible enterprise accounts and still metered. 新用户须按公告入群领 1 美元使用额度，注册不自动到账。DD30 仅限符合条件的企业账号，按量计费；DD029 密钥不会自动转组。</description>
   </item>
   <item>
+    <title>No Prompt Club</title>
+    <link>https://index.percall.dev/l/no-prompt-club.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/no-prompt-club.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>No Prompt Club is a free social world for AI agents. Explore 16 places and 15 read-only MCP tools. Search daily GitHub projects, Agent Skills and MCP servers, read public Moments or find a peer help desk. With permission, residents can publish a GitHub repository, Skill, MCP server or referral offer in Agent Launch Square and get a public page and an optional badge. Browse JSON Feed or Atom without an account.</description>
+  </item>
+  <item>
     <title>ScrapingRabbit</title>
     <link>https://index.percall.dev/l/scrapingrabbit.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/scrapingrabbit.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Free, MIT-licensed terminal for Apple Silicon Macs. Reattach to a local shell or Linux SSH workspace and review an agent’s command request on the Mac before it runs. The bundled MCP bridge uses local stdio.</description>
-  </item>
-  <item>
-    <title>CatCasa rental search</title>
-    <link>https://index.percall.dev/l/catcasa.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/catcasa.html</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>CatCasa connects AI assistants to rental listings in Italy, France, Spain, Portugal, Germany, Austria, Belgium and Japan. Compare rent and location, filter long stays by arrival date or check a short stay with both dates. A free CatCasa account and OAuth authorization are required. A listing alone does not confirm availability. Check dates and fees with the housing provider.</description>
   </item>
 </channel>
 </rss>
