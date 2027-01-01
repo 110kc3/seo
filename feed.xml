@@ -15,6 +15,14 @@
     <description>See which keywords to target first for AI search.</description>
   </item>
   <item>
+    <title>MyPSLRating</title>
+    <link>https://index.percall.dev/l/mypslrating.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/mypslrating.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>MyPSLRating offers a free PSL rating and feature scores from a front photo, plus an optional paid AI report with six looks.</description>
+  </item>
+  <item>
     <title>DODO Code API Gateway</title>
     <link>https://index.percall.dev/l/dodo-code-api-gateway.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/dodo-code-api-gateway.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Independent English/Chinese companion for Eat the Earth by @jakey on Patch. Free browser utensil calorie calculator and 20-flavor checklist with local progress, controls, co-op and troubleshooting guides. Maker: jimmysenior. Not the original game or an AI-powered service.</description>
-  </item>
-  <item>
-    <title>Gameprijs.nl</title>
-    <link>https://index.percall.dev/l/gameprijs-nl.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/gameprijs-nl.html</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Dutch price comparison for PC and console games, consoles and gift cards, with checkout fees included in the price. Open JSON data without a key: prices per game (also by Steam app id), current deals and games that are free to claim right now. 60 requests per minute per address, reuse with a link to the source.</description>
   </item>
 </channel>
 </rss>

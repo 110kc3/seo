@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 714 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 715 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (714)
+## All listings (715)
 
 ### GEO Keywords (geo-keywords)
 - url: https://keywords.geoz.ai/
@@ -333,6 +333,13 @@ A response does not verify authentication, payment or tool behavior.
 - mcp_docs: https://keywords.geoz.ai/docs#mcp
 - listing JSON: https://index.percall.dev/listings/geo-keywords.json
 - listing page: https://index.percall.dev/l/geo-keywords.html
+
+### MyPSLRating (mypslrating)
+- url: https://mypslrating.com/
+- category: app · pricing: freemium
+- MyPSLRating offers a free PSL rating and feature scores from a front photo, plus an optional paid AI report with six looks.
+- listing JSON: https://index.percall.dev/listings/mypslrating.json
+- listing page: https://index.percall.dev/l/mypslrating.html
 
 ### AI K-Stock Data (aikstockdata) (aikstockdata)
 - url: https://aikstockdata.com

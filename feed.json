@@ -17,6 +17,17 @@
       "external_url": "https://keywords.geoz.ai/"
     },
     {
+      "id": "https://index.percall.dev/l/mypslrating.html",
+      "url": "https://index.percall.dev/l/mypslrating.html",
+      "title": "MyPSLRating",
+      "content_text": "MyPSLRating offers a free PSL rating and feature scores from a front photo, plus an optional paid AI report with six looks.",
+      "date_published": "2027-01-01T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://mypslrating.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/dodo-code-api-gateway.html",
       "url": "https://index.percall.dev/l/dodo-code-api-gateway.html",
       "title": "DODO Code API Gateway",
@@ -717,22 +728,6 @@
         "bilingual"
       ],
       "external_url": "https://www.eattheearthguide.fyi/"
-    },
-    {
-      "id": "https://index.percall.dev/l/gameprijs-nl.html",
-      "url": "https://index.percall.dev/l/gameprijs-nl.html",
-      "title": "Gameprijs.nl",
-      "content_text": "Dutch price comparison for PC and console games, consoles and gift cards, with checkout fees included in the price. Open JSON data without a key: prices per game (also by Steam app id), current deals and games that are free to claim right now. 60 requests per minute per address, reuse with a link to the source.",
-      "date_published": "2026-12-29T00:00:00Z",
-      "tags": [
-        "app",
-        "game-prices",
-        "price-comparison",
-        "free-games",
-        "open-data",
-        "netherlands"
-      ],
-      "external_url": "https://gameprijs.nl/"
     }
   ]
 }
