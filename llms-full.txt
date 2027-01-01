@@ -1945,7 +1945,7 @@ A response does not verify authentication, payment or tool behavior.
 ### ScrapingRabbit (scrapingrabbit)
 - url: https://scrapingrabbit.com/apis
 - category: api · pricing: freemium · tags: web-scraping, social-media, serp, ecommerce, mcp
-- Web scraping API with 146 ready-made endpoints that return clean JSON for YouTube, TikTok, Instagram, X, Facebook, Amazon, Walmart, Google Search, Maps, News and SEO data. One GET request with an API key; proxies, retries and parsing are handled, and failed calls are not charged. Ships an MCP server, Python and Node SDKs and LangChain, LlamaIndex, CrewAI and n8n integrations. 1,000 free credits at sign-up, no card.
+- Web scraping API with 253 ready-made endpoints on 51 platforms that return clean JSON: YouTube, TikTok, Instagram, X, Facebook, Bluesky, Amazon, Walmart, Google Search, Google Maps, app stores and job boards. One GET request with an API key. Failed calls are not charged. MCP server, Python and Node SDKs, n8n node and workflows, LangChain, LlamaIndex, CrewAI and ready-made skills for AI agents. 1,000 free credits at sign-up, no card.
 - llms_txt: https://scrapingrabbit.com/llms.txt
 - openapi: https://scrapingrabbit.com/openapi.json
 - listing JSON: https://index.percall.dev/listings/scrapingrabbit.json

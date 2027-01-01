@@ -2,7 +2,7 @@
   "slug": "scrapingrabbit",
   "name": "ScrapingRabbit",
   "url": "https://scrapingrabbit.com/apis",
-  "description": "Web scraping API with 146 ready-made endpoints that return clean JSON for YouTube, TikTok, Instagram, X, Facebook, Amazon, Walmart, Google Search, Maps, News and SEO data. One GET request with an API key; proxies, retries and parsing are handled, and failed calls are not charged. Ships an MCP server, Python and Node SDKs and LangChain, LlamaIndex, CrewAI and n8n integrations. 1,000 free credits at sign-up, no card.",
+  "description": "Web scraping API with 253 ready-made endpoints on 51 platforms that return clean JSON: YouTube, TikTok, Instagram, X, Facebook, Bluesky, Amazon, Walmart, Google Search, Google Maps, app stores and job boards. One GET request with an API key. Failed calls are not charged. MCP server, Python and Node SDKs, n8n node and workflows, LangChain, LlamaIndex, CrewAI and ready-made skills for AI agents. 1,000 free credits at sign-up, no card.",
   "category": "api",
   "pricing": "freemium",
   "machine_endpoints": {
@@ -19,5 +19,6 @@
   "created": "2026-12-17",
   "github_user": "pushkarsingh32",
   "tier": "free",
-  "origin": "self-registered"
+  "origin": "self-registered",
+  "updated": "2027-01-01"
 }
