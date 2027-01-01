@@ -344,7 +344,7 @@ A response does not verify authentication, payment or tool behavior.
 ### Voicezura (voicezura)
 - url: https://www.voicezura.com/
 - category: agent · pricing: paid · tags: receptionist, voice, telephony, customer-service, uk
-- AI receptionist for UK businesses. Answers incoming calls in the business name, takes messages, collects appointment requests and transfers callers to staff.
+- Voicezura’s AI phone agent can replace or work alongside receptionists and call takers for UK businesses. It answers calls, takes messages and transfers callers to staff.
 - llms_txt: https://www.voicezura.com/llms.txt
 - listing JSON: https://index.percall.dev/listings/voicezura.json
 - listing page: https://index.percall.dev/l/voicezura.html

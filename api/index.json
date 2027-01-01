@@ -34,7 +34,7 @@
       "slug": "voicezura",
       "name": "Voicezura",
       "url": "https://www.voicezura.com/",
-      "description": "AI receptionist for UK businesses. Answers incoming calls in the business name, takes messages, collects appointment requests and transfers callers to staff.",
+      "description": "Voicezura’s AI phone agent can replace or work alongside receptionists and call takers for UK businesses. It answers calls, takes messages and transfers callers to staff.",
       "category": "agent",
       "pricing": "paid",
       "machine_endpoints": {
@@ -50,7 +50,8 @@
       "created": "2027-01-01",
       "github_user": "vRobSmith",
       "tier": "free",
-      "origin": "self-registered"
+      "origin": "self-registered",
+      "updated": "2027-01-01"
     },
     {
       "slug": "aikstockdata",
