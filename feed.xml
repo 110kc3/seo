@@ -15,6 +15,14 @@
     <description>See which keywords to target first for AI search.</description>
   </item>
   <item>
+    <title>ScrapingRabbit MCP</title>
+    <link>https://index.percall.dev/l/scrapingrabbit-mcp.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/scrapingrabbit-mcp.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>mcp</category>
+    <description>MCP server that gives AI assistants ready-made tools for YouTube, TikTok, Instagram, Amazon, Google Search, Google Maps and 45 more platforms through the ScrapingRabbit API. Install with npx scrapingrabbit-mcp; listed in the official MCP registry. Works with Claude, Cursor and other MCP clients. 1,000 free API credits at sign-up, no card.</description>
+  </item>
+  <item>
     <title>AI K-Stock Data (aikstockdata)</title>
     <link>https://index.percall.dev/l/aikstockdata.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/aikstockdata.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     <category>app</category>
     <description>Creators can replace a date on an existing poster, remove selected words from a photo, or generate front, side and back views from a character portrait. Shops can put a transparent product cutout on a white background and animate a product photo with written motion directions. AI generation uses credits.</description>
-  </item>
-  <item>
-    <title>Headbop</title>
-    <link>https://index.percall.dev/l/headbop-animation-maker.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/headbop-animation-maker.html</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Use on-device AI to isolate faces from photos, then animate them to a beat and export a looping GIF or MP4.</description>
   </item>
 </channel>
 </rss>

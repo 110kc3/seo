@@ -17,6 +17,22 @@
       "external_url": "https://keywords.geoz.ai/"
     },
     {
+      "id": "https://index.percall.dev/l/scrapingrabbit-mcp.html",
+      "url": "https://index.percall.dev/l/scrapingrabbit-mcp.html",
+      "title": "ScrapingRabbit MCP",
+      "content_text": "MCP server that gives AI assistants ready-made tools for YouTube, TikTok, Instagram, Amazon, Google Search, Google Maps and 45 more platforms through the ScrapingRabbit API. Install with npx scrapingrabbit-mcp; listed in the official MCP registry. Works with Claude, Cursor and other MCP clients. 1,000 free API credits at sign-up, no card.",
+      "date_published": "2027-01-01T00:00:00Z",
+      "tags": [
+        "mcp",
+        "mcp",
+        "web-scraping",
+        "youtube",
+        "social-media",
+        "serp"
+      ],
+      "external_url": "https://github.com/scrapingrabbit/scrapingrabbit-mcp"
+    },
+    {
       "id": "https://index.percall.dev/l/aikstockdata.html",
       "url": "https://index.percall.dev/l/aikstockdata.html",
       "title": "AI K-Stock Data (aikstockdata)",
@@ -716,19 +732,6 @@
         "character-design"
       ],
       "external_url": "https://happywanworld.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/headbop-animation-maker.html",
-      "url": "https://index.percall.dev/l/headbop-animation-maker.html",
-      "title": "Headbop",
-      "content_text": "Use on-device AI to isolate faces from photos, then animate them to a beat and export a looping GIF or MP4.",
-      "date_published": "2026-12-29T00:00:00Z",
-      "tags": [
-        "app",
-        "video",
-        "animation"
-      ],
-      "external_url": "https://headbop.xyz/"
     }
   ]
 }

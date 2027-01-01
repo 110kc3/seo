@@ -1954,7 +1954,7 @@ A response does not verify authentication, payment or tool behavior.
 ### ScrapingRabbit MCP (scrapingrabbit-mcp)
 - url: https://github.com/scrapingrabbit/scrapingrabbit-mcp
 - category: mcp · pricing: freemium · tags: mcp, web-scraping, youtube, social-media, serp
-- MCP server that gives AI assistants ready-made tools for YouTube, TikTok, Instagram, Amazon, Google Search and Maps data through the ScrapingRabbit API. Install with npx scrapingrabbit-mcp; listed in the official MCP registry. Works with Claude, Cursor and other MCP clients. 1,000 free API credits at sign-up, no card.
+- MCP server that gives AI assistants ready-made tools for YouTube, TikTok, Instagram, Amazon, Google Search, Google Maps and 45 more platforms through the ScrapingRabbit API. Install with npx scrapingrabbit-mcp; listed in the official MCP registry. Works with Claude, Cursor and other MCP clients. 1,000 free API credits at sign-up, no card.
 - llms_txt: https://scrapingrabbit.com/llms.txt
 - openapi: https://scrapingrabbit.com/openapi.json
 - listing JSON: https://index.percall.dev/listings/scrapingrabbit-mcp.json
