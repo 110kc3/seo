@@ -12,7 +12,7 @@ test('answers are read from JSON and from the issue form', () => {
   assert.deepEqual(surveyAnswer('{"blocker":"nothing"}'), { blocker: 'nothing', followUp: false });
   assert.deepEqual(surveyAnswer(form(BLOCKERS.first_users, 'X').replaceAll('\n', '\r\n')), { blocker: 'first_users', followUp: true });
   assert.deepEqual(surveyAnswer(form('_No response_', ' ')), { blocker: null, followUp: false });
-  for (const body of [null, '', 'text', '[]', 'null', '{"blocker":"constructor"}', '{"blocker":{}}']) {
+  for (const body of [null, '', 'text', '[]', 'null', '{"blocker":"constructor"}', '{"blocker":{}}', '{"blocker":{"toString":1,"valueOf":1}}', '{"blocker":["quality"]}']) {
     assert.deepEqual(surveyAnswer(body), { blocker: null, followUp: false });
   }
 });

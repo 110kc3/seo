@@ -48,3 +48,32 @@ test('filters without words select by host or by exact value', () => {
   assert.deepEqual(find(index, { fieldValues: ['none'] }).rows, [rows[0]]);
   assert.equal(find(index, {}).rows.length, 2);
 });
+
+test('a selective filter returns every matching row of a broad query', () => {
+  const rows = [...Array.from({ length: 50 }, (_, n) => row(n, 'server')), row(98, 'sse'), row(99, 'sse')];
+  const index = open(rows);
+  for (const query of [{ terms: ['example'], fieldValues: ['sse'] }, { fieldValues: ['server', 'sse'] }]) {
+    assert.deepEqual(find(index, query, 10), { rows: rows.slice(-2), partial: false });
+  }
+});
+
+test('the row limit counts only rows that pass common filters', () => {
+  const rows = Array.from({ length: 60 }, (_, n) => [`https://h${n}.example/`, n % 2 ? 'api.example' : 'www.example', n % 3 ? 'none' : 'required']);
+  const index = open(rows);
+  for (const terms of [[], ['example']]) {
+    const { rows: found, partial } = find(index, { terms, host: 'api.', fieldValues: ['none'] }, 15);
+    assert.equal(found.length, 15);
+    assert.ok(found.every(([, host, auth]) => host === 'api.example' && auth === 'none'));
+    assert.equal(partial, true);
+  }
+});
+
+test('a host filter reads only the host column', () => {
+  const rows = [...Array.from({ length: 50 }, (_, n) => row(n, 'api. docs')), ['https://x/"q",', 'api.example', 'x']];
+  assert.deepEqual(find(open(rows), { host: 'api.' }, 10), { rows: [rows.at(-1)], partial: false });
+});
+
+test('a stem inside another word does not use the row limit', () => {
+  const rows = [...Array.from({ length: 50 }, (_, n) => row(n, 'an observatory')), row(98, 'mcpserver'), row(99, 'météo—service')];
+  assert.deepEqual(find(open(rows), { terms: ['server'] }, 10), { rows: rows.slice(-2), partial: false });
+});

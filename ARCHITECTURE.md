@@ -459,7 +459,16 @@ a full scan. Both fetch scripts must write the index with `serializeSearchIndex`
 At most 3,000 rows per term are scored. For a broader query, rare terms choose the rows and
 common terms only rank them. If every term is common, rows with a field that starts with the
 term come first. Such an answer has `total_is_minimum: true`, and its order covers only the
-scored rows. The same applies to a price filter without words.
+scored rows.
+
+Since 1 January 2027 filters take part in the choice of rows. A `host`, `transport`, `auth`, `chain`
+or `method` filter that matches at most 3,000 rows selects them all, so the answer is complete. For
+more common filters, the limit counts only rows that pass every filter. Before, the limit came first:
+`q=server&transport=sse` found 11 of 215 servers. A stem counts only at the start of a word, as in
+`strength()`; `observatory` used 2,367 of the 3,000 rows for `server`. The word-start check comes after
+the stem in the pattern, because a look-behind at the front made a search up to 47 times slower.
+`max_price` is still applied after the limit, so a broad query with a price filter can miss rows; it
+then has `total_is_minimum: true`.
 
 ### Registration question — 2026-12-30
 

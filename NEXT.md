@@ -26,6 +26,12 @@ and asked for the known faults to be fixed.
   Open `/search-pages.html`.
 - [x] Sites that answer 402 or 403 can register and stay listed (owner decision, 30 December). See
   `ARCHITECTURE.md`, "Sites that answer 402 or 403". Issue #854 is answered.
+- [x] Bug check of the work since 25 December (1 January 2027): catalog search applied the row limit before
+  the filters and lost most matches, parts of other words used up the limit, and one answer of an unusual
+  type could stop the survey report. Fixed with regression tests. See `ARCHITECTURE.md`, "Catalog search
+  over text".
+- [ ] After the deploy of this fix, check once that `/api/mcp/search?q=server&transport=sse` returns about 215
+  matches without `total_is_minimum`, that broad queries return 200, and that live `llms.txt` matches.
 - [ ] Read the 4 January 2027 health run once. Check that the catalog test step ran, and that listings with
   `page_check` did not fail the run.
 - [ ] After 100 accepted registrations from 31 December 2026, run

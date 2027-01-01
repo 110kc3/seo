@@ -1,6 +1,7 @@
 export const MAX_SCORED_ROWS = 3000;
 const MAX_SEPARATE_SCANS = 8;
 const HEADER_CLOSING = ']}';
+const WORD_START = '(?:(?<![a-z0-9])|(?<=\\\\(?:u[0-9a-f]{4}|[^u])))';
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -29,16 +30,23 @@ const literalPattern = (value) => value.split('').map(unitPattern).join('');
 
 export const minimumSharedPrefix = (term) => Math.max(4, Math.ceil(term.length * 0.6));
 
-const stemPattern = (term) => literalPattern(
-  term.length < minimumSharedPrefix(term) ? term : term.slice(0, minimumSharedPrefix(term)));
+const stemLength = (term) => (term.length < minimumSharedPrefix(term) ? term.length : minimumSharedPrefix(term));
 
-function scanLines({ text, rowsStart }, pattern, limit, found = new Set()) {
-  const matcher = new RegExp(pattern, 'gi');
+const stemPattern = (term) => literalPattern(term.slice(0, stemLength(term)));
+
+function termPattern(term) {
+  const stem = stemPattern(term);
+  const rest = literalPattern(term.slice(stemLength(term)));
+  return rest ? `${stem}(?:${rest}|(?<=${WORD_START}${stem}))` : stem;
+}
+
+function scanLines({ text, rowsStart, accepts = () => true }, pattern, limit, found = new Set()) {
+  const matcher = new RegExp(pattern, 'gim');
   matcher.lastIndex = rowsStart;
   for (let match = matcher.exec(text); match; match = matcher.exec(text)) {
     const start = text.lastIndexOf('\n', match.index) + 1;
     const end = text.indexOf('\n', match.index);
-    if (text[start] === '[') {
+    if (text[start] === '[' && accepts(text.slice(start, end))) {
       if (found.size >= limit && !found.has(start)) return { found, capped: true };
       found.add(start);
     }
@@ -47,34 +55,52 @@ function scanLines({ text, rowsStart }, pattern, limit, found = new Set()) {
   return { found, capped: false };
 }
 
-function scanBroadTerms(index, patterns, limit) {
-  const leading = scanLines(index, patterns.map((p) => `"${p}`).join('|'), limit);
-  if (!leading.capped) scanLines(index, patterns.join('|'), limit, leading.found);
+function scanBroadTerms(index, terms, limit) {
+  const leading = scanLines(index, terms.map((term) => `"${stemPattern(term)}`).join('|'), limit);
+  if (!leading.capped) scanLines(index, terms.map(termPattern).join('|'), limit, leading.found);
   return leading.found;
 }
 
 function scanTerms(index, terms, limit) {
-  const patterns = [...new Set(terms.map(stemPattern))];
-  const together = scanLines(index, patterns.join('|'), limit);
+  const uniqueTerms = [...new Set(terms)];
+  const together = scanLines(index, uniqueTerms.map(termPattern).join('|'), limit);
   if (!together.capped) return { found: together.found, partial: false };
 
-  const selective = patterns.length > 1 && patterns.length <= MAX_SEPARATE_SCANS
-    ? patterns.map((pattern) => scanLines(index, pattern, limit)).filter((scan) => !scan.capped && scan.found.size)
+  const selective = uniqueTerms.length > 1 && uniqueTerms.length <= MAX_SEPARATE_SCANS
+    ? uniqueTerms.map((term) => scanLines(index, termPattern(term), limit)).filter((scan) => !scan.capped && scan.found.size)
     : [];
   const found = selective.length
     ? new Set(selective.flatMap((scan) => [...scan.found]))
-    : scanBroadTerms(index, patterns, limit);
+    : scanBroadTerms(index, uniqueTerms, limit);
   return { found, partial: true };
 }
 
-function selectLines(index, { terms, host, fieldValues }, limit) {
-  if (host) {
-    const onHost = scanLines(index, literalPattern(host), limit);
-    if (!onHost.capped) return { found: onHost.found, partial: false };
+function hostPattern({ fields }, host) {
+  const precedingColumns = `(?:(?:"(?:[^"\\\\]|\\\\.)*"|[^",]*),){${fields.indexOf('host')}}`;
+  return `^\\[${precedingColumns}"[^"]*${literalPattern(host)}`;
+}
+
+function filterPatterns(index, { host, fieldValues }) {
+  return [
+    ...(host ? [hostPattern(index, host)] : []),
+    ...fieldValues.map((value) => `"${literalPattern(value)}"`),
+  ];
+}
+
+function acceptsEvery(patterns) {
+  const matchers = patterns.map((pattern) => new RegExp(pattern, 'i'));
+  return (line) => matchers.every((matcher) => matcher.test(line));
+}
+
+function selectLines(index, query, limit) {
+  const filters = filterPatterns(index, query);
+  for (const pattern of filters) {
+    const { found, capped } = scanLines(index, pattern, limit);
+    if (!capped) return { found, partial: false };
   }
-  if (terms.length) return scanTerms(index, terms, limit);
-  const pattern = fieldValues.length ? `"${literalPattern(fieldValues[0])}"` : '\\[';
-  const { found, capped } = scanLines(index, pattern, limit);
+  const filtered = { ...index, accepts: acceptsEvery(filters) };
+  if (query.terms.length) return scanTerms(filtered, query.terms, limit);
+  const { found, capped } = scanLines(filtered, filters[0] ?? '\\[', limit);
   return { found, partial: capped };
 }
 

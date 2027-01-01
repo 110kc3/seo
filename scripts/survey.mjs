@@ -27,7 +27,8 @@ export function surveyAnswer(body) {
   const json = submittedJson(text).value ?? {};
   const label = formSection(text, BLOCKER_QUESTION);
   const fromForm = Object.keys(BLOCKERS).find((key) => BLOCKERS[key] === label);
-  const blocker = Object.hasOwn(BLOCKERS, json.blocker ?? '') ? json.blocker : fromForm ?? null;
+  const fromJson = Object.keys(BLOCKERS).find((key) => key === json.blocker);
+  const blocker = fromJson ?? fromForm ?? null;
   const followUp = json.follow_up_ok === true || FORM_CONSENT.test(formSection(text, CONSENT_QUESTION));
   return { blocker, followUp };
 }
