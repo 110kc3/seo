@@ -92,7 +92,7 @@
       "slug": "dodo-code-api-gateway",
       "name": "DODO Code API Gateway",
       "url": "https://dodocode.top/register",
-      "description": "Provider listing (ad, AI-assisted). Metered AI API gateway with a one-time $1 usage credit for new accounts. The credit is not cash. Eligible enterprise accounts can select DD30 when creating a test key. DD029 has different pricing and existing keys do not switch automatically. Check the current group rate before use. 新注册赠 1 美元站内额度，DD30 标注企业专用，仍按用量扣费。",
+      "description": "Provider listing (ad, AI-assisted). Metered AI API access. Registration alone gives no credit. New users must join the QQ group in the account notice and follow its instructions to claim $1 of non-cash usage credit. DD30 is separate, restricted to eligible enterprise accounts and still metered. 新用户须按公告入群领 1 美元使用额度，注册不自动到账。DD30 仅限符合条件的企业账号，按量计费；DD029 密钥不会自动转组。",
       "category": "api",
       "pricing": "paid",
       "tags": [
@@ -104,7 +104,8 @@
       "created": "2026-12-31",
       "github_user": "Cedar15243",
       "tier": "free",
-      "origin": "self-registered"
+      "origin": "self-registered",
+      "updated": "2027-01-01"
     },
     {
       "slug": "dofarmin",
