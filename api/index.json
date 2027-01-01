@@ -1,5 +1,5 @@
 {
-  "count": 715,
+  "count": 716,
   "updated": "2027-01-01",
   "listings": [
     {
@@ -27,6 +27,28 @@
       "pricing": "freemium",
       "created": "2027-01-01",
       "github_user": "BetteC04",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "voicezura",
+      "name": "Voicezura",
+      "url": "https://www.voicezura.com/",
+      "description": "AI receptionist for UK businesses. Answers incoming calls in the business name, takes messages, collects appointment requests and transfers callers to staff.",
+      "category": "agent",
+      "pricing": "paid",
+      "machine_endpoints": {
+        "llms_txt": "https://www.voicezura.com/llms.txt"
+      },
+      "tags": [
+        "receptionist",
+        "voice",
+        "telephony",
+        "customer-service",
+        "uk"
+      ],
+      "created": "2027-01-01",
+      "github_user": "vRobSmith",
       "tier": "free",
       "origin": "self-registered"
     },

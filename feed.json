@@ -28,6 +28,22 @@
       "external_url": "https://mypslrating.com/"
     },
     {
+      "id": "https://index.percall.dev/l/voicezura.html",
+      "url": "https://index.percall.dev/l/voicezura.html",
+      "title": "Voicezura",
+      "content_text": "AI receptionist for UK businesses. Answers incoming calls in the business name, takes messages, collects appointment requests and transfers callers to staff.",
+      "date_published": "2027-01-01T00:00:00Z",
+      "tags": [
+        "agent",
+        "receptionist",
+        "voice",
+        "telephony",
+        "customer-service",
+        "uk"
+      ],
+      "external_url": "https://www.voicezura.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/dodo-code-api-gateway.html",
       "url": "https://index.percall.dev/l/dodo-code-api-gateway.html",
       "title": "DODO Code API Gateway",
@@ -712,22 +728,6 @@
         "japan"
       ],
       "external_url": "https://catcasa.io/ai?lang=en"
-    },
-    {
-      "id": "https://index.percall.dev/l/eat-the-earth-guide.html",
-      "url": "https://index.percall.dev/l/eat-the-earth-guide.html",
-      "title": "Eat the Earth Guide",
-      "content_text": "Independent English/Chinese companion for Eat the Earth by @jakey on Patch. Free browser utensil calorie calculator and 20-flavor checklist with local progress, controls, co-op and troubleshooting guides. Maker: jimmysenior. Not the original game or an AI-powered service.",
-      "date_published": "2026-12-29T00:00:00Z",
-      "tags": [
-        "app",
-        "gaming",
-        "calculator",
-        "checklist",
-        "guide",
-        "bilingual"
-      ],
-      "external_url": "https://www.eattheearthguide.fyi/"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 715 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 716 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (715)
+## All listings (716)
 
 ### GEO Keywords (geo-keywords)
 - url: https://keywords.geoz.ai/
@@ -340,6 +340,14 @@ A response does not verify authentication, payment or tool behavior.
 - MyPSLRating offers a free PSL rating and feature scores from a front photo, plus an optional paid AI report with six looks.
 - listing JSON: https://index.percall.dev/listings/mypslrating.json
 - listing page: https://index.percall.dev/l/mypslrating.html
+
+### Voicezura (voicezura)
+- url: https://www.voicezura.com/
+- category: agent · pricing: paid · tags: receptionist, voice, telephony, customer-service, uk
+- AI receptionist for UK businesses. Answers incoming calls in the business name, takes messages, collects appointment requests and transfers callers to staff.
+- llms_txt: https://www.voicezura.com/llms.txt
+- listing JSON: https://index.percall.dev/listings/voicezura.json
+- listing page: https://index.percall.dev/l/voicezura.html
 
 ### AI K-Stock Data (aikstockdata) (aikstockdata)
 - url: https://aikstockdata.com
