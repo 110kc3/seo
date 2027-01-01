@@ -77,3 +77,15 @@ test('a stem inside another word does not use the row limit', () => {
   const rows = [...Array.from({ length: 50 }, (_, n) => row(n, 'an observatory')), row(98, 'mcpserver'), row(99, 'météo—service')];
   assert.deepEqual(find(open(rows), { terms: ['server'] }, 10), { rows: rows.slice(-2), partial: false });
 });
+
+test('the row limit counts only rows within the price', () => {
+  const fields = ['url', 'host', 'description', 'price', 'chain'];
+  const priced = (n, price, description = 'data, "1,2"') => [`https://h${n}.example/`, `h${n}.example`, description, price, 'base'];
+  const cheap = [priced(97, 0.01), priced(98, 1e-7), priced(99, 0, 'data],')];
+  const rows = [...Array.from({ length: 50 }, (_, n) => priced(n, n % 2 ? 5 : null)), ...cheap];
+  const index = openSearchIndex(serializeSearchIndex({ fields }, rows));
+  for (const query of [{}, { terms: ['data'] }, { fieldValues: ['base'] }]) {
+    assert.deepEqual(find(index, { ...query, maxPrice: 0.01 }, 10), { rows: cheap, partial: false });
+  }
+  assert.deepEqual(find(index, { maxPrice: NaN }, 10), { rows: [], partial: false });
+});

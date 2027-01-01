@@ -186,8 +186,9 @@ export async function handleCatalogSearch(key, url, env, base) {
   }
 
   const exactValues = active.filter(([, op]) => op === 'eq').map(([, , want]) => want);
+  const maxPrice = active.find(([, op]) => op === 'lte')?.[2] ?? null;
   const { rows, partial } = candidateRows(catalog, {
-    terms, host: (p.get('host') ?? '').toLowerCase(), fieldValues: exactValues,
+    terms, host: (p.get('host') ?? '').toLowerCase(), fieldValues: exactValues, maxPrice,
   });
 
   const scored = [];

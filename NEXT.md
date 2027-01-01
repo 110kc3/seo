@@ -33,6 +33,10 @@ and asked for the known faults to be fixed.
 - [x] Production verified for `b94b9d2` ([deploy](https://github.com/110kc3/seo/actions/runs/53129389833)) on
   1 January 2027: 24 of 24 catalog searches returned 200, `q=server&transport=sse` returns all 215 matches,
   and live `llms.txt` matches the committed file.
+- [x] `max_price` takes part in the choice of rows too (owner request, 1 January 2027). See `ARCHITECTURE.md`,
+  "Catalog search over text".
+- [ ] After its deploy, check once that `/api/x402/search?q=data&max_price=0.001` returns about 471 matches
+  without `total_is_minimum`.
 - [ ] Read the 4 January 2027 health run once. Check that the catalog test step ran, and that listings with
   `page_check` did not fail the run.
 - [ ] After 100 accepted registrations from 31 December 2026, run

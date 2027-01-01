@@ -1,6 +1,7 @@
 export const MAX_SCORED_ROWS = 3000;
 const MAX_SEPARATE_SCANS = 8;
 const HEADER_CLOSING = ']}';
+const JSON_VALUE = '(?:"(?:[^"\\\\]|\\\\.)*"|[^",]*)';
 const WORD_START = '(?:(?<![a-z0-9])|(?<=\\\\(?:u[0-9a-f]{4}|[^u])))';
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -76,7 +77,7 @@ function scanTerms(index, terms, limit) {
 }
 
 function hostPattern({ fields }, host) {
-  const precedingColumns = `(?:(?:"(?:[^"\\\\]|\\\\.)*"|[^",]*),){${fields.indexOf('host')}}`;
+  const precedingColumns = `(?:${JSON_VALUE},){${fields.indexOf('host')}}`;
   return `^\\[${precedingColumns}"[^"]*${literalPattern(host)}`;
 }
 
@@ -87,9 +88,16 @@ function filterPatterns(index, { host, fieldValues }) {
   ];
 }
 
-function acceptsEvery(patterns) {
+function acceptsPrice({ fields }, maxPrice) {
+  const followingColumns = fields.length - 1 - fields.indexOf('price');
+  const price = new RegExp(`,(-?\\d[^",]*)(?:,${JSON_VALUE}){${followingColumns}}\\],?$`);
+  return (line) => Number(price.exec(line)?.[1] ?? NaN) <= maxPrice;
+}
+
+function acceptsEvery(index, patterns, maxPrice) {
   const matchers = patterns.map((pattern) => new RegExp(pattern, 'i'));
-  return (line) => matchers.every((matcher) => matcher.test(line));
+  const withinPrice = maxPrice === null ? () => true : acceptsPrice(index, maxPrice);
+  return (line) => matchers.every((matcher) => matcher.test(line)) && withinPrice(line);
 }
 
 function selectLines(index, query, limit) {
@@ -98,7 +106,7 @@ function selectLines(index, query, limit) {
     const { found, capped } = scanLines(index, pattern, limit);
     if (!capped) return { found, partial: false };
   }
-  const filtered = { ...index, accepts: acceptsEvery(filters) };
+  const filtered = { ...index, accepts: acceptsEvery(index, filters, query.maxPrice ?? null) };
   if (query.terms.length) return scanTerms(filtered, query.terms, limit);
   const { found, capped } = scanLines(filtered, filters[0] ?? '\\[', limit);
   return { found, partial: capped };
