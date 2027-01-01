@@ -30,8 +30,9 @@ and asked for the known faults to be fixed.
   the filters and lost most matches, parts of other words used up the limit, and one answer of an unusual
   type could stop the survey report. Fixed with regression tests. See `ARCHITECTURE.md`, "Catalog search
   over text".
-- [ ] After the deploy of this fix, check once that `/api/mcp/search?q=server&transport=sse` returns about 215
-  matches without `total_is_minimum`, that broad queries return 200, and that live `llms.txt` matches.
+- [x] Production verified for `b94b9d2` ([deploy](https://github.com/110kc3/seo/actions/runs/53129389833)) on
+  1 January 2027: 24 of 24 catalog searches returned 200, `q=server&transport=sse` returns all 215 matches,
+  and live `llms.txt` matches the committed file.
 - [ ] Read the 4 January 2027 health run once. Check that the catalog test step ran, and that listings with
   `page_check` did not fail the run.
 - [ ] After 100 accepted registrations from 31 December 2026, run
