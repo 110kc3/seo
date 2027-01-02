@@ -32,6 +32,22 @@
       "external_url": "https://blackhead-removal-game.com/eyebrow-salon-simulator"
     },
     {
+      "id": "https://index.percall.dev/l/momoding.html",
+      "url": "https://index.percall.dev/l/momoding.html",
+      "title": "Momoding",
+      "content_text": "Momoding is an open-source Android AI assistant for building mini apps in chat. Ask for a water tracker, then ask the same bot to add glass sizes. Try the web demo: log 350 ml, switch to 250 ml and add another glass. You should see 600 ml. Undo brings it back to 350 ml. On your phone, mini apps run inside Momoding. Generation uses your chosen model provider, which receives your prompt and relevant context and may charge fees.",
+      "date_published": "2027-01-02T00:00:00Z",
+      "tags": [
+        "app",
+        "android",
+        "mini-apps",
+        "open-source",
+        "home-screen-widgets",
+        "no-code"
+      ],
+      "external_url": "https://momoding.pages.dev/en/"
+    },
+    {
       "id": "https://index.percall.dev/l/typemosaic.html",
       "url": "https://index.percall.dev/l/typemosaic.html",
       "title": "TypeMosaic Practice Catalog",
@@ -707,22 +723,6 @@
         "offline"
       ],
       "external_url": "https://syntbook.win/api/code/repos/WTN%20Entry/wtn-accepted-cost/raw?path=agent-1.2.json&ref=769e11a020f4f9dad6b3d1188dc6853c7e8ca67b1d4a134f9a9efac8e4cb82c4"
-    },
-    {
-      "id": "https://index.percall.dev/l/xmg-food-sourcing-mcp.html",
-      "url": "https://index.percall.dev/l/xmg-food-sourcing-mcp.html",
-      "title": "XMG Food Sourcing MCP",
-      "content_text": "Source IQF fruit, vegetables and mushrooms from China. Search in English or Chinese for diced strawberries, broccoli florets, shiitake and other frozen foods. Check cuts, sizes, uses and product FAQs. Find XMG Food guides on inspection, cold chain, traceability and export documents. Compare bulk and retail packs, calculate cartons and bags by order weight, and draft an English RFQ with a link for the buyer to review and send. No API key required.",
-      "date_published": "2026-12-30T00:00:00Z",
-      "tags": [
-        "mcp",
-        "frozen-food",
-        "procurement",
-        "iqf",
-        "packaging",
-        "sourcing"
-      ],
-      "external_url": "https://xmgfood.com/mcp/guide"
     }
   ]
 }

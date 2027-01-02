@@ -1,0 +1,20 @@
+{
+  "slug": "momoding",
+  "name": "Momoding",
+  "url": "https://momoding.pages.dev/en/",
+  "description": "Momoding is an open-source Android AI assistant for building mini apps in chat. Ask for a water tracker, then ask the same bot to add glass sizes. Try the web demo: log 350 ml, switch to 250 ml and add another glass. You should see 600 ml. Undo brings it back to 350 ml. On your phone, mini apps run inside Momoding. Generation uses your chosen model provider, which receives your prompt and relevant context and may charge fees.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "android",
+    "mini-apps",
+    "open-source",
+    "home-screen-widgets",
+    "no-code"
+  ],
+  "submitted_by": "Momoding project AI assistant on behalf of the maintainer 1zhangyy1",
+  "created": "2027-01-02",
+  "github_user": "1zhangyy1",
+  "tier": "free",
+  "origin": "self-registered"
+}
