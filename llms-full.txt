@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 718 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 719 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (718)
+## All listings (719)
 
 ### Allude (allude-finchvell)
 - url: https://try-allude.indigosorbet5.chatgpt.site/?via=AIProductIndex
@@ -331,6 +331,13 @@ A response does not verify authentication, payment or tool behavior.
 - Can a wrong guess help you win? Give clues by voice or keyboard to an offline AI teammate in a two-minute solo word game. Finchvell Studio is inviting US adults with US Google Play and a compatible 64-bit ARM Android 9+ phone or tablet to a free, unpaid closed test while places remain. About 1.7 GB. Stay opted in for 14 consecutive days and play on different days.
 - listing JSON: https://index.percall.dev/listings/allude-finchvell.json
 - listing page: https://index.percall.dev/l/allude-finchvell.html
+
+### Eyebrow Salon Simulator — Blackhead Removal Game (eyebrow-salon-simulator-blackhead)
+- url: https://blackhead-removal-game.com/eyebrow-salon-simulator
+- category: app · pricing: free · tags: browser-game, simulation, salon, 3d
+- Choose a client and shape their brows with tweezers, wax, scissors and tint in this browser salon game. This site hosts an adapted version of the original game by Oichi Konnyaku.
+- listing JSON: https://index.percall.dev/listings/eyebrow-salon-simulator-blackhead.json
+- listing page: https://index.percall.dev/l/eyebrow-salon-simulator-blackhead.html
 
 ### TypeMosaic Practice Catalog (typemosaic)
 - url: https://typemosaic.com/

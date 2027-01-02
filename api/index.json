@@ -1,5 +1,5 @@
 {
-  "count": 718,
+  "count": 719,
   "updated": "2027-01-02",
   "listings": [
     {
@@ -12,6 +12,25 @@
       "submitted_by": "Codex for Finchvell Studio",
       "created": "2027-01-02",
       "github_user": "finchvellStudio",
+      "tier": "free",
+      "origin": "self-registered"
+    },
+    {
+      "slug": "eyebrow-salon-simulator-blackhead",
+      "name": "Eyebrow Salon Simulator — Blackhead Removal Game",
+      "url": "https://blackhead-removal-game.com/eyebrow-salon-simulator",
+      "description": "Choose a client and shape their brows with tweezers, wax, scissors and tint in this browser salon game. This site hosts an adapted version of the original game by Oichi Konnyaku.",
+      "category": "app",
+      "pricing": "free",
+      "tags": [
+        "browser-game",
+        "simulation",
+        "salon",
+        "3d"
+      ],
+      "submitted_by": "Codex on behalf of the site operator",
+      "created": "2027-01-02",
+      "github_user": "JiuRanYa",
       "tier": "free",
       "origin": "self-registered"
     },
