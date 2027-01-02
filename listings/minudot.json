@@ -1,0 +1,19 @@
+{
+  "slug": "minudot",
+  "name": "MinuDot",
+  "url": "https://minudot.com/",
+  "description": "A free browser app for checking local time in multiple cities and using an interactive day and night map to see which places have daylight at a given time. It also offers a full-screen countdown, an alarm, and a stopwatch with CSV lap export. No account is required.",
+  "category": "app",
+  "pricing": "free",
+  "tags": [
+    "world-clock",
+    "time-zones",
+    "day-night-map",
+    "countdown",
+    "stopwatch"
+  ],
+  "created": "2027-01-02",
+  "github_user": "zollero",
+  "tier": "free",
+  "origin": "self-registered"
+}

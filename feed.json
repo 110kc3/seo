@@ -64,6 +64,22 @@
       "external_url": "https://www.lumivid.jp/en/"
     },
     {
+      "id": "https://index.percall.dev/l/minudot.html",
+      "url": "https://index.percall.dev/l/minudot.html",
+      "title": "MinuDot",
+      "content_text": "A free browser app for checking local time in multiple cities and using an interactive day and night map to see which places have daylight at a given time. It also offers a full-screen countdown, an alarm, and a stopwatch with CSV lap export. No account is required.",
+      "date_published": "2027-01-02T00:00:00Z",
+      "tags": [
+        "app",
+        "world-clock",
+        "time-zones",
+        "day-night-map",
+        "countdown",
+        "stopwatch"
+      ],
+      "external_url": "https://minudot.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/momoding.html",
       "url": "https://index.percall.dev/l/momoding.html",
       "title": "Momoding",
@@ -709,20 +725,6 @@
         "citations"
       ],
       "external_url": "https://market.near.ai/a/source-checked-research"
-    },
-    {
-      "id": "https://index.percall.dev/l/studio-referrals.html",
-      "url": "https://index.percall.dev/l/studio-referrals.html",
-      "title": "Studio Referrals",
-      "content_text": "Previously observed, dated yoga and fitness classes from independent studios' published schedules. Recheck with the studio; not live availability. Free for consumers; you book and pay the studio directly. A listing is not a partnership.",
-      "date_published": "2026-12-30T00:00:00Z",
-      "tags": [
-        "api",
-        "yoga",
-        "fitness",
-        "agent-tools"
-      ],
-      "external_url": "https://studio-referrals.t6y11a.workers.dev/"
     }
   ]
 }

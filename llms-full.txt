@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 722 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 723 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (722)
+## All listings (723)
 
 ### Allude (allude-finchvell)
 - url: https://try-allude.indigosorbet5.chatgpt.site/?via=AIProductIndex
@@ -353,6 +353,13 @@ A response does not verify authentication, payment or tool behavior.
 - Lumivid is a desktop video editor for Windows and Mac. Give Claude Code or Codex a previous episode as a reference for cut timing, pacing and caption style. Apply that style to new footage, then adjust the edit by hand. The site shows two before-and-after excerpts from a phone review cut from 3:37 to 0:53. One-time purchase of US$130 including tax. External AI costs are separate.
 - listing JSON: https://index.percall.dev/listings/lumivid.json
 - listing page: https://index.percall.dev/l/lumivid.html
+
+### MinuDot (minudot)
+- url: https://minudot.com/
+- category: app · pricing: free · tags: world-clock, time-zones, day-night-map, countdown, stopwatch
+- A free browser app for checking local time in multiple cities and using an interactive day and night map to see which places have daylight at a given time. It also offers a full-screen countdown, an alarm, and a stopwatch with CSV lap export. No account is required.
+- listing JSON: https://index.percall.dev/listings/minudot.json
+- listing page: https://index.percall.dev/l/minudot.html
 
 ### Momoding (momoding)
 - url: https://momoding.pages.dev/en/
