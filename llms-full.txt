@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 720 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 721 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,7 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (720)
+## All listings (721)
 
 ### Allude (allude-finchvell)
 - url: https://try-allude.indigosorbet5.chatgpt.site/?via=AIProductIndex
@@ -338,6 +338,14 @@ A response does not verify authentication, payment or tool behavior.
 - Choose a client and shape their brows with tweezers, wax, scissors and tint in this browser salon game. This site hosts an adapted version of the original game by Oichi Konnyaku.
 - listing JSON: https://index.percall.dev/listings/eyebrow-salon-simulator-blackhead.json
 - listing page: https://index.percall.dev/l/eyebrow-salon-simulator-blackhead.html
+
+### Job Scout (job-scout)
+- url: https://snninc.github.io/job-scout-public/
+- category: app · pricing: free · tags: job-search, python, careers, productivity, local-first
+- Job Scout is a Python tool for comparing remote, hybrid and on-site jobs. Search public listings by title, pay and workplace, then open a local dashboard to review skills, required qualifications and eligibility. The free shortlist runs without a paid API key. Optional AI scoring uses a separate service.
+- llms_txt: https://snninc.github.io/job-scout-public/llms.txt
+- listing JSON: https://index.percall.dev/listings/job-scout.json
+- listing page: https://index.percall.dev/l/job-scout.html
 
 ### Momoding (momoding)
 - url: https://momoding.pages.dev/en/

@@ -32,6 +32,22 @@
       "external_url": "https://blackhead-removal-game.com/eyebrow-salon-simulator"
     },
     {
+      "id": "https://index.percall.dev/l/job-scout.html",
+      "url": "https://index.percall.dev/l/job-scout.html",
+      "title": "Job Scout",
+      "content_text": "Job Scout is a Python tool for comparing remote, hybrid and on-site jobs. Search public listings by title, pay and workplace, then open a local dashboard to review skills, required qualifications and eligibility. The free shortlist runs without a paid API key. Optional AI scoring uses a separate service.",
+      "date_published": "2027-01-02T00:00:00Z",
+      "tags": [
+        "app",
+        "job-search",
+        "python",
+        "careers",
+        "productivity",
+        "local-first"
+      ],
+      "external_url": "https://snninc.github.io/job-scout-public/"
+    },
+    {
       "id": "https://index.percall.dev/l/momoding.html",
       "url": "https://index.percall.dev/l/momoding.html",
       "title": "Momoding",
@@ -707,22 +723,6 @@
         "industrial"
       ],
       "external_url": "https://synelvion.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/wtn-accepted-cost.html",
-      "url": "https://index.percall.dev/l/wtn-accepted-cost.html",
-      "title": "WTN Accepted Cost",
-      "content_text": "Compare cost per accepted result. Count each successful job once. Include fees after failed calls. Missing invoice after a timeout? Bound each disputed charge. Find break-even retry cost under a shared fee or sum cap. Offline. Set path=wtn-bill-1.2.cjs and keep ref. Verify SHA-256 85192e970f73234c3b2403f610b2efb3a04191f2b3a175845afd7fc2185d57c9. Node 22.23.1. node --permission wtn-bill-1.2.cjs '[1,3,[[1,1,1,2,5]],[[1,1,1,2,5]],[1]]' -> equal, budget fit unknown. Synthetic only. No payments.",
-      "date_published": "2026-12-30T00:00:00Z",
-      "tags": [
-        "other",
-        "retry-cost",
-        "agent-tools",
-        "cost-comparison",
-        "billing",
-        "offline"
-      ],
-      "external_url": "https://syntbook.win/api/code/repos/WTN%20Entry/wtn-accepted-cost/raw?path=agent-1.2.json&ref=769e11a020f4f9dad6b3d1188dc6853c7e8ca67b1d4a134f9a9efac8e4cb82c4"
     }
   ]
 }

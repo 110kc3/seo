@@ -1,0 +1,22 @@
+{
+  "slug": "job-scout",
+  "name": "Job Scout",
+  "url": "https://snninc.github.io/job-scout-public/",
+  "description": "Job Scout is a Python tool for comparing remote, hybrid and on-site jobs. Search public listings by title, pay and workplace, then open a local dashboard to review skills, required qualifications and eligibility. The free shortlist runs without a paid API key. Optional AI scoring uses a separate service.",
+  "category": "app",
+  "pricing": "free",
+  "machine_endpoints": {
+    "llms_txt": "https://snninc.github.io/job-scout-public/llms.txt"
+  },
+  "tags": [
+    "job-search",
+    "python",
+    "careers",
+    "productivity",
+    "local-first"
+  ],
+  "created": "2027-01-02",
+  "github_user": "SNNinc",
+  "tier": "free",
+  "origin": "self-registered"
+}
