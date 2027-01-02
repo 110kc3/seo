@@ -48,6 +48,22 @@
       "external_url": "https://snninc.github.io/job-scout-public/"
     },
     {
+      "id": "https://index.percall.dev/l/lumivid.html",
+      "url": "https://index.percall.dev/l/lumivid.html",
+      "title": "Lumivid",
+      "content_text": "Lumivid is a desktop video editor for Windows and Mac. Give Claude Code or Codex a previous episode as a reference for cut timing, pacing and caption style. Apply that style to new footage, then adjust the edit by hand. The site shows two before-and-after excerpts from a phone review cut from 3:37 to 0:53. One-time purchase of US$130 including tax. External AI costs are separate.",
+      "date_published": "2027-01-02T00:00:00Z",
+      "tags": [
+        "app",
+        "video-editing",
+        "captions",
+        "claude-code",
+        "codex",
+        "desktop"
+      ],
+      "external_url": "https://www.lumivid.jp/en/"
+    },
+    {
       "id": "https://index.percall.dev/l/momoding.html",
       "url": "https://index.percall.dev/l/momoding.html",
       "title": "Momoding",
@@ -707,22 +723,6 @@
         "agent-tools"
       ],
       "external_url": "https://studio-referrals.t6y11a.workers.dev/"
-    },
-    {
-      "id": "https://index.percall.dev/l/synelvion.html",
-      "url": "https://index.percall.dev/l/synelvion.html",
-      "title": "SYNELVION",
-      "content_text": "Independent verification for robotics workflows, energy performance and AI-agent delivery. Free public sample demos; commercial evaluations by quotation.",
-      "date_published": "2026-12-30T00:00:00Z",
-      "tags": [
-        "app",
-        "robotics",
-        "energy",
-        "verification",
-        "ai-agents",
-        "industrial"
-      ],
-      "external_url": "https://synelvion.com/"
     }
   ]
 }

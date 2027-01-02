@@ -1,0 +1,19 @@
+{
+  "slug": "lumivid",
+  "name": "Lumivid",
+  "url": "https://www.lumivid.jp/en/",
+  "description": "Lumivid is a desktop video editor for Windows and Mac. Give Claude Code or Codex a previous episode as a reference for cut timing, pacing and caption style. Apply that style to new footage, then adjust the edit by hand. The site shows two before-and-after excerpts from a phone review cut from 3:37 to 0:53. One-time purchase of US$130 including tax. External AI costs are separate.",
+  "category": "app",
+  "pricing": "paid",
+  "tags": [
+    "video-editing",
+    "captions",
+    "claude-code",
+    "codex",
+    "desktop"
+  ],
+  "created": "2027-01-02",
+  "github_user": "Kqgen",
+  "tier": "free",
+  "origin": "self-registered"
+}
