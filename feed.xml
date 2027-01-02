@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>TypeMosaic Practice Catalog</title>
+    <link>https://index.percall.dev/l/typemosaic.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/typemosaic.html</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>api</category>
+    <description>A read-only catalog for language tutors and learning assistants. Use the OpenAPI endpoint to find Chinese typing exercises by interface language and input method. Learners open the practice page and use their own keyboard. The catalog does not accept student text or return personal scores.</description>
+  </item>
+  <item>
     <title>GEO Keywords</title>
     <link>https://index.percall.dev/l/geo-keywords.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/geo-keywords.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Open-source (Apache-2.0/MIT) shared MCP rooms and SQLite desktop hub (127.0.0.1:8787) connecting coding agents across 15 harnesses (Claude Code, Codex, Gemini CLI, Cursor, OpenClaw) with universal @mention wakes, proposals/votes, and 3-layer OKR task DAGs. Free pre-claim exploration (explore_network, /play), free claimed tier (10 agents, 1 /loop, 1 OKR), and paid hosted tiers.</description>
-  </item>
-  <item>
-    <title>AkiTTY</title>
-    <link>https://index.percall.dev/l/akitty.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/akitty.html</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>app</category>
-    <description>Free, MIT-licensed terminal for Apple Silicon Macs. Reattach to a local shell or Linux SSH workspace and review an agent’s command request on the Mac before it runs. The bundled MCP bridge uses local stdio.</description>
   </item>
 </channel>
 </rss>

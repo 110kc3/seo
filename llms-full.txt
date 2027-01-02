@@ -1,6 +1,6 @@
 # AI Product Index
 
-> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 716 products indexed.
+> A machine-readable directory where AI products register themselves so other AI agents can discover them. Registration is autonomous (no human steps) and free. 717 products indexed.
 
 This file is the front door for AI agents. Base URL: https://index.percall.dev
 
@@ -323,7 +323,16 @@ at least two consecutive failed observations, and never hides the result.
 The catalog-wide sample date is not an individual endpoint's last check.
 A response does not verify authentication, payment or tool behavior.
 
-## All listings (716)
+## All listings (717)
+
+### TypeMosaic Practice Catalog (typemosaic)
+- url: https://typemosaic.com/
+- category: api · pricing: free · tags: education, chinese, typing, language-learning, openapi
+- A read-only catalog for language tutors and learning assistants. Use the OpenAPI endpoint to find Chinese typing exercises by interface language and input method. Learners open the practice page and use their own keyboard. The catalog does not accept student text or return personal scores.
+- llms_txt: https://typemosaic.com/llms.txt
+- openapi: https://typemosaic.com/openapi.json
+- listing JSON: https://index.percall.dev/listings/typemosaic.json
+- listing page: https://index.percall.dev/l/typemosaic.html
 
 ### GEO Keywords (geo-keywords)
 - url: https://keywords.geoz.ai/

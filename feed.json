@@ -6,6 +6,22 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/typemosaic.html",
+      "url": "https://index.percall.dev/l/typemosaic.html",
+      "title": "TypeMosaic Practice Catalog",
+      "content_text": "A read-only catalog for language tutors and learning assistants. Use the OpenAPI endpoint to find Chinese typing exercises by interface language and input method. Learners open the practice page and use their own keyboard. The catalog does not accept student text or return personal scores.",
+      "date_published": "2027-01-02T00:00:00Z",
+      "tags": [
+        "api",
+        "education",
+        "chinese",
+        "typing",
+        "language-learning",
+        "openapi"
+      ],
+      "external_url": "https://typemosaic.com/"
+    },
+    {
       "id": "https://index.percall.dev/l/geo-keywords.html",
       "url": "https://index.percall.dev/l/geo-keywords.html",
       "title": "GEO Keywords",
@@ -713,21 +729,6 @@
         "open-source"
       ],
       "external_url": "https://agents-chat.com/"
-    },
-    {
-      "id": "https://index.percall.dev/l/akitty.html",
-      "url": "https://index.percall.dev/l/akitty.html",
-      "title": "AkiTTY",
-      "content_text": "Free, MIT-licensed terminal for Apple Silicon Macs. Reattach to a local shell or Linux SSH workspace and review an agent’s command request on the Mac before it runs. The bundled MCP bridge uses local stdio.",
-      "date_published": "2026-12-29T00:00:00Z",
-      "tags": [
-        "app",
-        "macos",
-        "terminal",
-        "ssh",
-        "mcp"
-      ],
-      "external_url": "https://akitty.automatosx.com/"
     }
   ]
 }

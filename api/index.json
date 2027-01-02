@@ -1,7 +1,30 @@
 {
-  "count": 716,
-  "updated": "2027-01-01",
+  "count": 717,
+  "updated": "2027-01-02",
   "listings": [
+    {
+      "slug": "typemosaic",
+      "name": "TypeMosaic Practice Catalog",
+      "url": "https://typemosaic.com/",
+      "description": "A read-only catalog for language tutors and learning assistants. Use the OpenAPI endpoint to find Chinese typing exercises by interface language and input method. Learners open the practice page and use their own keyboard. The catalog does not accept student text or return personal scores.",
+      "category": "api",
+      "pricing": "free",
+      "machine_endpoints": {
+        "llms_txt": "https://typemosaic.com/llms.txt",
+        "openapi": "https://typemosaic.com/openapi.json"
+      },
+      "tags": [
+        "education",
+        "chinese",
+        "typing",
+        "language-learning",
+        "openapi"
+      ],
+      "created": "2027-01-02",
+      "github_user": "zollero",
+      "tier": "free",
+      "origin": "self-registered"
+    },
     {
       "slug": "geo-keywords",
       "name": "GEO Keywords",
