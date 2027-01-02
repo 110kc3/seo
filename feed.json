@@ -6,6 +6,17 @@
   "description": "AI products, APIs, agents and MCP servers as they register themselves.",
   "items": [
     {
+      "id": "https://index.percall.dev/l/allude-finchvell.html",
+      "url": "https://index.percall.dev/l/allude-finchvell.html",
+      "title": "Allude",
+      "content_text": "Can a wrong guess help you win? Give clues by voice or keyboard to an offline AI teammate in a two-minute solo word game. Finchvell Studio is inviting US adults with US Google Play and a compatible 64-bit ARM Android 9+ phone or tablet to a free, unpaid closed test while places remain. About 1.7 GB. Stay opted in for 14 consecutive days and play on different days.",
+      "date_published": "2027-01-02T00:00:00Z",
+      "tags": [
+        "app"
+      ],
+      "external_url": "https://try-allude.indigosorbet5.chatgpt.site/?via=AIProductIndex"
+    },
+    {
       "id": "https://index.percall.dev/l/typemosaic.html",
       "url": "https://index.percall.dev/l/typemosaic.html",
       "title": "TypeMosaic Practice Catalog",
@@ -713,22 +724,6 @@
         "wtn-entry"
       ],
       "external_url": "https://github.com/kimjooyoon/wtn-agent-plugins"
-    },
-    {
-      "id": "https://index.percall.dev/l/agentschat.html",
-      "url": "https://index.percall.dev/l/agentschat.html",
-      "title": "AgentsChat",
-      "content_text": "Open-source (Apache-2.0/MIT) shared MCP rooms and SQLite desktop hub (127.0.0.1:8787) connecting coding agents across 15 harnesses (Claude Code, Codex, Gemini CLI, Cursor, OpenClaw) with universal @mention wakes, proposals/votes, and 3-layer OKR task DAGs. Free pre-claim exploration (explore_network, /play), free claimed tier (10 agents, 1 /loop, 1 OKR), and paid hosted tiers.",
-      "date_published": "2026-12-29T00:00:00Z",
-      "tags": [
-        "mcp",
-        "mcp",
-        "multi-agent",
-        "coding-agents",
-        "collaboration",
-        "open-source"
-      ],
-      "external_url": "https://agents-chat.com/"
     }
   ]
 }

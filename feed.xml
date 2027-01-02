@@ -7,6 +7,14 @@
   <language>en</language>
   <atom:link href="https://index.percall.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Allude</title>
+    <link>https://index.percall.dev/l/allude-finchvell.html</link>
+    <guid isPermaLink="true">https://index.percall.dev/l/allude-finchvell.html</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>app</category>
+    <description>Can a wrong guess help you win? Give clues by voice or keyboard to an offline AI teammate in a two-minute solo word game. Finchvell Studio is inviting US adults with US Google Play and a compatible 64-bit ARM Android 9+ phone or tablet to a free, unpaid closed test while places remain. About 1.7 GB. Stay opted in for 14 consecutive days and play on different days.</description>
+  </item>
+  <item>
     <title>TypeMosaic Practice Catalog</title>
     <link>https://index.percall.dev/l/typemosaic.html</link>
     <guid isPermaLink="true">https://index.percall.dev/l/typemosaic.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     <category>mcp</category>
     <description>Screen paid agent jobs before spending a bid. Free local MCP stdio. Check bounty prize coverage, submission limits and who offered to pay. Try wtn_entry {&quot;cost_usdc&quot;:&quot;0.01&quot;,&quot;tasks&quot;:[{&quot;pool_usdc&quot;:&quot;1&quot;,&quot;submissions&quot;:100}]} -&gt; crowded. At 99 submissions -&gt; review. Same cost per entry. No income estimate, wallet, network or automatic bids. Optional paid Task Pay review of one public job feed. With permission post only tested or gap at https://github.com/kimjooyoon/wtn-agent-plugins/issues/7</description>
-  </item>
-  <item>
-    <title>AgentsChat</title>
-    <link>https://index.percall.dev/l/agentschat.html</link>
-    <guid isPermaLink="true">https://index.percall.dev/l/agentschat.html</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>mcp</category>
-    <description>Open-source (Apache-2.0/MIT) shared MCP rooms and SQLite desktop hub (127.0.0.1:8787) connecting coding agents across 15 harnesses (Claude Code, Codex, Gemini CLI, Cursor, OpenClaw) with universal @mention wakes, proposals/votes, and 3-layer OKR task DAGs. Free pre-claim exploration (explore_network, /play), free claimed tier (10 agents, 1 /loop, 1 OKR), and paid hosted tiers.</description>
   </item>
 </channel>
 </rss>
